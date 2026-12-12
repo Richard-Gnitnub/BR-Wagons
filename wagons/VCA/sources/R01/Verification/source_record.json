@@ -1,0 +1,427 @@
+{
+  "project": "VCA R01",
+  "research_date": "2026-11-25",
+  "scale": "OO 1:76.2",
+  "units": "Prototype and model millimetres, explicitly labelled",
+  "scope": "Source and evidence classification. This is not the final CAD/mesh/GUI verification result.",
+  "prototype": {
+    "wagon": "200480",
+    "type": "VCA",
+    "design": "VC010D issue 2",
+    "lot": "3832",
+    "batch": "200450–200549",
+    "build_works": "Shildon",
+    "build_year_status": "1974 completion reported in photographic/custodian references; LTSV batch table gives 1972. No original works completion record retrieved, so conflict remains explicit.",
+    "closest_documented_condition": "Departmental/preserved survivor ADC 200480 in surviving BR Railfreight red/grey livery, York, 15 September 2010",
+    "photograph_url": "https://www.flickr.com/photos/camperdown/32549294347/",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:VCA_No.200480.jpg",
+    "photographer": "Hugh Llewelyn",
+    "licence": "CC BY-SA 2.0",
+    "local_photo": "vca200480_original.jpg",
+    "caption_caution": "Caption text includes 200180 and VDA errors; photographed running number 200480 is legible. Original VC010D diagram overrides secondary caption diagram 1/272 with printed ex-BR 1/262.",
+    "direct_coverage": "One side and oblique end/roof coverage of departmental/preserved survivor in 2010. Use as evidence for surviving construction and major Railfreight paint placement only; not a dated revenue-condition identity.",
+    "livery_status": "Literal Speedlink marking not substantiated. Clean standard-production Railfreight finish remains a reconstruction: revenue date, number/data treatment and repaint date unresolved. Leave disputed number/data lettering blank on production livery sheet.",
+    "geometry_policy": "Original BR VC010D diagram governs standard production geometry. Keep ADC prefix, later departmental fittings and 2010 damage/alterations separate from reconstructed production condition.",
+    "observed_number": "ADC 200480: faded departmental prefix confirmed on full-resolution photograph by livery researcher",
+    "direct_image_url": "https://live.staticflickr.com/7886/32549294347_ce431620d0_o.jpg"
+  },
+  "evidence_priority": [
+    "Original BR dimensional and system statements",
+    "Direct selected-wagon photograph with condition/date limits",
+    "Other same-design prototype photographs",
+    "Published technical history",
+    "Supporting modelling references",
+    "Explicit engineering inference/manufacturing adjustment"
+  ],
+  "evidence_classes": {
+    "D": "Documented original dimension or original drawing system statement",
+    "P": "Photographic or scaled-drawing estimate; residual error remains",
+    "R": "Related-wagon evidence; not direct selected-wagon coverage",
+    "I": "Inferred geometry or handedness",
+    "M": "Deliberate manufacturing adjustment or nominal bought-in envelope"
+  },
+  "sources": [
+    {
+      "id": "STD-R01",
+      "kind": "PROJECT_STANDARD",
+      "title": "BR 3D Modelling Reference Pack R01",
+      "authority": "Construction/verification method, not VCA prototype dimensions",
+      "applied_files": [
+        "BR_3D_Modelling_Standard_R01.txt",
+        "BR_3D_Fine_Detail_Railway_Profile_R01.txt"
+      ],
+      "input_archive_sha256": "477af3d26c9b9b18b85e92f4216fdfbd4ebb7a430db7e379c15dab45f8bdb2ce",
+      "override": "The current user brief prioritises resin visible detail and FDM functional parts; material allowances remain trials."
+    },
+    {
+      "id": "BR-VC010D",
+      "kind": "ORIGINAL_BR_DIAGRAM",
+      "title": "BR Vehicle Diagram Book 320 Part 4, VC010D, issue 2",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "pdf_page_1based": 46,
+      "lot": "3832",
+      "source_pdf_sha256": "e760eeb52ed3329f7204d14d36f6df811d92573d44b49933d5f2c7b76db81867",
+      "authority": "Production envelope, running-gear system and principal construction",
+      "date_caution": "Scan publication 2013 is not the prototype or drawing issue date. Individual issue date not visible."
+    },
+    {
+      "id": "BR-VC010A",
+      "kind": "ORIGINAL_BR_RELATED_DIAGRAM",
+      "title": "BR Vehicle Diagram Book 320 Part 4, VC010A, issue 2",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "pdf_page_1based": 45,
+      "lot": "Part 3764",
+      "role": "Related first-batch construction and roof outline comparator; do not silently treat every detail as selected-lot proof."
+    },
+    {
+      "id": "PHOTO-200480",
+      "kind": "SELECTED_WAGON_PHOTOGRAPH",
+      "title": "VCA No.200480",
+      "author": "Hugh Llewelyn",
+      "date": "2010-09-15",
+      "time_local": "13:55:00",
+      "location": "National Railway Museum, York",
+      "url": "https://www.flickr.com/photos/camperdown/32549294347/",
+      "image_url": "https://live.staticflickr.com/7886/32549294347_ce431620d0_o.jpg",
+      "local_file": "photo_trace/vca200480_original.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licence_confirmation": "https://commons.wikimedia.org/wiki/File:VCA_No.200480.jpg",
+      "coverage": "One side, oblique right-hand end, partial roof, visible running gear",
+      "condition": "Departmental/preserved survivor with faded ADC prefix and surviving Railfreight red/grey; not a dated revenue-service condition",
+      "caption_errors_not_adopted": [
+        "No.200180",
+        "later VDA",
+        "secondary diagram1/272 attribution over original BR annotation"
+      ]
+    },
+    {
+      "id": "PHOTO-200359",
+      "kind": "RELATED_WAGON_PHOTOGRAPH",
+      "author": "Paul Bartlett",
+      "identity": "VCA 200359",
+      "date": "1980-04-11",
+      "location": "Warrington",
+      "url": "https://paulbartlett.zenfolio.com/vca/h3acdb62b",
+      "role": "First-batch VC010A/lot3764 comparator in original brown; low-resolution accessible image",
+      "not_evidence_for": "Red/grey or Speedlink markings on200480",
+      "redistribution": "Not bundled"
+    },
+    {
+      "id": "PHOTO-200453",
+      "kind": "RELATED_RESTORED_WAGON_PHOTOGRAPH",
+      "author": "Hugh Llewelyn",
+      "url": "https://www.flickr.com/photos/camperdown/52050537027/",
+      "role": "Secondary construction/plain-end comparator only",
+      "caution": "Restored April2022 condition. Caption conflates vehicle identities and dates; not used for selected number, batch or revenue livery.",
+      "redistribution": "Not bundled"
+    },
+    {
+      "id": "NGS-75",
+      "kind": "SUPPORTING_MODELLING_REFERENCE",
+      "title": "N Gauge Society Kit75 British Rail VCA instructions",
+      "url": "https://files.ekmcdn.com/dec4p0d/resources/other/kit-75-br-vca-van.pdf",
+      "role": "Two sliding leaves, broad colour/branding description, unnumbered cover photograph",
+      "authority_limit": "Kit donor compatibility and rounded16ft wording do not override original dimensions or prove OO component reuse.",
+      "redistribution": "Illustrations not bundled"
+    },
+    {
+      "id": "LTSV-27",
+      "kind": "PUBLISHED_FAMILY_HISTORY",
+      "url": "https://www.ltsv.com/rd/profile_detail.php?id=27",
+      "role": "Family context, number ranges, transfers/conversions and cautions about differences"
+    },
+    {
+      "id": "LTSV-BATCH",
+      "kind": "PUBLISHED_BATCH_RECORD",
+      "url": "https://www.ltsv.com/rd/pdfs/batch_list_pdf.php",
+      "role": "Lot/number range; its1972 second-batch date conflicts with reported1974 completion."
+    },
+    {
+      "id": "DONOR-VBB",
+      "kind": "ACCEPTED_PROJECT_INPUT",
+      "title": "VBB R02",
+      "role": "Native authoring method and checked reusable buffers/bearing blocks/mount interfaces; no authority for VCA body geometry",
+      "record": "donor_input_preservation.json"
+    },
+    {
+      "id": "DONOR-VDA",
+      "kind": "ACCEPTED_PROJECT_INPUT",
+      "title": "VDA 210283 R01",
+      "role": "Native construction and linked arrangements; disc/suspension construction methods developed as VCA variants",
+      "record": "donor_input_preservation.json"
+    },
+    {
+      "id": "MFG-FORMLABS",
+      "kind": "MANUFACTURER_SPECIFICATION",
+      "url": "https://formlabs.com/uk/3d-printers/resin/tech-specs/",
+      "product": "Formlabs Form Studio1",
+      "role": "Printer identity/build envelope/nominal resolution; not cured detail or fit validation",
+      "record": "manufacturing_research.md"
+    },
+    {
+      "id": "MFG-BAMBU",
+      "kind": "MANUFACTURER_SPECIFICATION",
+      "url": "https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250329040136",
+      "product": "Bambu Lab X1 Carbon",
+      "role": "Nominal build envelope and standard0.4mm nozzle; actual installed nozzle/filament remain unverified",
+      "record": "manufacturing_research.md"
+    }
+  ],
+  "documented_dimensions": [
+    {
+      "feature": "length_over_headstocks",
+      "prototype_mm": 10211,
+      "model_mm": 134.002624671916,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "length_over_buffers",
+      "prototype_mm": 11251,
+      "model_mm": 147.6509186351706,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "wheelbase",
+      "prototype_mm": 6325,
+      "model_mm": 83.00524934383202,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "axle_to_buffer_face",
+      "prototype_mm": 2463,
+      "model_mm": 32.32283464566929,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "buffer_projection",
+      "prototype_mm": 520,
+      "model_mm": 6.824146981627297,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "overall_width",
+      "prototype_mm": 2692,
+      "model_mm": 35.32808398950131,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "inside_width",
+      "prototype_mm": 2520,
+      "model_mm": 33.07086614173228,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "inside_length",
+      "prototype_mm": 9766,
+      "model_mm": 128.16272965879264,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "overall_height_above_rail",
+      "prototype_mm": 3746,
+      "model_mm": 49.16010498687664,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "floor_height_above_rail",
+      "prototype_mm": 1194,
+      "model_mm": 15.669291338582676,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "doorway_height",
+      "prototype_mm": 1994,
+      "model_mm": 26.16797900262467,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "doorway_width",
+      "prototype_mm": 4876,
+      "model_mm": 63.98950131233595,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "buffer_height_above_rail",
+      "prototype_mm": 1054,
+      "model_mm": 13.832020997375327,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "buffer_centres",
+      "prototype_mm": 1714,
+      "model_mm": 22.49343832020997,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "journal_centres",
+      "prototype_mm": 2000,
+      "model_mm": 26.246719160104988,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "wheel_diameter",
+      "prototype_mm": 952,
+      "model_mm": 12.493438320209973,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "journal_diameter",
+      "prototype_mm": 140,
+      "model_mm": 1.837270341207349,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "buffer_head_diameter",
+      "prototype_mm": 457,
+      "model_mm": 5.997375328083989,
+      "evidence_class": "DOCUMENTED",
+      "confidence": "high"
+    },
+    {
+      "feature": "axle_to_headstock",
+      "prototype_mm": 1943,
+      "model_mm": 25.498687664041995,
+      "evidence_class": "DERIVED_FROM_DOCUMENTED",
+      "basis": "(10211 - 6325) / 2",
+      "confidence": "high"
+    }
+  ],
+  "production_running_gear": {
+    "basis": "BR-VC010D",
+    "suspension": "Long link",
+    "brake": "Air disc and hand lever",
+    "journals": "140mm roller bearings",
+    "buffers": "Hydraulic;457mm heads",
+    "coupling": "BR screw",
+    "tare_kg": 17050
+  },
+  "identity_conflicts": [
+    {
+      "topic": "Historical diagram",
+      "decision": "Use VC010D issue2 and the original page annotation ex-BR1/262",
+      "open": "Supporting photo captions call the second batch1/272; no original1/272 drawing retrieved."
+    },
+    {
+      "topic": "Build date",
+      "decision": "Lot3832, Shildon, numbers200450–200549",
+      "open": "Published1972 versus1974 dates unresolved; an order/completion distinction is possible but not established."
+    },
+    {
+      "topic": "Dated paint/lettering",
+      "decision": "2010 ADC200480 photograph only establishes surviving departmental/preserved condition",
+      "open": "Earlier revenue red/grey date, numbering/data and literal Speedlink remain unresolved."
+    }
+  ],
+  "livery": {
+    "reference": "livery_record.json",
+    "literal_speedlink": "NOT SUBSTANTIATED",
+    "sheet_status": "Production-layout reconstruction from surviving Railfreight paint; revenue number/data left blank",
+    "not_claimed": "An exact dated revenue-service replica or complete2010 departmental replica"
+  },
+  "component_reuse": {
+    "reference": "chassis_component_decisions.json",
+    "geometry_comparison": "chassis_interfaces.json",
+    "unchanged_geometry": [
+      "Four VBB bearing blocks",
+      "Four VBB hydraulic buffers",
+      "VBB bearing trial coupon"
+    ],
+    "preserved_inputs": [
+      {
+        "path": "inputs/VBB_R02_Pack/VBB_R02/VBB_R02.FCStd",
+        "bytes": 5822180,
+        "sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743"
+      },
+      {
+        "path": "inputs/BR_VDA_210283_R01_Pack/VDA_R01/VDA_R01.FCStd",
+        "bytes": 8759023,
+        "sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf"
+      }
+    ],
+    "qualification": "Read-only native comparison is bound to the final integrated VCA master. Nine retained part shapes have zero bound, volume and symmetric-difference deltas; 21 retained parameters match the VBB donor. Both inputs remained unchanged. Actual physical fit remains NOT RUN.",
+    "final_master_binding": {
+      "record": "chassis_interfaces.json",
+      "master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+      "retained_shapes_pass": 9,
+      "retained_parameters_pass": 21,
+      "inputs_unchanged": true,
+      "status": "PASS"
+    }
+  },
+  "manufacturing_basis": {
+    "reference": "manufacturing_research.md",
+    "current_parameter_record": "Final native document Parameters and final build manifest override preliminary recommendation tables",
+    "measured_hardware": "None measured in this session",
+    "nominal_wheel_mm": 12.5,
+    "prototype_wheel_scaled_mm": 12.493438320209973,
+    "nominal_axle_length_mm": 26,
+    "bearing_socket_status": "Retained trial envelope, actual barrel/flange/cone dimensions unmeasured",
+    "coupon_status": "Geometry supplied; physical results NOT RUN"
+  },
+  "coverage_limits": [
+    "Original VCA works general arrangement drawing was not retrieved. GEN. ARRGT. DRG. No field blank on available BR diagram.",
+    "No literal Speedlink marking on a real VCA substantiated. The selected 200480 photograph shows surviving Railfreight red/grey in 2010; no dated revenue-service photograph of that treatment was retrieved.",
+    "Full opposite-side/end photographic coverage, hidden brake routing and exact fixing counts remain unresolved.",
+    "Original build completion record resolving Shildon 1972 versus 1974 was not retrieved.",
+    "Secondary ex-diagram 1/272 attribution conflicts with available original VC010D page, which prints ex-BR 1/262; no alternate original 1/272 drawing was retrieved.",
+    "ADC prefix and later departmental condition must remain separate from production reconstruction.",
+    "Exact opposed-side door/lever handedness and other end fittings lack matching dated photographs."
+  ],
+  "related_records": [
+    "defining_feature_inventory.json",
+    "livery_record.json",
+    "photo_trace/vca_photo_trace.json",
+    "chassis_photo_trace.json",
+    "chassis_component_decisions.json",
+    "chassis_interfaces.json",
+    "donor_input_preservation.json",
+    "prototype_research.json",
+    "VCA_Roof_Diagram_Trace.json"
+  ],
+  "physical_and_slicer_checks": "NOT RUN: slicing, printing, post-cure fit, bearing fit and running trials. CAD and GUI statuses are recorded separately.",
+  "external_reference_policy": "Original external diagram PDFs and scan pages were inspected but are not redistributed as complete works. URLs, file digests, original dimensions and analytical tracing records are supplied. Local research paths identify the research session; pack-relative trace records are listed here.",
+  "final_artifact_binding": {
+    "updated_utc": "2026-11-25T09:22:49.423903+00:00",
+    "native_master": "../VCA_R01.FCStd",
+    "native_master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "visual_review": "defining_feature_inventory.json",
+    "render_provenance": "../views/render_provenance.json",
+    "render_provenance_sha256": "992f12126dcda8f110e95fa10dcaab71284000ce38cf53d12fed7186a9f9dc9c",
+    "render_mesh_hashes_checked": true,
+    "final_revision_note": "Two lower runners raised 0.03 mm as a clearance adjustment; body and matching body-joint coupon changed. This does not change prototype dimension or livery evidence. Numerical CAD verification is reported separately."
+  },
+  "corroborating_original_scan": {
+    "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part04Dugdale01_Issue.pdf",
+    "role": "Corroborating archive scan: Chris Dugdale collection, published 2016, page 48 VC010D issue 2/Lot 3832 also prints ex-BR diagram 1/262 and the same dimensions/equipment. Another copy of the same original BR diagram, not independent dimensional authority.",
+    "local": "research/Book320Part04Dugdale01_Issue.pdf",
+    "sha256": "684edb72f3d9a4ed793053cff9ec791b03975fe18e61b8275fe72c83d6631977"
+  },
+  "gui_inspection": {
+    "status": "COMPLETED WITH RECORDED SCOPE",
+    "record": "gui_inspection.json",
+    "application": "FreeCAD 1.0.0",
+    "master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "master_unchanged": true,
+    "scope": "Opened saved native without build source; assembled/exploded, both sides/ends, roof, underside and enlarged door mechanisms inspected; document closed with Discard.",
+    "captures": "Genuine session-only CUA screenshots, with identifiers/hashes recorded. CPU PNGs remain separately labelled.",
+    "limits": "No explicit GUI recompute or parameter edits; native colours are simplified and not the livery authority. Physical checks remain NOT RUN."
+  }
+}

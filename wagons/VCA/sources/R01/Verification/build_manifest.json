@@ -1,0 +1,1798 @@
+{
+  "name": "VCA_R01",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "parts": [
+    {
+      "id": "01_VCA_Body",
+      "process": "resin",
+      "description": "VCA shell: two central sliding doors, fixed outer panels, plain ends",
+      "explode": [
+        0,
+        0,
+        20
+      ],
+      "object_name": "VCA_BodyShell",
+      "volume_mm3": 9540.657251900859,
+      "bbox": [
+        -67.90131233595801,
+        -17.62,
+        15.669291338582674,
+        67.90131233595801,
+        17.620000000000005,
+        48.21010498687667
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/01_VCA_Body_assembly.stl",
+      "stl": "exports/resin/01_VCA_Body.stl",
+      "triangles": 1579844,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -1.7763568394002505e-15,
+        -15.669291338582674
+      ]
+    },
+    {
+      "id": "02_VCA_Roof",
+      "process": "resin",
+      "description": "VCA arched roof with eaves and positive internal locators",
+      "explode": [
+        0,
+        0,
+        48
+      ],
+      "object_name": "VCA_RemovableRoof",
+      "volume_mm3": 4160.996936150173,
+      "bbox": [
+        -67.251312335958,
+        -17.664041994750654,
+        42.170104986876645,
+        67.251312335958,
+        17.664041994750654,
+        49.16010498687664
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/02_VCA_Roof_assembly.stl",
+      "stl": "exports/resin/02_VCA_Roof.stl",
+      "triangles": 1676,
+      "meshing": {
+        "linear_mm": 0.005,
+        "angular_degrees": 2,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -0.0,
+        -42.170104986876645
+      ]
+    },
+    {
+      "id": "91_VCA_BodyJointCoupon",
+      "process": "resin",
+      "description": "Actual end/body section for cured roof-fit trial",
+      "coupon": true,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "_1_VCA_BodyJointCoupon",
+      "volume_mm3": 1767.1680316971022,
+      "bbox": [
+        53.001312335958005,
+        -17.560000000000002,
+        15.669291338582674,
+        67.90131233595801,
+        17.560000000000006,
+        48.21010498687667
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/91_VCA_BodyJointCoupon_assembly.stl",
+      "stl": "exports/resin/91_VCA_BodyJointCoupon.stl",
+      "triangles": 168248,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -60.45131233595801,
+        -1.7763568394002505e-15,
+        -15.669291338582674
+      ]
+    },
+    {
+      "id": "92_VCA_RoofJointCoupon",
+      "process": "resin",
+      "description": "Matching actual roof section for cured roof-fit trial",
+      "coupon": true,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "_2_VCA_RoofJointCoupon",
+      "volume_mm3": 467.6017985969029,
+      "bbox": [
+        53.001312335958,
+        -17.664041994750658,
+        42.170104986876645,
+        67.251312335958,
+        17.664041994750654,
+        49.16010498687667
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/92_VCA_RoofJointCoupon_assembly.stl",
+      "stl": "exports/resin/92_VCA_RoofJointCoupon.stl",
+      "triangles": 560,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -60.126312335958005,
+        1.7763568394002505e-15,
+        -42.170104986876645
+      ]
+    },
+    {
+      "id": "Bearing_Block_AL",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        -4,
+        -18,
+        -7
+      ],
+      "object_name": "BearingBlockAL",
+      "volume_mm3": 154.3213491480409,
+      "bbox": [
+        -43.70262467191601,
+        -14.4,
+        4.05,
+        -36.75262467191601,
+        -11.0,
+        14.169291338582678
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Bearing_Block_AL_assembly.stl",
+      "stl": "exports/fdm/Bearing_Block_AL.stl",
+      "triangles": 2136,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        90
+      ],
+      "print_translation": [
+        40.22762467191601,
+        9.10964566929134,
+        14.4
+      ]
+    },
+    {
+      "id": "Bearing_Block_AR",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        -4,
+        18,
+        -7
+      ],
+      "object_name": "BearingBlockAR",
+      "volume_mm3": 154.32134914804078,
+      "bbox": [
+        -43.70262467191601,
+        11.0,
+        4.05,
+        -36.75262467191601,
+        14.4,
+        14.169291338582678
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Bearing_Block_AR_assembly.stl",
+      "stl": "exports/fdm/Bearing_Block_AR.stl",
+      "triangles": 2136,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        -90
+      ],
+      "print_translation": [
+        40.22762467191601,
+        -9.10964566929134,
+        14.4
+      ]
+    },
+    {
+      "id": "Bearing_Block_BL",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        4,
+        -18,
+        -7
+      ],
+      "object_name": "BearingBlockBL",
+      "volume_mm3": 154.3213491480409,
+      "bbox": [
+        39.30262467191601,
+        -14.4,
+        4.05,
+        46.25262467191601,
+        -11.0,
+        14.16929133858268
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Bearing_Block_BL_assembly.stl",
+      "stl": "exports/fdm/Bearing_Block_BL.stl",
+      "triangles": 2136,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        90
+      ],
+      "print_translation": [
+        -42.77762467191601,
+        9.109645669291341,
+        14.4
+      ]
+    },
+    {
+      "id": "Bearing_Block_BR",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        4,
+        18,
+        -7
+      ],
+      "object_name": "BearingBlockBR",
+      "volume_mm3": 154.32134914804078,
+      "bbox": [
+        39.30262467191601,
+        11.0,
+        4.05,
+        46.25262467191601,
+        14.4,
+        14.16929133858268
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Bearing_Block_BR_assembly.stl",
+      "stl": "exports/fdm/Bearing_Block_BR.stl",
+      "triangles": 2136,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        -90
+      ],
+      "print_translation": [
+        -42.77762467191601,
+        -9.109645669291341,
+        14.4
+      ]
+    },
+    {
+      "id": "Structural_Floor",
+      "process": "fdm",
+      "description": "flat floor, bearing fixings and bought-wire seats",
+      "explode": [
+        0,
+        0,
+        -17
+      ],
+      "object_name": "FloorAndPipeSeats",
+      "volume_mm3": 6651.603101862977,
+      "bbox": [
+        -65.801312335958,
+        -16.950000000000003,
+        12.794291338582676,
+        65.801312335958,
+        16.950000000000003,
+        15.669291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Structural_Floor_assembly.stl",
+      "stl": "exports/fdm/Structural_Floor.stl",
+      "triangles": 10892,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        180
+      ],
+      "print_translation": [
+        -0.0,
+        -0.0,
+        15.669291338582678
+      ]
+    },
+    {
+      "id": "Solebar_L",
+      "process": "resin",
+      "description": "VCA channel with diagram-traced raised axle bays",
+      "explode": [
+        0,
+        -22,
+        -6
+      ],
+      "object_name": "DetailedSolebarL",
+      "volume_mm3": 310.68936794937963,
+      "bbox": [
+        -65.651312335958,
+        -16.95,
+        10.769291338582676,
+        65.651312335958,
+        -15.299999999999997,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Solebar_L_assembly.stl",
+      "stl": "exports/resin/Solebar_L.stl",
+      "triangles": 488,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        16.125,
+        -10.769291338582676
+      ]
+    },
+    {
+      "id": "Solebar_R",
+      "process": "resin",
+      "description": "VCA channel with diagram-traced raised axle bays",
+      "explode": [
+        0,
+        22,
+        -6
+      ],
+      "object_name": "DetailedSolebarR",
+      "volume_mm3": 310.6893679493786,
+      "bbox": [
+        -65.651312335958,
+        15.299999999999999,
+        10.769291338582676,
+        65.651312335958,
+        16.950000000000003,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Solebar_R_assembly.stl",
+      "stl": "exports/resin/Solebar_R.stl",
+      "triangles": 488,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -16.125,
+        -10.769291338582676
+      ]
+    },
+    {
+      "id": "Suspension_AL",
+      "process": "resin",
+      "description": "VCA long-link leaf pack, hanger plates and roller axlebox",
+      "explode": [
+        -5,
+        -31,
+        -8
+      ],
+      "object_name": "SuspensionDetailAL",
+      "volume_mm3": 110.21336894225941,
+      "bbox": [
+        -56.00262467191601,
+        -16.680000000000003,
+        4.35,
+        -27.00262467191601,
+        -14.549999999999997,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Suspension_AL_assembly.stl",
+      "stl": "exports/resin/Suspension_AL.stl",
+      "triangles": 7846,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        41.50262467191601,
+        15.615,
+        -4.35
+      ]
+    },
+    {
+      "id": "Suspension_AR",
+      "process": "resin",
+      "description": "VCA long-link leaf pack, hanger plates and roller axlebox",
+      "explode": [
+        -5,
+        31,
+        -8
+      ],
+      "object_name": "SuspensionDetailAR",
+      "volume_mm3": 110.21336884096837,
+      "bbox": [
+        -56.00262467191601,
+        14.55,
+        4.35,
+        -27.00262467191601,
+        16.680000000000003,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Suspension_AR_assembly.stl",
+      "stl": "exports/resin/Suspension_AR.stl",
+      "triangles": 7844,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        41.50262467191601,
+        -15.615000000000002,
+        -4.35
+      ]
+    },
+    {
+      "id": "Suspension_BL",
+      "process": "resin",
+      "description": "VCA long-link leaf pack, hanger plates and roller axlebox",
+      "explode": [
+        5,
+        -31,
+        -8
+      ],
+      "object_name": "SuspensionDetailBL",
+      "volume_mm3": 110.21336894226037,
+      "bbox": [
+        27.00262467191601,
+        -16.680000000000003,
+        4.35,
+        56.00262467191601,
+        -14.549999999999997,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Suspension_BL_assembly.stl",
+      "stl": "exports/resin/Suspension_BL.stl",
+      "triangles": 7846,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -41.50262467191601,
+        15.615,
+        -4.35
+      ]
+    },
+    {
+      "id": "Suspension_BR",
+      "process": "resin",
+      "description": "VCA long-link leaf pack, hanger plates and roller axlebox",
+      "explode": [
+        5,
+        31,
+        -8
+      ],
+      "object_name": "SuspensionDetailBR",
+      "volume_mm3": 110.21336884096932,
+      "bbox": [
+        27.00262467191601,
+        14.55,
+        4.35,
+        56.00262467191601,
+        16.680000000000003,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Suspension_BR_assembly.stl",
+      "stl": "exports/resin/Suspension_BR.stl",
+      "triangles": 7844,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -41.50262467191601,
+        -15.615000000000002,
+        -4.35
+      ]
+    },
+    {
+      "id": "Headstock_A",
+      "process": "resin",
+      "description": "VCA plain end beam, air-pipe hole and retained buffer/coupling seats",
+      "explode": [
+        -24,
+        0,
+        -5
+      ],
+      "object_name": "HeadstockA",
+      "volume_mm3": 198.04756954083658,
+      "bbox": [
+        -67.10131233595801,
+        -17.099999999999994,
+        10.6,
+        -65.801312335958,
+        17.099999999999994,
+        15.669291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Headstock_A_assembly.stl",
+      "stl": "exports/resin/Headstock_A.stl",
+      "triangles": 8692,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        66.45131233595801,
+        -0.0,
+        -10.6
+      ]
+    },
+    {
+      "id": "Hydraulic_Buffer_AL",
+      "process": "resin",
+      "description": "photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "explode": [
+        -36,
+        -3,
+        -2
+      ],
+      "object_name": "HydraulicBufferAL",
+      "volume_mm3": 46.10830826166438,
+      "bbox": [
+        -73.8254593175853,
+        -14.245406824146981,
+        10.833333333333332,
+        -66.101312335958,
+        -8.24803149606299,
+        16.830708661417322
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Hydraulic_Buffer_AL_assembly.stl",
+      "stl": "exports/resin/Hydraulic_Buffer_AL.stl",
+      "triangles": 13276,
+      "meshing": {
+        "linear_mm": 0.005,
+        "angular_degrees": 2,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        69.96338582677166,
+        11.246719160104986,
+        -10.833333333333332
+      ]
+    },
+    {
+      "id": "Hydraulic_Buffer_AR",
+      "process": "resin",
+      "description": "photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "explode": [
+        -36,
+        3,
+        -2
+      ],
+      "object_name": "HydraulicBufferAR",
+      "volume_mm3": 46.10830826166441,
+      "bbox": [
+        -73.8254593175853,
+        8.24803149606299,
+        10.833333333333332,
+        -66.101312335958,
+        14.245406824146981,
+        16.830708661417322
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Hydraulic_Buffer_AR_assembly.stl",
+      "stl": "exports/resin/Hydraulic_Buffer_AR.stl",
+      "triangles": 13276,
+      "meshing": {
+        "linear_mm": 0.005,
+        "angular_degrees": 2,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        69.96338582677166,
+        -11.246719160104986,
+        -10.833333333333332
+      ]
+    },
+    {
+      "id": "Headstock_B",
+      "process": "resin",
+      "description": "VCA plain end beam, air-pipe hole and retained buffer/coupling seats",
+      "explode": [
+        24,
+        0,
+        -5
+      ],
+      "object_name": "HeadstockB",
+      "volume_mm3": 198.04756954083658,
+      "bbox": [
+        65.801312335958,
+        -17.099999999999994,
+        10.6,
+        67.10131233595801,
+        17.099999999999994,
+        15.669291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Headstock_B_assembly.stl",
+      "stl": "exports/resin/Headstock_B.stl",
+      "triangles": 8692,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -66.45131233595801,
+        -0.0,
+        -10.6
+      ]
+    },
+    {
+      "id": "Hydraulic_Buffer_BL",
+      "process": "resin",
+      "description": "photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "explode": [
+        36,
+        -3,
+        -2
+      ],
+      "object_name": "HydraulicBufferBL",
+      "volume_mm3": 46.108308133713166,
+      "bbox": [
+        66.101312335958,
+        -14.245406824146981,
+        10.833333333333307,
+        73.8254593175853,
+        -8.24803149606299,
+        16.830708661417358
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Hydraulic_Buffer_BL_assembly.stl",
+      "stl": "exports/resin/Hydraulic_Buffer_BL.stl",
+      "triangles": 13302,
+      "meshing": {
+        "linear_mm": 0.005,
+        "angular_degrees": 2,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -69.96338582677166,
+        11.246719160104986,
+        -10.833333333333307
+      ]
+    },
+    {
+      "id": "Hydraulic_Buffer_BR",
+      "process": "resin",
+      "description": "photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "explode": [
+        36,
+        3,
+        -2
+      ],
+      "object_name": "HydraulicBufferBR",
+      "volume_mm3": 46.10830813371316,
+      "bbox": [
+        66.101312335958,
+        8.24803149606299,
+        10.833333333333307,
+        73.8254593175853,
+        14.245406824146981,
+        16.830708661417358
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Hydraulic_Buffer_BR_assembly.stl",
+      "stl": "exports/resin/Hydraulic_Buffer_BR.stl",
+      "triangles": 13302,
+      "meshing": {
+        "linear_mm": 0.005,
+        "angular_degrees": 2,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -69.96338582677166,
+        -11.246719160104986,
+        -10.833333333333307
+      ]
+    },
+    {
+      "id": "Disc_Brakes_A",
+      "process": "resin",
+      "description": "wheel-face disc annuli with hidden stationary carriers",
+      "explode": [
+        -5,
+        0,
+        -25
+      ],
+      "object_name": "DiscBrakeAssemblyA",
+      "volume_mm3": 44.51043228862129,
+      "bbox": [
+        -46.10262467191601,
+        -11.6,
+        1.6500000000000004,
+        -33.40262467191601,
+        11.6,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Disc_Brakes_A_assembly.stl",
+      "stl": "exports/resin/Disc_Brakes_A.stl",
+      "triangles": 10892,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        39.75262467191601,
+        -0.0,
+        -1.6500000000000004
+      ]
+    },
+    {
+      "id": "Disc_Brakes_B",
+      "process": "resin",
+      "description": "wheel-face disc annuli with hidden stationary carriers",
+      "explode": [
+        5,
+        0,
+        -25
+      ],
+      "object_name": "DiscBrakeAssemblyB",
+      "volume_mm3": 44.510432288621175,
+      "bbox": [
+        36.90262467191601,
+        -11.6,
+        1.6500000000000004,
+        49.60262467191601,
+        11.6,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Disc_Brakes_B_assembly.stl",
+      "stl": "exports/resin/Disc_Brakes_B.stl",
+      "triangles": 10892,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -43.25262467191601,
+        -0.0,
+        -1.6500000000000004
+      ]
+    },
+    {
+      "id": "Handbrake_L",
+      "process": "resin",
+      "description": "VCA long cranked lever and pierced guide; opposite side inferred",
+      "explode": [
+        0,
+        -27,
+        -5
+      ],
+      "object_name": "HandbrakeDetailL",
+      "volume_mm3": 14.489831180993413,
+      "bbox": [
+        15.35,
+        -17.35,
+        5.35,
+        60.0,
+        -16.1,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Handbrake_L_assembly.stl",
+      "stl": "exports/resin/Handbrake_L.stl",
+      "triangles": 5712,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -37.675,
+        16.725,
+        -5.35
+      ]
+    },
+    {
+      "id": "Handbrake_R",
+      "process": "resin",
+      "description": "VCA long cranked lever and pierced guide; opposite side inferred",
+      "explode": [
+        0,
+        27,
+        -5
+      ],
+      "object_name": "HandbrakeDetailR",
+      "volume_mm3": 14.489831180993397,
+      "bbox": [
+        -60.0,
+        16.1,
+        5.35,
+        -15.35,
+        17.350000000000005,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Handbrake_R_assembly.stl",
+      "stl": "exports/resin/Handbrake_R.stl",
+      "triangles": 5712,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        37.675,
+        -16.725,
+        -5.35
+      ]
+    },
+    {
+      "id": "Air_Reservoir",
+      "process": "resin",
+      "description": "inferred air reservoir and mounting straps",
+      "explode": [
+        0,
+        -5,
+        -28
+      ],
+      "object_name": "ReservoirWithMounts",
+      "volume_mm3": 80.70543534238804,
+      "bbox": [
+        -11.8,
+        -4.0,
+        8.25,
+        -8.200000000000001,
+        4.0,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Air_Reservoir_assembly.stl",
+      "stl": "exports/resin/Air_Reservoir.stl",
+      "triangles": 988,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        10.0,
+        -0.0,
+        -8.25
+      ]
+    },
+    {
+      "id": "Brake_Cylinder",
+      "process": "resin",
+      "description": "inferred pneumatic brake actuator",
+      "explode": [
+        0,
+        5,
+        -28
+      ],
+      "object_name": "AirBrakeCylinder",
+      "volume_mm3": 41.63392295019581,
+      "bbox": [
+        10.0,
+        -1.5,
+        8.7,
+        18.7,
+        1.5,
+        14.169291338582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Brake_Cylinder_assembly.stl",
+      "stl": "exports/resin/Brake_Cylinder.stl",
+      "triangles": 1224,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -14.35,
+        -0.0,
+        -8.7
+      ]
+    },
+    {
+      "id": "Bearing_Fit_Coupon",
+      "process": "fdm",
+      "description": "three trial bearing seats; NOT an assembly part",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "coupon": true,
+      "object_name": "BearingTrialCoupon",
+      "volume_mm3": 709.531706582135,
+      "bbox": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Bearing_Fit_Coupon_assembly.stl",
+      "stl": "exports/fdm/Bearing_Fit_Coupon.stl",
+      "triangles": 3476,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -44.0,
+        -0.0
+      ]
+    },
+    {
+      "id": "90_VCA_ResinDetailCoupon",
+      "process": "resin",
+      "description": "Supported relief and fine-wall comparison coupon",
+      "coupon": true,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "VCA_ResinDetailCoupon",
+      "volume_mm3": 564.782351559434,
+      "bbox": [
+        -15.0,
+        -7.5,
+        0.0,
+        15.0,
+        7.5,
+        4.1899999999999995
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/90_VCA_ResinDetailCoupon_assembly.stl",
+      "stl": "exports/resin/90_VCA_ResinDetailCoupon.stl",
+      "triangles": 8204,
+      "meshing": {
+        "linear_mm": 0.01,
+        "angular_degrees": 5,
+        "relative": false
+      },
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "Screw_Coupling_A_REFERENCE",
+      "process": "metal",
+      "description": "approximate bought screw-coupling fitting reference",
+      "explode": [
+        -31,
+        0,
+        -10
+      ],
+      "reference": true,
+      "hardware_reference": "BR screw coupling; approximate fitted envelope, no thread or function/fit claim.",
+      "object_name": "BoughtScrewCouplingReferenceA",
+      "volume_mm3": 5.064435784822379,
+      "bbox": [
+        -69.851312335958,
+        -1.0000001,
+        5.932020997375327,
+        -66.351312335958,
+        1.0000001,
+        14.982020997375328
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Screw_Coupling_A_REFERENCE_assembly.stl"
+    },
+    {
+      "id": "Screw_Coupling_B_REFERENCE",
+      "process": "metal",
+      "description": "approximate bought screw-coupling fitting reference",
+      "explode": [
+        31,
+        0,
+        -10
+      ],
+      "reference": true,
+      "hardware_reference": "BR screw coupling; approximate fitted envelope, no thread or function/fit claim.",
+      "object_name": "BoughtScrewCouplingReferenceB",
+      "volume_mm3": 5.064435719579892,
+      "bbox": [
+        66.351312335958,
+        -1.0000001,
+        5.932020997375327,
+        69.851312335958,
+        1.0000001,
+        14.982020997375328
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Screw_Coupling_B_REFERENCE_assembly.stl"
+    },
+    {
+      "id": "Air_Pipe_REFERENCE",
+      "process": "metal",
+      "description": "bought wire / flexible hose reference",
+      "explode": [
+        0,
+        4.5,
+        -32
+      ],
+      "reference": true,
+      "wire_template": {
+        "diameter_mm": 0.55,
+        "main_straight_mm": 137.002624671916,
+        "bend_radius_mm": 1.0,
+        "bend_degrees_each": 90,
+        "bend_count": 2,
+        "tail_length_mm_each": 4.169291338582676,
+        "centreline_cut_length_mm": 148.48280000267115,
+        "route_status": "INFERRED; use displayed native geometry as a fitting template, not certified prototype pipe routing."
+      },
+      "object_name": "AirBoughtPipeReference",
+      "volume_mm3": 35.2769808215081,
+      "bbox": [
+        -69.776312435958,
+        4.224999899999999,
+        8.5,
+        69.776312435958,
+        4.775000100000001,
+        13.944291438582676
+      ],
+      "valid": true,
+      "solids": 1,
+      "assembly_stl": "exports/Air_Pipe_REFERENCE_assembly.stl"
+    }
+  ],
+  "rows": [
+    [
+      "Scale",
+      "76.2",
+      "JOB",
+      "OO; model millimetres. Converted nominal values stored explicitly"
+    ],
+    [
+      "FrameLength",
+      134.002624671916,
+      "D - BR VC010A/D",
+      "Over headstocks; VCA sourced independently"
+    ],
+    [
+      "Wheelbase",
+      83.00524934383202,
+      "D - BR VC010A/D",
+      "Between axle centres"
+    ],
+    [
+      "FloorHeight",
+      15.669291338582676,
+      "D - BR VC010A/D",
+      "Top of floor above rail"
+    ],
+    [
+      "FloorThickness",
+      1.5,
+      "MANUFACTURING",
+      "Hidden removable FDM floor;1.3-1.8mm trialrange"
+    ],
+    [
+      "BufferHeight",
+      13.832020997375327,
+      "D - BR VC010A/D",
+      "Above rail, independently fixed despite selected model wheels"
+    ],
+    [
+      "BufferSpacing",
+      22.49343832020997,
+      "D - BR VC010A/D",
+      "Between buffer centres"
+    ],
+    [
+      "BufferProjection",
+      6.824146981627297,
+      "D - BR VC010A/D",
+      "Headstock face to front of convex buffer head"
+    ],
+    [
+      "BufferHeadDia",
+      5.997375328083989,
+      "D - BR VC010A/D",
+      "Hydraulic buffer head diameter"
+    ],
+    [
+      "WheelDiameter",
+      12.5,
+      "M - NOMINAL CANDIDATE",
+      "952/76.2=12.4934 mm; 12.5 mm nominal model envelope, not measured hardware"
+    ],
+    [
+      "AxleLength",
+      26,
+      "M - NOMINAL INTERFACE",
+      "Retained VBB26 mm candidate; wheelset supplier and actual points must be checked"
+    ],
+    [
+      "AxleDiameter",
+      2.0,
+      "BOUGHT CANDIDATE",
+      "Nominal shaft; actual point cone not measured"
+    ],
+    [
+      "BearingDiameter",
+      2.15,
+      "TRIAL",
+      "Retained bore method; actual Gibson4M63 dimensions not published"
+    ],
+    [
+      "BearingDepth",
+      2.8,
+      "TRIAL",
+      "Blind cup depth; coupon and actual bearing measurement required"
+    ],
+    [
+      "BearingFlangeDia",
+      3.2,
+      "TRIAL",
+      "Bought bearing flange recess"
+    ],
+    [
+      "BearingFlangeDepth",
+      0.4,
+      "TRIAL",
+      "Flange seat depth"
+    ],
+    [
+      "BearingMouthSpacing",
+      22,
+      "M - RETAINED TRIAL",
+      "VBB26mm axle / cup convention; actual seating and endplay UNPROVEN"
+    ],
+    [
+      "JointClearance",
+      0.15,
+      "MANUFACTURING",
+      "PER SIDE; not diametral; no global shrink scale applied"
+    ],
+    [
+      "WireDiameter",
+      0.35,
+      "MANUFACTURING",
+      "Nominal wire alternative forfine handles"
+    ],
+    [
+      "BodyMountX",
+      54,
+      "REUSED INTERFACE",
+      "Four M1.6 removable-floor fixings, X+/-54"
+    ],
+    [
+      "BodyMountY",
+      12.6,
+      "REUSED INTERFACE",
+      "Four M1.6 removable-floor fixings, Y+/-12.6"
+    ],
+    [
+      "BodyMountClearance",
+      1.8,
+      "REUSED TRIAL",
+      "Throughhole forM1.6; actualhardware fit not tested"
+    ],
+    [
+      "BodyMountHeadDiameter",
+      3.4,
+      "REUSED TRIAL",
+      "Underfloor counterbore; screwhead protrusion allowed"
+    ],
+    [
+      "BodyMountBossHeight",
+      3.0,
+      "REUSED METHOD",
+      "Internal resin nutfeet above floor"
+    ],
+    [
+      "BodyMountNutAF",
+      3.2,
+      "BOUGHT NOMINAL",
+      "M1.6DIN934 nutAF; plus2xJointClearance for pocket"
+    ],
+    [
+      "Explode",
+      "1",
+      "PRESENTATION",
+      "Dimensionless linked exploded view multiplier"
+    ],
+    [
+      "BodyWidth",
+      34.2,
+      "I - inferred",
+      "Outer plain skin below 2692 mm roof; not a drawing dimension; +/-0.35 mm"
+    ],
+    [
+      "WallThickness",
+      0.9,
+      "M - manufacturing",
+      "Inward resin shell; intended test range 0.85-1.1 mm"
+    ],
+    [
+      "CentralOpening",
+      63.98950131233595,
+      "D - BR VC010A/D",
+      "Clear central opening; TWO sliding leaves per side"
+    ],
+    [
+      "DoorHeight",
+      26.16797900262467,
+      "D - BR VC010A/D",
+      "Clear opening height; closed cosmetic leaves"
+    ],
+    [
+      "DoorOverlap",
+      0.65,
+      "P/I - photo estimate",
+      "Each outer door edge extends beyond clear doorway; +/-0.3 mm"
+    ],
+    [
+      "DoorSpan",
+      "=CentralOpening+2*DoorOverlap",
+      "Derived",
+      "Closed visible pair including estimated overlaps"
+    ],
+    [
+      "DoorProjection",
+      0.16,
+      "M/P - supported relief",
+      "Door leaf surface stands outside fixed side skin"
+    ],
+    [
+      "DoorJointGap",
+      0.16,
+      "M - manufacturing",
+      "Visible closed meeting seam width; no working slider"
+    ],
+    [
+      "DoorJointDepth",
+      0.12,
+      "M - manufacturing",
+      "Shallow groove in continuous substrate"
+    ],
+    [
+      "CornerPostWidth",
+      1.0,
+      "P - photo estimate",
+      "Outer side post; +/-0.2 mm"
+    ],
+    [
+      "RoofWidth",
+      35.32808398950131,
+      "D - BR VC010A/D",
+      "Overall roof/body envelope width"
+    ],
+    [
+      "RoofCrown",
+      49.16010498687664,
+      "D - BR VC010A/D",
+      "Roof crown above rail"
+    ],
+    [
+      "RoofRise",
+      5.59,
+      "P - VC010A end tracing",
+      "Arc rise425.7mm from calibrated scan; circular approximation, +/-0.3 mm model"
+    ],
+    [
+      "RoofHemDrop",
+      1.4,
+      "P - VC010A end tracing",
+      "106.4mm short eaves skirt beneath arc; +/-0.25 mm model"
+    ],
+    [
+      "RoofHemThickness",
+      0.25,
+      "M - manufacturing",
+      "Supported skirt trial, not a qualified process minimum"
+    ],
+    [
+      "RoofThickness",
+      0.8,
+      "M - manufacturing",
+      "Radial roof thickness; test range 0.75-1.0 mm"
+    ],
+    [
+      "RoofOverhang",
+      0.25,
+      "P - photo estimate",
+      "Per end past plain end sheet"
+    ],
+    [
+      "RoofRadius",
+      "=(RoofWidth*RoofWidth/4+RoofRise*RoofRise)/(2*RoofRise)",
+      "Derived",
+      "Analytic circular roof"
+    ],
+    [
+      "RoofCentreZ",
+      "=RoofCrown-RoofRadius",
+      "Derived",
+      "Shared roof/body trimming datum"
+    ],
+    [
+      "RibHeight",
+      0.18,
+      "M/P - supported relief",
+      "Eight intermediate horizontal ribs; nine unequal bands"
+    ],
+    [
+      "DetailRelief",
+      0.16,
+      "M - manufacturing",
+      "Fixed-side stiffener relief; 0.12-0.2 mm test range"
+    ],
+    [
+      "FixingDiameter",
+      0.22,
+      "M - manufacturing",
+      "Supported round heads; exact fastener types/counts unconfirmed"
+    ],
+    [
+      "FixingRelief",
+      0.08,
+      "M - manufacturing",
+      "Shallow heads; test coupon before full shell"
+    ],
+    [
+      "LatchWellWidth",
+      3.8,
+      "P - photo estimate",
+      "Four narrow wells per side; two on each leaf; +/-0.35 mm"
+    ],
+    [
+      "LatchWellHeight",
+      6.8,
+      "P - photo estimate",
+      "Recess height from corrected 200480 comparator; +/-0.4 mm"
+    ],
+    [
+      "LatchWellBottom",
+      6.1,
+      "P - photo estimate",
+      "Bottom of wells above floor; +/-0.5 mm"
+    ],
+    [
+      "LatchWellDepth",
+      0.42,
+      "M - manufacturing",
+      "Cut from raised door face; retains solid backing"
+    ],
+    [
+      "LatchShaftDiameter",
+      0.32,
+      "M - manufacturing",
+      "Supported spindle; optional formed wire"
+    ],
+    [
+      "LatchWellOuterFraction",
+      "0.14",
+      "P - diagram/photo estimate",
+      "First well in each leaf, fraction from its left edge in outside view"
+    ],
+    [
+      "LatchWellInnerFraction",
+      "0.74",
+      "P - diagram/photo estimate",
+      "Second well in each leaf, fraction from its left edge in outside view"
+    ],
+    [
+      "DoorStopBottom",
+      14.0,
+      "P - photo estimate",
+      "Corner stop lower flange above floor"
+    ],
+    [
+      "DoorStopHeight",
+      1.6,
+      "P - photo estimate",
+      "Supported stop bracket; local shape estimate"
+    ],
+    [
+      "LampBracketOffset",
+      6.1,
+      "I - same-family inference",
+      "Low offset end lamp iron; selected-wagon ends incompletely covered"
+    ],
+    [
+      "EndFixingDiameter",
+      0.28,
+      "M/P - estimate",
+      "Corner/end fascia supported fixing head allowance"
+    ],
+    [
+      "RailfreightBandBottom",
+      34.8,
+      "P - photo estimate",
+      "Paint only; livery record supplies evidence/uncertainty"
+    ],
+    [
+      "HeadstockThickness",
+      1.2,
+      "MANUFACTURING",
+      "Native mounting architecture; resin web 1.0\u20131.6 mm."
+    ],
+    [
+      "HeadstockBottom",
+      10.6,
+      "PHOTO ESTIMATE",
+      "Lower end-beam datum; local section remains unmeasured."
+    ],
+    [
+      "SolebarDepth",
+      3.4,
+      "DRAWING TRACE",
+      "VC010A/D raised axle bays and straight centre; estimated depth \u00b10.4 mm."
+    ],
+    [
+      "SolebarWeb",
+      0.55,
+      "MANUFACTURING",
+      "Visible resin channel web; not prototype steel thickness."
+    ],
+    [
+      "SolebarFlange",
+      0.3,
+      "MANUFACTURING",
+      "Supported flange and stiffener thickness; coupon required."
+    ],
+    [
+      "SolebarFlangeInset",
+      1.8,
+      "MANUFACTURING",
+      "Inboard reach from body face; reduced from donor2.35 to clear26mm-axle long-link plates by0.15mm."
+    ],
+    [
+      "AxleBayRise",
+      1.2,
+      "DRAWING TRACE",
+      "Shallow lower-flange rise over each axle; diagram silhouette, \u00b10.3 mm."
+    ],
+    [
+      "AxleBayHalfLength",
+      10.5,
+      "DRAWING TRACE",
+      "Half raised axle-bay region; silhouette estimate \u00b11 mm."
+    ],
+    [
+      "BearingBackWall",
+      0.6,
+      "REUSED TRIAL",
+      "VBB material behind bearing socket; hardware unmeasured."
+    ],
+    [
+      "BearingMountPilot",
+      1.25,
+      "REUSED TRIAL",
+      "M1.6 hand-tapped pilot in FDM; measure actual screw."
+    ],
+    [
+      "BearingMountClearance",
+      1.9,
+      "REUSED TRIAL",
+      "Floor M1.6 clearance hole; actual fit NOT RUN."
+    ],
+    [
+      "BearingMountOffset",
+      3.25,
+      "REUSED INTERFACE",
+      "Fixing axis ahead of axle avoids the bearing cup."
+    ],
+    [
+      "SpringSpan",
+      18.0,
+      "PHOTO ESTIMATE",
+      "200480 selected photograph: approximately 18 mm, uncertainty \u00b11.5 mm."
+    ],
+    [
+      "SpringSag",
+      0.6,
+      "PHOTO ESTIMATE",
+      "Circular leaf-pack approximation, \u00b10.2 mm."
+    ],
+    [
+      "SpringRise",
+      5.0,
+      "PHOTO ESTIMATE",
+      "Top-leaf ends above nominal axle axis, \u00b10.6 mm."
+    ],
+    [
+      "SpringLeafThickness",
+      0.18,
+      "MANUFACTURING",
+      "Supported leaf-band relief; eleven illustrative bands, exact count unresolved."
+    ],
+    [
+      "SpringLeafGap",
+      0.08,
+      "MANUFACTURING",
+      "Supported relief spacing, not a validated cured opening."
+    ],
+    [
+      "SpringDepth",
+      1.45,
+      "INFERRED",
+      "Transverse pack depth; no works section obtained."
+    ],
+    [
+      "SuspensionClearance",
+      0.15,
+      "MANUFACTURING",
+      "Per-side space outside hidden bearing carriers."
+    ],
+    [
+      "SuspensionWeb",
+      0.55,
+      "MANUFACTURING",
+      "Cosmetic long-link plate; rigid, not working suspension."
+    ],
+    [
+      "AxleboxDomeRise",
+      0.35,
+      "PHOTO ESTIMATE",
+      "Rounded cap on roller-box housing; same-type comparator."
+    ],
+    [
+      "BufferBarrelDiameter",
+      2.5,
+      "PHOTO ESTIMATE",
+      "Retained native barrel form; exact hydraulic buffer maker unidentified."
+    ],
+    [
+      "BufferCollarDiameter",
+      2.7,
+      "PHOTO ESTIMATE",
+      "Retained native collar; estimated from family photographs."
+    ],
+    [
+      "HeadstockRivetDiameter",
+      0.32,
+      "MANUFACTURING",
+      "Supported fixing relief; exact end-beam count/type unresolved."
+    ],
+    [
+      "AirPipeDiameter",
+      0.55,
+      "MANUFACTURING",
+      "Bought formed-wire/flexible-hose reference only; no vacuum pipe."
+    ],
+    [
+      "DiscDiameter",
+      9.2,
+      "INFERRED",
+      "Wheel-face cosmetic rotor; no dimensioned brake works drawing found."
+    ],
+    [
+      "DiscThickness",
+      0.2,
+      "MANUFACTURING",
+      "Stationary cosmetic rotor with running-wheel clearance."
+    ],
+    [
+      "DiscBearingClearance",
+      0.15,
+      "MANUFACTURING",
+      "Axial gap between stationary resin disc and FDM bearing-carrier mouth."
+    ],
+    [
+      "DiscCentreY",
+      "=(BearingMouthSpacing-DiscThickness)/2-DiscBearingClearance",
+      "DERIVED INTERFACE",
+      "Outboard disc leaves explicit axial bearing gap; wheel face clearance checked separately."
+    ],
+    [
+      "DiscAxleClearance",
+      0.7,
+      "MANUFACTURING",
+      "Radial allowance gives 3.4 mm shaft/flange entry opening."
+    ],
+    [
+      "HandbrakePivotL",
+      16.0,
+      "PHOTO ESTIMATE",
+      "200480 photograph rectification: outside-view local u\u224816 mm, \u00b12 mm."
+    ],
+    [
+      "HandbrakeGuideL",
+      54.0,
+      "PHOTO ESTIMATE",
+      "200480 photograph: u\u224853\u201355 mm; \u00b12 mm."
+    ],
+    [
+      "HandbrakeLengthL",
+      44.0,
+      "PHOTO ESTIMATE",
+      "200480 photograph pivot-to-grip about 43\u201346 mm; \u00b13 mm."
+    ],
+    [
+      "HandbrakePivotR",
+      16.0,
+      "INFERRED",
+      "Independent opposite-side control, rotational counterpart not directly proven."
+    ],
+    [
+      "HandbrakeGuideR",
+      54.0,
+      "INFERRED",
+      "Independent opposite-side guide; two-side condition unresolved."
+    ],
+    [
+      "HandbrakeLengthR",
+      44.0,
+      "INFERRED",
+      "Independent opposite-side length; two-side condition unresolved."
+    ],
+    [
+      "HandbrakePivotHeight",
+      10.3,
+      "PHOTO ESTIMATE",
+      "200480 later comparator pose; selected2010 pose; earlier revenue-service position unresolved."
+    ],
+    [
+      "HandbrakeLowHeight",
+      7.2,
+      "PHOTO ESTIMATE",
+      "Lever crank low point; approximate \u00b10.6 mm."
+    ],
+    [
+      "HandbrakePeakHeight",
+      9.2,
+      "PHOTO ESTIMATE",
+      "Raised crank before guide; approximate \u00b10.6 mm."
+    ],
+    [
+      "HandbrakeGripHeight",
+      7.5,
+      "PHOTO ESTIMATE",
+      "Grip end after guide; approximate \u00b10.6 mm."
+    ]
+  ],
+  "body_only": false,
+  "exports_pending": false,
+  "build_seconds": 364.13547110557556,
+  "meshing": {
+    "standard": {
+      "linear_mm": 0.01,
+      "angular_degrees": 5,
+      "relative": false
+    },
+    "selective_roof_and_buffers": {
+      "linear_mm": 0.005,
+      "angular_degrees": 2,
+      "relative": false
+    }
+  },
+  "export_seconds": 116.74013090133667,
+  "mesh_policy_note": "Whole-body 2-degree trial replaced by standard 0.01 mm / 5 degree mesh for manageable size. Roof and convex buffers retain finer 0.005 mm / 2 degree settings. Native solids unchanged."
+}

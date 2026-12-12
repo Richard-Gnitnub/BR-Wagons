@@ -1,0 +1,102 @@
+{
+  "standard": "BR 3D Modelling Reference Pack R01",
+  "profile": "Fine-Detail Railway Models",
+  "job": "British Rail VCA production-form reconstruction, OO 1:76.2",
+  "requirements": [
+    {
+      "requirement": "Evidence priority and explicit uncertainty",
+      "application": "Original BR VC010D/VC010A dimensions govern the envelope and equipment type. Photographic estimates, related-wagon coverage, inferred details and manufacturing changes are separated. Exact revenue finish and literal Speedlink remain unresolved.",
+      "records": [
+        "source_record.json",
+        "prototype_research.json",
+        "defining_feature_inventory.json",
+        "livery_record.json"
+      ]
+    },
+    {
+      "requirement": "Preserve accepted prior work",
+      "application": "Both donor models and every recovered input remain separate and byte-identical. The new VCA owns all variants. Nine unchanged native shapes and 21 retained interfaces are compared against the saved VBB master.",
+      "records": [
+        "donor_input_preservation.json",
+        "chassis_interfaces.json",
+        "chassis_component_decisions.json"
+      ]
+    },
+    {
+      "requirement": "Native editable construction",
+      "application": "Stock FreeCAD parameters, constrained sketches, features, booleans and expressions; no custom Python proxy. App::Link arrangements share component definitions. Tested changes restore their edited working documents to baseline.",
+      "records": [
+        "independent_verification.json"
+      ]
+    },
+    {
+      "requirement": "Function-specific manufacturing choices",
+      "application": "Separate resin body/details from FDM floor/carriers. Four coupons and actual disc/suspension trial parts address unproved fine detail and fit. Actual hardware and material are not treated as measured.",
+      "records": [
+        "assembly_and_manufacturing.md",
+        "manufacturing_research.md",
+        "release_verification.json"
+      ]
+    },
+    {
+      "requirement": "Positive location and serviceability",
+      "application": "Concealed roof locators, retained captive nuts, separate bearing carriers and removable disc packs. Nominal hardware envelopes, driver access and continuous installation/removal paths are checked.",
+      "records": [
+        "independent_verification.json",
+        "runner_fit_correction.json"
+      ]
+    },
+    {
+      "requirement": "Display and export settings separated",
+      "application": "Saved 0.01 percent View Deviation and 5 degree Angular Deflection. Standard mesh 0.01 mm / 5 degrees, selective roof/buffer mesh 0.005 mm / 2 degrees, Relative=False, degrees explicitly converted to radians. Whole-body finer trial was unnecessary for its tiny supported fixings and increased file size.",
+      "records": [
+        "view_configuration.json",
+        "build_manifest.json",
+        "mesh_export_record.json"
+      ]
+    },
+    {
+      "requirement": "Actual final files checked",
+      "application": "Reopen native, STEP, individual STL and geometry-only 3MF. Check dimensions, solid/mesh integrity, volume, bounds, components and parameter response. Self-intersection API candidates receive independent exact triangle-pair classification.",
+      "records": [
+        "independent_verification.json",
+        "independent_exports.json",
+        "mesh_self_intersection_check.json"
+      ]
+    },
+    {
+      "requirement": "Genuine all-round reference inspection",
+      "application": "Thirteen actual-mesh views show both sides/ends, roof, underside and close details, with no image-generated geometry. A separate actual FreeCAD 1.0.0 desktop inspection opened the native file without the builder and inspected all-round and exploded arrangements. Photographic qualifications remain explicit.",
+      "records": [
+        "independent_reference_review.json",
+        "defining_feature_inventory.json",
+        "../views/render_provenance.json",
+        "gui_inspection.json"
+      ]
+    },
+    {
+      "requirement": "Honest incomplete checks",
+      "application": "PreForm/Bambu slicing, physical prints, cured fits, actual bearings and running trials are NOT RUN. Actual native desktop inspection is recorded separately from offscreen configuration and CPU mesh rendering. The document was closed without saving and the master hash is unchanged.",
+      "records": [
+        "view_configuration.json",
+        "release_verification.json",
+        "gui_inspection.json"
+      ]
+    }
+  ],
+  "justified_profile_choices": [
+    {
+      "item": "Visible fine detail process",
+      "profile_default": "X1C, 0.2 mm nozzle, 0.08 mm layers",
+      "job_choice": "Formlabs Form Studio 1 resin for suitable visible parts",
+      "reason": "The current user instruction explicitly prioritises resin. Actual resin and its demonstrated feature capability remain unconfirmed; no printer-pixel claim is used as a feature guarantee."
+    },
+    {
+      "item": "Hidden functional FDM parts",
+      "profile_default": "0.2 mm nozzle, 0.08 mm layers",
+      "job_choice": "Proposed unfilled PLA, 0.4 mm nozzle, 0.12 mm layers",
+      "reason": "The floor and bearing carriers provide hidden structure. Their trial fit is governed by the actual bearing coupon and chosen hardware; the current installed nozzle/material is not newly verified. This is a proposed process, not a validated slicer profile."
+    }
+  ],
+  "release_rule": "Use release_verification.json for the final bound status. Pre-correction diagnostics are retained as history and are not the release result."
+}

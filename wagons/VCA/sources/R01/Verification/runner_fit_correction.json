@@ -1,0 +1,77 @@
+{
+  "reason": "Eliminate two 0.001275 mm3 body/headstock overlaps. Lower runners started 0.03 mm below floor.",
+  "before_sha256": "6f9cdd736fec891cafecc4c16b82cba81e0cc726771e00f4a2a3b24c0b297552",
+  "source_change": "vca_body.py lower-runner Z start FloorHeight-0.03 changed to FloorHeight.",
+  "correction_mm": 0.03,
+  "edits": [
+    {
+      "object": "LLowerRunner",
+      "old_expression": "[('.Placement.Base.x', '1 * (-(Parameters.FrameLength / 1 mm) / 2 + 0.35) * 1 mm'), ('.Placement.Base.y', '(-(Parameters.BodyWidth / 1 mm) / 2 - 0 - 0.46) * 1 mm'), ('.Placement.Base.z', '(Parameters.FloorHeight / 1 mm - 0.03) * 1 mm'), ('Length', '(Parameters.FrameLength / 1 mm - 0.7) * 1 mm'), ('Width', '(0 + 0.46 + 0.025) * 1 mm')]",
+      "old_z": 15.639291338582677,
+      "new_expression": "Parameters.FloorHeight"
+    },
+    {
+      "object": "RLowerRunner",
+      "old_expression": "[('.Placement.Base.x', '-1 * (-(Parameters.FrameLength / 1 mm) / 2 + 0.35 + Parameters.FrameLength / 1 mm - 0.7) * 1 mm'), ('.Placement.Base.y', '(Parameters.BodyWidth / 1 mm / 2 - 0.025) * 1 mm'), ('.Placement.Base.z', '(Parameters.FloorHeight / 1 mm - 0.03) * 1 mm'), ('Length', '(Parameters.FrameLength / 1 mm - 0.7) * 1 mm'), ('Width', '(0 + 0.46 + 0.025) * 1 mm')]",
+      "old_z": 15.639291338582677,
+      "new_expression": "Parameters.FloorHeight"
+    }
+  ],
+  "recompute_seconds": 196.81540656089783,
+  "component_changes": [
+    {
+      "id": "01_VCA_Body",
+      "before": {
+        "volume": 9543.144812945378,
+        "bbox": [
+          -67.90131233595801,
+          -17.62,
+          15.639291338582677,
+          67.90131233595801,
+          17.620000000000005,
+          48.21010498687667
+        ]
+      },
+      "after": {
+        "volume": 9540.657251900871,
+        "bbox": [
+          -67.90131233595801,
+          -17.62,
+          15.669291338582674,
+          67.90131233595801,
+          17.620000000000005,
+          48.21010498687667
+        ]
+      }
+    },
+    {
+      "id": "91_VCA_BodyJointCoupon",
+      "before": {
+        "volume": 1767.3562087371508,
+        "bbox": [
+          53.001312335958,
+          -17.560000000000002,
+          15.639291338582677,
+          67.90131233595801,
+          17.560000000000002,
+          48.21010498687667
+        ]
+      },
+      "after": {
+        "volume": 1767.1680316971056,
+        "bbox": [
+          53.001312335958005,
+          -17.560000000000002,
+          15.669291338582674,
+          67.90131233595801,
+          17.560000000000006,
+          48.21010498687667
+        ]
+      }
+    }
+  ],
+  "after_sha256_before_view_configuration": "d98ef111f810a04066a4f2d72f44a088657eae728f322bc527ad8b70804976b0",
+  "status": "PASS",
+  "final_master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "build_source_sha256": "74caaa32f3545cb3c94c1bc12c164302605e1d3c15a74c01182eba0913e047e7"
+}
