@@ -3,7 +3,7 @@
 Independent engineering projects for British Rail wagon models. Each wagon owns its requirements, revision, native
 CAD, manufacturing evidence and release status. Shared components use exact, separately governed revisions.
 
-[Models created](#models-created) · [Models remaining](#models-remaining) · [Workstation setup](#workstation)
+[Models created](#models-created) · [Models remaining](#models-remaining) · [Modelling workflow](#modelling-workflow) · [Workstation setup](#workstation)
 
 ## Models created
 
@@ -53,6 +53,13 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | Further variants in the HAA and TTA families | Confirm which variants are in scope and whether source packages exist. |
 
 The [Maryport traffic register](docs/maryport-traffic-register.md) links dated workings to wagon requirements and model revisions. The [migration register](docs/migration-register.md) records archive provenance and verification status.
+
+## Modelling workflow
+
+Pick one wagon and one task. Find the current master and build instructions in the wagon's records, preserve the
+last useful revision, inspect the edit and check the affected outputs. Record the result and next task in the
+wagon's project state. The [repository instructions](AGENTS.md) link the skills and
+[project profile](.agents/skills/PROJECT_PROFILE.md). Open a pull request to `main` for the aggregate check.
 
 ## Workstation
 

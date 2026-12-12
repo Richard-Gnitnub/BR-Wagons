@@ -1,5 +1,10 @@
 # Changelog
 
+## Modelling workflow
+
+- Added three repository-local modelling skills and a BR-Wagons profile for selecting and handing over one wagon task.
+- Documented protected `main` and retained the selective aggregate check for pull requests, including documentation changes.
+
 ## Repository bootstrap
 
 - Added reproducible primary Python setup and pinned Class-97302 FreeCAD runtime.

@@ -1,28 +1,30 @@
 # GitHub governance and the wagon regression gate
 
-The repository is private. GitHub returned HTTP 403, “Upgrade to GitHub Pro or make this repository public”, for the authenticated owner requests to read repository rulesets and `main` branch protection. Technical governance verification is **BLOCKED** on the current plan. CODEOWNERS and workflow evidence are available. Until the repository can enforce the rules below, Richard-Gnitnub retains sole merge authority and verifies each pull request against its current merge candidate.
+BR-Wagons is public. Work on a feature branch and open a pull request to `main`. GitHub requires the branch
+to be up to date, review conversations to be resolved and **Aggregate wagon-regression evidence** to pass.
+The required check is sourced from GitHub Actions. Protection applies to administrators and blocks force pushes
+and branch deletion. The owner can handle and merge owner-authored pull requests. [Branch protection settings](https://github.com/Richard-Gnitnub/BR-Wagons/settings/branches)
 
 ## Selection and evidence
 
-The workflow runs for pull requests into `main`, pushes to `main` and manual dispatches. A pull request run reads its workflow and verification code from trusted `main`. The selected commit is GitHub's exact test merge commit. Both commit parents must match the event. The selector considers the proposed branch and the changes applied by that merge candidate. A push compares the event's before and after commits. A manual run can select a wagon, a component revision and its dependants, the affected range or the full fleet. For a manual affected run, an explicit full commit SHA takes precedence. Otherwise a feature branch compares with the merge base with `main`, and `main` compares with its first parent. No full-fleet schedule is installed.
+The [workflow](../.github/workflows/wagon-regression.yml) runs on pull requests, pushes to `main` and manual
+dispatch. On a pull request, GitHub reads the workflow from the proposed merge. The workflow checks out the
+exact base commit for the selector, engineering policy, tests and workers. It verifies that the tested merge
+commit and its two parents match the event. Review workflow changes as part of the pull request and run proposed
+verification code and tests locally on the exact candidate before approval.
 
-Each matrix includes a lightweight job. Documentation-only work can complete without installing FreeCAD or running native model tests. Infrastructure changes run the trusted selector, infrastructure tests, Ruff, type checks and coverage. Changes to native adapters, runtime and integration tests also run the trusted integration fixtures when their SPA source is available. The plan includes model and component reasons, removed identities, and protected paths for owner review. Workflows read candidate data as exact Git blobs without checkout filters, symlinks, candidate scripts, candidate dependencies or candidate tests. The base policy continues to apply for the current pull request even if the candidate changes the workflow or verification implementation. Review changes to verification code and tests with a local exact-commit run before approving them.
+The workflow uses a read-only contents token for checkout and Git fetches and needs no repository secrets.
+Verification runs on GitHub-hosted
+runners with credentials removed from checkout, and the native worker receives a clean working directory and
+scrubbed environment. Workers accept candidate paths and regular Git blobs as scoped data and retain a blob
+inventory. Native preflight validates the expected object inventory and property types before FreeCAD opens
+the document. Use the [selection guide](selection.md) for scope and [baseline and release controls](release-control.md)
+for release evidence.
 
-The aggregate accepts only a successful selection job, a successful matrix, and a passing artifact for every planned entry. A missing, blocked, stale, altered, cancelled or skipped result fails. Receipts include the exact commit and tree, the policy commit, selection reasons, and the workflow run ID and attempt. Keep the selection, matrix and aggregate artifacts with any release record that depends on them. GitHub Actions retains these artifacts for 30 days. Rerun the entire workflow after a failed attempt to produce a complete set of receipts for the new attempt.
+Every matrix includes a lightweight job. Documentation changes can complete without FreeCAD. The aggregate
+requires successful selection, successful matrix execution and a passing receipt for each planned entry.
+Receipts bind the candidate commit and tree, the policy commit, scope reasons and run attempt. GitHub Actions
+retains the artifacts for 30 days. Rerun the whole workflow to produce a complete set of receipts after a failure.
 
-Verification workers validate the complete candidate tree's file paths and modes before requesting source bytes. A model worker fetches its wagon and the registries. A component worker fetches its exact revision and the registries. The lightweight worker fetches changed documentation text and fetches the SPA R01 fixture when native infrastructure checks require it. The worker removes the fetch remote before exporting raw Git blobs. Each worker records the exported paths and blob identities in `candidate-inventory.json`. Trusted policy checkout retains owner approval records and omits the bulk source trees.
-
-Before owner approval places scoped export on `main`, a feature-branch manual run can still use the full snapshot supported by the older trusted policy. Required pull request verification always uses the version already on `main`.
-
-Engineering and governance evidence are separate. The aggregate verifies the controls applicable to the selected work. A historical import can pass its integrity checks while its engineering baseline and physical validation remain blocked.
-
-## Enforce the required status when supported
-
-1. Restrict the repository to its intended collaborators. For `main`, require pull requests, Richard-Gnitnub's CODEOWNERS review, dismissal of stale approvals, resolution of conversations and strict status checks. Disable force pushes, branch deletion, bypass and automatic merging. GitHub requires the pull request author and approving reviewer to be separate accounts.
-2. Use an independent, owner-controlled GitHub App installed only on this repository with commit status write permission. Create the environment `wagon-regression-governance` and restrict deployments to the selected branch `main` before storing credentials. Add the environment variable `WAGON_STATUS_APP_CLIENT_ID` and the environment secret `WAGON_STATUS_APP_PRIVATE_KEY`. Keep the credential confined to this environment.
-3. Open or refresh a test pull request to seed the `wagon-regression` commit status on its exact merge candidate. Verify that the status source is the independent App. Configure the required `wagon-regression` context to accept only that App. A same-named Actions job does not establish status authority.
-4. Verify the active rule and the App source using an owner account. Confirm that an open pull request cannot merge with a missing or failed gate and that a stale result cannot satisfy the gate. Record the tested pull request, merge SHA and settings result.
-
-The publisher runs on a separate GitHub-hosted job without candidate files or artifact downloads. It confirms that the pull request still points at the tested merge, base and head, then publishes to the test merge commit only. The workflow provides the aggregate as review evidence while App configuration is unavailable and records governance as **BLOCKED**.
-
-[GitHub branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [Required status check resolution](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks) · [Branch restrictions and environment secrets](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments) · [Secure use of pull_request_target](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target)
+Manual dispatch can select a wagon, a component revision and its dependants, the affected range or the full fleet.
+Physical validation stays in the wagon's release evidence.
