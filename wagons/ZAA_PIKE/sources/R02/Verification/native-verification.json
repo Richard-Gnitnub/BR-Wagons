@@ -1,0 +1,162 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "ballast-tray-interferes-with-deck": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "ballast-tray-to-deck: clearance 0 mm, overlap 558.87511 mm\u00b3",
+          "observed_check_status": "FAIL"
+        },
+        "infilled-ballast-tray-relief": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "ballast-tray-batten-reliefs: obstructed void samples [[-41.47, 0.0, 17.077270341207345]], missing walls []",
+          "observed_check_status": "FAIL"
+        },
+        "missing-ballast-load": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Ballast: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "ballast-load-height": 6.069999999999997,
+        "ballast-tray-length": 126.0,
+        "ballast-tray-width": 28.6,
+        "buffer-centre-height": 13.9107611548556,
+        "floor-height": 16.8372703412073,
+        "length-over-buffers": 150.78740157480314,
+        "overall-body-width": 35.38,
+        "sleepers-load-height": 4.0,
+        "sleepers-tray-length": 126.0,
+        "sleepers-tray-width": 28.6,
+        "spoil-load-height": 7.669999999999998,
+        "spoil-tray-length": 126.0,
+        "spoil-tray-width": 28.6,
+        "wheelbase": 82.93963254593176
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "ballast-tray-batten-reliefs": {
+          "material_samples": 4,
+          "native_object": "BallastFormer",
+          "void_samples": 2
+        },
+        "sleepers-tray-batten-reliefs": {
+          "material_samples": 4,
+          "native_object": "SleeperLoad",
+          "void_samples": 2
+        },
+        "spoil-tray-batten-reliefs": {
+          "material_samples": 4,
+          "native_object": "SpoilFormer",
+          "void_samples": 2
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "ballast-tray-to-batten-a": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "ballast-tray-to-batten-b": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "ballast-tray-to-deck": {
+          "clearance_mm": 0.03999999999999915,
+          "overlap_mm3": 0.0
+        },
+        "sleepers-tray-to-batten-a": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "sleepers-tray-to-batten-b": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "sleepers-tray-to-deck": {
+          "clearance_mm": 0.03999999999999915,
+          "overlap_mm3": 0.0
+        },
+        "spoil-tray-to-batten-a": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "spoil-tray-to-batten-b": {
+          "clearance_mm": 0.1999999999999993,
+          "overlap_mm3": 0.0
+        },
+        "spoil-tray-to-deck": {
+          "clearance_mm": 0.03999999999999915,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 87,
+      "objects": 844,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "BallastHeight": {
+          "measured_delta_mm": 0.5,
+          "native_volume_delta_mm3": 1449.0235661794904
+        },
+        "SleeperHeight": {
+          "measured_delta_mm": 0.3999999999999986,
+          "native_volume_delta_mm3": 797.9399999999896
+        },
+        "SpoilHeight": {
+          "measured_delta_mm": 0.3999999999999986,
+          "native_volume_delta_mm3": 1055.6606308668852
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "Pike-specific running validation is a separate requirement. Load insertion is checked in the native fit screen.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Ballast": 76,
+        "Empty": 75,
+        "Exploded": 75,
+        "Fit_Coupons": 9,
+        "Sleepers": 76,
+        "Spoil": 76
+      },
+      "linked_instances": 387,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "057436034b85172f30dc504041c9aeb345c5ab697e5cd2e44efd2ee60f4a89e5",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}

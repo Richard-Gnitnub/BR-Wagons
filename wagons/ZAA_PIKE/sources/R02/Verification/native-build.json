@@ -1,0 +1,6925 @@
+{
+  "status": "PASS",
+  "native_uid": "1246325d-b647-5baa-bec4-211e33fde1dc",
+  "runtime": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "object_count": 844,
+  "donor_definitions_reconciled": 84,
+  "donor_geometry_instances_reconciled": 375,
+  "unit_repair": "Use numeric model-mm constants in relief, loft section and sleeper expressions.",
+  "native_reopen_and_recompute": "PASS",
+  "parameter_edits_and_restore": [
+    {
+      "alias": "BallastHeight",
+      "load": "BallastFormer",
+      "edit_mm": 0.5,
+      "height_delta_mm": 0.5,
+      "volume_delta_mm3": 1449.0235661794904
+    },
+    {
+      "alias": "SpoilHeight",
+      "load": "SpoilFormer",
+      "edit_mm": 0.5,
+      "height_delta_mm": 0.5,
+      "volume_delta_mm3": 1319.5758704351501
+    },
+    {
+      "alias": "SleeperHeight",
+      "load": "SleeperLoad",
+      "edit_mm": 0.25,
+      "height_delta_mm": 0.5,
+      "volume_delta_mm3": 997.4249999999993
+    }
+  ],
+  "definitions": {
+    "DeckSolebarAssembly": {
+      "solids": 1,
+      "volume_mm3": 8599.968410566556,
+      "bounds_mm": [
+        -67.2595538057745,
+        -16.3,
+        12.1472703412073,
+        67.2595538057745,
+        16.3,
+        16.8372703412073
+      ]
+    },
+    "DropsideL1": {
+      "solids": 1,
+      "volume_mm3": 312.1488552747785,
+      "bounds_mm": [
+        -67.7895538057745,
+        -17.69,
+        16.2172703412073,
+        -19.980000000000004,
+        -15.18,
+        25.0918635170604
+      ]
+    },
+    "DropsideL2": {
+      "solids": 1,
+      "volume_mm3": 243.81158653513575,
+      "bounds_mm": [
+        -18.419999999999998,
+        -17.69,
+        16.2172703412073,
+        18.419999999999998,
+        -15.18,
+        25.0918635170604
+      ]
+    },
+    "DropsideL3": {
+      "solids": 1,
+      "volume_mm3": 312.14885527477855,
+      "bounds_mm": [
+        19.980000000000004,
+        -17.69,
+        16.2172703412073,
+        67.7895538057745,
+        -15.18,
+        25.0918635170604
+      ]
+    },
+    "DividingPostL1": {
+      "solids": 1,
+      "volume_mm3": 13.907399238845285,
+      "bounds_mm": [
+        -19.779999999999998,
+        -17.150000000000002,
+        16.4172703412073,
+        -18.619999999999997,
+        -15.620000000000001,
+        25.171863517060398
+      ]
+    },
+    "DividingPostL2": {
+      "solids": 1,
+      "volume_mm3": 13.907399238845285,
+      "bounds_mm": [
+        18.62,
+        -17.150000000000002,
+        16.4172703412073,
+        19.78,
+        -15.620000000000001,
+        25.171863517060398
+      ]
+    },
+    "DropsideR1": {
+      "solids": 1,
+      "volume_mm3": 312.3793081318521,
+      "bounds_mm": [
+        -67.7895538057745,
+        15.180000000000001,
+        16.2172703412073,
+        -19.980000000000004,
+        17.69,
+        25.0918635170604
+      ]
+    },
+    "DropsideR2": {
+      "solids": 1,
+      "volume_mm3": 243.92674398269725,
+      "bounds_mm": [
+        -18.419999999999998,
+        15.180000000000001,
+        16.2172703412073,
+        18.419999999999998,
+        17.69,
+        25.0918635170604
+      ]
+    },
+    "DropsideR3": {
+      "solids": 1,
+      "volume_mm3": 312.379308131852,
+      "bounds_mm": [
+        19.980000000000004,
+        15.180000000000001,
+        16.2172703412073,
+        67.7895538057745,
+        17.69,
+        25.0918635170604
+      ]
+    },
+    "DividingPostR1": {
+      "solids": 1,
+      "volume_mm3": 13.907399238845265,
+      "bounds_mm": [
+        -19.779999999999998,
+        15.620000000000001,
+        16.4172703412073,
+        -18.619999999999997,
+        17.15,
+        25.171863517060398
+      ]
+    },
+    "DividingPostR2": {
+      "solids": 1,
+      "volume_mm3": 13.907399238845265,
+      "bounds_mm": [
+        18.62,
+        15.620000000000001,
+        16.4172703412073,
+        19.78,
+        17.15,
+        25.171863517060398
+      ]
+    },
+    "FixedEndA": {
+      "solids": 1,
+      "volume_mm3": 504.1794350990733,
+      "bounds_mm": [
+        -69.4895538057745,
+        -16.76,
+        11.6972703412073,
+        -65.5395538057745,
+        16.76,
+        25.11186351706032
+      ]
+    },
+    "BufferAL": {
+      "solids": 1,
+      "volume_mm3": 55.68011633333097,
+      "bounds_mm": [
+        -75.39370078740157,
+        -14.245406824146995,
+        10.912073490813604,
+        -68.3895538057745,
+        -8.248031496063005,
+        16.909448818897594
+      ]
+    },
+    "BufferAR": {
+      "solids": 1,
+      "volume_mm3": 55.68011633333097,
+      "bounds_mm": [
+        -75.39370078740157,
+        8.248031496063005,
+        10.912073490813604,
+        -68.3895538057745,
+        14.245406824146995,
+        16.909448818897594
+      ]
+    },
+    "FixedEndB": {
+      "solids": 1,
+      "volume_mm3": 504.17943509906456,
+      "bounds_mm": [
+        65.5395538057745,
+        -16.76,
+        11.6972703412073,
+        69.4895538057745,
+        16.76,
+        25.11186351706032
+      ]
+    },
+    "BufferBL": {
+      "solids": 1,
+      "volume_mm3": 55.680116333330965,
+      "bounds_mm": [
+        68.3895538057745,
+        -14.245406824146995,
+        10.912073490813604,
+        75.39370078740157,
+        -8.248031496063005,
+        16.909448818897594
+      ]
+    },
+    "BufferBR": {
+      "solids": 1,
+      "volume_mm3": 55.680116333330965,
+      "bounds_mm": [
+        68.3895538057745,
+        8.248031496063005,
+        10.912073490813604,
+        75.39370078740157,
+        14.245406824146995,
+        16.909448818897594
+      ]
+    },
+    "DeckPlugA": {
+      "solids": 1,
+      "volume_mm3": 1.6693795042645447,
+      "bounds_mm": [
+        -32.815,
+        -0.815,
+        16.0372703412073,
+        -31.185,
+        0.815,
+        16.8372703412073
+      ]
+    },
+    "DeckPlugB": {
+      "solids": 1,
+      "volume_mm3": 1.6693795042645436,
+      "bounds_mm": [
+        31.185,
+        -0.815,
+        16.0372703412073,
+        32.815,
+        0.815,
+        16.8372703412073
+      ]
+    },
+    "CarrierAL": {
+      "solids": 1,
+      "volume_mm3": 163.21042482032064,
+      "bounds_mm": [
+        -46.269816272965876,
+        -14.5,
+        4.826719160105,
+        -36.669816272965875,
+        -11.95,
+        15.1872703412073
+      ]
+    },
+    "BrassCupAL": {
+      "solids": 1,
+      "volume_mm3": 3.1534050419672885,
+      "bounds_mm": [
+        -42.46981627296588,
+        -13.25,
+        5.246719160105,
+        -40.46981627296588,
+        -11.95,
+        7.246719160105
+      ]
+    },
+    "SuspensionAL": {
+      "solids": 1,
+      "volume_mm3": 53.34129792397441,
+      "bounds_mm": [
+        -48.06981627293176,
+        -15.7,
+        4.216719160109986,
+        -34.86981627293176,
+        -13.25,
+        12.496719160109988
+      ]
+    },
+    "CarrierAR": {
+      "solids": 1,
+      "volume_mm3": 163.2104248203016,
+      "bounds_mm": [
+        -46.269816272965876,
+        11.95,
+        4.826719160105,
+        -36.669816272965875,
+        14.5,
+        15.1872703412073
+      ]
+    },
+    "BrassCupAR": {
+      "solids": 1,
+      "volume_mm3": 3.1534050419672885,
+      "bounds_mm": [
+        -42.46981627296588,
+        11.95,
+        5.246719160105,
+        -40.46981627296588,
+        13.25,
+        7.246719160105
+      ]
+    },
+    "SuspensionAR": {
+      "solids": 1,
+      "volume_mm3": 52.72580794600689,
+      "bounds_mm": [
+        -48.06981627293176,
+        13.15,
+        4.216719160109986,
+        -34.86981627293176,
+        15.57,
+        12.496719160109988
+      ]
+    },
+    "WheelsetA": {
+      "solids": 1,
+      "volume_mm3": 697.6270131978645,
+      "bounds_mm": [
+        -48.26653543307088,
+        -13.0,
+        -0.5499999999999998,
+        -34.67309711286088,
+        13.0,
+        13.04343832021
+      ]
+    },
+    "AxleBrakeDiscA": {
+      "solids": 1,
+      "volume_mm3": 26.507188014663875,
+      "bounds_mm": [
+        -45.21981627296588,
+        -3.15,
+        2.496719160105,
+        -37.71981627296588,
+        -2.55,
+        9.996719160105
+      ]
+    },
+    "BrakeCarrierA": {
+      "solids": 1,
+      "volume_mm3": 25.06562185039357,
+      "bounds_mm": [
+        -43.16981627296588,
+        -4.32,
+        8.246719160105,
+        -39.76981627296588,
+        -1.0700000000000003,
+        15.1872703412073
+      ]
+    },
+    "CarrierBL": {
+      "solids": 1,
+      "volume_mm3": 163.21042482028622,
+      "bounds_mm": [
+        36.66981627296588,
+        -14.5,
+        4.826719160105,
+        46.26981627296588,
+        -11.95,
+        15.1872703412073
+      ]
+    },
+    "BrassCupBL": {
+      "solids": 1,
+      "volume_mm3": 3.1534050419672885,
+      "bounds_mm": [
+        40.46981627296588,
+        -13.25,
+        5.246719160105,
+        42.46981627296588,
+        -11.95,
+        7.246719160105
+      ]
+    },
+    "SuspensionBL": {
+      "solids": 1,
+      "volume_mm3": 53.34129792397444,
+      "bounds_mm": [
+        34.86981627293176,
+        -15.7,
+        4.216719160109986,
+        48.06981627293176,
+        -13.25,
+        12.496719160109988
+      ]
+    },
+    "CarrierBR": {
+      "solids": 1,
+      "volume_mm3": 163.21042482030163,
+      "bounds_mm": [
+        36.66981627296588,
+        11.95,
+        4.826719160105,
+        46.26981627296588,
+        14.5,
+        15.1872703412073
+      ]
+    },
+    "BrassCupBR": {
+      "solids": 1,
+      "volume_mm3": 3.1534050419672885,
+      "bounds_mm": [
+        40.46981627296588,
+        11.95,
+        5.246719160105,
+        42.46981627296588,
+        13.25,
+        7.246719160105
+      ]
+    },
+    "SuspensionBR": {
+      "solids": 1,
+      "volume_mm3": 52.7258079460069,
+      "bounds_mm": [
+        34.86981627293176,
+        13.15,
+        4.216719160109986,
+        48.06981627293176,
+        15.57,
+        12.496719160109988
+      ]
+    },
+    "WheelsetB": {
+      "solids": 1,
+      "volume_mm3": 697.6270131978645,
+      "bounds_mm": [
+        34.67309711286088,
+        -13.0,
+        -0.5499999999999998,
+        48.26653543307088,
+        13.0,
+        13.04343832021
+      ]
+    },
+    "AxleBrakeDiscB": {
+      "solids": 1,
+      "volume_mm3": 26.507188014663875,
+      "bounds_mm": [
+        37.71981627296588,
+        -3.15,
+        2.496719160105,
+        45.21981627296588,
+        -2.55,
+        9.996719160105
+      ]
+    },
+    "BrakeCarrierB": {
+      "solids": 1,
+      "volume_mm3": 25.065621850393573,
+      "bounds_mm": [
+        39.769816272965876,
+        -4.32,
+        8.246719160105,
+        43.169816272965875,
+        -1.0700000000000003,
+        15.1872703412073
+      ]
+    },
+    "AirEquipment0": {
+      "solids": 1,
+      "volume_mm3": 232.34057408155329,
+      "bounds_mm": [
+        -21.4,
+        -1.1000000000000003,
+        8.85,
+        -7.900000000000001,
+        3.5,
+        15.1872703412073
+      ]
+    },
+    "AirEquipment1": {
+      "solids": 1,
+      "volume_mm3": 186.2983649645253,
+      "bounds_mm": [
+        7.6,
+        -1.1099999999999999,
+        8.440000000000001,
+        15.75,
+        4.3100000000000005,
+        15.1872703412073
+      ]
+    },
+    "LongBrakeLinkage": {
+      "solids": 1,
+      "volume_mm3": 32.938484516008096,
+      "bounds_mm": [
+        -28.5,
+        -6.01,
+        9.26,
+        28.5,
+        -4.79,
+        13.32
+      ]
+    },
+    "HandLeverL": {
+      "solids": 1,
+      "volume_mm3": 9.419782565630694,
+      "bounds_mm": [
+        -9.02,
+        -15.97,
+        10.270809682893832,
+        5.024793213041557,
+        -15.049999999999999,
+        14.5
+      ]
+    },
+    "PaintedHandleL": {
+      "solids": 1,
+      "volume_mm3": 1.6845533967813828,
+      "bounds_mm": [
+        2.3,
+        -15.93,
+        10.22,
+        5.199999999999999,
+        -15.07,
+        11.08
+      ]
+    },
+    "HandLeverR": {
+      "solids": 1,
+      "volume_mm3": 9.414048641985907,
+      "bounds_mm": [
+        -9.02,
+        15.05,
+        10.48,
+        5.024793213041557,
+        15.97,
+        14.5
+      ]
+    },
+    "PaintedHandleR": {
+      "solids": 1,
+      "volume_mm3": 1.6845533967813828,
+      "bounds_mm": [
+        2.3,
+        15.07,
+        11.92,
+        5.199999999999999,
+        15.93,
+        12.78
+      ]
+    },
+    "CouplerMountA": {
+      "solids": 1,
+      "volume_mm3": 263.7643921370679,
+      "bounds_mm": [
+        -61.15,
+        -3.45,
+        8.89,
+        -54.85,
+        3.45,
+        15.187270341207302
+      ]
+    },
+    "PocketCarrierA": {
+      "solids": 1,
+      "volume_mm3": 85.55346240214388,
+      "bounds_mm": [
+        -67.86955380577452,
+        -2.4,
+        6.499999999999999,
+        -55.9,
+        2.4,
+        8.78
+      ]
+    },
+    "CouplerGaugeA": {
+      "solids": 1,
+      "volume_mm3": 66.19066371390979,
+      "bounds_mm": [
+        -78.64370078740157,
+        -1.475,
+        6.915,
+        -63.169553805774505,
+        1.475,
+        8.365
+      ]
+    },
+    "CouplerMountB": {
+      "solids": 1,
+      "volume_mm3": 263.7643921370679,
+      "bounds_mm": [
+        54.85,
+        -3.45,
+        8.89,
+        61.15,
+        3.45,
+        15.187270341207302
+      ]
+    },
+    "PocketCarrierB": {
+      "solids": 1,
+      "volume_mm3": 85.55346240214386,
+      "bounds_mm": [
+        55.9,
+        -2.4,
+        6.499999999999999,
+        67.8695538057745,
+        2.4,
+        8.78
+      ]
+    },
+    "CouplerGaugeB": {
+      "solids": 1,
+      "volume_mm3": 66.19066371390977,
+      "bounds_mm": [
+        63.169553805774505,
+        -1.475,
+        6.915,
+        78.64370078740157,
+        1.475,
+        8.365
+      ]
+    },
+    "DoorSpringL1": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390058,
+      "bounds_mm": [
+        -58.920860892388454,
+        -17.02,
+        14.997270341207347,
+        -54.520860892388455,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL2": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390065,
+      "bounds_mm": [
+        -43.61629921259843,
+        -17.02,
+        14.997270341207347,
+        -39.21629921259843,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL3": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390066,
+      "bounds_mm": [
+        -30.780215223097112,
+        -17.02,
+        14.997270341207347,
+        -26.38021522309711,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL4": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390067,
+      "bounds_mm": [
+        -11.032,
+        -17.02,
+        14.997270341207347,
+        -6.632,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL5": {
+      "solids": 1,
+      "volume_mm3": 6.5233229893900635,
+      "bounds_mm": [
+        8.552,
+        -17.02,
+        14.997270341207347,
+        12.952,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL6": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390068,
+      "bounds_mm": [
+        25.392824146981628,
+        -17.02,
+        14.997270341207347,
+        29.79282414698163,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL7": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390064,
+      "bounds_mm": [
+        38.22890813648293,
+        -17.02,
+        14.997270341207347,
+        42.62890813648293,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringL8": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390065,
+      "bounds_mm": [
+        54.027165354330705,
+        -17.02,
+        14.997270341207347,
+        58.427165354330704,
+        -15.740000000000002,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR1": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390059,
+      "bounds_mm": [
+        -58.42716535433071,
+        15.740000000000002,
+        14.997270341207347,
+        -54.02716535433071,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR2": {
+      "solids": 1,
+      "volume_mm3": 6.52332298939006,
+      "bounds_mm": [
+        -42.62890813648294,
+        15.740000000000002,
+        14.997270341207347,
+        -38.22890813648294,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR3": {
+      "solids": 1,
+      "volume_mm3": 6.52332298939006,
+      "bounds_mm": [
+        -29.792824146981634,
+        15.740000000000002,
+        14.997270341207347,
+        -25.39282414698163,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR4": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390058,
+      "bounds_mm": [
+        -12.952000000000002,
+        15.740000000000002,
+        14.997270341207347,
+        -8.552000000000001,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR5": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390057,
+      "bounds_mm": [
+        6.632000000000001,
+        15.740000000000002,
+        14.997270341207347,
+        11.032,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR6": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390059,
+      "bounds_mm": [
+        26.380215223097107,
+        15.740000000000002,
+        14.997270341207347,
+        30.78021522309711,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR7": {
+      "solids": 1,
+      "volume_mm3": 6.523322989390057,
+      "bounds_mm": [
+        39.216299212598415,
+        15.740000000000002,
+        14.997270341207347,
+        43.61629921259841,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorSpringR8": {
+      "solids": 1,
+      "volume_mm3": 6.52332298939006,
+      "bounds_mm": [
+        54.52086089238844,
+        15.740000000000002,
+        14.997270341207347,
+        58.92086089238844,
+        17.02,
+        16.927270341207347
+      ]
+    },
+    "DoorLashL1": {
+      "solids": 1,
+      "volume_mm3": 1.1499067406794004,
+      "bounds_mm": [
+        -50.56679789978473,
+        -16.23,
+        14.979595801002672,
+        -49.05144881937538,
+        -15.4,
+        17.087270341207347
+      ]
+    },
+    "DoorLashL2": {
+      "solids": 1,
+      "volume_mm3": 1.1499067406794008,
+      "bounds_mm": [
+        -5.365674540204676,
+        -16.23,
+        14.979595801002672,
+        -3.8503254597953247,
+        -15.4,
+        17.087270341207347
+      ]
+    },
+    "DoorLashL3": {
+      "solids": 1,
+      "volume_mm3": 1.1499067406794004,
+      "bounds_mm": [
+        37.20275590598955,
+        -16.23,
+        14.979595801002672,
+        38.7181049863989,
+        -15.4,
+        17.087270341207347
+      ]
+    },
+    "DoorLashR1": {
+      "solids": 1,
+      "volume_mm3": 1.1499067399543192,
+      "bounds_mm": [
+        -50.56679789978473,
+        15.400000000000002,
+        14.979595801002672,
+        -49.05144881937538,
+        16.23,
+        17.087270341207347
+      ]
+    },
+    "DoorLashR2": {
+      "solids": 1,
+      "volume_mm3": 1.1499067399542826,
+      "bounds_mm": [
+        -5.365674540204676,
+        15.400000000000002,
+        14.979595801002672,
+        -3.8503254597953247,
+        16.23,
+        17.087270341207347
+      ]
+    },
+    "DoorLashR3": {
+      "solids": 1,
+      "volume_mm3": 1.1499067399543192,
+      "bounds_mm": [
+        37.20275590598955,
+        15.400000000000002,
+        14.979595801002672,
+        38.7181049863989,
+        16.23,
+        17.087270341207347
+      ]
+    },
+    "DeckCrossBattenA": {
+      "solids": 1,
+      "volume_mm3": 10.214100000000025,
+      "bounds_mm": [
+        -42.144999999999996,
+        -14.55,
+        16.8372703412073,
+        -40.794999999999995,
+        14.55,
+        17.097270341207302
+      ]
+    },
+    "DeckCrossBattenB": {
+      "solids": 1,
+      "volume_mm3": 10.214100000000025,
+      "bounds_mm": [
+        40.795,
+        -14.55,
+        16.8372703412073,
+        42.145,
+        14.55,
+        17.097270341207302
+      ]
+    },
+    "ChequerPlateSurface": {
+      "solids": 1143,
+      "volume_mm3": 3.2484059999998824,
+      "bounds_mm": [
+        -64.97017122699643,
+        -13.89402770161768,
+        16.833270341207303,
+        64.97017122699641,
+        13.89402770161768,
+        16.868270341207303
+      ]
+    },
+    "CouponBearing0": {
+      "solids": 1,
+      "volume_mm3": 53.667836190658434,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        5.0,
+        4.5,
+        2.8
+      ]
+    },
+    "CouponBearing1": {
+      "solids": 1,
+      "volume_mm3": 53.11629818439421,
+      "bounds_mm": [
+        7.0,
+        0.0,
+        0.0,
+        12.0,
+        4.5,
+        2.8
+      ]
+    },
+    "CouponBearing2": {
+      "solids": 1,
+      "volume_mm3": 52.16188233623363,
+      "bounds_mm": [
+        14.0,
+        0.0,
+        0.0,
+        19.0,
+        4.5,
+        2.8
+      ]
+    },
+    "CouponDoorFoot": {
+      "solids": 1,
+      "volume_mm3": 21.066349999999996,
+      "bounds_mm": [
+        -0.15,
+        -0.5,
+        0.0,
+        7.449999999999999,
+        1.25,
+        3.19
+      ]
+    },
+    "CouponDoorSeat": {
+      "solids": 1,
+      "volume_mm3": 52.64324999999999,
+      "bounds_mm": [
+        -0.85,
+        0.0,
+        0.0,
+        8.15,
+        4.0,
+        1.65
+      ]
+    },
+    "CouponEndTab": {
+      "solids": 1,
+      "volume_mm3": 20.844899999999996,
+      "bounds_mm": [
+        0.0,
+        -0.9,
+        0.0,
+        3.03,
+        3.9,
+        2.75
+      ]
+    },
+    "CouponEndSocket": {
+      "solids": 1,
+      "volume_mm3": 35.04560399999999,
+      "bounds_mm": [
+        0.0,
+        -0.9,
+        0.0,
+        5.0,
+        3.9,
+        1.65
+      ]
+    },
+    "CouponBufferSeat": {
+      "solids": 1,
+      "volume_mm3": 88.99918570176544,
+      "bounds_mm": [
+        -3.542e-16,
+        -2.75,
+        -2.75,
+        3.0,
+        2.75,
+        2.75
+      ]
+    },
+    "CouponPocket": {
+      "solids": 1,
+      "volume_mm3": 47.217999999999975,
+      "bounds_mm": [
+        0.0,
+        -2.4,
+        0.0,
+        8.0,
+        2.4,
+        2.28
+      ]
+    },
+    "BallastFormer": {
+      "solids": 1,
+      "volume_mm3": 18161.651073096662,
+      "bounds_mm": [
+        -63.0,
+        -14.3,
+        16.8772703412073,
+        63.0,
+        14.300000000000002,
+        22.947270341207297
+      ]
+    },
+    "SpoilFormer": {
+      "solids": 1,
+      "volume_mm3": 21038.012070168363,
+      "bounds_mm": [
+        -63.0,
+        -14.3,
+        16.8772703412073,
+        63.0,
+        14.300000000000002,
+        24.547270341207298
+      ]
+    },
+    "SleeperLoad": {
+      "solids": 1,
+      "volume_mm3": 9383.532599999999,
+      "bounds_mm": [
+        -63.0,
+        -14.3,
+        16.8772703412073,
+        63.0,
+        14.300000000000002,
+        20.8772703412073
+      ]
+    }
+  },
+  "archived_neutral_load_comparison": {
+    "BallastFormer": {
+      "volume_delta_mm3": 1.0913936421275139e-11,
+      "bounds_delta_mm": 1.0000004735388757e-07
+    },
+    "SpoilFormer": {
+      "volume_delta_mm3": 0.0,
+      "bounds_delta_mm": 1.0000004735388757e-07
+    },
+    "SleeperLoad": {
+      "volume_delta_mm3": 3.092281986027956e-11,
+      "bounds_delta_mm": 4.618527782440651e-14
+    }
+  },
+  "links": {
+    "Empty": {
+      "Empty_DeckSolebarAssembly": {
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideL1": {
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideL2": {
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideL3": {
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DividingPostL1": {
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DividingPostL2": {
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideR1": {
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideR2": {
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DropsideR3": {
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DividingPostR1": {
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DividingPostR2": {
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_FixedEndA": {
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BufferAL": {
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BufferAR": {
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_FixedEndB": {
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BufferBL": {
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BufferBR": {
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DeckPlugA": {
+        "part": "DeckPlugA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DeckPlugB": {
+        "part": "DeckPlugB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CarrierAL": {
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrassCupAL": {
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_SuspensionAL": {
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CarrierAR": {
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrassCupAR": {
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_SuspensionAR": {
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_WheelsetA": {
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_AxleBrakeDiscA": {
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrakeCarrierA": {
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CarrierBL": {
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrassCupBL": {
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_SuspensionBL": {
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CarrierBR": {
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrassCupBR": {
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_SuspensionBR": {
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_WheelsetB": {
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_AxleBrakeDiscB": {
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_BrakeCarrierB": {
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_AirEquipment0": {
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_AirEquipment1": {
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_LongBrakeLinkage": {
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_HandLeverL": {
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_PaintedHandleL": {
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_HandLeverR": {
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_PaintedHandleR": {
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CouplerMountA": {
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_PocketCarrierA": {
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CouplerGaugeA": {
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CouplerMountB": {
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_PocketCarrierB": {
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_CouplerGaugeB": {
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL1": {
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL2": {
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL3": {
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL4": {
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL5": {
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL6": {
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL7": {
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringL8": {
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR1": {
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR2": {
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR3": {
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR4": {
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR5": {
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR6": {
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR7": {
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorSpringR8": {
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashL1": {
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashL2": {
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashL3": {
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashR1": {
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashR2": {
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DoorLashR3": {
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DeckCrossBattenA": {
+        "part": "DeckCrossBattenA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_DeckCrossBattenB": {
+        "part": "DeckCrossBattenB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Empty_ChequerPlateSurface": {
+        "part": "ChequerPlateSurface",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Ballast": {
+      "Ballast_DeckSolebarAssembly": {
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideL1": {
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideL2": {
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideL3": {
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DividingPostL1": {
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DividingPostL2": {
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideR1": {
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideR2": {
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DropsideR3": {
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DividingPostR1": {
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DividingPostR2": {
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_FixedEndA": {
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BufferAL": {
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BufferAR": {
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_FixedEndB": {
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BufferBL": {
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BufferBR": {
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DeckPlugA": {
+        "part": "DeckPlugA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DeckPlugB": {
+        "part": "DeckPlugB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CarrierAL": {
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrassCupAL": {
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_SuspensionAL": {
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CarrierAR": {
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrassCupAR": {
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_SuspensionAR": {
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_WheelsetA": {
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_AxleBrakeDiscA": {
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrakeCarrierA": {
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CarrierBL": {
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrassCupBL": {
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_SuspensionBL": {
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CarrierBR": {
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrassCupBR": {
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_SuspensionBR": {
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_WheelsetB": {
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_AxleBrakeDiscB": {
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BrakeCarrierB": {
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_AirEquipment0": {
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_AirEquipment1": {
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_LongBrakeLinkage": {
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_HandLeverL": {
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_PaintedHandleL": {
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_HandLeverR": {
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_PaintedHandleR": {
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CouplerMountA": {
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_PocketCarrierA": {
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CouplerGaugeA": {
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CouplerMountB": {
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_PocketCarrierB": {
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_CouplerGaugeB": {
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL1": {
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL2": {
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL3": {
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL4": {
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL5": {
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL6": {
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL7": {
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringL8": {
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR1": {
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR2": {
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR3": {
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR4": {
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR5": {
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR6": {
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR7": {
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorSpringR8": {
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashL1": {
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashL2": {
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashL3": {
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashR1": {
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashR2": {
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DoorLashR3": {
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DeckCrossBattenA": {
+        "part": "DeckCrossBattenA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_DeckCrossBattenB": {
+        "part": "DeckCrossBattenB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_ChequerPlateSurface": {
+        "part": "ChequerPlateSurface",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Ballast_BallastFormer": {
+        "part": "BallastFormer",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Spoil": {
+      "Spoil_DeckSolebarAssembly": {
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideL1": {
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideL2": {
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideL3": {
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DividingPostL1": {
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DividingPostL2": {
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideR1": {
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideR2": {
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DropsideR3": {
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DividingPostR1": {
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DividingPostR2": {
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_FixedEndA": {
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BufferAL": {
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BufferAR": {
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_FixedEndB": {
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BufferBL": {
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BufferBR": {
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DeckPlugA": {
+        "part": "DeckPlugA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DeckPlugB": {
+        "part": "DeckPlugB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CarrierAL": {
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrassCupAL": {
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_SuspensionAL": {
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CarrierAR": {
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrassCupAR": {
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_SuspensionAR": {
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_WheelsetA": {
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_AxleBrakeDiscA": {
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrakeCarrierA": {
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CarrierBL": {
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrassCupBL": {
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_SuspensionBL": {
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CarrierBR": {
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrassCupBR": {
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_SuspensionBR": {
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_WheelsetB": {
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_AxleBrakeDiscB": {
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_BrakeCarrierB": {
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_AirEquipment0": {
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_AirEquipment1": {
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_LongBrakeLinkage": {
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_HandLeverL": {
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_PaintedHandleL": {
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_HandLeverR": {
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_PaintedHandleR": {
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CouplerMountA": {
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_PocketCarrierA": {
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CouplerGaugeA": {
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CouplerMountB": {
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_PocketCarrierB": {
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_CouplerGaugeB": {
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL1": {
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL2": {
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL3": {
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL4": {
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL5": {
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL6": {
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL7": {
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringL8": {
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR1": {
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR2": {
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR3": {
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR4": {
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR5": {
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR6": {
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR7": {
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorSpringR8": {
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashL1": {
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashL2": {
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashL3": {
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashR1": {
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashR2": {
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DoorLashR3": {
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DeckCrossBattenA": {
+        "part": "DeckCrossBattenA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_DeckCrossBattenB": {
+        "part": "DeckCrossBattenB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_ChequerPlateSurface": {
+        "part": "ChequerPlateSurface",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Spoil_SpoilFormer": {
+        "part": "SpoilFormer",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Sleepers": {
+      "Sleepers_DeckSolebarAssembly": {
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideL1": {
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideL2": {
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideL3": {
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DividingPostL1": {
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DividingPostL2": {
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideR1": {
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideR2": {
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DropsideR3": {
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DividingPostR1": {
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DividingPostR2": {
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_FixedEndA": {
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BufferAL": {
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BufferAR": {
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_FixedEndB": {
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BufferBL": {
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BufferBR": {
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DeckPlugA": {
+        "part": "DeckPlugA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DeckPlugB": {
+        "part": "DeckPlugB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CarrierAL": {
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrassCupAL": {
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_SuspensionAL": {
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CarrierAR": {
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrassCupAR": {
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_SuspensionAR": {
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_WheelsetA": {
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_AxleBrakeDiscA": {
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrakeCarrierA": {
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CarrierBL": {
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrassCupBL": {
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_SuspensionBL": {
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CarrierBR": {
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrassCupBR": {
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_SuspensionBR": {
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_WheelsetB": {
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_AxleBrakeDiscB": {
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_BrakeCarrierB": {
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_AirEquipment0": {
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_AirEquipment1": {
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_LongBrakeLinkage": {
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_HandLeverL": {
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_PaintedHandleL": {
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_HandLeverR": {
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_PaintedHandleR": {
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CouplerMountA": {
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_PocketCarrierA": {
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CouplerGaugeA": {
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CouplerMountB": {
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_PocketCarrierB": {
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_CouplerGaugeB": {
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL1": {
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL2": {
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL3": {
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL4": {
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL5": {
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL6": {
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL7": {
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringL8": {
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR1": {
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR2": {
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR3": {
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR4": {
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR5": {
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR6": {
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR7": {
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorSpringR8": {
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashL1": {
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashL2": {
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashL3": {
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashR1": {
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashR2": {
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DoorLashR3": {
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DeckCrossBattenA": {
+        "part": "DeckCrossBattenA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_DeckCrossBattenB": {
+        "part": "DeckCrossBattenB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_ChequerPlateSurface": {
+        "part": "ChequerPlateSurface",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Sleepers_SleeperLoad": {
+        "part": "SleeperLoad",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Exploded": {
+      "Exploded_DeckSolebarAssembly": {
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideL1": {
+        "part": "DropsideL1",
+        "translate_mm": [
+          -4.0,
+          -18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideL2": {
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          -18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideL3": {
+        "part": "DropsideL3",
+        "translate_mm": [
+          4.0,
+          -18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DividingPostL1": {
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          -11.0,
+          23.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DividingPostL2": {
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          -11.0,
+          23.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideR1": {
+        "part": "DropsideR1",
+        "translate_mm": [
+          -4.0,
+          18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideR2": {
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DropsideR3": {
+        "part": "DropsideR3",
+        "translate_mm": [
+          4.0,
+          18.0,
+          14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DividingPostR1": {
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          11.0,
+          23.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DividingPostR2": {
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          11.0,
+          23.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_FixedEndA": {
+        "part": "FixedEndA",
+        "translate_mm": [
+          -21.0,
+          0.0,
+          13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BufferAL": {
+        "part": "BufferAL",
+        "translate_mm": [
+          -27.0,
+          -3.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BufferAR": {
+        "part": "BufferAR",
+        "translate_mm": [
+          -27.0,
+          3.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_FixedEndB": {
+        "part": "FixedEndB",
+        "translate_mm": [
+          21.0,
+          0.0,
+          13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BufferBL": {
+        "part": "BufferBL",
+        "translate_mm": [
+          27.0,
+          -3.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BufferBR": {
+        "part": "BufferBR",
+        "translate_mm": [
+          27.0,
+          3.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DeckPlugA": {
+        "part": "DeckPlugA",
+        "translate_mm": [
+          -32.0,
+          0.0,
+          46.037270341207304
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DeckPlugB": {
+        "part": "DeckPlugB",
+        "translate_mm": [
+          32.0,
+          0.0,
+          46.037270341207304
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CarrierAL": {
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrassCupAL": {
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_SuspensionAL": {
+        "part": "SuspensionAL",
+        "translate_mm": [
+          3.412026217120001e-11,
+          -15.0,
+          -8.999999999995
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CarrierAR": {
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrassCupAR": {
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_SuspensionAR": {
+        "part": "SuspensionAR",
+        "translate_mm": [
+          3.412026217120001e-11,
+          15.0,
+          -8.999999999995
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_WheelsetA": {
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_AxleBrakeDiscA": {
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          -41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ],
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrakeCarrierA": {
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CarrierBL": {
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrassCupBL": {
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_SuspensionBL": {
+        "part": "SuspensionBL",
+        "translate_mm": [
+          -3.412026217120001e-11,
+          -15.0,
+          -8.999999999995
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CarrierBR": {
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrassCupBR": {
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_SuspensionBR": {
+        "part": "SuspensionBR",
+        "translate_mm": [
+          -3.412026217120001e-11,
+          15.0,
+          -8.999999999995
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_WheelsetB": {
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_AxleBrakeDiscB": {
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ],
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "link_transform": false
+      },
+      "Exploded_BrakeCarrierB": {
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_AirEquipment0": {
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_AirEquipment1": {
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_LongBrakeLinkage": {
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          -10.0,
+          -14.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_HandLeverL": {
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          -12.0,
+          -13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_PaintedHandleL": {
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_HandLeverR": {
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          12.0,
+          -13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_PaintedHandleR": {
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CouplerMountA": {
+        "part": "CouplerMountA",
+        "translate_mm": [
+          -15.0,
+          0.0,
+          -13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_PocketCarrierA": {
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          -78.0,
+          0.0,
+          -19.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CouplerGaugeA": {
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          -83.0,
+          0.0,
+          -18.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CouplerMountB": {
+        "part": "CouplerMountB",
+        "translate_mm": [
+          15.0,
+          0.0,
+          -13.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_PocketCarrierB": {
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          78.0,
+          0.0,
+          -19.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_CouplerGaugeB": {
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          83.0,
+          0.0,
+          -18.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL1": {
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL2": {
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL3": {
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL4": {
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL5": {
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL6": {
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL7": {
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringL8": {
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR1": {
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR2": {
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR3": {
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR4": {
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR5": {
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR6": {
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR7": {
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorSpringR8": {
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashL1": {
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashL2": {
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashL3": {
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashR1": {
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashR2": {
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DoorLashR3": {
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DeckCrossBattenA": {
+        "part": "DeckCrossBattenA",
+        "translate_mm": [
+          -42.144999999999996,
+          -14.55,
+          28.8372703412073
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_DeckCrossBattenB": {
+        "part": "DeckCrossBattenB",
+        "translate_mm": [
+          40.795,
+          -14.55,
+          28.8372703412073
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      },
+      "Exploded_ChequerPlateSurface": {
+        "part": "ChequerPlateSurface",
+        "translate_mm": [
+          0.0,
+          0.0,
+          7.999999999999954
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": false
+      }
+    },
+    "Fit_Coupons": {
+      "Coupon_CouponBearing0": {
+        "part": "CouponBearing0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponBearing1": {
+        "part": "CouponBearing1",
+        "translate_mm": [
+          11.0,
+          0.0,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponBearing2": {
+        "part": "CouponBearing2",
+        "translate_mm": [
+          22.0,
+          0.0,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponDoorFoot": {
+        "part": "CouponDoorFoot",
+        "translate_mm": [
+          54.15,
+          0.5,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponDoorSeat": {
+        "part": "CouponDoorSeat",
+        "translate_mm": [
+          72.85,
+          0.0,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponEndTab": {
+        "part": "CouponEndTab",
+        "translate_mm": [
+          0.0,
+          18.9,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponEndSocket": {
+        "part": "CouponEndSocket",
+        "translate_mm": [
+          18.0,
+          18.9,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponBufferSeat": {
+        "part": "CouponBufferSeat",
+        "translate_mm": [
+          36.0,
+          20.75,
+          2.75
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "Coupon_CouponPocket": {
+        "part": "CouponPocket",
+        "translate_mm": [
+          54.0,
+          20.4,
+          -0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    }
+  },
+  "fresh_slicing": "NOT RUN",
+  "physical_trials": "NOT RUN",
+  "source_archive_sha256": "421c14727b99f55cf3150e77e9d66e605572c6c5b00cc6ac7b0fb976c20dd35d",
+  "native_master_sha256": "057436034b85172f30dc504041c9aeb345c5ab697e5cd2e44efd2ee60f4a89e5"
+}
