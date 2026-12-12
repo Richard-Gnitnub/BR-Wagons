@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "hood-dropped-into-runner": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "closed-hood-on-runner-l: clearance 0 mm, overlap 21.548756 mm\u00b3",
+          "observed_check_status": "FAIL"
+        },
+        "missing-closed-hood": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Closed: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        },
+        "obstructed-runner-channel": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "runner-left-open-channel: obstructed void samples [[0.0, -16.7, 25.9], [66.98, -16.7, 25.9], [-66.98, -16.7, 25.9]], missing walls []",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "buffer-centre-height": 13.9107611548556,
+        "closed-hood-length": 132.6,
+        "coil-length": 16.5,
+        "coil-outer-diameter": 19.0,
+        "floor-height": 16.8372703412073,
+        "hood-width": 34.05000000000001,
+        "length-over-buffers": 150.78740157480314,
+        "retracted-hood-length": 24.0,
+        "runner-centre-spacing": 33.4,
+        "section-crown-height": 40.0,
+        "side-channel-width": 1.1999999999999993,
+        "side-runner-length": 134.0,
+        "side-runner-width": 2.0,
+        "wheelbase": 82.93963254593176
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "closed-hood-open-interior-and-shell": {
+          "material_samples": 3,
+          "native_object": "HoodClosed",
+          "void_samples": 3
+        },
+        "retention-socket-blind-fit-bore": {
+          "material_samples": 2,
+          "native_object": "RetentionSocket2",
+          "void_samples": 2
+        },
+        "retracted-hood-open-interior-and-shell": {
+          "material_samples": 3,
+          "native_object": "HoodRetracted",
+          "void_samples": 3
+        },
+        "rod-coil-through-bore": {
+          "material_samples": 2,
+          "native_object": "RodCoil1",
+          "void_samples": 3
+        },
+        "runner-left-open-channel": {
+          "material_samples": 3,
+          "native_object": "RunnerL",
+          "void_samples": 3
+        },
+        "runner-right-open-channel": {
+          "material_samples": 3,
+          "native_object": "RunnerR",
+          "void_samples": 3
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "closed-hood-at-a-end-stop": {
+          "clearance_mm": 0.17000000000001592,
+          "overlap_mm3": 0.0
+        },
+        "closed-hood-on-runner-l": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "closed-hood-on-runner-r": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "retracted-hood-at-a-end-stop": {
+          "clearance_mm": 0.17000000000001592,
+          "overlap_mm3": 0.0
+        },
+        "retracted-hood-on-runner-l": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "retracted-hood-on-runner-r": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 126,
+      "objects": 882,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "ClosedLength": {
+          "measured_delta_mm": 0.5000000000000284,
+          "native_volume_delta_mm3": 19.5050004131499
+        },
+        "RailWall": {
+          "measured_delta_mm": -0.1999999999999993,
+          "native_volume_delta_mm3": 13.399999999999949
+        },
+        "RetractedLength": {
+          "measured_delta_mm": 0.5,
+          "native_volume_delta_mm3": 19.023992643161705
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "Rigid cover lift is screened separately. Functional Slideflex motion and SEA running still require their own verification.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Closed": 98,
+        "Exploded": 98,
+        "Fit_Coupons": 19,
+        "Open_Deck": 88,
+        "Retracted": 98
+      },
+      "linked_instances": 401,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "4840d12812bf68e44cd5cd7e70ce4a188fb3fcd9827db20f34dca3c5528b9df8",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}

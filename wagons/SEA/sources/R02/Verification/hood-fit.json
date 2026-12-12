@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "assemblies": {
+    "Closed": {
+      "candidate_pairs_checked": 2145,
+      "maximum_volume_overlap_mm3": 0.0,
+      "moving_parts": [
+        "EndPanelA",
+        "EndPanelClosedB",
+        "HoodClosed",
+        "HoopClosed1",
+        "HoopClosed2",
+        "HoopClosed3",
+        "HoopClosed4",
+        "HoopClosed5",
+        "HoopClosed6",
+        "HoopClosed7"
+      ],
+      "clear_hood_lift_positions_mm": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        5,
+        10,
+        20
+      ]
+    },
+    "Retracted": {
+      "candidate_pairs_checked": 2145,
+      "maximum_volume_overlap_mm3": 0.0,
+      "moving_parts": [
+        "EndPanelA",
+        "HoodRetracted",
+        "HoopRetracted1",
+        "HoopRetracted2",
+        "HoopRetracted3",
+        "HoopRetracted4",
+        "HoopRetracted5",
+        "HoopRetracted6",
+        "HoopRetracted7",
+        "HoopRetracted8"
+      ],
+      "clear_hood_lift_positions_mm": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        5,
+        10,
+        20
+      ]
+    }
+  },
+  "coil_removal": {
+    "parts": [
+      "RodCoil1",
+      "RodCoil2",
+      "RodCoil3",
+      "RodCoil4",
+      "RodCoil5",
+      "RodCoil6"
+    ],
+    "clear_lift_positions_mm": [
+      0,
+      1,
+      5,
+      15,
+      25
+    ],
+    "scope": "Each coil lifted separately with the hood removed and the other five coils seated."
+  },
+  "negative_control": {
+    "status": "PASS",
+    "offset_mm": -0.25,
+    "detected": [
+      {
+        "part": "HoodClosed",
+        "obstacle": "RunnerL",
+        "overlap_mm3": 21.548756116864052
+      },
+      {
+        "part": "HoodClosed",
+        "obstacle": "RunnerR",
+        "overlap_mm3": 21.548756116863775
+      }
+    ]
+  },
+  "functional_sliding_and_physical_fit": "NOT RUN",
+  "master_sha256": "4840d12812bf68e44cd5cd7e70ce4a188fb3fcd9827db20f34dca3c5528b9df8",
+  "census_sha256": "42a347ba05053d0c72e9d64d7be159ed95af8b270000ab3962718b004a716fae"
+}

@@ -1,0 +1,516 @@
+{
+  "model": "SEA",
+  "requirements": [
+    {
+      "acceptance_criteria": "Retain 150.7874 mm over buffers, 82.9396 mm wheelbase and 16.8373 mm floor height. Represent the dated SE002A target with the extended hood in the default assembled view.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the recovered R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/BufferAL.stl",
+        "Manufacture/Resin/BufferBR.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/DropsideL2.stl",
+        "Manufacture/Resin/DropsideR2.stl",
+        "Manufacture/STEP/BR_SEA_R02_Closed.step",
+        "Native/BR_SEA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the inherited OO wagon envelope and the dated SEA subject.",
+      "evidence": {
+        "research/prototype-evidence.md": "78a51c7ebeac1463713638b8a878e17d25a5be97c36aeb6dbfaca748960e37e5",
+        "sources/R02/Verification/manufacturing-verification.json": "3d4e07481c46567ec30dc857bcdc4c4c2bceb875fe87953c95dfe37fd2241a4a",
+        "sources/R02/Verification/native-verification.json": "7cc7fe56024e3605bddd491a181d443f359d9ae55c470201694b56a4d789e31a",
+        "sources/R02/Verification/native_census.json": "42a347ba05053d0c72e9d64d7be159ed95af8b270000ab3962718b004a716fae",
+        "sources/R02/Views/views.json": "34aa1df5d1ff76e89ec26ed6a13717a9e4d8699efff4d5a84094fc4cfee44124"
+      },
+      "id": "SEA-R02-001",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure the assembled wagon and record the inherited datum positions after fitting purchased hardware."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SEA_R02_Closed.step",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/BufferAL.stl",
+            "Manufacture/Resin/BufferBR.stl",
+            "Manufacture/Resin/DropsideL2.stl",
+            "Manufacture/Resin/DropsideR2.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_SEA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the assembled wagon and record the inherited datum positions after fitting purchased hardware."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_02_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Preserve the 132.6 mm closed and 24.0 mm retracted shells, the matching hoop sets, the appropriate caps and open runner channels. Check each hood independently at eight vertical lift positions.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the recovered R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/EndPanelA.stl",
+        "Manufacture/Resin/EndPanelClosedB.stl",
+        "Manufacture/Resin/HoodClosed.stl",
+        "Manufacture/Resin/HoodRetracted.stl",
+        "Manufacture/Resin/HoopClosed1.stl",
+        "Manufacture/Resin/HoopClosed2.stl",
+        "Manufacture/Resin/HoopClosed3.stl",
+        "Manufacture/Resin/HoopClosed4.stl",
+        "Manufacture/Resin/HoopClosed5.stl",
+        "Manufacture/Resin/HoopClosed6.stl",
+        "Manufacture/Resin/HoopClosed7.stl",
+        "Manufacture/Resin/HoopRetracted1.stl",
+        "Manufacture/Resin/HoopRetracted2.stl",
+        "Manufacture/Resin/HoopRetracted3.stl",
+        "Manufacture/Resin/HoopRetracted4.stl",
+        "Manufacture/Resin/HoopRetracted5.stl",
+        "Manufacture/Resin/HoopRetracted6.stl",
+        "Manufacture/Resin/HoopRetracted7.stl",
+        "Manufacture/Resin/HoopRetracted8.stl",
+        "Manufacture/Resin/RunnerL.stl",
+        "Manufacture/Resin/RunnerR.stl",
+        "Manufacture/STEP/BR_SEA_R02_Closed.step",
+        "Manufacture/STEP/BR_SEA_R02_Retracted.step",
+        "Native/BR_SEA_R02.FCStd",
+        "Verification/hood-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Provide two separate complete lift-off hoods with retained runner channels.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "b50a7beb54221d03d7b4e008bfc950416955e0e632c20643fb2034a05ebcdc2a",
+        "sources/R02/Verification/hood-fit.json": "19ffbc1418640d4f05b23eb8bb46a0ae1cc51e49974def98282546d7e1eb3faa",
+        "sources/R02/Verification/manufacturing-verification.json": "3d4e07481c46567ec30dc857bcdc4c4c2bceb875fe87953c95dfe37fd2241a4a",
+        "sources/R02/Verification/native-verification.json": "7cc7fe56024e3605bddd491a181d443f359d9ae55c470201694b56a4d789e31a"
+      },
+      "id": "SEA-R02-002",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Dry-fit both hoods with their own hoops and end panels. Measure runner fit after curing and finishing and establish retention for running."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SEA_R02_Closed.step",
+            "Manufacture/STEP/BR_SEA_R02_Retracted.step",
+            "Manufacture/Resin/HoodClosed.stl",
+            "Manufacture/Resin/HoodRetracted.stl",
+            "Manufacture/Resin/RunnerL.stl",
+            "Manufacture/Resin/RunnerR.stl",
+            "Manufacture/Resin/EndPanelA.stl",
+            "Manufacture/Resin/EndPanelClosedB.stl",
+            "Manufacture/Resin/HoopClosed1.stl",
+            "Manufacture/Resin/HoopClosed2.stl",
+            "Manufacture/Resin/HoopClosed3.stl",
+            "Manufacture/Resin/HoopClosed4.stl",
+            "Manufacture/Resin/HoopClosed5.stl",
+            "Manufacture/Resin/HoopClosed6.stl",
+            "Manufacture/Resin/HoopClosed7.stl",
+            "Manufacture/Resin/HoopRetracted1.stl",
+            "Manufacture/Resin/HoopRetracted2.stl",
+            "Manufacture/Resin/HoopRetracted3.stl",
+            "Manufacture/Resin/HoopRetracted4.stl",
+            "Manufacture/Resin/HoopRetracted5.stl",
+            "Manufacture/Resin/HoopRetracted6.stl",
+            "Manufacture/Resin/HoopRetracted7.stl",
+            "Manufacture/Resin/HoopRetracted8.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS",
+            "CAD-PARAMETERS",
+            "CAD-INTERFACES",
+            "CAD-FEATURES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_SEA_R02.FCStd",
+            "Verification/hood-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Dry-fit both hoods with their own hoops and end panels. Measure runner fit after curing and finishing and establish retention for running."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES",
+            "MFG-DEFECTS"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SEA_R02_Closed_Hood_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Retracted_Hood_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_02_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-DEFECTS",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Preserve six removable coil representations with 19.0 mm nominal diameter and 16.5 mm axial length. Check individual vertical removal with the hood off and other coils seated.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the recovered R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/LoadStopA.stl",
+        "Manufacture/Resin/LoadStopB.stl",
+        "Manufacture/Resin/RodCoil1.stl",
+        "Manufacture/Resin/RodCoil2.stl",
+        "Manufacture/Resin/RodCoil3.stl",
+        "Manufacture/Resin/RodCoil4.stl",
+        "Manufacture/Resin/RodCoil5.stl",
+        "Manufacture/Resin/RodCoil6.stl",
+        "Manufacture/Resin/SaddleL.stl",
+        "Manufacture/Resin/SaddleR.stl",
+        "Manufacture/STEP/BR_SEA_R02_Retracted.step",
+        "Native/BR_SEA_R02.FCStd",
+        "Verification/hood-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Provide a separate six-coil load with saddles and longitudinal stops.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "b50a7beb54221d03d7b4e008bfc950416955e0e632c20643fb2034a05ebcdc2a",
+        "sources/R02/Verification/hood-fit.json": "19ffbc1418640d4f05b23eb8bb46a0ae1cc51e49974def98282546d7e1eb3faa",
+        "sources/R02/Verification/manufacturing-verification.json": "3d4e07481c46567ec30dc857bcdc4c4c2bceb875fe87953c95dfe37fd2241a4a",
+        "sources/R02/Verification/native-verification.json": "7cc7fe56024e3605bddd491a181d443f359d9ae55c470201694b56a4d789e31a"
+      },
+      "id": "SEA-R02-003",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Check seating, insertion, withdrawal and positive coil retention with trial prints and both cover states."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SEA_R02_Retracted.step",
+            "Manufacture/Resin/RodCoil1.stl",
+            "Manufacture/Resin/RodCoil2.stl",
+            "Manufacture/Resin/RodCoil3.stl",
+            "Manufacture/Resin/RodCoil4.stl",
+            "Manufacture/Resin/RodCoil5.stl",
+            "Manufacture/Resin/RodCoil6.stl",
+            "Manufacture/Resin/SaddleL.stl",
+            "Manufacture/Resin/SaddleR.stl",
+            "Manufacture/Resin/LoadStopA.stl",
+            "Manufacture/Resin/LoadStopB.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_SEA_R02.FCStd",
+            "Verification/hood-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check seating, insertion, withdrawal and positive coil retention with trial prints and both cover states."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SEA_R02_Optional_Coils_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_02_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Provide runner and shoe combinations at 0.15, 0.30 and 0.50 mm nominal total clearance. Preserve the separate pin and blind sockets for retention trials.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the recovered R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Fit_Trials/FDM/RetentionPin.stl",
+        "Manufacture/Fit_Trials/FDM/ShoeCoupon1.stl",
+        "Manufacture/Fit_Trials/FDM/ShoeCoupon2.stl",
+        "Manufacture/Fit_Trials/FDM/ShoeCoupon3.stl",
+        "Manufacture/Fit_Trials/Resin/RetentionSocket1.stl",
+        "Manufacture/Fit_Trials/Resin/RetentionSocket2.stl",
+        "Manufacture/Fit_Trials/Resin/RetentionSocket3.stl",
+        "Manufacture/Fit_Trials/Resin/RunnerCoupon1.stl",
+        "Manufacture/Fit_Trials/Resin/RunnerCoupon2.stl",
+        "Manufacture/Fit_Trials/Resin/RunnerCoupon3.stl",
+        "Native/BR_SEA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Retain runner, shoe and separate retention fit coupons.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "b50a7beb54221d03d7b4e008bfc950416955e0e632c20643fb2034a05ebcdc2a",
+        "sources/R02/Verification/manufacturing-verification.json": "3d4e07481c46567ec30dc857bcdc4c4c2bceb875fe87953c95dfe37fd2241a4a",
+        "sources/R02/Verification/native-verification.json": "7cc7fe56024e3605bddd491a181d443f359d9ae55c470201694b56a4d789e31a"
+      },
+      "id": "SEA-R02-004",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Print and measure the trial coupons after curing and any finishing, before selecting an allowance."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES",
+            "MFG-DEFECTS"
+          ],
+          "files": [
+            "Manufacture/Fit_Trials/Resin/RunnerCoupon1.stl",
+            "Manufacture/Fit_Trials/Resin/RunnerCoupon2.stl",
+            "Manufacture/Fit_Trials/Resin/RunnerCoupon3.stl",
+            "Manufacture/Fit_Trials/FDM/ShoeCoupon1.stl",
+            "Manufacture/Fit_Trials/FDM/ShoeCoupon2.stl",
+            "Manufacture/Fit_Trials/FDM/ShoeCoupon3.stl",
+            "Manufacture/Fit_Trials/Resin/RetentionSocket1.stl",
+            "Manufacture/Fit_Trials/Resin/RetentionSocket2.stl",
+            "Manufacture/Fit_Trials/Resin/RetentionSocket3.stl",
+            "Manufacture/Fit_Trials/FDM/RetentionPin.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-FEATURES",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_SEA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Print and measure the trial coupons after curing and any finishing, before selecting an allowance."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SEA_R02_Coupons_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Coupons_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-DEFECTS",
+        "MFG-FEATURES",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Retain the donor bearing carriers and coupling pocket geometry. Verify the intended wheelsets, bearings, coupling hardware and loads on the selected routes.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the recovered R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CarrierAL.stl",
+        "Manufacture/FDM/CarrierAR.stl",
+        "Manufacture/FDM/CarrierBL.stl",
+        "Manufacture/FDM/CarrierBR.stl",
+        "Manufacture/FDM/PocketCarrierA.stl",
+        "Manufacture/FDM/PocketCarrierB.stl",
+        "Manufacture/Fit_Trials/FDM/CouponBearing1.stl",
+        "Manufacture/Fit_Trials/FDM/CouponPocket.stl",
+        "Manufacture/STEP/BR_SEA_R02_Closed.step",
+        "Native/BR_SEA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve inherited running interfaces and establish SEA-specific running acceptance.",
+      "evidence": {
+        "sources/R02/Verification/manufacturing-verification.json": "3d4e07481c46567ec30dc857bcdc4c4c2bceb875fe87953c95dfe37fd2241a4a",
+        "sources/R02/Verification/native-verification.json": "7cc7fe56024e3605bddd491a181d443f359d9ae55c470201694b56a4d789e31a",
+        "sources/R02/Verification/native_census.json": "42a347ba05053d0c72e9d64d7be159ed95af8b270000ab3962718b004a716fae"
+      },
+      "id": "SEA-R02-005",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure bearing fit, brake clearance and coupling swing, then run the assembled loaded model on agreed curves, reversals and turnouts."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SEA_R02_Closed.step",
+            "Manufacture/FDM/CarrierAL.stl",
+            "Manufacture/FDM/CarrierAR.stl",
+            "Manufacture/FDM/CarrierBL.stl",
+            "Manufacture/FDM/CarrierBR.stl",
+            "Manufacture/FDM/PocketCarrierA.stl",
+            "Manufacture/FDM/PocketCarrierB.stl",
+            "Manufacture/Fit_Trials/FDM/CouponBearing1.stl",
+            "Manufacture/Fit_Trials/FDM/CouponPocket.stl"
+          ]
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_SEA_R02.FCStd"
+          ],
+          "reason": "R01 results are a historical running proxy. SEA-specific articulation remains outstanding."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure bearing fit, brake clearance and coupling swing, then run the assembled loaded model on agreed curves, reversals and turnouts."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SEA_R02_Common_Wagon_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SEA_R02_Coupons_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    }
+  ],
+  "schema": 1
+}
