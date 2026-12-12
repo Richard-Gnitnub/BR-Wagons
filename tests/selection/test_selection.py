@@ -214,6 +214,22 @@ def test_documentation_needs_lightweight_checks_only(fleet: Fleet) -> None:
     assert not plan.components
 
 
+def test_local_skill_markdown_uses_the_lightweight_gate(fleet: Fleet) -> None:
+    fleet.put(".agents/skills/PROJECT_PROFILE.md", "Model entry points")
+    fleet.put(".agents/skills/br-model-workflow/SKILL.md", "Model workflow")
+    fleet.commit()
+    plan = fleet.selection()
+    assert plan.documentation
+    assert not plan.infrastructure
+    assert not plan.models
+    assert not plan.components
+
+    fleet.put(".agents/skills/br-model-workflow/build.py", "")
+    fleet.commit()
+    with pytest.raises(SelectionError, match="No engineering ownership rule"):
+        fleet.selection()
+
+
 def test_renaming_geometry_into_docs_still_tests_owner(fleet: Fleet) -> None:
     (fleet.repo / "wagons/SPA/sources/R01/Native/SPA.FCStd").rename(
         fleet.repo / "wagons/SPA/docs/geometry.md"
