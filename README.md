@@ -3,6 +3,53 @@
 Independent engineering projects for British Rail wagon models. Each wagon owns its requirements, revision, native
 CAD, manufacturing evidence and release status. Shared components use exact, separately governed revisions.
 
+[Models created](#models-created) · [Models remaining](#models-remaining) · [Workstation setup](#workstation)
+
+## Models created
+
+The 25 models below have native FreeCAD masters. Select a thumbnail to open the original CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 25.
+
+| Preview | Model | Revision | Digital verification |
+| --- | --- | --- | --- |
+| [![CAD render of BAA 900276 — steel carrier](docs/thumbnails/baa.webp)](wagons/BAA/sources/R01/Views/assembled.png) | [BAA 900276 — steel carrier](wagons/BAA/) | R01 | Native readback passed |
+| [![CAD render of ZDA Bass DC112006](docs/thumbnails/bass.webp)](wagons/BASS/sources/R02/Views/render_isometric.png) | [ZDA Bass DC112006](wagons/BASS/) | R02 | Native readback passed |
+| [![CAD render of BBA 910570 — steel carrier](docs/thumbnails/bba.webp)](wagons/BBA/sources/R01/Views/assembled.png) | [BBA 910570 — steel carrier](wagons/BBA/) | R01 | Native readback passed |
+| [![CAD render of BDA 950423 — Bogie Bolster D](docs/thumbnails/bda.webp)](wagons/BDA/sources/R01/Views/assembled.png) | [BDA 950423 — Bogie Bolster D](wagons/BDA/) | R01 | Native readback passed |
+| [![CAD render of BFA 950544 — Steel-Bar Carrier](docs/thumbnails/bfa.webp)](wagons/BFA/sources/R01/Views/assembled.png) | [BFA 950544 — Steel-Bar Carrier](wagons/BFA/) | R01 | Native readback passed |
+| [![CAD render of Ferry van — B787148 VJX](docs/thumbnails/ferry-van.webp)](wagons/FERRY_VAN/sources/R01/Views/assembled_clean.png) | [Ferry van — B787148 VJX](wagons/FERRY_VAN/) | R01 | Native readback passed |
+| [![CAD render of HAA hopper](docs/thumbnails/haa.webp)](wagons/HAA/sources/R02/Views/HAA_R02_assembled.png) | [HAA hopper](wagons/HAA/) | R02 | Native readback passed |
+| [![CAD render of Norsk Hydro–Isis Holdall](docs/thumbnails/holdall.webp)](wagons/HOLDALL/sources/R01/Views/assembled.png) | [Norsk Hydro–Isis Holdall](wagons/HOLDALL/) | R01 | Native readback passed |
+| [![CAD render of OBA 110678 — Shildon production](docs/thumbnails/oba.webp)](wagons/OBA/sources/R01/Views/assembled.png) | [OBA 110678 — Shildon production](wagons/OBA/) | R01 | Native readback passed |
+| [![CAD render of OCA open wagon](docs/thumbnails/oca.webp)](wagons/OCA/sources/T05/Source/historical/render_assembled.png) | [OCA open wagon](wagons/OCA/) | T05 | Native readback blocked by Python proxies |
+| [![CAD render of OTA 112380 — Thames Board](docs/thumbnails/ota-c.webp)](wagons/OTA_C/sources/T01/Source/historical/render_assembled.png) | [OTA 112380 — Thames Board](wagons/OTA_C/) | T01 | Native readback blocked by Python proxies |
+| [![CAD render of OTA T200945 — ex-VDA timber](docs/thumbnails/ota-ex-vda.webp)](wagons/OTA_EX_VDA/sources/R01/Views/01_empty_assembled.png) | [OTA T200945 — ex-VDA timber](wagons/OTA_EX_VDA/) | R01 | Native readback passed |
+| [![CAD render of Plasmor OBA 110535](docs/thumbnails/plasmor-oba.webp)](wagons/PLASMOR_OBA/sources/R01/Views/assembled.png) | [Plasmor OBA 110535](wagons/PLASMOR_OBA/) | R01 | Native readback passed |
+| [![CAD render of SDA 460920 — Shildon slab carrier](docs/thumbnails/sda.webp)](wagons/SDA/sources/R01/Views/BR_SDA_R01_Empty.png) | [SDA 460920 — Shildon slab carrier](wagons/SDA/) | R01 | Native readback passed |
+| [![CAD render of ZCA Seahorse DC112040](docs/thumbnails/seahorse.webp)](wagons/SEAHORSE/sources/R01/Views/render_isometric.png) | [ZCA Seahorse DC112040](wagons/SEAHORSE/) | R01 | Native readback passed |
+| [![CAD render of SKA 460659 — Coil O rod-coil carrier](docs/thumbnails/ska.webp)](wagons/SKA/sources/R01/Views/BR_SKA_R01_Empty.png) | [SKA 460659 — Coil O rod-coil carrier](wagons/SKA/) | R01 | Native readback passed |
+| [![CAD render of SPA 460770 — Shildon steel plate wagon](docs/thumbnails/spa.webp)](wagons/SPA/sources/R01/Views/BR_SPA_R01_Empty.png) | [SPA 460770 — Shildon steel plate wagon](wagons/SPA/) | R01 | Native CAD and export geometry passed |
+| [![CAD render of TTA tanker — CAIB 55503](docs/thumbnails/tta.webp)](wagons/TTA/sources/R01/Source/historical/images/TTA_R01_Hero.png) | [TTA tanker — CAIB 55503](wagons/TTA/) | R01 | Native readback passed |
+| [![CAD render of VAA ventilated van — 200116](docs/thumbnails/vaa.webp)](wagons/VAA/sources/R01/Views/assembled.png) | [VAA ventilated van — 200116](wagons/VAA/) | R01 | Native readback passed |
+| [![CAD render of VBA sliding-door van — 200586](docs/thumbnails/vba.webp)](wagons/VBA/sources/R01/Views/assembled.png) | [VBA sliding-door van — 200586](wagons/VBA/) | R01 | Native readback passed |
+| [![CAD render of VBB sliding-door van](docs/thumbnails/vbb.webp)](wagons/VBB/sources/R02/Views/assembled.png) | [VBB sliding-door van](wagons/VBB/) | R02 | Native opened. Recompute timed out |
+| [![CAD render of VCA centre-door van](docs/thumbnails/vca.webp)](wagons/VCA/sources/R01/Views/assembled.png) | [VCA centre-door van](wagons/VCA/) | R01 | Native opened. Recompute timed out |
+| [![CAD render of VDA mixed-door van](docs/thumbnails/vda.webp)](wagons/VDA/sources/R01/Views/assembled.png) | [VDA mixed-door van](wagons/VDA/) | R01 | Native readback passed |
+| [![CAD render of VEA Vanwide](docs/thumbnails/vea.webp)](wagons/VEA/sources/R02/Views/VEA_Vanwide_R02_overview.png) | [VEA Vanwide](wagons/VEA/) | R02 | Native readback passed |
+| [![CAD render of VGA sliding-wall van](docs/thumbnails/vga.webp)](wagons/VGA/sources/R03/Views/assembled_overview.png) | [VGA sliding-wall van](wagons/VGA/) | R03 | Native readback passed |
+
+## Models remaining
+
+| Model | What remains |
+| --- | --- |
+| [FPA R01](integration/historical-candidates/FPA/R01/) | Build and verify a native FreeCAD master from the candidate macro. |
+| [SEA R01](integration/historical-candidates/SEA/R01/) | Recover the candidate ZIP and build the native FreeCAD master. |
+| [SHA R01](integration/historical-candidates/SHA/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
+| [ZAA Pike R01](integration/historical-candidates/ZAA_PIKE/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
+| Further HAA and TTA variants | Confirm which variants are in scope and whether source packages exist. |
+
+See the [migration register](docs/migration-register.md) for archive provenance and detailed verification status.
+
 ## Workstation
 
 Open the checkout in PyCharm. Set the project interpreter to `.venv/bin/python`. Shared configurations are in
