@@ -34,7 +34,7 @@ See the [one-off native readback](../integration/evidence/r01-native-smoke/), wh
 
 ## Candidates outside the current Site catalogue
 
-- **SHA R01.** Original candidate ZIP and sidecar preserved. The delivery contains the SPA donor and reproducible construction sources; a wagon-native master was not delivered. CAD regression is BLOCKED. Original SHA-256 `f8aa958f045a06d51da629b89a584beabbcc21ae054e627588f9d31c8ef37477`. [Provenance](../integration/historical-candidates/SHA/R01/provenance.json).
+- **SHA R01.** Original candidate ZIP and sidecar preserved. The archived recipe and SPA donor now build [SHA R02](../wagons/SHA/) with a locator-coupon expression correction. Original SHA-256 `f8aa958f045a06d51da629b89a584beabbcc21ae054e627588f9d31c8ef37477`. [Provenance](../integration/historical-candidates/SHA/R01/provenance.json).
 - **ZAA Pike R01.** Original candidate ZIP and sidecar preserved. The delivery contains the SPA donor and reproducible construction sources; a wagon-native master was not delivered. CAD regression is BLOCKED. Original SHA-256 `421c14727b99f55cf3150e77e9d66e605572c6c5b00cc6ac7b0fb976c20dd35d`. [Provenance](../integration/historical-candidates/ZAA_PIKE/R01/provenance.json).
 
 - **FPA R01.** Original candidate and checksum preserved. The archive delivered exchange geometry and a FreeCAD macro. The macro now runs under pinned FreeCAD, and [FPA R02](../wagons/FPA/) is the native development candidate. [R01 provenance](../integration/historical-candidates/FPA/R01/provenance.json).
