@@ -1,26 +1,9 @@
-# BR-Wagons engineering instructions
+# BR-Wagons modelling instructions
 
-Richard-Gnitnub owns requirements, baseline approval, release and repository governance. Use a feature branch.
-Never approve or merge your own work. Escalate changes to approved requirements, tolerances, verification rules,
-baseline acceptance or governance. Record the owner decision and its evidence before applying it. Read
-[project state](PROJECT_STATE.md), [control parity](docs/control-parity.md) and
-[GitHub governance](docs/github-governance.md) at the start of each session.
+Inspect Git status and use a feature branch. Pick one wagon and one task from the [fleet state](PROJECT_STATE.md) and the wagon's own records. Preserve unrelated work.
 
-For each model iteration:
+Use [br-model-workflow](.agents/skills/br-model-workflow/SKILL.md) to start, resume or hand over work. Use [br-freecad-modelling](.agents/skills/br-freecad-modelling/SKILL.md) for geometry and [br-model-check-and-deliver](.agents/skills/br-model-check-and-deliver/SKILL.md) for checks or manufacturing files. The [project profile](.agents/skills/PROJECT_PROFILE.md) points to the editable model, build route and verification appropriate to the task.
 
-1. Inspect Git status, remotes and the current branch. Preserve unrelated work.
-2. Read the wagon's project state, requirements, evidence and engineering decisions.
-3. Identify the trusted approved baseline and record its exact identity. Record BLOCKED if none is approved.
-4. Define the permitted model and revision scope before editing.
-5. Resolve direct and transitive component revisions.
-6. Run existing relevant checks and retain the report.
-7. Make the engineering change in a successor revision. Preserve original source and approved baseline bytes.
-8. Add semantic checks and isolated defect fixtures for new critical features.
-9. Repeat the affected checks using the same commands as CI. Verify the exact clean checkout.
-10. Record the engineering changes, evidence, statuses and limitations in the repository.
-11. Submit the result for owner review by pull request.
+Preserve original deliveries and approved baseline bytes. Keep changes in a successor revision, record exact dependencies and retain applicable requirement IDs and evidence. Run the selected or affected checks from a clean checkout and record results and the next task in the wagon's state. Physical validation has its own evidence. Follow [release controls](docs/release-control.md) for approved baselines, physical validation and individual model tags.
 
-Keep a physical trial distinct from digital CAD and manufacturing verification. An archived slice is historical
-evidence. Validate actual printable instances and output geometry. Preserve permanent requirement IDs and source
-hashes. Never reseal a changed baseline for a passing result. Use PASS, FAIL, BLOCKED, NOT RUN and NOT APPLICABLE.
-Use individual model tags only after release approval. Routine model iterations run the affected regressions.
+Submit a pull request to protected `main`. Keep it current with `main`, resolve conversations and pass **Aggregate wagon-regression evidence**. Richard-Gnitnub reviews and merges agent work and controls baseline and release approvals. GitHub permits the owner to merge an owner-authored pull request when its checks pass and conversations are resolved. See [GitHub governance](docs/github-governance.md).

@@ -25,8 +25,12 @@ The [Thames Board OTA-C 112380 T02 native candidate](wagons/OTA_C/) has an origi
 | OTA-C T02 native and manufacturing geometry | PASS within check scope | OT001C datums, sampled rocker travel and native-derived STEP, 35 STLs and two 3MF layouts. [OTA-C project state](wagons/OTA_C/PROJECT_STATE.md) |
 | Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
 | Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
-| GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |
+| GitHub main protection | Enabled | Pull requests require current-base aggregate regression and resolved conversations. See [governance](docs/github-governance.md). |
 | Physical validation and releases | BLOCKED | Approvals and actual trial evidence are outstanding per wagon. See [release controls](docs/release-control.md). |
 
 The [integration notes](integration/README.md) preserve the route to the Engineering Regression Framework and the
 internal Wagon Family Reference. Use independent model release tags after owner approval.
+
+Use the [modelling workflow](AGENTS.md) and the selected wagon's project state for the next iteration. The latest
+OTA-C T02 candidate still needs a bearing decision and a focused axle-cartridge fit trial. The
+[OTA-C project state](wagons/OTA_C/PROJECT_STATE.md) links the native model, fit evidence and export commands.

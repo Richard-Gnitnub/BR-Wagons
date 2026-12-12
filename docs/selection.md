@@ -8,7 +8,7 @@ The selector reads committed Git objects. It validates the directories and depen
 - Pushes compare the event's before commit with the tested commit and reject non-fast-forward ranges. For a new branch, use the merge base with the default branch. An initial push with no default branch compares against the empty tree.
 - A manual selection can target a wagon, a specific component revision and its dependants, an explicit comparison range, or the entire fleet.
 - Renames are checked at both their old and new paths. Model removal requires infrastructure validation and appears separately in the report because the candidate no longer contains the model.
-- Documentation-only changes under recognised documentation paths need lightweight checks. Shared runtime, verification, schema and dependency-toolchain changes select the entire applicable fleet. Selector and workflow edits require infrastructure checks.
+- Documentation-only changes under recognised documentation paths, including Markdown under `.agents/skills/`, need lightweight checks. Shared runtime, verification, schema and dependency-toolchain changes select the entire applicable fleet. Selector and workflow edits require infrastructure checks.
 
 ## Registry contract
 
