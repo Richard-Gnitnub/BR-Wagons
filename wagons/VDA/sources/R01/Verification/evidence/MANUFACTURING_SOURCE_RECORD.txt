@@ -1,0 +1,89 @@
+VDA R01 - manufacturing and bought-in component research
+Research date: 25 November 2026. Internal research note; final CAD values must take precedence after validation.
+
+1. Verified printer and material basis
+
+Formlabs Form Studio 1 is the actual 2026 printer, not Form 1 or Form 4. The official specification gives 200 x 125 x 235 mm build volume and 35 micrometre XY pixels. Alpha Model Resin V1 supports 30 and 50 micrometre layers. Pixel size is not a guaranteed minimum printable detail size.
+
+Current PreForm 3.65.1, released 20 November 2026, updates Alpha Model default and large-part profiles at both layer heights to V1.1 to reduce false debris detections. Use the current official material profile. Do not invent exposure times or treat generic 3MF geometry as a ready-to-print FORM job.
+
+The Studio 1 specification page's Design Guide link resolves to a Form 4-generation guide. That guide explicitly describes Grey Resin V5 at 50 micrometres on Form 4. Its 0.2 mm wall / 0.1 mm emboss / 0.15 mm groove / 0.4 mm clearance numbers are NOT validated Form Studio 1 + Alpha Model limits. Likewise, Studio 1's published XY tolerance tests used Alpha Grey at 100 micrometres, not Alpha Model at 30/50 micrometres. Physical coupons are necessary for the selected process.
+
+Primary sources:
+https://formlabs.com/uk/3d-printers/resin/tech-specs/
+https://formlabs.com/support/Choosing-the-Right-Material/
+https://formlabs.com/support/PreForm-Release-Notes/
+https://formlabs.com/support/Design-specifications-for-3D-models-Form-4-generation/
+
+The Bambu Lab X1-Carbon has a nominal 256 x 256 x 256 mm build volume. The included nozzle is 0.4 mm; 0.2 mm is an official option. The user owns both, with 0.4 mm fitted. Nozzle selection must match the actual machine configuration. Use unfilled PLA for small removable floor/bearing trial components unless the accepted VBB specification requires another material. The reference pack gives 0.2 mm nozzle / 0.08 mm layers for fine FDM detail. The delivered VDA instead uses a declared 0.4 mm nozzle / 0.12 mm layer trial for its hidden functional floor and bearing blocks; visible fine detail is assigned to resin. No slicer or physical accuracy claim is made.
+https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250125035215
+
+2. Engineering starting allowances (proposals, not manufacturer-certified minima)
+
+Where VBB has established suitable interfaces, preserve the method and document any VDA dimensional changes. Initial resin side walls 0.9-1.0 mm and roof 0.9-1.0 mm are reasonable candidates for a long wagon body; provide ribs/locating lands where needed. Short exposed structural tabs should generally be at least 0.6 mm thick. Strength is governed by shape, orientation and handling as well as thickness.
+
+For separately printed resin joints, start with 0.15-0.20 mm clearance per mating face, then test a coupon. For mixed resin/FDM joints, 0.20-0.25 mm per face is a conservative first trial. These are nominal CAD clearances before paint and cure variation. Avoid claiming guaranteed push-fit. Removable fitted pieces should locate positively without relying on thin brittle snap hooks. Keep screws/nuts in thick functional mounting pads, with clearance from the visible skin.
+
+Visible shallow fixing heads can start around 0.25-0.35 mm diameter and 0.10-0.15 mm relief if prototype scale supports them. Grooves around 0.18-0.22 mm wide and 0.12-0.18 mm deep are initial representation adjustments. Preserve the observed type and count of fixings; do not use generic rivet rows in place of bolts or welds. Surface dimensions remain contingent on primer/paint trials.
+
+Use separately fitted 0.3/0.31 mm brass or nickel-silver wire for fine handrails, handles and rods where the prototype size supports it; 0.4 mm for more exposed handling-prone pieces. Printed dimples can mark drilling positions. Drill after curing rather than promising that sub-0.5 mm resin holes will print open. Use wire or metal strip for long freestanding rods, grabrails, lamp irons and delicate steps where practical.
+
+3. Wheelset decision - consequential VDA-specific change
+
+The original BR VD001A diagram supplied by the prototype researcher gives 860 mm wheels: 860 / 76.2 = 11.286089 mm model tread diameter. The VBB nominal 12.5 mm wheel cannot carry over unchanged.
+
+Preferred verified commercial candidate: Peters Spares PS34, 11.5 mm plain-disc replacement wheelsets, 24.5 mm over axle points and 2 mm shaft. The manufacturer describes one pack as four wheels on two axles, with one wheel insulated on each axle, blackened brass wheels and suitability for Code 75 track. Diameter exceeds exact prototype scale by 0.213911 mm (1.8953%); radius difference is 0.106955 mm. This is a deliberate manufacturing adjustment, and axle-height-dependent geometry must be designed accordingly.
+
+https://www.petersspares.com/p/peters-spares-ps34-lima-replacement-115mm-wagon-coach-wheels-x1-pair-one-wheellive-to-axle
+
+No dependable primary evidence was found for an 11.5 mm plain-disc set on 26 mm axles. A retailer labels Kadee 522 as 11.5/26 mm, but Kadee itself specifies 36-inch HO wheels (approximately 10.51 mm tread diameter) and 1.018-inch axle length (25.8572 mm). Do not use that conflicting listing to claim an exact 11.5/26 mm product.
+
+PS34's tread width, flange diameter/thickness, back-to-back and pinpoint cone form are not specified in the product text. These require actual measurement. Provide a conservative wheel clearance envelope in CAD and make its assumed dimensions explicit. Print/cure/assemble a bearing coupon before committing to a full chassis. A 24.5 mm wheelset needs a VDA carrier-spacing variant; moving bearing positions inward by 0.75 mm each relative to a 26 mm axle system is a first geometric adjustment, not a proven bearing fit.
+
+Alternative if deliberately accepting a larger wheel: Alan Gibson 4009 = 12 mm plain-disc wheelset, 26 mm pinpoint axle, 2 mm shaft; 4002 = 12 mm three-hole disc. Catalogue specifies OO Finescale versions. They do not reproduce the diagram's 860 mm diameter as closely as PS34. Do not select them merely to preserve a VBB part.
+https://www.alangibsonworkshop.com/catalogue.pdf (page 8 in PDF, printed page 8)
+
+4. Bearings and physical fit coupon
+
+Alan Gibson 4M63 is the manufacturer's standard brass pinpoint bearing; 4M63F flangeless and 4M63W waisted variants also exist. Their external dimensions and internal cone depth are not given in the primary catalogue. The prior VBB CAD cup (2.15 mm bore, 2.8 mm depth, 3.2 mm flange relief, 0.4 mm flange depth) is therefore an inherited modelling interface, not a verified catalogue match.
+
+Retain the removable holder architecture, with parameters for bearing bore, body depth, flange diameter/depth, mouth spacing and axle height. Include a short trial holder or coupon with nominal bore and nominal +/-0.10 mm alternatives, and an axle test using the final wheels. Measure bearing body diameter, flange diameter, cone depth and axle length before permanent fixing. Final acceptance is free rolling without binding, excessive end float, lateral contact or an axle escaping. No physical fit, resin cure fit or running trial has taken place during this build.
+
+5. Bought-in parts for the final model
+
+Required wheelsets: 1 PS34 pack (two axles), subject to dimensional checks above.
+Bearings: 4 Alan Gibson 4M63 brass pinpoint bearings; final dimensions to be measured. Catalogue link above.
+Fasteners: retain VBB M1.6 fixing architecture where appropriate. Verified example M1.6 x 4 mm socket cap screw: head 3.0 mm diameter, 1.6 mm high, thread pitch 0.35 mm. Actual quantity and length follow the final CAD. DIN 934 M1.6 nut: 3.2 mm across flats, 1.3 mm nominal height. Do not buy nuts unless the final joint includes nut pockets.
+https://www.accu.co.uk/metric-cap-head-screws/3781-SSCF-M1-6-4-A2
+https://www.accu.co.uk/hexagon-nuts/7882-HPN-M1-6-A2
+
+Screw couplings: MJT 4951, OO/4 mm, four pairs per pack. Manufacturer describes 15-thou (0.381 mm) brass with doubled-over hook, giving 0.762 mm nominal laminated thickness before solder. Suitable candidate for retained 1.2 x 2.2 mm headstock pilot, but hook/shank fit and pull strength must be checked. Final file fitting may be needed. Two couplings needed per wagon. These replace the printed visual placeholders; no operational NEM adapter is claimed for this VDA.
+https://www.dartcastings.co.uk/mjt/4951.php
+Alternative: Roxey 4A111, etched-brass screw couplings, four pairs requiring assembly.
+https://www.roxeymouldings.co.uk/product/465/4a111-screw-link-couplings/
+
+Wire: Cambrian offers 0.31 mm brass x250 mm and 0.4 mm brass x305 mm straight lengths. One pack is ample for one van; exact cut lengths must come from final template.
+https://www.cambrianmodelrail.co.uk/store/Brass-Straight-Wire-0-31mm-dia-x-250mm-Packs-of-10-and-100-p545566620
+https://www.cambrianmodelrail.co.uk/store/Brass-Straight-Wire-0-4mm-dia-x-305mm-Packs-of-10-and-100-p545566687
+
+Other consumables: paint/primer compatible with cured resin and FDM material, suitable adhesive, sheet ballast sized to the floor pocket. Ballast target remains a running-trial decision; no untested mass is certified here.
+
+6. Optional NEM research - not adopted in the VDA design
+
+MOROP NEM362 gives H0/OO-compatible socket opening width3.2(-0.1), height1.75(-0.05), depth7.1(-0.1) mm. Its n=8.5+/-0.2 mm datum is to the upper inside face of the pocket above railhead; it is not a generic centreline-height number. Buffer setback e=7.5(-0.5) is conditional on close-coupling kinematics. A fixed mounting needs functional curve and coupling trials. Primary diagram visually reviewed; local research files nem362.pdf and nem362.png. No claim is made that a NEM unit is delivered.
+https://www.morop.org/images/NEM_register/NEM_E/nem362_en_2004.pdf
+
+7. Outstanding physical and software manufacturing checks
+
+PreForm orientation, support generation, islands/cupping/layer inspection, wash and cure, wall stability, small-detail survival, fit after paint, bearing retention and free running, coupling pull and curve trials, and final Bambu machine-specific slicing have not been performed. A geometry-only STL/3MF is not a completed machine job. Verification must distinguish geometry/fit calculations from these unperformed checks.
+
+8. Final modelling decisions
+
+The released geometry uses 0.90 mm body walls, 0.80 mm radial roof wall, 0.25 mm supported eaves hem, 0.43 mm latch recess depth (0.47 mm nominal remaining substrate), 0.22 mm fixing diameter with 0.08 mm shallow relief, and 0.15 mm per-face joint allowance. These differ from the broader early candidate ranges above and are explicit trial values, not printer-certified limits.
+
+Disc annuli have an upward axle-entry slot. Install complete wheelsets and bearing blocks first, then raise each brake pack from below. Use removable attachment at the brake-pack floor pads; detach the pack before wheel servicing. The physical assembly path and durability remain to be tested.
+
+9. Livery transfer candidate
+
+Fox FRH4900/1+/2 supplies OO/4 mm white boxed Railfreight and matching double-arrow transfers. The large paired marking measures 30.25 x 5.4 mm; the smaller version is 23.25 x 4.2 mm. Compare the large version with the dated photograph and placement study before applying it. This is a logo candidate only; the 210283 TOPS/number panel and fine stencils need separate/custom transfers.
+https://www.fox-transfers.co.uk/transfers/railfreight-livery-logos

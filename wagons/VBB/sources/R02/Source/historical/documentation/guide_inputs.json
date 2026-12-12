@@ -1,0 +1,144 @@
+{
+  "draft": false,
+  "figures": {
+    "hero": "../previews/assembled.png",
+    "exploded": "../previews/exploded.png",
+    "roof_comparison": "assets/roof_profile_comparison.png",
+    "door_layout": "assets/door_detail_layout.svg",
+    "handbrake_comparison": "assets/handbrake_guide.png"
+  },
+  "validation_rows": [
+    [
+      "Defining-feature review",
+      "COMPLETE",
+      "Both sides/ends, roof, underside and oblique latches inspected; 12-item inventory records source confidence and inferred repeats."
+    ],
+    [
+      "Native master / reopen",
+      "PASS",
+      "22 core checks; 27 printable parts and four metal references stable and valid. No custom proxies or builder imports."
+    ],
+    [
+      "Edits / linked views",
+      "PASS",
+      "Four fresh forward trials with reopen resets; earlier left-handbrake edit retained after exact final BRep/link matching."
+    ],
+    [
+      "Dimensions / roof fit",
+      "PASS",
+      "Published datums and interference checks pass. Default roof gap 0.150 mm; clearance/rise variants pass without overlap."
+    ],
+    [
+      "STEP / STL / 3MF",
+      "PASS",
+      "25 STEP solids; 27 STLs checked against native. Three geometry-only 3MFs pass stock-import solid/component/facet and layout checks."
+    ],
+    [
+      "FDM slicing",
+      "LIMITED PASS",
+      "Retained PrusaSlicer 2.9.2 diagnostic: all six R02 STL hashes exactly match the actual R01 sliced inputs. No new slice or machine qualification."
+    ],
+    [
+      "Resin / Bambu slicing",
+      "NOT RUN",
+      "No PreForm layer/support review or Bambu Studio machine-qualified slice."
+    ],
+    [
+      "Physical trials",
+      "NOT RUN",
+      "Cured fit, printed detail, bought hardware, couplings and running remain open."
+    ]
+  ],
+  "control_rows": [
+    [
+      "RivetDiameter",
+      "0.22 \u2192 0.26 mm",
+      "1,360 radii become 0.13 mm; valid body and linked views."
+    ],
+    [
+      "RecessWidth",
+      "3.80 \u2192 4.00 mm",
+      "All six measured well sections become 4.00 mm."
+    ],
+    [
+      "HandbrakeLengthL",
+      "42 \u2192 44 mm",
+      "Left grip/link move +2 mm; right stays fixed. Earlier pass matches final BReps."
+    ],
+    [
+      "JointClearance",
+      "0.15 \u2192 0.20 mm",
+      "Exact minimum roof gap becomes 0.200 mm; no overlap."
+    ],
+    [
+      "RoofRise",
+      "5.40 \u2192 5.50 mm",
+      "Arc/end profile change; crown/width stay fixed and gap remains 0.150 mm."
+    ]
+  ],
+  "part_rows": [
+    [
+      "Body shell and roof",
+      "2",
+      "Resin",
+      "Closed doors; removable roof with internal locating ribs."
+    ],
+    [
+      "Structural floor",
+      "1",
+      "FDM",
+      "Retained by four M1.6 screws into captive nuts in the body."
+    ],
+    [
+      "Bearing blocks",
+      "4",
+      "FDM",
+      "Cup-bearing trial sockets; one M1.6 screw each."
+    ],
+    [
+      "Solebars and headstocks",
+      "4",
+      "Resin",
+      "Visible frame and coupling/buffer fittings."
+    ],
+    [
+      "Suspension and buffers",
+      "8",
+      "Resin",
+      "Four cosmetic spring/axlebox units and four buffers."
+    ],
+    [
+      "Brake gear and air fittings",
+      "6",
+      "Resin",
+      "Two tread-brake units, two handbrakes, reservoir and cylinder."
+    ]
+  ],
+  "manufacturing_source_title": "Formlabs: announcing Form Studio 1; material selection",
+  "manufacturing_source_url": "https://formlabs.com/blog/announcing-form-studio-1/",
+  "functional_brief": "FDM floor and four replaceable bearing blocks; bought wheelsets and cup bearings remain subject to fit trials.",
+  "assembly_instructions": "<b>Assembly order.</b> Trial-fit wheelsets and cup bearings in the FDM blocks. Fasten each block through the floor with one M1.6 screw into its hand-tapped 1.25 mm pilot. Bond visible frame and suspension parts to their seats, keeping bearings accessible. Insert four M1.6 nuts into the body bosses from above; retain the floor with four screws from below. The removable roof gives access to the four bearing screws. Add formed wire pipes and vulnerable end fittings last.",
+  "hardware_limit": "Provisional wheelsets: 12.5 mm tread, 26 mm axle. Trial bearing sockets: 2.15 \u00d7 2.8 mm, flange recess 3.2 \u00d7 0.4 mm; mouth spacing 22 mm. Body nut seats use 3.2 mm across flats plus 0.15 mm/side clearance, 1.45 mm depth. Measure bought hardware and select screw lengths without bottoming. The screw-coupling pilot is not an NEM pocket.",
+  "native_summary": "VBB_R02.FCStd uses native FreeCAD features and expressions; both arrangements share component definitions through App::Link. New fixing fields remain editable sketches/extrusions. A fresh stock FreeCAD reopen and forced recompute passed without builder imports or custom proxies; saved component volumes remained stable.",
+  "validation_intro": "The saved master, representative edits and final model views pass their recorded checks. STEP and all 27 STLs pass comparison with native geometry. Three geometry-only 3MFs pass stock import and layout checks.",
+  "evidence_note": "Full native, edit, roof, STEP/mesh, FDM-reuse and visual records accompany the model. Fresh body/roof trials use reopen resets. No interactive FreeCAD OpenGL viewport or physical trial is claimed.",
+  "evidence_fingerprints": {
+    "VBB_R02.FCStd": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+    "evidence/independent_validation.json": "57518c8bfad0f005e545dfe87e5867758613929e3967f09eb1eac0506eac8639",
+    "evidence/r02_targeted_native_edits.json": "edb850522cf23133b22adb4c13e64cf2e18c3ef6eebc28bd0fc749b63b442891",
+    "evidence/roof_native_validation.json": "08749cf78b1cefd2c9903745dba677428809ceb54459ab1252b794736fefeb5d",
+    "evidence/STEP_validation.json": "675ef07d57bd3545d10af88380dbc930c168b9deb065f2908cd915198ea3500a",
+    "evidence/mesh_and_layout_checks.json": "c554976e676947cacd07a79c0ac2e3e393332ea2c7b6b7c9bc343401df51d800",
+    "evidence/mesh_exchange_validation.json": "f01d67a77f5cdfe742a7a0935cfa59ed9c1db9b7a80ef870ccfb6e902e8bfc5f",
+    "evidence/r02_fdm_evidence_reuse.json": "a85b73013d75f0c52bfd49e5c43efe664f3791c2ff8d696b587ecc06dc662cb4",
+    "evidence/fdm_diagnostic/FDM_Slice_Summary.json": "1eef13e4129ad72bb6cdadbfd50ba4f8220bcf525e026fc1a61e26558108fc50",
+    "evidence/refinement_audit/defining_feature_inventory.json": "3e92f1efc88902f17cf1e886563fafdcca397274fd216a41aa24c404b5dd6dd2",
+    "evidence/refinement_audit/BODY_DETAIL_AUDIT_R02.json": "997f0bcc76d59581f6e970ba34c0352795c0b1ea9e10dcc801ebead9897b8467",
+    "evidence/refinement_audit/dimension_audit.json": "7e4410bc1fad995cb230739aeee4c2a503e2646d8de653d2b93d5cddc1b7c82f",
+    "evidence/refinement_audit/CHASSIS_CHANGES_R02.json": "d922d184d7e1f4c0d0bc38b4f71265518f2594131723778dd311fda29409f90d",
+    "evidence/export_precision_fix.json": "54f18549a12a26a343df312af1485792faac7d96bfda598b3e63b58a4f954e8b"
+  },
+  "revision": "R02",
+  "final_evidence_ready": true,
+  "document_status": "Issued after native, exchange and visual checks; manufacturing trials remain open."
+}

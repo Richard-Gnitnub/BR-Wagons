@@ -1,0 +1,95 @@
+{
+  "revision": "VBB R02 chassis fidelity pass",
+  "source_modified": "VBB_R02/source/vbb_chassis.py",
+  "r01_preserved": true,
+  "printed_vehicle_parts": 25,
+  "metal_reference_parts": 4,
+  "main_datums_changed": false,
+  "fdm_geometry_changed": false,
+  "handbrake_selected_condition": "200260 near-broadside; other side inferred rotational counterpart with independent aliases",
+  "handbrake_mm": {
+    "local_u_pivot": 16.0,
+    "local_u_guide": 52.0,
+    "local_u_grip_end": 58.0,
+    "pivot_to_grip_length": 42.0,
+    "position_uncertainty_mm": 2.0,
+    "guide_pin_holes": {
+      "count": 10,
+      "diameter_mm": 0.24,
+      "status": "indicative manufacturing representation, not a confirmed count"
+    }
+  },
+  "observed_variant": "200280 and 200292 guides are inboard of adjacent axle, unlike 200260; side/vehicle/period cause unresolved",
+  "axlebox_dome_rise_mm": 0.35,
+  "buffer_body": {
+    "old_barrel_diameter_mm": 3.0,
+    "new_barrel_diameter_mm": 2.5,
+    "old_collar_diameter_mm": 3.34,
+    "new_collar_diameter_mm": 2.7,
+    "head_diameter_mm": 5.997375328083989,
+    "raw_photo_estimate_mm": [
+      2.2,
+      2.5
+    ],
+    "status": "photo estimate; head/body plane separation prevents precise measurement"
+  },
+  "headstock_fixings": {
+    "per_end": 28,
+    "total": 56,
+    "diameter_mm": 0.32,
+    "exposed_relief_mm": 0.14,
+    "inner_abs_y_mm": [
+      6.5,
+      8.0
+    ],
+    "inner_z_mm": [
+      11.1,
+      12.45,
+      13.8,
+      15.1
+    ],
+    "outer_abs_y_mm": [
+      15,
+      16
+    ],
+    "outer_z_mm": [
+      13.05,
+      13.9,
+      14.85
+    ],
+    "status": "visible groups photo-led; hidden repeats and exact count inferred"
+  },
+  "couplings": {
+    "count": 2,
+    "ids": [
+      "Screw_Coupling_A_REFERENCE",
+      "Screw_Coupling_B_REFERENCE"
+    ],
+    "process": "metal",
+    "reference": true,
+    "printable": false,
+    "status": "approximate bought fitting envelope, no function or fit claim"
+  },
+  "checks_by_this_audit": [
+    "Python syntax check"
+  ],
+  "checks_not_repeated": [
+    "native recompute validation",
+    "mesh validation",
+    "FDM slicing",
+    "resin slicing",
+    "physical printing and assembly",
+    "running trials"
+  ],
+  "lower_end_v_bracket": {
+    "count": 2,
+    "part": "included in each existing resin Headstock",
+    "width_mm": 9,
+    "drop_mm": 5,
+    "transverse_centres_mm": [
+      -8,
+      8
+    ],
+    "status": "neutral photographed form; function, handedness and original VBB carry-over inferred, no step/load-bearing claim"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "scope": "Actual exported FDM mesh read and sliced, generic diagnostic only. No physical print or Bambu machine validation; resin slicing NOT RUN.",
+  "slicer": "PrusaSlicer 2.9.2",
+  "profile_file": "generic_04_012_PLA.ini",
+  "profile_sha256": "7b7abb571f1fa182339be23df3bcb27329b0587a6b68183a121af3b582d13602",
+  "brim_mm": 0.0,
+  "source": {
+    "file": "exports/fdm/Structural_Floor.stl",
+    "sha256": "df2c0041e70346a925b3762199bd59a9b410788e189027126e1f8ba2d98743a0",
+    "facets": 36780,
+    "bytes": 1839084,
+    "bounds_mm": [
+      [
+        -65.80131530761719,
+        -16.950000762939453,
+        0.0
+      ],
+      [
+        65.80131530761719,
+        16.950000762939453,
+        3.0
+      ]
+    ],
+    "extents_mm": [
+      131.60263061523438,
+      33.900001525878906,
+      3.0
+    ]
+  },
+  "commands": [
+    {
+      "stage": "info",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/03fd4456826d/tools/prusa/prusa_cli.py",
+        "--info",
+        "/workspace/scratch/7d41c1e27b9f/VBB_R01/exports/fdm/Structural_Floor.stl"
+      ],
+      "returncode": 0,
+      "seconds": 0.30229850899922894
+    },
+    {
+      "stage": "slice",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/03fd4456826d/tools/prusa/prusa_cli.py",
+        "--load",
+        "/workspace/scratch/7d41c1e27b9f/VBB_R01/evidence/fdm_diagnostic/generic_04_012_PLA.ini",
+        "--center",
+        "128,128",
+        "--export-gcode",
+        "--output",
+        "/workspace/scratch/7d41c1e27b9f/runtime_probe/fdm_gcode/Structural_Floor.diagnostic.gcode",
+        "/workspace/scratch/7d41c1e27b9f/VBB_R01/exports/fdm/Structural_Floor.stl"
+      ],
+      "returncode": 0,
+      "seconds": 1.0964894620046834
+    }
+  ],
+  "warnings": [],
+  "gcode_stats": {
+    "layer_markers": 25,
+    "extruding_layers": 25,
+    "empty_layers": [],
+    "model_z_mm": [
+      0.12,
+      0.24,
+      0.36,
+      0.48,
+      0.6,
+      0.72,
+      0.84,
+      0.96,
+      1.08,
+      1.2,
+      1.32,
+      1.44,
+      1.56,
+      1.68,
+      1.8,
+      1.92,
+      2.04,
+      2.16,
+      2.28,
+      2.4,
+      2.52,
+      2.64,
+      2.76,
+      2.88,
+      3.0
+    ],
+    "gaps_over_nominal_layer": [],
+    "extrusion_segments_by_role": {
+      "Perimeter": 10345,
+      "External perimeter": 2270,
+      "Solid infill": 10569,
+      "Internal infill": 326,
+      "Top solid infill": 952
+    },
+    "xy_path_bounds_mm": [
+      [
+        62.409,
+        111.26
+      ],
+      [
+        193.591,
+        144.74
+      ]
+    ],
+    "all_paths_within_256mm_envelope": true,
+    "statistics_comments": [
+      "; filament used [mm] = 2752.24",
+      "; filament used [cm3] = 6.62",
+      "; filament used [g] = 8.21",
+      "; total filament used [g] = 8.21",
+      "; total filament used for wipe tower [g] = 0.00",
+      "; estimated printing time (normal mode) = 1h 17m 53s",
+      "; estimated printing time (silent mode) = 1h 18m 28s"
+    ],
+    "settings_confirmed": {
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.12",
+      "first_layer_height": "0.12",
+      "support_material": "0",
+      "fill_density": "20%",
+      "perimeters": "4",
+      "bed_shape": "0x0,256x0,256x256,0x256",
+      "xy_size_compensation": "0",
+      "elefant_foot_compensation": "0"
+    },
+    "gcode_sha256": "19f33d21386d5f816c24c6bc1bbacde624a08bbc4b176b645b16f118e340fe4d"
+  },
+  "supports_generated": false,
+  "limitations": [
+    "No calibrated X1C machine profile.",
+    "Unsupported fine bridge/overhang behaviour requires actual material trial.",
+    "Bearing fits, body fastener fit, wheel running and shrinkage remain untested."
+  ],
+  "layer_preview": "Structural_Floor_layers.png"
+}

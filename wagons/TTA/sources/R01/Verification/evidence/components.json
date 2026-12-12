@@ -1,0 +1,848 @@
+{
+  "model": "TTA_TT077A_R01",
+  "identity": "CAIB 55503, Frodingham 6 April 1991; TT077A Issue 2 family geometry",
+  "scale": "OO 1:76.2",
+  "units": "mm",
+  "datums": "X longitudinal, +X plain B end; A ladder end is -X. Y across vehicle; Z from railhead. Origin on track centre midway between axles.",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "components": [
+    {
+      "source_name": "Underframe",
+      "label": "01 TTA-specific channel underframe",
+      "quantity": 1,
+      "role": "frame",
+      "notes": "TT077A dimensions; native channel rails, coupling slots and FDM carrier sockets. No OCA frame reuse."
+    },
+    {
+      "source_name": "TankBarrel",
+      "label": "02 Open-ended tank barrel and manhole neck",
+      "quantity": 1,
+      "role": "resin",
+      "notes": "OD, length and head depth inferred from calibrated drawing/photo. Two subtle seam representations. Open ends for internal cleaning/cure."
+    },
+    {
+      "source_name": "TankEndCap",
+      "label": "03 Shallow dished end cap with locating spigot",
+      "quantity": 2,
+      "role": "resin",
+      "notes": "Native analytic ellipsoid; shallow 510 +/-150 mm prototype depth from photo. JointClearance is radial. HeadWall is an approximate offset."
+    },
+    {
+      "source_name": "TankCradle",
+      "label": "04 Full-length curved cradle and fastener lips",
+      "quantity": 1,
+      "role": "frame",
+      "notes": "Visible long lip confirmed in photograph. Fastener pitch, bracket count and plate thickness inferred/adjusted. Radial tank glue allowance 0.18 mm."
+    },
+    {
+      "source_name": "PedestalSuspension",
+      "label": "05 Gloucester pedestal suspension strip",
+      "quantity": 2,
+      "role": "dark",
+      "notes": "Diagram-confirmed suspension family; subordinate leaf/hanger shapes inferred from source and limited photo. Cosmetic, rigid; bearings carried separately."
+    },
+    {
+      "source_name": "BearingCarrier",
+      "label": "06 FDM brass-bearing carrier",
+      "quantity": 4,
+      "role": "fdm",
+      "notes": "Provisional 2 mm brass-bearing bore, 2 mm blind depth. Measure actual hardware and trial coupon. One definition, four linked instances."
+    },
+    {
+      "source_name": "AccessLadders",
+      "label": "07 Twin curved ladders and end bridge - A end only",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Twin access inferred from source/end diagram; near-side confirmed by photo. Rungs widened to 0.45 mm; far-side photographic check remains open."
+    },
+    {
+      "source_name": "RoofWalkway",
+      "label": "08 Open tread platform and offset approach",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Outline from drawing/source; aperture pitch deliberately regularised. Resin tread 0.45 mm. Top photographic inspection incomplete."
+    },
+    {
+      "source_name": "SingleActionManlid",
+      "label": "09 Single-action manlid representation",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Family identification supports single-action closure; exact hinge/handle dimensions inferred. Replaces unsupported six-tab source lid."
+    },
+    {
+      "source_name": "MushroomVent",
+      "label": "10 Mushroom fitting towards ladder end",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Drawing-supported location; precise fitting type/dimensions remain inferred."
+    },
+    {
+      "source_name": "AuxiliaryRoofCover",
+      "label": "11 Plain-end auxiliary roof cover",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Small rectangular drawing feature; detailed pipe/cover identification unconfirmed."
+    },
+    {
+      "source_name": "HydraulicBuffer",
+      "label": "12 Hydraulic buffer",
+      "quantity": 4,
+      "role": "buffer",
+      "notes": "Issue 2 hydraulic specification, dimensioned projection/head diameter. Housing details inferred; non-sprung cosmetic part."
+    },
+    {
+      "source_name": "BrakeLever_L",
+      "label": "13 Handbrake lever L",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Handed lever ends inferred from source + diagram. Opposite-side detailed photographic check incomplete."
+    },
+    {
+      "source_name": "BrakeLever_R",
+      "label": "13 Handbrake lever R",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Handed lever ends inferred from source + diagram. Opposite-side detailed photographic check incomplete."
+    },
+    {
+      "source_name": "AirAndDischargeGear",
+      "label": "14 Air-brake and discharge equipment",
+      "quantity": 1,
+      "role": "dark",
+      "notes": "Central downward plumbing visible in photo. Exact valve positions and underside routing are inferred, not fully surveyed."
+    },
+    {
+      "source_name": "BrakeShoeSet",
+      "label": "15 Brake-shoe and hanger set",
+      "quantity": 2,
+      "role": "dark",
+      "notes": "Simple inferred block-brake representation; 0.5 mm nominal radial clearance target. Running clearance physically untested."
+    },
+    {
+      "source_name": "FitCoupon",
+      "label": "16 Fit coupon - carrier pegs and brass bearings",
+      "quantity": 1,
+      "role": "fdm",
+      "notes": "Left to right: peg RADIAL clearances 0.10/0.15/0.20/0.25; bearing DIAMETERS 1.90/2.00/2.10/2.20 at default. Not an assembly part."
+    }
+  ],
+  "occurrences": [
+    {
+      "name": "Underframe",
+      "source_name": "Underframe",
+      "assembled": "A_Underframe",
+      "exploded": "E_Underframe",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        -0.4
+      ]
+    },
+    {
+      "name": "TankBarrel",
+      "source_name": "TankBarrel",
+      "assembled": "A_TankBarrel",
+      "exploded": "E_TankBarrel",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        1.1
+      ]
+    },
+    {
+      "name": "EndCap_B",
+      "source_name": "TankEndCap",
+      "assembled": "A_EndCap_B",
+      "exploded": "E_EndCap_B",
+      "placement": [
+        "({TankLength}-2*{HeadDepth})/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        1.15,
+        0,
+        1.1
+      ]
+    },
+    {
+      "name": "EndCap_A",
+      "source_name": "TankEndCap",
+      "assembled": "A_EndCap_A",
+      "exploded": "E_EndCap_A",
+      "placement": [
+        "-({TankLength}-2*{HeadDepth})/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        -1.15,
+        0,
+        1.1
+      ]
+    },
+    {
+      "name": "TankCradle",
+      "source_name": "TankCradle",
+      "assembled": "A_TankCradle",
+      "exploded": "E_TankCradle",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        0.35
+      ]
+    },
+    {
+      "name": "Suspension_R",
+      "source_name": "PedestalSuspension",
+      "assembled": "A_Suspension_R",
+      "exploded": "E_Suspension_R",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        1.3,
+        -0.6
+      ]
+    },
+    {
+      "name": "Suspension_L",
+      "source_name": "PedestalSuspension",
+      "assembled": "A_Suspension_L",
+      "exploded": "E_Suspension_L",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        -1.3,
+        -0.6
+      ]
+    },
+    {
+      "name": "Carrier_-1_-1",
+      "source_name": "BearingCarrier",
+      "assembled": "A_Carrier__1__1",
+      "exploded": "E_Carrier__1__1",
+      "placement": [
+        "-1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        -0.1,
+        -0.9,
+        -1.4
+      ]
+    },
+    {
+      "name": "Carrier_-1_1",
+      "source_name": "BearingCarrier",
+      "assembled": "A_Carrier__1_1",
+      "exploded": "E_Carrier__1_1",
+      "placement": [
+        "-1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        -0.1,
+        0.9,
+        -1.4
+      ]
+    },
+    {
+      "name": "Carrier_1_-1",
+      "source_name": "BearingCarrier",
+      "assembled": "A_Carrier_1__1",
+      "exploded": "E_Carrier_1__1",
+      "placement": [
+        "1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        0.1,
+        -0.9,
+        -1.4
+      ]
+    },
+    {
+      "name": "Carrier_1_1",
+      "source_name": "BearingCarrier",
+      "assembled": "A_Carrier_1_1",
+      "exploded": "E_Carrier_1_1",
+      "placement": [
+        "1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        0.1,
+        0.9,
+        -1.4
+      ]
+    },
+    {
+      "name": "AccessLadders",
+      "source_name": "AccessLadders",
+      "assembled": "A_AccessLadders",
+      "exploded": "E_AccessLadders",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        -1.6,
+        0,
+        0.5
+      ]
+    },
+    {
+      "name": "RoofWalkway",
+      "source_name": "RoofWalkway",
+      "assembled": "A_RoofWalkway",
+      "exploded": "E_RoofWalkway",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        2.0
+      ]
+    },
+    {
+      "name": "Manlid",
+      "source_name": "SingleActionManlid",
+      "assembled": "A_Manlid",
+      "exploded": "E_Manlid",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        2.7
+      ]
+    },
+    {
+      "name": "MushroomFitting",
+      "source_name": "MushroomVent",
+      "assembled": "A_MushroomFitting",
+      "exploded": "E_MushroomFitting",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        -0.4,
+        0,
+        2.65
+      ]
+    },
+    {
+      "name": "AuxiliaryRoofCover",
+      "source_name": "AuxiliaryRoofCover",
+      "assembled": "A_AuxiliaryRoofCover",
+      "exploded": "E_AuxiliaryRoofCover",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0.5,
+        0,
+        2.65
+      ]
+    },
+    {
+      "name": "Buffer_-1_-1",
+      "source_name": "HydraulicBuffer",
+      "assembled": "A_Buffer__1__1",
+      "exploded": "E_Buffer__1__1",
+      "placement": [
+        "-1*{FrameLength}/2",
+        "-1*{BufferSpacing}/2",
+        "{BufferHeight}"
+      ],
+      "explode_vector": [
+        -1.0,
+        -0.1,
+        -0.25
+      ]
+    },
+    {
+      "name": "Buffer_-1_1",
+      "source_name": "HydraulicBuffer",
+      "assembled": "A_Buffer__1_1",
+      "exploded": "E_Buffer__1_1",
+      "placement": [
+        "-1*{FrameLength}/2",
+        "1*{BufferSpacing}/2",
+        "{BufferHeight}"
+      ],
+      "explode_vector": [
+        -1.0,
+        0.1,
+        -0.25
+      ]
+    },
+    {
+      "name": "Buffer_1_-1",
+      "source_name": "HydraulicBuffer",
+      "assembled": "A_Buffer_1__1",
+      "exploded": "E_Buffer_1__1",
+      "placement": [
+        "1*{FrameLength}/2",
+        "-1*{BufferSpacing}/2",
+        "{BufferHeight}"
+      ],
+      "explode_vector": [
+        1.0,
+        -0.1,
+        -0.25
+      ]
+    },
+    {
+      "name": "Buffer_1_1",
+      "source_name": "HydraulicBuffer",
+      "assembled": "A_Buffer_1_1",
+      "exploded": "E_Buffer_1_1",
+      "placement": [
+        "1*{FrameLength}/2",
+        "1*{BufferSpacing}/2",
+        "{BufferHeight}"
+      ],
+      "explode_vector": [
+        1.0,
+        0.1,
+        -0.25
+      ]
+    },
+    {
+      "name": "BrakeLever_-1",
+      "source_name": "BrakeLever_L",
+      "assembled": "A_BrakeLever__1",
+      "exploded": "E_BrakeLever__1",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        -1.8,
+        -0.25
+      ]
+    },
+    {
+      "name": "BrakeLever_1",
+      "source_name": "BrakeLever_R",
+      "assembled": "A_BrakeLever_1",
+      "exploded": "E_BrakeLever_1",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        1.8,
+        -0.25
+      ]
+    },
+    {
+      "name": "AirAndDischargeGear",
+      "source_name": "AirAndDischargeGear",
+      "assembled": "A_AirAndDischargeGear",
+      "exploded": "E_AirAndDischargeGear",
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "explode_vector": [
+        0,
+        0,
+        -1.9
+      ]
+    },
+    {
+      "name": "BrakeShoes-1",
+      "source_name": "BrakeShoeSet",
+      "assembled": "A_BrakeShoes_1",
+      "exploded": "E_BrakeShoes_1",
+      "placement": [
+        "-1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        -0.1,
+        0,
+        -1.3
+      ]
+    },
+    {
+      "name": "BrakeShoes1",
+      "source_name": "BrakeShoeSet",
+      "assembled": "A_BrakeShoes1",
+      "exploded": "E_BrakeShoes1",
+      "placement": [
+        "1*{Wheelbase}/2",
+        0,
+        0
+      ],
+      "explode_vector": [
+        0.1,
+        0,
+        -1.3
+      ]
+    }
+  ],
+  "alias_cells": {
+    "Scale": "B2",
+    "FrameLength": "B3",
+    "OverallWidth": "B4",
+    "FrameWidth": "B5",
+    "Wheelbase": "B6",
+    "WheelDiameter": "B7",
+    "BufferProjection": "B8",
+    "BufferSpacing": "B9",
+    "BufferDiameter": "B10",
+    "BufferHeight": "B11",
+    "TankDiameter": "B12",
+    "TankLength": "B13",
+    "TankCentreHeight": "B14",
+    "HeadDepth": "B15",
+    "TankWall": "B16",
+    "HeadWall": "B17",
+    "JointClearance": "B18",
+    "SpigotLength": "B19",
+    "SpigotWall": "B20",
+    "FrameTop": "B21",
+    "FrameBottom": "B22",
+    "FrameWeb": "B23",
+    "CradleWall": "B24",
+    "CradleClearance": "B25",
+    "CradleLipZ": "B26",
+    "BearingBore": "B27",
+    "BearingDepth": "B28",
+    "CarrierPeg": "B29",
+    "FdmClearance": "B30",
+    "CarrierLength": "B31",
+    "AxleLength": "B32",
+    "BackToBack": "B33",
+    "ShoeClearance": "B34",
+    "TreadThickness": "B35",
+    "LadderStrap": "B36",
+    "RungDiameter": "B37",
+    "RivetDiameter": "B38",
+    "SeamRelief": "B39",
+    "ExplodeGap": "B40"
+  },
+  "parameter_tests": {
+    "Wheelbase": [
+      "Underframe",
+      "PedestalSuspension"
+    ],
+    "TankWall": [
+      "TankBarrel",
+      "TankEndCap"
+    ],
+    "BearingBore": [
+      "BearingCarrier"
+    ],
+    "JointClearance": [
+      "TankEndCap"
+    ],
+    "ExplodeGap": []
+  },
+  "display": {
+    "deviation_percent": 0.01,
+    "angular_degrees": 2
+  },
+  "export": {
+    "linear_deflection_mm": 0.005,
+    "angular_degrees": 2,
+    "relative": false
+  },
+  "hardware_references": [
+    "BoughtWheelset"
+  ],
+  "build_checks": [
+    {
+      "name": "Underframe",
+      "valid": true,
+      "solids": 1,
+      "volume": 1363.811523077083,
+      "bbox": [
+        103.67454070000001,
+        32.02099738,
+        4.549999999999999
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "TankBarrel",
+      "valid": true,
+      "solids": 1,
+      "volume": 9336.462252973011,
+      "bbox": [
+        86.35170603800002,
+        35.546966676514714,
+        36.90307087
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "TankEndCap",
+      "valid": true,
+      "solids": 1,
+      "volume": 1412.2761235285252,
+      "bbox": [
+        8.687961174159529,
+        35.410693622544954,
+        35.433070869999995
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "TankCradle",
+      "valid": true,
+      "solids": 1,
+      "volume": 1748.0431293281185,
+      "bbox": [
+        87.851706038,
+        30.420997379999996,
+        5.45047244500001
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "PedestalSuspension",
+      "valid": true,
+      "solids": 1,
+      "volume": 195.61834848498728,
+      "bbox": [
+        80.6167979,
+        2.1500000000000004,
+        10.300000000000008
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "BearingCarrier",
+      "valid": true,
+      "solids": 1,
+      "volume": 167.5312977763376,
+      "bbox": [
+        7.0,
+        4.610498689999998,
+        10.7
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "AccessLadders",
+      "valid": true,
+      "solids": 1,
+      "volume": 107.83770596653736,
+      "bbox": [
+        4.149999999999999,
+        34.48307087,
+        39.24928266035185
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "RoofWalkway",
+      "valid": true,
+      "solids": 1,
+      "volume": 84.40091996174714,
+      "bbox": [
+        60.66876640500001,
+        12.2,
+        3.391278299793413
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "SingleActionManlid",
+      "valid": true,
+      "solids": 1,
+      "volume": 37.33638548843012,
+      "bbox": [
+        8.5,
+        7.1,
+        1.6999999999999957
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "MushroomVent",
+      "valid": true,
+      "solids": 1,
+      "volume": 4.828216403706755,
+      "bbox": [
+        2.6000000000000014,
+        2.595601211505298,
+        1.418972191345901
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "AuxiliaryRoofCover",
+      "valid": true,
+      "solids": 1,
+      "volume": 4.190616995844915,
+      "bbox": [
+        3.400000000000004,
+        2.4,
+        0.540686719319865
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "HydraulicBuffer",
+      "valid": true,
+      "solids": 1,
+      "volume": 54.9792257317256,
+      "bbox": [
+        8.13648294,
+        5.315662996447117,
+        5.32808399
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "BrakeLever_L",
+      "valid": true,
+      "solids": 1,
+      "volume": 10.63472654172976,
+      "bbox": [
+        21.0,
+        1.2499999999999964,
+        7.300000000000001
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "BrakeLever_R",
+      "valid": true,
+      "solids": 1,
+      "volume": 10.634726541729844,
+      "bbox": [
+        21.0,
+        1.2499999999999982,
+        7.300000000000001
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "AirAndDischargeGear",
+      "valid": true,
+      "solids": 1,
+      "volume": 406.1553286018557,
+      "bbox": [
+        23.0,
+        29.420997379999996,
+        6.6000000000000005
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "BrakeShoeSet",
+      "valid": true,
+      "solids": 1,
+      "volume": 48.7333818895997,
+      "bbox": [
+        16.29343832,
+        22.05,
+        7.6000000000000005
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    },
+    {
+      "name": "FitCoupon",
+      "valid": true,
+      "solids": 1,
+      "volume": 1343.96151257976,
+      "bbox": [
+        30.0,
+        12.0,
+        4.0
+      ],
+      "state": [
+        "Up-to-date"
+      ]
+    }
+  ]
+}

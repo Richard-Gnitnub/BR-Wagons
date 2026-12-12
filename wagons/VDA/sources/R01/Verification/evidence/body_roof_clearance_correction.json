@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "input_native_sha256": "6a93d2dc1dc008296a1e5f8ae458a821795af576ecef75ca7f699fcd64401cff",
+  "corrected_native_sha256_before_gui": "d80d6a2c63e08153ad0a04d9bcd4c5a53c354f3b67e90fd6de09531714739f9d",
+  "source_sha256": "6c5a1d13294f22406caf0534656f0a591fef5a6a12b91b106b08f235c4a2fa87",
+  "feature": "VDA_DetailedBodyRoofTrim",
+  "native_type": "Part::Common",
+  "base": "VDA_BodyEavesTrim",
+  "tool": "VDA_BodyRoofClearanceSurface",
+  "body_roof_overlap_before_mm3": 7.589847314667246,
+  "body_roof_overlap_after_mm3": 0.0,
+  "native_errors": [],
+  "affected_exports": [
+    {
+      "id": "01_VDA_Body",
+      "old_volume_mm3": 8856.06301376079,
+      "new_volume_mm3": 8838.59360947045,
+      "volume_delta_mm3": -17.4694042903393,
+      "triangles": 1061256,
+      "print_stl": "exports/resin/01_VDA_Body.stl",
+      "assembly_stl": "exports/01_VDA_Body_assembly.stl",
+      "print_sha256": "6281c0abe2142c409cd548cf6c431ac7a170361e1782e0ebc4cd347a04866233",
+      "assembly_sha256": "e76488ea537707debea0d3fee5bbb5093e31571a31f86a712d006298d3f27ef1",
+      "closed": true,
+      "components": 1,
+      "non_manifold": false
+    },
+    {
+      "id": "91_VDA_BodyJointCoupon",
+      "old_volume_mm3": 1761.6890873801917,
+      "new_volume_mm3": 1759.9262219788172,
+      "volume_delta_mm3": -1.7628654013744836,
+      "triangles": 121358,
+      "print_stl": "exports/resin/91_VDA_BodyJointCoupon.stl",
+      "assembly_stl": "exports/91_VDA_BodyJointCoupon_assembly.stl",
+      "print_sha256": "69755125606aba8edaa77e145c9be71d16912e921923194390209dedda6e3412",
+      "assembly_sha256": "676ff8e8c91160b6c22a7f2e7dfa4d53257fb1a785526409dc16bcbe04a089da",
+      "closed": true,
+      "components": 1,
+      "non_manifold": false
+    }
+  ],
+  "step": {
+    "valid": true,
+    "solids": 25,
+    "expected_solids": 25,
+    "bbox_mm": [
+      -73.818897637795,
+      -17.66404199475,
+      1.1500000000000004,
+      73.818897637795,
+      17.664041994751,
+      49.146981627296995
+    ],
+    "expected_bbox_mm": [
+      -73.8188976377953,
+      -17.66404199475065,
+      1.1500000000000004,
+      73.8188976377953,
+      17.66404199475065,
+      49.1469816272966
+    ],
+    "maximum_bbox_delta_mm": 6.501466032204917e-13,
+    "total_volume_mm3": 22310.428761948133,
+    "expected_native_volume_mm3": 22310.418314709532,
+    "sha256": "4a260eb4bc48ecebfd125000e8178ee5e81a9fd55d21e01a3110a940c656b7fa",
+    "detailed_exchange_validation": "Independent validate_vda_exports.py performs the full per-solid volume gate."
+  },
+  "gui_status": "PASS:32 display-property checks,1289 visibility checks,56 preserved links; geometry unchanged. GUI appearance deserialisation and opening visual inspection NOT RUN.",
+  "reopen_status": "Independent release validation checks the final corrected GUI-saved file.",
+  "final_native_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+  "view_configuration_sha256": "78884610f2874753d5adeb297a09665658f4f2c9da364511f0cf33b4ad5e024f"
+}

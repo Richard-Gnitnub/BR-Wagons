@@ -1,0 +1,54 @@
+{
+  "native_file": "/workspace/scratch/7d41c1e27b9f/VBB_R02/VBB_R02.FCStd",
+  "step_file": "/workspace/scratch/7d41c1e27b9f/VBB_R02/exports/VBB_R02_assembled.step",
+  "native_report": "/workspace/scratch/7d41c1e27b9f/VBB_R02/evidence/independent_validation.json",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "STEP comparison uses a passing hash-matched native report",
+      "passed": true,
+      "native_report_status": "PASS",
+      "native_report_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743"
+    },
+    {
+      "name": "STEP reimport preserves solids and volume",
+      "passed": true,
+      "expected_solids": 25,
+      "measured_solids": 25,
+      "native_volume_mm3": 22536.147226511977,
+      "step_volume_mm3": 22536.157613716507,
+      "difference_mm3": 0.010387204529251903,
+      "tolerance_mm3": 0.022536147226511975
+    },
+    {
+      "name": "native and STEP files remained unchanged during verification",
+      "passed": true
+    }
+  ],
+  "method": "Reimport final STEP in stock FreeCAD; compare with actual component volumes from the hash-matched independent native validation. No native document recompute or mutation.",
+  "native_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "step_sha256": "4c0064a2ef1be0f425f98dd4da514f29ad17e83fd66d639246efa9b33751edc8",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "step_metrics": {
+    "valid": true,
+    "solids": 25,
+    "volume_mm3": 22536.157613716507,
+    "bbox": [
+      -73.825459317585,
+      -17.66404199475,
+      2.75,
+      73.825459317585,
+      17.664041994751,
+      49.160104986877
+    ]
+  },
+  "elapsed_seconds": 12.944050323996635
+}

@@ -1,0 +1,112 @@
+{
+  "revision": "R02",
+  "date": "2026-11-24",
+  "standard": "BR 3D Modelling Reference Pack R01; core method retained, resin manufacturing overrides optional X1C profile",
+  "work": "Reference-led refinement of accepted VEA Vanwide R01; R01 preserved as separate release",
+  "subject": "Closed-door, air-braked VEA Vanwide, VE001B long-link configuration, representative unnumbered 1980s condition",
+  "scale": {
+    "name": "OO",
+    "ratio": "1:76.2",
+    "units": "millimetres",
+    "track_gauge_basis": "OO reference wheel geometry; no EM/P4 or track-running qualification"
+  },
+  "datums": {
+    "origin": "Centre of vehicle in plan, at rail-top height",
+    "X": "Longitudinal; headstock outer faces at -35 and +35 mm",
+    "Y": "Transverse; centreline at 0",
+    "Z": "Upwards; rail top at 0",
+    "axle_centres_x_mm": [
+      -20,
+      20
+    ],
+    "floor_datum_z_mm": 16
+  },
+  "evidence": [
+    {
+      "source": "BR Diagram Book 320, VE001B issue 3, PDF page 52",
+      "role": "Dimensioned principal anchors; unlabelled outlines traced only as estimates"
+    },
+    {
+      "source": "John Dedman, VEA 230079, Salisbury, 9 April 1987",
+      "role": "Primary revenue-condition body and end reference"
+    },
+    {
+      "source": "Steve Jones, VEA 230038, Duddeston, March 1983",
+      "role": "Primary revenue-condition side and visible running gear reference"
+    },
+    {
+      "source": "Hugh Llewelyn, preserved B783739 and B783717 photographs",
+      "role": "Shared-body fine construction only; vacuum running gear excluded"
+    }
+  ],
+  "manufacture": {
+    "process": "Resin",
+    "user_printer": "Formlabs Form Studio 1",
+    "material": "Alpha Model Resin assumed; actual selected resin remains unconfirmed",
+    "layer_height_um_assumption": 50,
+    "mesh_linear_deflection_mm": 0.005,
+    "mesh_angular_deflection_degrees": 2,
+    "mesh_relative": false,
+    "part_count": 10,
+    "unique_components": 7,
+    "support_and_build_placement": "PreForm NOT RUN; use actual printer/material profile",
+    "printer_build_volume_mm": [
+      200,
+      125,
+      235
+    ],
+    "printer_source": "https://formlabs.com/uk/products/form-studio-1-complete-founders-edition/",
+    "printer_source_checked": "2026-11-24",
+    "material_choice_basis": "Formlabs lists Alpha Model for fine features and scale models, with 50 micrometre primary layer height; use remains an assumption for this job."
+  },
+  "critical_features": [
+    "OO overall envelope and cylindrical roof",
+    "Closed-door pocket/handle/operating-rod arrangement",
+    "Raised side straps and corner splices",
+    "Sixteen pressed end-rib rows with split upper ribs",
+    "Open-bottom end bonnet",
+    "Separate removable roof and floor interfaces",
+    "Visible air-braked long-link running gear"
+  ],
+  "interfaces": {
+    "body_wall_mm": 0.9,
+    "roof_skin_mm": 0.8,
+    "floor_mm": 1.5,
+    "joint_clearance_mm_per_side": 0.15,
+    "bearing_bore_mm": 2,
+    "bearing_depth_mm": 1.5,
+    "bearing_spacing_mm": 26.2,
+    "wheel_diameter_nominal_mm": 12.5,
+    "brake_tread_clearance_mm": 0.35,
+    "brake_flange_clearance_nominal_mm": 0.15,
+    "bought_or_formed": [
+      "metal wheelsets",
+      "measured brass bearing cups",
+      "fine screw couplings",
+      "0.35 mm wire air hoses",
+      "optional fine door locking chain"
+    ]
+  },
+  "editing": {
+    "controls": "See parameter_inventory.csv and final_validation.json",
+    "ordinary_editing": "Self-contained native FreeCAD spreadsheet/feature dependencies; no external Python proxy required",
+    "scope": "Twelve representative controls checked individually; other controls and combinations are not unrestricted variant-generator claims",
+    "major_changes": "Prototype anchors and fine feature coordinates require evidence-led review if scale/variant changes"
+  },
+  "remaining_uncertainties": [
+    "Photo-derived bonnet depth, local rib profile and plate thicknesses",
+    "Concealed air-brake arrangement and both-side handbrake orientation retained as inference",
+    "Exact purchased bearing/axle/coupling geometry and physical fit",
+    "Fine feature survival, print support islands, cure/handling and track running",
+    "No complete minimum-wall or mesh self-intersection certification"
+  ],
+  "acceptance": "Deliver the completed digital model, actual exports, measured native checks, representative edit/reopen evidence, photographic comparison and explicit NOT RUN manufacturing checks",
+  "deliverables": [
+    "Native FCStd",
+    "Seven STL definitions",
+    "Component and assembled STEP",
+    "Actual-geometry assembled/exploded/detail previews and Blender scene",
+    "Illustrated seven-page reference/assembly guide",
+    "Source scripts, reference traces, parameter inventory and validation evidence"
+  ]
+}

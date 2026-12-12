@@ -1,0 +1,1982 @@
+{
+  "schema": "VDA-independent-final-verification-1",
+  "status": "PASS",
+  "status_scope": "Performed digital checks only, within the explicit assumptions and reference coverage below.",
+  "completed_utc": "2026-11-25T02:25:19Z",
+  "master": "VDA_R01.FCStd",
+  "master_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+  "manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+  "native_runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "check_count": 63,
+  "passed_check_count": 63,
+  "failed_check_count": 0,
+  "physical_printable_components": 25,
+  "trial_coupons": 4,
+  "non_printed_component_references": 3,
+  "method": "Stock FreeCAD and Part; no builder import, no master writes. Saved geometry measured directly. Forced recompute, copy save/close/reopen, six meaningful parameter changes, linked-view propagation and a same-document handbrake restoration were checked.",
+  "checks": [
+    {
+      "phase": "native base",
+      "name": "Saved master single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Saved master feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "native base",
+      "name": "Saved master assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Native sketches fully constrained",
+      "status": "PASS",
+      "count": 42,
+      "unconstrained": []
+    },
+    {
+      "phase": "native base",
+      "name": "Self-contained native construction",
+      "status": "PASS",
+      "custom_proxies": [],
+      "bare_frozen_print_objects": [],
+      "external_links": [],
+      "object_type_counts": {
+        "Spreadsheet::Sheet": 1,
+        "App::DocumentObjectGroup": 7,
+        "Part::Box": 457,
+        "Part::Cylinder": 439,
+        "Part::MultiFuse": 63,
+        "Part::Common": 60,
+        "Sketcher::SketchObject": 42,
+        "Part::Extrusion": 42,
+        "Part::Cut": 92,
+        "Part::Prism": 20,
+        "Part::Sphere": 8,
+        "Part::Torus": 2,
+        "App::Link": 56
+      }
+    },
+    {
+      "phase": "native base",
+      "name": "Forced recompute single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Forced recompute feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "native base",
+      "name": "Forced recompute assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Forced recompute preserves saved geometry",
+      "status": "PASS",
+      "elapsed_seconds": 103.58213686943054,
+      "differences": []
+    },
+    {
+      "phase": "native base",
+      "name": "Saved copy reopened single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Saved copy reopened feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "native base",
+      "name": "Saved copy reopened assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "native base",
+      "name": "Save close reopen preserves geometry",
+      "status": "PASS",
+      "differences": [],
+      "trial_file": "/workspace/scratch/727f1756eea4/cad_env/vda_verify/base/forced_recompute_reopen.FCStd"
+    },
+    {
+      "phase": "native base",
+      "name": "Principal dimensions from actual geometry",
+      "status": "PASS",
+      "dimensions": [
+        {
+          "name": "Over headstock structural planes",
+          "measured_mm": 133.98950131233602,
+          "expected_mm": 133.98950131233596,
+          "delta_mm": 5.684341886080802e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Opposed final-solid structural planar faces over 1 mm\u00b2; small fixing caps excluded from the datum",
+          "status": "PASS"
+        },
+        {
+          "name": "Over buffers",
+          "measured_mm": 147.6377952755906,
+          "expected_mm": 147.63779527559055,
+          "delta_mm": 5.684341886080802e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Extreme convex faces of all four final buffer solids",
+          "status": "PASS"
+        },
+        {
+          "name": "Wheelbase",
+          "measured_mm": 82.93963254,
+          "expected_mm": 82.93963254593176,
+          "delta_mm": -5.931752866672468e-09,
+          "tolerance_mm": 1e-05,
+          "method": "Centres of final bearing-cup cylindrical faces",
+          "status": "PASS"
+        },
+        {
+          "name": "Floor height",
+          "measured_mm": 15.7349081364829,
+          "expected_mm": 15.73490813648294,
+          "delta_mm": -3.907985046680551e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Highest plane of final structural floor",
+          "status": "PASS"
+        },
+        {
+          "name": "Roof crown above rail",
+          "measured_mm": 49.1469816272966,
+          "expected_mm": 49.14698162729658,
+          "delta_mm": 1.4210854715202004e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Highest surface of final roof solid",
+          "status": "PASS"
+        },
+        {
+          "name": "Overall roof width",
+          "measured_mm": 35.3280839895013,
+          "expected_mm": 35.32808398950131,
+          "delta_mm": -7.105427357601002e-15,
+          "tolerance_mm": 1e-05,
+          "method": "Lateral extrema of final roof solid",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer centre height",
+          "measured_mm": 13.6614173228346,
+          "expected_mm": 13.661417322834644,
+          "delta_mm": -4.440892098500626e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Axes of four final buffer-head cylinders",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer centre spacing",
+          "measured_mm": 22.8346456692913,
+          "expected_mm": 22.834645669291337,
+          "delta_mm": -3.552713678800501e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Transverse axes of final buffer-head cylinders",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer head diameter",
+          "measured_mm": 5.99737532808399,
+          "expected_mm": 5.997375328083989,
+          "delta_mm": 8.881784197001252e-16,
+          "tolerance_mm": 1e-05,
+          "method": "Final head cylindrical face, not the parameter cell",
+          "status": "PASS"
+        },
+        {
+          "name": "Central closed-door division span",
+          "measured_mm": 65.3280839895013,
+          "expected_mm": 65.32808398950131,
+          "delta_mm": -1.4210854715202004e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Final solid groove centres; doors are closed, so this is not a physical open-door aperture test",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "native base",
+      "name": "Roof to body minimum clearance",
+      "status": "PASS",
+      "actual_mm": 0.14999999999996233,
+      "expected_mm": 0.15,
+      "method": "OpenCascade exact minimum distance between final solids"
+    },
+    {
+      "phase": "native base",
+      "name": "Four body-floor screw holes share axes",
+      "status": "PASS",
+      "body_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "floor_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "expected_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "nominal_diameter_mm": 1.8,
+      "physical_hardware_fit": "NOT RUN"
+    },
+    {
+      "phase": "native base",
+      "name": "Critical sections and interface spot checks",
+      "status": "PASS",
+      "checks": [
+        {
+          "feature": "Plain shell wall",
+          "measured_mm": 0.9000000000000021,
+          "expected_mm": 0.9,
+          "tolerance_mm": 1e-05,
+          "method": "Final body intersection at X10, Z floor+11.13",
+          "status": "PASS"
+        },
+        {
+          "feature": "Remaining substrate behind sliding well",
+          "measured_mm": 0.46999999999999886,
+          "expected_mm": 0.47,
+          "tolerance_mm": 1e-05,
+          "method": "Final body line across well back near its upper edge, clear of handles",
+          "status": "PASS"
+        },
+        {
+          "feature": "Radial roof wall at crown",
+          "measured_mm": 0.7999999999999972,
+          "expected_mm": 0.8,
+          "tolerance_mm": 1e-05,
+          "method": "Final roof intersection at X0,Y0",
+          "status": "PASS"
+        },
+        {
+          "feature": "Roof minimum mating clearance",
+          "measured_mm": 0.14999999999996233,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Exact final-solid minimum distance",
+          "status": "PASS"
+        },
+        {
+          "feature": "Buffer peg/socket radial clearance",
+          "measured_mm": 0.15000000000000002,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Final cylindrical socket and peg radii",
+          "status": "PASS"
+        },
+        {
+          "feature": "Captive nut per-flat allowance",
+          "measured_mm": 0.1499999999999999,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Final hex pocket flat-to-flat opening versus nominal 3.2 mm bought nut",
+          "status": "PASS"
+        },
+        {
+          "feature": "Static rotor to assumed rotating wheel gap",
+          "measured_mm": 0.30000000000000426,
+          "expected_mm": 0.3,
+          "tolerance_mm": 1e-05,
+          "method": "Final rotor inner planar face versus assumed bought wheel outer plane Y9.75",
+          "status": "PASS"
+        },
+        {
+          "feature": "Rotor bore to nominal bearing-flange radial allowance",
+          "measured_mm": 0.09999999999999987,
+          "expected_mm": 0.1,
+          "tolerance_mm": 1e-05,
+          "method": "Final rotor bore radius versus model bearing-flange seat radius; actual bought flange unmeasured",
+          "status": "PASS"
+        }
+      ],
+      "scope": "Selected critical positions only; not a global wall-thickness or manufacturing capability audit.",
+      "physical_fit": "NOT RUN"
+    },
+    {
+      "phase": "native base",
+      "name": "Delivered master remains byte-for-byte unchanged",
+      "status": "PASS",
+      "initial_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "final_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf"
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Physical component pairs do not overlap",
+      "status": "PASS",
+      "total_pairs": 300,
+      "exact_boolean_pairs": 38,
+      "bbox_rejected_pairs": 262,
+      "tolerance_mm3": 1e-05,
+      "failures": [],
+      "scope": "Physical printable components only. Coupons and bought reference symbols excluded; face contacts allowed."
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Assumed wheel axle and flange envelopes are clear",
+      "status": "PASS",
+      "failures": [],
+      "assumptions": {
+        "wheel_diameter_mm": 11.5,
+        "axle_length_mm": 24.5,
+        "shaft_diameter_mm": 2,
+        "wheel_width_mm": 2.5,
+        "wheel_back_to_back_mm": 14.5,
+        "flange_radial_addition_mm": 1,
+        "flange_thickness_mm": 0.6
+      },
+      "limitation": "PS34 nominal wheel diameter and axle length are candidates; flange profile, back-to-back and pinpoint taper have not been measured. Cylinders are conservative assumed rotating envelopes, not a physical running test."
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Brake-pack-only nominal axle entry paths are clear",
+      "status": "PASS",
+      "results": [
+        {
+          "brake_pack": "A",
+          "shaft_diameter_mm": 2,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.699999997034098,
+          "status": "PASS"
+        },
+        {
+          "brake_pack": "B",
+          "shaft_diameter_mm": 2,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.6999999970341051,
+          "status": "PASS"
+        }
+      ],
+      "method": "Continuous analytic swept cylinder, not sampled positions.",
+      "assembly_sequence": "Install wheelsets and bearings first; raise slotted brake packs from below; attach floor pads with removable tacks. Detach packs before servicing wheelsets.",
+      "limitation": "Checks only nominal shaft against brake pack during that relative motion. Actual shaft, bearing, adhesive and physical installation/removal trials NOT RUN."
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Eight nominal bought cap heads clear physical components",
+      "status": "PASS",
+      "body_head_count": 4,
+      "bearing_head_count": 4,
+      "results": [
+        {
+          "envelope": "Body cap 1",
+          "centre_xy_mm": [
+            -54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 2",
+          "centre_xy_mm": [
+            -54.0,
+            12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 3",
+          "centre_xy_mm": [
+            54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 4",
+          "centre_xy_mm": [
+            54.0,
+            12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Bearing cap 1",
+          "centre_xy_mm": [
+            -38.219816,
+            -11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 2",
+          "centre_xy_mm": [
+            -38.219816,
+            11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 3",
+          "centre_xy_mm": [
+            44.719816,
+            -11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 4",
+          "centre_xy_mm": [
+            44.719816,
+            11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        }
+      ],
+      "method": "Cylindrical bought-head envelopes located from final floor bore axes and counterbore roof planes; continuous solid intersection test.",
+      "limitation": "Nominal \u00d83\u00d71.6 mm cap heads. Actual hardware tolerances, screw lengths, tool access and physical assembly trials NOT RUN."
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Delivered master remains byte-for-byte unchanged",
+      "status": "PASS",
+      "initial_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "final_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf"
+    },
+    {
+      "phase": "fit and motion",
+      "name": "Export manifest geometry remains unchanged during verification",
+      "status": "PASS",
+      "initial_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "final_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "metadata_only_change": false
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Final master geometry matches export manifest using analytic bounds",
+      "status": "PASS",
+      "component_count": 32,
+      "differences": [],
+      "maximum_manifest_bound_delta_mm": 0.0004023712375840205,
+      "per_component_bound_delta_mm": {
+        "01_VDA_Body": 0.0,
+        "02_VDA_Roof": 2.842170943040401e-14,
+        "Bearing_Block_AL": 0.0,
+        "Bearing_Block_AR": 0.0,
+        "Bearing_Block_BL": 0.0,
+        "Bearing_Block_BR": 0.0,
+        "Structural_Floor": 0.0,
+        "Solebar_L": 0.0,
+        "Solebar_R": 0.0,
+        "Suspension_AL": 0.00040237123758224413,
+        "Suspension_AR": 0.0004023712375840205,
+        "Suspension_BL": 0.00040237123758224413,
+        "Suspension_BR": 0.0004023712375840205,
+        "Headstock_A": 2.842170943040401e-14,
+        "Hydraulic_Buffer_AL": 0.0,
+        "Hydraulic_Buffer_AR": 0.0,
+        "Headstock_B": 2.842170943040401e-14,
+        "Hydraulic_Buffer_BL": 0.0,
+        "Hydraulic_Buffer_BR": 0.0,
+        "Disc_Brakes_A": 0.0,
+        "Disc_Brakes_B": 0.0,
+        "Handbrake_L": 0.0,
+        "Handbrake_R": 0.0,
+        "Air_Reservoir": 0.0,
+        "Brake_Cylinder": 0.0,
+        "91_VDA_BodyJointCoupon": 0.0,
+        "92_VDA_RoofJointCoupon": 0.0,
+        "Bearing_Fit_Coupon": 0.0,
+        "90_VDA_ResinDetailCoupon": 0.0,
+        "Screw_Coupling_A_REFERENCE": 0.0,
+        "Screw_Coupling_B_REFERENCE": 0.0,
+        "Air_Pipe_REFERENCE": 9.99999993922529e-08
+      },
+      "bounds_tolerance_mm": 0.001,
+      "volume_tolerance_mm3": 1e-05,
+      "method": "Actual solids use optimalBoundingBox(False,False). Manifest boxes may retain prior triangulation; allow 1 micrometre only for this local comparison, not for dimensions or collisions."
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit WallThickness single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit WallThickness feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit WallThickness assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to WallThickness",
+      "status": "PASS",
+      "parameter": "WallThickness",
+      "old_cell": "=0.9 mm",
+      "new_value_mm": 1.0,
+      "elapsed_seconds": 141.31613683700562,
+      "measured_changes": [
+        {
+          "measurement": "wall_section_mm",
+          "before": 0.9000000000000021,
+          "after": 1.0000000000000036,
+          "delta": 0.10000000000000142,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "well_substrate_mm",
+          "before": 0.46999999999999886,
+          "after": 0.5700000000000003,
+          "delta": 0.10000000000000142,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": 898.6493300987786
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after WallThickness",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit JointClearance single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit JointClearance feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit JointClearance assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to JointClearance",
+      "status": "PASS",
+      "parameter": "JointClearance",
+      "old_cell": "=0.15 mm",
+      "new_value_mm": 0.2,
+      "elapsed_seconds": 135.19972229003906,
+      "measured_changes": [
+        {
+          "measurement": "roof_body_clearance_mm",
+          "before": 0.14999999999996252,
+          "after": 0.1999999999999854,
+          "delta": 0.05000000000002289,
+          "expected_delta": 0.05,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "floor_width_mm",
+          "before": 33.900000000000006,
+          "after": 33.800000000000004,
+          "delta": -0.10000000000000142,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Structural_Floor": -19.738425196850585,
+        "02_VDA_Roof": -0.24783347147695167
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after JointClearance",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit RoofRise single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit RoofRise feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit RoofRise assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to RoofRise",
+      "status": "PASS",
+      "parameter": "RoofRise",
+      "old_cell": "=6.15 mm",
+      "new_value_mm": 6.25,
+      "elapsed_seconds": 281.35482907295227,
+      "measured_changes": [
+        {
+          "measurement": "roof_eave_z_mm",
+          "before": 41.8969816272966,
+          "after": 41.796981627296596,
+          "delta": -0.10000000000000142,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "roof_crown_z_mm",
+          "before": 49.1469816272966,
+          "after": 49.146981627296626,
+          "delta": 2.842170943040401e-14,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "02_VDA_Roof": 9.889937744464987
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after RoofRise",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellWidth single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellWidth feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellWidth assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to LatchWellWidth",
+      "status": "PASS",
+      "parameter": "LatchWellWidth",
+      "old_cell": "=5.6 mm",
+      "new_value_mm": 5.8,
+      "elapsed_seconds": 138.86028361320496,
+      "measured_changes": [
+        {
+          "measurement": "sliding_well_width_mm",
+          "before": 5.600000000000001,
+          "after": 5.800000000000001,
+          "delta": 0.1999999999999993,
+          "expected_delta": 0.2,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": -1.8046399996928812
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after LatchWellWidth",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit HandbrakeLengthL single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit HandbrakeLengthL feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit HandbrakeLengthL assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to HandbrakeLengthL",
+      "status": "PASS",
+      "parameter": "HandbrakeLengthL",
+      "old_cell": "=38 mm",
+      "new_value_mm": 39.0,
+      "elapsed_seconds": 135.1881012916565,
+      "measured_changes": [
+        {
+          "measurement": "handbrake_left_xmax_mm",
+          "before": 42.0,
+          "after": 43.0,
+          "delta": 1.0,
+          "expected_delta": 1.0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "handbrake_right_volume_mm3",
+          "before": 14.111866699165546,
+          "after": 14.111866699165539,
+          "delta": -7.105427357601002e-15,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Handbrake_L": 0.22999999999996135
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edited document survives save close reopen",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Same-document parameter restoration single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Same-document parameter restoration feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Same-document parameter restoration assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Restoring handbrake parameter in the edited document restores baseline",
+      "status": "PASS",
+      "restored_cell": "=38 mm",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Restored baseline survives save close reopen",
+      "status": "PASS",
+      "differences": [],
+      "trial_file": "/workspace/scratch/727f1756eea4/cad_env/vda_verify/edits/restored_baseline_reopen.FCStd"
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after HandbrakeLengthL",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellDepth single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellDepth feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Edit LatchWellDepth assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Meaningful geometry response to LatchWellDepth",
+      "status": "PASS",
+      "parameter": "LatchWellDepth",
+      "old_cell": "=0.43 mm",
+      "new_value_mm": 0.4,
+      "elapsed_seconds": 139.1773281097412,
+      "measured_changes": [
+        {
+          "measurement": "well_substrate_mm",
+          "before": 0.46999999999999886,
+          "after": 0.49999999999999645,
+          "delta": 0.029999999999997584,
+          "expected_delta": 0.03,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "latch_shaft_l_y_mm",
+          "before": -16.830000000000002,
+          "after": -16.860000000000003,
+          "delta": -0.030000000000001137,
+          "expected_delta": -0.03,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": 6.115200002079291
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Fresh master restores baseline after LatchWellDepth",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Delivered master remains byte-for-byte unchanged",
+      "status": "PASS",
+      "initial_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "final_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf"
+    },
+    {
+      "phase": "parameter edits",
+      "name": "Export manifest geometry remains unchanged during verification",
+      "status": "PASS",
+      "initial_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "final_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "metadata_only_change": false
+    }
+  ],
+  "principal_dimensions": [
+    {
+      "name": "Over headstock structural planes",
+      "measured_mm": 133.98950131233602,
+      "expected_mm": 133.98950131233596,
+      "delta_mm": 5.684341886080802e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Opposed final-solid structural planar faces over 1 mm\u00b2; small fixing caps excluded from the datum",
+      "status": "PASS"
+    },
+    {
+      "name": "Over buffers",
+      "measured_mm": 147.6377952755906,
+      "expected_mm": 147.63779527559055,
+      "delta_mm": 5.684341886080802e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Extreme convex faces of all four final buffer solids",
+      "status": "PASS"
+    },
+    {
+      "name": "Wheelbase",
+      "measured_mm": 82.93963254,
+      "expected_mm": 82.93963254593176,
+      "delta_mm": -5.931752866672468e-09,
+      "tolerance_mm": 1e-05,
+      "method": "Centres of final bearing-cup cylindrical faces",
+      "status": "PASS"
+    },
+    {
+      "name": "Floor height",
+      "measured_mm": 15.7349081364829,
+      "expected_mm": 15.73490813648294,
+      "delta_mm": -3.907985046680551e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Highest plane of final structural floor",
+      "status": "PASS"
+    },
+    {
+      "name": "Roof crown above rail",
+      "measured_mm": 49.1469816272966,
+      "expected_mm": 49.14698162729658,
+      "delta_mm": 1.4210854715202004e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Highest surface of final roof solid",
+      "status": "PASS"
+    },
+    {
+      "name": "Overall roof width",
+      "measured_mm": 35.3280839895013,
+      "expected_mm": 35.32808398950131,
+      "delta_mm": -7.105427357601002e-15,
+      "tolerance_mm": 1e-05,
+      "method": "Lateral extrema of final roof solid",
+      "status": "PASS"
+    },
+    {
+      "name": "Buffer centre height",
+      "measured_mm": 13.6614173228346,
+      "expected_mm": 13.661417322834644,
+      "delta_mm": -4.440892098500626e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Axes of four final buffer-head cylinders",
+      "status": "PASS"
+    },
+    {
+      "name": "Buffer centre spacing",
+      "measured_mm": 22.8346456692913,
+      "expected_mm": 22.834645669291337,
+      "delta_mm": -3.552713678800501e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Transverse axes of final buffer-head cylinders",
+      "status": "PASS"
+    },
+    {
+      "name": "Buffer head diameter",
+      "measured_mm": 5.99737532808399,
+      "expected_mm": 5.997375328083989,
+      "delta_mm": 8.881784197001252e-16,
+      "tolerance_mm": 1e-05,
+      "method": "Final head cylindrical face, not the parameter cell",
+      "status": "PASS"
+    },
+    {
+      "name": "Central closed-door division span",
+      "measured_mm": 65.3280839895013,
+      "expected_mm": 65.32808398950131,
+      "delta_mm": -1.4210854715202004e-14,
+      "tolerance_mm": 1e-05,
+      "method": "Final solid groove centres; doors are closed, so this is not a physical open-door aperture test",
+      "status": "PASS"
+    }
+  ],
+  "critical_spot_checks": [
+    {
+      "feature": "Plain shell wall",
+      "measured_mm": 0.9000000000000021,
+      "expected_mm": 0.9,
+      "tolerance_mm": 1e-05,
+      "method": "Final body intersection at X10, Z floor+11.13",
+      "status": "PASS"
+    },
+    {
+      "feature": "Remaining substrate behind sliding well",
+      "measured_mm": 0.46999999999999886,
+      "expected_mm": 0.47,
+      "tolerance_mm": 1e-05,
+      "method": "Final body line across well back near its upper edge, clear of handles",
+      "status": "PASS"
+    },
+    {
+      "feature": "Radial roof wall at crown",
+      "measured_mm": 0.7999999999999972,
+      "expected_mm": 0.8,
+      "tolerance_mm": 1e-05,
+      "method": "Final roof intersection at X0,Y0",
+      "status": "PASS"
+    },
+    {
+      "feature": "Roof minimum mating clearance",
+      "measured_mm": 0.14999999999996233,
+      "expected_mm": 0.15,
+      "tolerance_mm": 1e-05,
+      "method": "Exact final-solid minimum distance",
+      "status": "PASS"
+    },
+    {
+      "feature": "Buffer peg/socket radial clearance",
+      "measured_mm": 0.15000000000000002,
+      "expected_mm": 0.15,
+      "tolerance_mm": 1e-05,
+      "method": "Final cylindrical socket and peg radii",
+      "status": "PASS"
+    },
+    {
+      "feature": "Captive nut per-flat allowance",
+      "measured_mm": 0.1499999999999999,
+      "expected_mm": 0.15,
+      "tolerance_mm": 1e-05,
+      "method": "Final hex pocket flat-to-flat opening versus nominal 3.2 mm bought nut",
+      "status": "PASS"
+    },
+    {
+      "feature": "Static rotor to assumed rotating wheel gap",
+      "measured_mm": 0.30000000000000426,
+      "expected_mm": 0.3,
+      "tolerance_mm": 1e-05,
+      "method": "Final rotor inner planar face versus assumed bought wheel outer plane Y9.75",
+      "status": "PASS"
+    },
+    {
+      "feature": "Rotor bore to nominal bearing-flange radial allowance",
+      "measured_mm": 0.09999999999999987,
+      "expected_mm": 0.1,
+      "tolerance_mm": 1e-05,
+      "method": "Final rotor bore radius versus model bearing-flange seat radius; actual bought flange unmeasured",
+      "status": "PASS"
+    }
+  ],
+  "baseline_components": {
+    "01_VDA_Body": {
+      "object_name": "VDA_BodyShell",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8838.593609470769,
+      "bbox_mm": [
+        -66.99475065616801,
+        -17.520000000000003,
+        15.7149081364829,
+        66.99475065616802,
+        17.52,
+        48.19698162729662
+      ]
+    },
+    "02_VDA_Roof": {
+      "object_name": "VDA_RemovableRoof",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4192.967598477515,
+      "bbox_mm": [
+        -67.244750656168,
+        -17.66404199475065,
+        41.8969816272966,
+        67.244750656168,
+        17.66404199475065,
+        49.1469816272966
+      ]
+    },
+    "Bearing_Block_AL": {
+      "object_name": "BearingBlockAL",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.62911817691153,
+      "bbox_mm": [
+        -43.6698162729659,
+        -13.65,
+        3.55,
+        -36.7198162729659,
+        -10.25,
+        14.2349081364829
+      ]
+    },
+    "Bearing_Block_AR": {
+      "object_name": "BearingBlockAR",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.62911817691162,
+      "bbox_mm": [
+        -43.6698162729659,
+        10.25,
+        3.55,
+        -36.7198162729659,
+        13.65,
+        14.2349081364829
+      ]
+    },
+    "Bearing_Block_BL": {
+      "object_name": "BearingBlockBL",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.6291181769115,
+      "bbox_mm": [
+        39.2698162729659,
+        -13.65,
+        3.55,
+        46.2198162729659,
+        -10.25,
+        14.2349081364829
+      ]
+    },
+    "Bearing_Block_BR": {
+      "object_name": "BearingBlockBR",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 161.62911817691162,
+      "bbox_mm": [
+        39.2698162729659,
+        10.25,
+        3.55,
+        46.2198162729659,
+        13.65,
+        14.2349081364829
+      ]
+    },
+    "Structural_Floor": {
+      "object_name": "FloorAndPipeSeats",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6650.935779028334,
+      "bbox_mm": [
+        -65.79475065616799,
+        -16.950000000000003,
+        12.8599081364829,
+        65.79475065616799,
+        16.950000000000003,
+        15.7349081364829
+      ]
+    },
+    "Solebar_L": {
+      "object_name": "DetailedSolebarL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 358.2017480314947,
+      "bbox_mm": [
+        -65.64475065616799,
+        -16.950000000000003,
+        9.634908136482938,
+        65.64475065616799,
+        -14.749999999999998,
+        14.2349081364829
+      ]
+    },
+    "Solebar_R": {
+      "object_name": "DetailedSolebarR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 358.20174803149405,
+      "bbox_mm": [
+        -65.64475065616799,
+        14.750000000000002,
+        9.634908136482938,
+        65.64475065616799,
+        16.950000000000006,
+        14.2349081364829
+      ]
+    },
+    "Suspension_AL": {
+      "object_name": "SuspensionDetailAL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 124.20921163338899,
+      "bbox_mm": [
+        -57.9698162729659,
+        -15.93,
+        3.85,
+        -24.9698162729659,
+        -13.799999999999955,
+        14.2349081364829
+      ]
+    },
+    "Suspension_AR": {
+      "object_name": "SuspensionDetailAR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 124.20921153209902,
+      "bbox_mm": [
+        -57.9698162729659,
+        13.799999999999955,
+        3.85,
+        -24.9698162729659,
+        15.93,
+        14.2349081364829
+      ]
+    },
+    "Suspension_BL": {
+      "object_name": "SuspensionDetailBL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 124.20921163583282,
+      "bbox_mm": [
+        24.9698162729659,
+        -15.93,
+        3.85,
+        57.9698162729659,
+        -13.799999999999994,
+        14.2349081364829
+      ]
+    },
+    "Suspension_BR": {
+      "object_name": "SuspensionDetailBR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 124.20921153458345,
+      "bbox_mm": [
+        24.9698162729659,
+        13.8,
+        3.85,
+        57.9698162729659,
+        15.93,
+        14.2349081364829
+      ]
+    },
+    "Headstock_A": {
+      "object_name": "HeadstockA",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 172.13139669168484,
+      "bbox_mm": [
+        -66.99475065616804,
+        -17.100000000000005,
+        10.6,
+        -65.79475065616799,
+        17.099999999999994,
+        15.734908136482966
+      ]
+    },
+    "Hydraulic_Buffer_AL": {
+      "object_name": "HydraulicBufferAL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.108308261986856,
+      "bbox_mm": [
+        -73.8188976377953,
+        -14.416010498687646,
+        10.662729658792605,
+        -66.09475065616799,
+        -8.418635170603656,
+        16.660104986876597
+      ]
+    },
+    "Hydraulic_Buffer_AR": {
+      "object_name": "HydraulicBufferAR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.10830826198688,
+      "bbox_mm": [
+        -73.8188976377953,
+        8.418635170603656,
+        10.662729658792605,
+        -66.09475065616799,
+        14.416010498687646,
+        16.660104986876597
+      ]
+    },
+    "Headstock_B": {
+      "object_name": "HeadstockB",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 172.1313966916935,
+      "bbox_mm": [
+        65.79475065616795,
+        -17.100000000000005,
+        10.6,
+        66.994750656168,
+        17.099999999999994,
+        15.734908136482966
+      ]
+    },
+    "Hydraulic_Buffer_BL": {
+      "object_name": "HydraulicBufferBL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.10830813371639,
+      "bbox_mm": [
+        66.09475065616799,
+        -14.416010498687646,
+        10.662729658792532,
+        73.8188976377953,
+        -8.418635170603656,
+        16.660104986876664
+      ]
+    },
+    "Hydraulic_Buffer_BR": {
+      "object_name": "HydraulicBufferBR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.108308133716385,
+      "bbox_mm": [
+        66.09475065616799,
+        8.418635170603656,
+        10.662729658792532,
+        73.8188976377953,
+        14.416010498687646,
+        16.660104986876664
+      ]
+    },
+    "Disc_Brakes_A": {
+      "object_name": "DiscBrakeAssemblyA",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 44.337867984158876,
+      "bbox_mm": [
+        -46.0698162729659,
+        -11.6,
+        1.1500000000000004,
+        -33.3698162729659,
+        11.6,
+        14.2349081364829
+      ]
+    },
+    "Disc_Brakes_B": {
+      "object_name": "DiscBrakeAssemblyB",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 44.33786798415882,
+      "bbox_mm": [
+        36.8698162729659,
+        -11.6,
+        1.1500000000000004,
+        49.5698162729659,
+        11.6,
+        14.2349081364829
+      ]
+    },
+    "Handbrake_L": {
+      "object_name": "HandbrakeDetailL",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.111866699165676,
+      "bbox_mm": [
+        3.35,
+        -17.35,
+        5.35,
+        42.0,
+        -16.1,
+        14.2349081364829
+      ]
+    },
+    "Handbrake_R": {
+      "object_name": "HandbrakeDetailR",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 14.111866699165546,
+      "bbox_mm": [
+        -42.0,
+        16.1,
+        5.35,
+        -3.35,
+        17.350000000000005,
+        14.2349081364829
+      ]
+    },
+    "Air_Reservoir": {
+      "object_name": "ReservoirWithMounts",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.78417549986833,
+      "bbox_mm": [
+        -11.8,
+        -4.0,
+        8.25,
+        -8.200000000000001,
+        4.0,
+        14.2349081364829
+      ]
+    },
+    "Brake_Cylinder": {
+      "object_name": "AirBrakeCylinder",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 41.78484158536633,
+      "bbox_mm": [
+        10.0,
+        -1.5,
+        8.7,
+        18.7,
+        1.5,
+        14.2349081364829
+      ]
+    },
+    "91_VDA_BodyJointCoupon": {
+      "object_name": "_1_VDA_BodyJointCoupon",
+      "type_id": "Part::Common",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1759.926221978794,
+      "bbox_mm": [
+        52.99475065616799,
+        -17.5150001,
+        15.7349081364829,
+        66.99475065616802,
+        17.5150001,
+        48.19698162729662
+      ]
+    },
+    "92_VDA_RoofJointCoupon": {
+      "object_name": "_2_VDA_RoofJointCoupon",
+      "type_id": "Part::Common",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 471.33971266504835,
+      "bbox_mm": [
+        52.99475065616799,
+        -17.66404199475065,
+        41.8969816272966,
+        67.244750656168,
+        17.664041994750654,
+        49.146981627296626
+      ]
+    },
+    "Bearing_Fit_Coupon": {
+      "object_name": "BearingTrialCoupon",
+      "type_id": "Part::Cut",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 709.531706582135,
+      "bbox_mm": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ]
+    },
+    "90_VDA_ResinDetailCoupon": {
+      "object_name": "VDA_ResinDetailCoupon",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 564.782351559434,
+      "bbox_mm": [
+        -15.0,
+        -7.5,
+        0.0,
+        15.0,
+        7.5,
+        4.1899999999999995
+      ]
+    },
+    "Screw_Coupling_A_REFERENCE": {
+      "object_name": "BoughtScrewCouplingReferenceA",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.0644357849107715,
+      "bbox_mm": [
+        -69.84475065616799,
+        -1.0000001,
+        5.7614173228346,
+        -66.34475065616799,
+        1.0000001,
+        14.8114173228346
+      ]
+    },
+    "Screw_Coupling_B_REFERENCE": {
+      "object_name": "BoughtScrewCouplingReferenceB",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.064435719709615,
+      "bbox_mm": [
+        66.34475065616799,
+        -1.0000001,
+        5.7614173228346,
+        69.84475065616799,
+        1.0000001,
+        14.8114173228346
+      ]
+    },
+    "Air_Pipe_REFERENCE": {
+      "object_name": "AirBoughtPipeReference",
+      "type_id": "Part::MultiFuse",
+      "null": false,
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.30504179919641,
+      "bbox_mm": [
+        -69.769750756168,
+        4.224999899999999,
+        8.5,
+        69.769750656168,
+        4.775000100000001,
+        14.0099081364829
+      ]
+    }
+  },
+  "parameter_edits": [
+    {
+      "parameter": "WallThickness",
+      "old_cell": "=0.9 mm",
+      "new_value_mm": 1.0,
+      "elapsed_seconds": 141.31613683700562,
+      "measured_changes": [
+        {
+          "measurement": "wall_section_mm",
+          "before": 0.9000000000000021,
+          "after": 1.0000000000000036,
+          "delta": 0.10000000000000142,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "well_substrate_mm",
+          "before": 0.46999999999999886,
+          "after": 0.5700000000000003,
+          "delta": 0.10000000000000142,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": 898.6493300987786
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "JointClearance",
+      "old_cell": "=0.15 mm",
+      "new_value_mm": 0.2,
+      "elapsed_seconds": 135.19972229003906,
+      "measured_changes": [
+        {
+          "measurement": "roof_body_clearance_mm",
+          "before": 0.14999999999996252,
+          "after": 0.1999999999999854,
+          "delta": 0.05000000000002289,
+          "expected_delta": 0.05,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "floor_width_mm",
+          "before": 33.900000000000006,
+          "after": 33.800000000000004,
+          "delta": -0.10000000000000142,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Structural_Floor": -19.738425196850585,
+        "02_VDA_Roof": -0.24783347147695167
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "RoofRise",
+      "old_cell": "=6.15 mm",
+      "new_value_mm": 6.25,
+      "elapsed_seconds": 281.35482907295227,
+      "measured_changes": [
+        {
+          "measurement": "roof_eave_z_mm",
+          "before": 41.8969816272966,
+          "after": 41.796981627296596,
+          "delta": -0.10000000000000142,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "roof_crown_z_mm",
+          "before": 49.1469816272966,
+          "after": 49.146981627296626,
+          "delta": 2.842170943040401e-14,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "02_VDA_Roof": 9.889937744464987
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "LatchWellWidth",
+      "old_cell": "=5.6 mm",
+      "new_value_mm": 5.8,
+      "elapsed_seconds": 138.86028361320496,
+      "measured_changes": [
+        {
+          "measurement": "sliding_well_width_mm",
+          "before": 5.600000000000001,
+          "after": 5.800000000000001,
+          "delta": 0.1999999999999993,
+          "expected_delta": 0.2,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": -1.8046399996928812
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "HandbrakeLengthL",
+      "old_cell": "=38 mm",
+      "new_value_mm": 39.0,
+      "elapsed_seconds": 135.1881012916565,
+      "measured_changes": [
+        {
+          "measurement": "handbrake_left_xmax_mm",
+          "before": 42.0,
+          "after": 43.0,
+          "delta": 1.0,
+          "expected_delta": 1.0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "handbrake_right_volume_mm3",
+          "before": 14.111866699165546,
+          "after": 14.111866699165539,
+          "delta": -7.105427357601002e-15,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Handbrake_L": 0.22999999999996135
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "LatchWellDepth",
+      "old_cell": "=0.43 mm",
+      "new_value_mm": 0.4,
+      "elapsed_seconds": 139.1773281097412,
+      "measured_changes": [
+        {
+          "measurement": "well_substrate_mm",
+          "before": 0.46999999999999886,
+          "after": 0.49999999999999645,
+          "delta": 0.029999999999997584,
+          "expected_delta": 0.03,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "latch_shaft_l_y_mm",
+          "before": -16.830000000000002,
+          "after": -16.860000000000003,
+          "delta": -0.030000000000001137,
+          "expected_delta": -0.03,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VDA_Body": 6.115200002079291
+      },
+      "opposite_handbrake_unchanged": true
+    }
+  ],
+  "running_envelopes": [
+    {
+      "envelope": "Axle_0",
+      "kind": "shaft",
+      "nearest_mm": 0.07499999703410509,
+      "nearest_component": "Bearing_Block_AL",
+      "intersections": []
+    },
+    {
+      "envelope": "Wheel_0_-1",
+      "kind": "wheel",
+      "nearest_mm": 0.3000000000000007,
+      "nearest_component": "Disc_Brakes_A",
+      "intersections": []
+    },
+    {
+      "envelope": "Flange_0_-1",
+      "kind": "flange",
+      "nearest_mm": 1.7349081364829004,
+      "nearest_component": "Structural_Floor",
+      "intersections": []
+    },
+    {
+      "envelope": "Wheel_0_1",
+      "kind": "wheel",
+      "nearest_mm": 0.3000000000000007,
+      "nearest_component": "Disc_Brakes_A",
+      "intersections": []
+    },
+    {
+      "envelope": "Flange_0_1",
+      "kind": "flange",
+      "nearest_mm": 1.7349081364829004,
+      "nearest_component": "Structural_Floor",
+      "intersections": []
+    },
+    {
+      "envelope": "Axle_1",
+      "kind": "shaft",
+      "nearest_mm": 0.07499999808127172,
+      "nearest_component": "Bearing_Block_BR",
+      "intersections": []
+    },
+    {
+      "envelope": "Wheel_1_-1",
+      "kind": "wheel",
+      "nearest_mm": 0.3000000000000007,
+      "nearest_component": "Disc_Brakes_B",
+      "intersections": []
+    },
+    {
+      "envelope": "Flange_1_-1",
+      "kind": "flange",
+      "nearest_mm": 1.7349081364829004,
+      "nearest_component": "Structural_Floor",
+      "intersections": []
+    },
+    {
+      "envelope": "Wheel_1_1",
+      "kind": "wheel",
+      "nearest_mm": 0.3000000000000007,
+      "nearest_component": "Disc_Brakes_B",
+      "intersections": []
+    },
+    {
+      "envelope": "Flange_1_1",
+      "kind": "flange",
+      "nearest_mm": 1.7349081364829004,
+      "nearest_component": "Structural_Floor",
+      "intersections": []
+    }
+  ],
+  "exchange": {
+    "report": "evidence/independent_exports.json",
+    "sha256": "5368f78be6640372aa26307d20b8e74efebd7da68314e5d8e258615d73a8d597",
+    "status": "PASS",
+    "individual_stls": 29,
+    "step_solids": 25,
+    "geometry_only_3mf_layouts": 3,
+    "finished_utc": "2026-11-25T02:09:25Z"
+  },
+  "source_reproduction": {
+    "report": "evidence/source_reproduction.json",
+    "sha256": "960e429e68d52d6c5c724ae9bd71d5f9c827ffde2a455bd9f320229b5e898027",
+    "status": "PASS"
+  },
+  "visual_inventory": {
+    "report": "evidence/visual_feature_inventory.json",
+    "sha256": "1d27f1870b7443de685ad757bf76ae27c6b6d959f1dd506d07f3dbf3c349a883",
+    "status": "PASS within stated evidence coverage"
+  },
+  "detailed_native_reports": [
+    {
+      "file": "evidence/native_fit_checks.json",
+      "sha256": "2435d62a6d17415217cd2155dafc4026eef264c220cc2bb73c304a70c185e7d1"
+    },
+    {
+      "file": "evidence/native_parameter_edits.json",
+      "sha256": "785207be4337f8377f117b26342209a2f12b295ee3d042957bff76ba5e40b6a2"
+    }
+  ],
+  "resolved_design_findings": [
+    {
+      "finding": "Upper door runners overlapped the roof by 7.589847 mm\u00b3 in the first fit audit.",
+      "correction": "The final detailed body clips to the shared native roof-clearance cylinder.",
+      "final_result": "Zero body/roof common volume and measured 0.15 mm minimum clearance."
+    },
+    {
+      "finding": "Each nominal body cap head intersected its suspension by 0.349484 mm\u00b3.",
+      "correction": "Hidden head reliefs, 0.80 mm floor tabs with retained outer material, and open upper-hanger notches preserve the screw pattern.",
+      "final_result": "All eight nominal cap heads are clear; body heads have 0.15 mm minimum suspension clearance."
+    }
+  ],
+  "validation_method_notes": [
+    "Analytic bounds use optimalBoundingBox(False,False). The stored meshed suspension bounds expand outward by at most 0.000402371 mm; a 0.001 mm allowance applies only to manifest-box comparison. Native volumes agree; dimension and collision gates retain their original tolerances.",
+    "The bearing-head locator was corrected to identify the actual 1.9 mm bearing screw holes, separately from the 1.8 mm body fixing holes. The final complete collision phase reran and passed.",
+    "Dense mesh volumes use a centred double-precision signed-tetrahedral sum. This avoids the native mesh accumulator drift caused by translating a million-facet shell into a plate layout.",
+    "The final manifest metadata was bound to the master after the first base phase began. Final geometry matching, manifest geometry stability and the fixed final master hash were confirmed by the subsequent edit, fit, export and reproduction records."
+  ],
+  "reference_limits": [
+    "Only one useful dated side photograph of 210283 was retrieved.",
+    "Neither full end nor opposite side of 210283 has been individually verified.",
+    "Exact small stencils, roof seams, hidden brake piping and complete fastener schedules remain unresolved."
+  ],
+  "physical_trials": {
+    "status": "NOT RUN",
+    "items": [
+      "Resin and FDM physical printing",
+      "Slicer supports/layers and machine-specific jobs",
+      "Cure/shrink compensation",
+      "Actual bearing and pinpoint-wheel measurements",
+      "Bearing fit and axle endplay",
+      "Physical screw/tool access and adhesive serviceability",
+      "Rolling, curves and coupling trials"
+    ]
+  },
+  "gui_scope": "Native geometry reopened headlessly. Saved display/camera metadata is checked in view_configuration.json; direct GUI appearance/opening inspection is NOT RUN. Final delivered mesh views were inspected separately.",
+  "spot_check_limit": "Selected critical thickness and interface locations were measured; this is not a global minimum-thickness audit or a printer-accuracy certification."
+}

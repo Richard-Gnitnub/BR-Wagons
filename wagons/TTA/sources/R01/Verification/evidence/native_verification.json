@@ -1,0 +1,5146 @@
+{
+  "model": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/CAD/TTA_TT077A_R01.FCStd",
+  "model_sha256": "61ee508e918d963ba4feb0bdf1551ab6369c497c5fa22427dbd491fd37586568",
+  "manifest_sha256": "106ce6d0aed31ba138c20f5f4bd105de653568374bd69e3129cd07ab9ff4a620",
+  "freecad_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "exceptions": [],
+  "pass_scope": "Native solid validity, link identity, parameter propagation/restoration and requested export readback. Assembly overlaps require a separate engineering judgement.",
+  "initial_error_states": [],
+  "parameters": {
+    "Wheelbase": {
+      "cell": "B6",
+      "contents": "65.6167979",
+      "value_mm": 65.6167979,
+      "unit_type": "Dimensionless"
+    },
+    "TankDiameter": {
+      "cell": "B12",
+      "contents": "35.43307087",
+      "value_mm": 35.43307087,
+      "unit_type": "Dimensionless"
+    },
+    "TankWall": {
+      "cell": "B16",
+      "contents": "1",
+      "value_mm": 1.0,
+      "unit_type": "Dimensionless"
+    },
+    "JointClearance": {
+      "cell": "B18",
+      "contents": "0.15",
+      "value_mm": 0.15,
+      "unit_type": "Dimensionless"
+    },
+    "BearingBore": {
+      "cell": "B27",
+      "contents": "2",
+      "value_mm": 2.0,
+      "unit_type": "Dimensionless"
+    },
+    "ExplodeGap": {
+      "cell": "B40",
+      "contents": "20",
+      "value_mm": 20.0,
+      "unit_type": "Dimensionless"
+    }
+  },
+  "components": [
+    {
+      "source_name": "Underframe",
+      "type": "Part::Cut",
+      "role": "frame",
+      "quantity": 1,
+      "null": false,
+      "volume": 1363.8115230770827,
+      "area": 4336.509617066704,
+      "bounds": [
+        -51.837270350000004,
+        -16.01049869,
+        11.9,
+        51.83727035,
+        16.01049869,
+        16.45
+      ],
+      "centre": [
+        -1.0236563803710717e-13,
+        0.013572129155524826,
+        14.291605500451796
+      ],
+      "solids": 1,
+      "faces": 94,
+      "edges": 296,
+      "vertices": 200,
+      "vertex_position_signature": "d044f2737b850e8371bc653290df9d071dc0ebaadbf2ffd1934caaeaaf44a7ef",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "TankBarrel",
+      "type": "Part::Cut",
+      "role": "resin",
+      "quantity": 1,
+      "null": false,
+      "volume": 9336.462252973026,
+      "area": 18953.53770069985,
+      "bounds": [
+        -43.17585301900001,
+        -17.786535435,
+        13.709527554999998,
+        43.17585301900001,
+        17.786535435,
+        50.612598424999995
+      ],
+      "centre": [
+        -9.351819077783784e-06,
+        2.3595684019350653e-07,
+        31.519834831179526
+      ],
+      "solids": 1,
+      "faces": 16,
+      "edges": 31,
+      "vertices": 20,
+      "vertex_position_signature": "bfe5e2f5e5ffefc979dbc3638b486aea8639144f83f0721f0c2ebd271b653fa1",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "TankEndCap",
+      "type": "Part::MultiFuse",
+      "role": "resin",
+      "quantity": 2,
+      "null": false,
+      "volume": 1412.2761235285252,
+      "area": 2966.047880203886,
+      "bounds": [
+        -5.796233017604925,
+        -35.433070869999995,
+        13.779527554999994,
+        11.592466035209853,
+        17.716535435000004,
+        49.212598424999996
+      ],
+      "centre": [
+        3.0208194749772894,
+        0.00020787422558375814,
+        31.493998515685096
+      ],
+      "solids": 1,
+      "faces": 9,
+      "edges": 13,
+      "vertices": 10,
+      "vertex_position_signature": "3657f91d05f152f34855781871cb0c5b923dfddfee8d154680ab1070539e46c4",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "TankCradle",
+      "type": "Part::Cut",
+      "role": "frame",
+      "quantity": 1,
+      "null": false,
+      "volume": 1748.0431293281276,
+      "area": 5265.388036043911,
+      "bounds": [
+        -43.925853019,
+        -15.210498689999998,
+        12.899527554999999,
+        43.92585301900001,
+        15.210498689999998,
+        18.350000000000023
+      ],
+      "centre": [
+        -1.1171366800437361e-08,
+        1.4640644303034493e-08,
+        15.030813689839464
+      ],
+      "solids": 1,
+      "faces": 281,
+      "edges": 1039,
+      "vertices": 760,
+      "vertex_position_signature": "5481ce525cff38846ae037c413c95e29e8504039b1d8450bb11badaf81e1bc28",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "PedestalSuspension",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 2,
+      "null": false,
+      "volume": 195.61834848498734,
+      "area": 808.5918865122538,
+      "bounds": [
+        -40.30839895,
+        13.860498689999998,
+        2.2,
+        40.30839895,
+        16.01049869,
+        12.500000000000009
+      ],
+      "centre": [
+        -4.283378975614872e-14,
+        14.99664714662371,
+        8.076875044929269
+      ],
+      "solids": 1,
+      "faces": 174,
+      "edges": 488,
+      "vertices": 328,
+      "vertex_position_signature": "d147ab6c31c5fb9dfd54926c686890be953908ef9d4c1427c70fb70ca1245fd8",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "BearingCarrier",
+      "type": "Part::Cut",
+      "role": "fdm",
+      "quantity": 4,
+      "null": false,
+      "volume": 167.5312977763376,
+      "area": 243.62312778430143,
+      "bounds": [
+        -3.5,
+        11.1,
+        3.8,
+        3.5,
+        15.710498689999998,
+        14.5
+      ],
+      "centre": [
+        1.5473949028680487e-16,
+        12.590237545558002,
+        8.538820404781301
+      ],
+      "solids": 1,
+      "faces": 15,
+      "edges": 38,
+      "vertices": 26,
+      "vertex_position_signature": "79e45005e0439a5139ca141fbcd14ca5f809054d29e6a5e410c2c284e4b244b0",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "AccessLadders",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 107.83770596653818,
+      "area": 666.676880125804,
+      "bounds": [
+        -55.080088199572245,
+        -17.241535435,
+        8.0,
+        -43.175853019,
+        17.896535435,
+        49.392598425
+      ],
+      "centre": [
+        -48.51245942209409,
+        -0.14006082994630717,
+        32.44532447827653
+      ],
+      "solids": 1,
+      "faces": 116,
+      "edges": 350,
+      "vertices": 236,
+      "vertex_position_signature": "2aa74d7eb1c7c0b05776de0ff850aae887b5704c8b78b50fca9e9ca235e8ef58",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "RoofWalkway",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 84.40091996174715,
+      "area": 616.9449107344411,
+      "bounds": [
+        -46.66876640500001,
+        -6.1,
+        46.621320125206616,
+        14.0,
+        6.1,
+        50.01259842500003
+      ],
+      "centre": [
+        -13.771050059784756,
+        1.2794938162101717,
+        49.70532730194148
+      ],
+      "solids": 1,
+      "faces": 356,
+      "edges": 1062,
+      "vertices": 708,
+      "vertex_position_signature": "662c35fd5584f62ccb7163be55b3b23fa357d434c26aabc56db1f4d61c9a8e2f",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "SingleActionManlid",
+      "type": "Part::MultiFuse",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 37.33638548843013,
+      "area": 113.41762879131463,
+      "bounds": [
+        -4.6,
+        -3.55,
+        49.962598424999996,
+        3.9,
+        3.55,
+        51.66259842499999
+      ],
+      "centre": [
+        0.02979235517519655,
+        -3.7637768457271684e-08,
+        50.67711936438772
+      ],
+      "solids": 1,
+      "faces": 32,
+      "edges": 91,
+      "vertices": 62,
+      "vertex_position_signature": "2464e0758c09b405d1b29e31fd1b2f32d5f7b83a8804d1b465f0a426998a2bbc",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "MushroomVent",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 4.828216403706761,
+      "area": 23.055960361666905,
+      "bounds": [
+        -10.8,
+        -1.3,
+        49.19361162871295,
+        -8.2,
+        1.3,
+        50.612598425
+      ],
+      "centre": [
+        -9.500000058953017,
+        1.4640354608010831e-09,
+        50.054851404534446
+      ],
+      "solids": 1,
+      "faces": 9,
+      "edges": 12,
+      "vertices": 8,
+      "vertex_position_signature": "639d9490faa0ccc8c810eccfb12094f12b558d8eb631ee295d9b81a261f5f74d",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "AuxiliaryRoofCover",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 4.190616995844941,
+      "area": 22.467990843135574,
+      "bounds": [
+        7.9999999999999964,
+        -1.2000000000000048,
+        49.17191170568012,
+        11.400000000000006,
+        1.2000000000000048,
+        49.712598424999996
+      ],
+      "centre": [
+        9.700000000000003,
+        -1.8420483693725787e-16,
+        49.45567720657522
+      ],
+      "solids": 1,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "vertex_position_signature": "5d0068e0a9dc6da3fe37a902370d93ed84d585e1db99d51b576f46f93bdc8c34",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "HydraulicBuffer",
+      "type": "Part::MultiFuse",
+      "role": "buffer",
+      "quantity": 4,
+      "null": false,
+      "volume": 54.9792257317256,
+      "area": 148.19356534762048,
+      "bounds": [
+        0.0,
+        -2.664041995,
+        -2.664041995,
+        8.13648294,
+        2.664041995,
+        2.664041995
+      ],
+      "centre": [
+        3.741772204467638,
+        -1.7544185749511915e-17,
+        -6.46192017351459e-17
+      ],
+      "solids": 1,
+      "faces": 28,
+      "edges": 45,
+      "vertices": 30,
+      "vertex_position_signature": "87848b292b6ba65d001497892bd64abd598f0f6075fccbe2829c372ee8fee3ed",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "BrakeLever_L",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 10.634726541729762,
+      "area": 69.32220265310016,
+      "bounds": [
+        -39.808398950000004,
+        -17.160498689999997,
+        7.0,
+        -18.808398949999994,
+        -15.91049869,
+        14.3
+      ],
+      "centre": [
+        -30.339731600021597,
+        -16.32983595310587,
+        12.310369814302229
+      ],
+      "solids": 1,
+      "faces": 21,
+      "edges": 57,
+      "vertices": 38,
+      "vertex_position_signature": "6cd602650b6c3d6bc1d0a211128a68530093f8d4957135f36e454aa6839f1ec8",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "BrakeLever_R",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 10.634726541729844,
+      "area": 69.32220265310049,
+      "bounds": [
+        18.808398949999994,
+        15.910498689999997,
+        7.0,
+        39.80839895000002,
+        17.160498689999997,
+        14.3
+      ],
+      "centre": [
+        30.3397316000216,
+        16.329835953105864,
+        12.310369814302232
+      ],
+      "solids": 1,
+      "faces": 21,
+      "edges": 57,
+      "vertices": 38,
+      "vertex_position_signature": "5d1fc9a36d8751be377170b8921d237991af13ed7fa87bf1c0294b3499e691c2",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "AirAndDischargeGear",
+      "type": "Part::Cut",
+      "role": "dark",
+      "quantity": 1,
+      "null": false,
+      "volume": 406.15532860185556,
+      "area": 896.7481531468374,
+      "bounds": [
+        -11.5,
+        -14.710498689999998,
+        7.500000000000001,
+        11.5,
+        14.710498689999998,
+        14.100000000000001
+      ],
+      "centre": [
+        0.25181115542639754,
+        -0.651298650295635,
+        10.585188909729736
+      ],
+      "solids": 1,
+      "faces": 72,
+      "edges": 216,
+      "vertices": 146,
+      "vertex_position_signature": "15dce710886e9f57b705bca3d4ee97f04c8bac77a47aa1c7532b3ed85a44dc2e",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "BrakeShoeSet",
+      "type": "Part::MultiFuse",
+      "role": "dark",
+      "quantity": 2,
+      "null": false,
+      "volume": 48.733381889599784,
+      "area": 261.30219159999996,
+      "bounds": [
+        -8.14671916,
+        -11.025,
+        4.8,
+        8.14671916,
+        11.025,
+        12.4
+      ],
+      "centre": [
+        1.1739989187795283,
+        -1.6329830461061148e-14,
+        9.40213675098837
+      ],
+      "solids": 1,
+      "faces": 52,
+      "edges": 132,
+      "vertices": 88,
+      "vertex_position_signature": "ff7ab3208b5bc9d3e03977a1b7275e45c3be3321cce80c1d96eaa873dc79626a",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    },
+    {
+      "source_name": "FitCoupon",
+      "type": "Part::Cut",
+      "role": "fdm",
+      "quantity": 1,
+      "null": false,
+      "volume": 1343.96151257976,
+      "area": 1190.8685726186095,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        30.0,
+        12.0,
+        4.0
+      ],
+      "centre": [
+        14.980504737311525,
+        6.1158495466235845,
+        1.9802943567789182
+      ],
+      "solids": 1,
+      "faces": 18,
+      "edges": 36,
+      "vertices": 24,
+      "vertex_position_signature": "69a74cdc40ea1064f2a2e3a8057617399f0f14d4aa2b80886f3f807f5bf74c58",
+      "signature_quantisation_mm": 1e-05,
+      "valid": true,
+      "single_solid": true,
+      "pass": true
+    }
+  ],
+  "links": {
+    "links": [
+      {
+        "name": "A_Underframe",
+        "source_name": "Underframe",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 1363.8115230770827,
+        "area": 4336.509617066704,
+        "bounds": [
+          -51.837270350000004,
+          -16.01049869,
+          11.9,
+          51.83727035,
+          16.01049869,
+          16.45
+        ],
+        "centre": [
+          -1.0236563803710717e-13,
+          0.013572129155524826,
+          14.291605500451796
+        ],
+        "solids": 1,
+        "faces": 94,
+        "edges": 296,
+        "vertices": 200,
+        "vertex_position_signature": "d044f2737b850e8371bc653290df9d071dc0ebaadbf2ffd1934caaeaaf44a7ef",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Underframe",
+        "source_name": "Underframe",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 1363.8115230770832,
+        "area": 4336.509617066704,
+        "bounds": [
+          -51.837270350000004,
+          -16.01049869,
+          3.9000000000000004,
+          51.83727035,
+          16.01049869,
+          8.45
+        ],
+        "centre": [
+          -8.50268328972714e-14,
+          0.013572129155519487,
+          6.291605500451845
+        ],
+        "solids": 1,
+        "faces": 94,
+        "edges": 296,
+        "vertices": 200,
+        "vertex_position_signature": "4438892db9ed193641763142554a98855cf4c53ada330876e23e1ed5261558d3",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_TankBarrel",
+        "source_name": "TankBarrel",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 9336.462252973026,
+        "area": 18953.53770069985,
+        "bounds": [
+          -43.17585301900001,
+          -17.786535435,
+          13.709527554999998,
+          43.17585301900001,
+          17.786535435,
+          50.612598424999995
+        ],
+        "centre": [
+          -9.351819077783784e-06,
+          2.3595684019350653e-07,
+          31.519834831179526
+        ],
+        "solids": 1,
+        "faces": 16,
+        "edges": 31,
+        "vertices": 20,
+        "vertex_position_signature": "bfe5e2f5e5ffefc979dbc3638b486aea8639144f83f0721f0c2ebd271b653fa1",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_TankBarrel",
+        "source_name": "TankBarrel",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 9336.462252973019,
+        "area": 18953.53770069985,
+        "bounds": [
+          -43.17585301900001,
+          -17.786535435,
+          35.709527554999994,
+          43.17585301900001,
+          17.786535435,
+          72.612598425
+        ],
+        "centre": [
+          -9.351819071549345e-06,
+          2.3595684250886808e-07,
+          53.5198348311795
+        ],
+        "solids": 1,
+        "faces": 16,
+        "edges": 31,
+        "vertices": 20,
+        "vertex_position_signature": "9507629b3144db19d57a1bf0878ad7a355381d332001107e16b52e4d6264473d",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_EndCap_B",
+        "source_name": "TankEndCap",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 1412.2761235285275,
+        "area": 2966.047880203886,
+        "bounds": [
+          37.379620001395075,
+          -35.433070869999995,
+          13.779527554999994,
+          54.768319054209854,
+          17.716535435000004,
+          49.212598424999996
+        ],
+        "centre": [
+          46.19667249397729,
+          0.00020787422558172773,
+          31.493998515685057
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 13,
+        "vertices": 10,
+        "vertex_position_signature": "8b2ed627d56bde7608f9e722ba6c86da1cafe999237e09b647882dd2fdaff043",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_EndCap_B",
+        "source_name": "TankEndCap",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 1412.276123528527,
+        "area": 2966.047880203886,
+        "bounds": [
+          60.379620001395075,
+          -35.433070869999995,
+          35.779527554999994,
+          77.76831905420985,
+          17.716535435000004,
+          71.212598425
+        ],
+        "centre": [
+          69.19667249397729,
+          0.00020787422558254034,
+          53.49399851568508
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 13,
+        "vertices": 10,
+        "vertex_position_signature": "bb3b840ce1eae768a21d2b0c98ffd9b580c13334c6bb4f46944896a7bbbecb9b",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_EndCap_A",
+        "source_name": "TankEndCap",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 1412.276123528527,
+        "area": 2966.047880203886,
+        "bounds": [
+          -54.768319054209854,
+          -17.716535435000004,
+          13.779527554999994,
+          -37.379620001395075,
+          35.433070869999995,
+          49.212598424999996
+        ],
+        "centre": [
+          -46.19667249397729,
+          -0.0002078742255804499,
+          31.4939985156851
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 13,
+        "vertices": 10,
+        "vertex_position_signature": "a00a0ec1e879a11d16ef2340da14f777677c70fc894acf549bb1a031f93f8173",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_EndCap_A",
+        "source_name": "TankEndCap",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 1412.2761235285266,
+        "area": 2966.047880203886,
+        "bounds": [
+          -77.76831905420985,
+          -17.716535435000004,
+          35.779527554999994,
+          -60.379620001395075,
+          35.433070869999995,
+          71.212598425
+        ],
+        "centre": [
+          -69.19667249397729,
+          -0.000207874225583119,
+          53.49399851568509
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 13,
+        "vertices": 10,
+        "vertex_position_signature": "329f0d8f65991f857bd9f87bab835afe3ecb53bb105363e95f6e2097e2a250a5",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_TankCradle",
+        "source_name": "TankCradle",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 1748.0431293281276,
+        "area": 5265.388036043911,
+        "bounds": [
+          -43.925853019,
+          -15.210498689999998,
+          12.899527554999999,
+          43.92585301900001,
+          15.210498689999998,
+          18.350000000000023
+        ],
+        "centre": [
+          -1.1171366800437361e-08,
+          1.4640644303034493e-08,
+          15.030813689839464
+        ],
+        "solids": 1,
+        "faces": 281,
+        "edges": 1039,
+        "vertices": 760,
+        "vertex_position_signature": "5481ce525cff38846ae037c413c95e29e8504039b1d8450bb11badaf81e1bc28",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_TankCradle",
+        "source_name": "TankCradle",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 1748.0431293281317,
+        "area": 5265.388036043911,
+        "bounds": [
+          -43.925853019,
+          -15.210498689999998,
+          19.899527555,
+          43.92585301900001,
+          15.210498689999998,
+          25.350000000000026
+        ],
+        "centre": [
+          -1.1171365148100402e-08,
+          1.4640643841680851e-08,
+          22.0308136898394
+        ],
+        "solids": 1,
+        "faces": 281,
+        "edges": 1039,
+        "vertices": 760,
+        "vertex_position_signature": "8c000cb8c5a031daea28722c5c685574a1794e13804c2dbacd1e015b3bbe995c",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Suspension_R",
+        "source_name": "PedestalSuspension",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 195.61834848498734,
+        "area": 808.5918865122538,
+        "bounds": [
+          -40.30839895,
+          13.860498689999998,
+          2.2,
+          40.30839895,
+          16.01049869,
+          12.500000000000009
+        ],
+        "centre": [
+          -4.283378975614872e-14,
+          14.99664714662371,
+          8.076875044929269
+        ],
+        "solids": 1,
+        "faces": 174,
+        "edges": 488,
+        "vertices": 328,
+        "vertex_position_signature": "d147ab6c31c5fb9dfd54926c686890be953908ef9d4c1427c70fb70ca1245fd8",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Suspension_R",
+        "source_name": "PedestalSuspension",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 195.618348484987,
+        "area": 808.5918865122538,
+        "bounds": [
+          -40.30839895,
+          39.86049869,
+          -9.8,
+          40.30839895,
+          42.01049869,
+          0.5000000000000091
+        ],
+        "centre": [
+          -3.970093890478748e-14,
+          40.99664714662372,
+          -3.923124955070726
+        ],
+        "solids": 1,
+        "faces": 174,
+        "edges": 488,
+        "vertices": 328,
+        "vertex_position_signature": "a6ec6c15c6b834f3b449d88026d1d7266aa07eee67f6578a746e1c2b3480f4c4",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Suspension_L",
+        "source_name": "PedestalSuspension",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 195.61834848498728,
+        "area": 808.5918865122538,
+        "bounds": [
+          -40.30839895,
+          -16.010498690000002,
+          2.2,
+          40.30839895,
+          -13.860498689999995,
+          12.500000000000009
+        ],
+        "centre": [
+          3.901988437188279e-14,
+          -14.996647146623712,
+          8.076875044929269
+        ],
+        "solids": 1,
+        "faces": 174,
+        "edges": 488,
+        "vertices": 328,
+        "vertex_position_signature": "f50538c5929e537219b2708c2f31dfabc9f1207fd0b91753fb55330addbbeb8f",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Suspension_L",
+        "source_name": "PedestalSuspension",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 195.61834848498705,
+        "area": 808.5918865122538,
+        "bounds": [
+          -40.30839895,
+          -42.01049869,
+          -9.8,
+          40.30839895,
+          -39.86049868999999,
+          0.5000000000000091
+        ],
+        "centre": [
+          5.2550167758921566e-14,
+          -40.99664714662373,
+          -3.9231249550707155
+        ],
+        "solids": 1,
+        "faces": 174,
+        "edges": 488,
+        "vertices": 328,
+        "vertex_position_signature": "6e005596ef2e94a139312948fd777a78bc77c8da221d204586c7ad1361900a38",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Carrier__1__1",
+        "source_name": "BearingCarrier",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          -36.30839895,
+          -15.710498689999998,
+          3.8,
+          -29.308398949999997,
+          -11.1,
+          14.5
+        ],
+        "centre": [
+          -32.80839895,
+          -12.590237545557994,
+          8.538820404781301
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "9c20b89a18a0075ef658e33519d933748d069644c0442c54d2492806f0ee8e8c",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Carrier__1__1",
+        "source_name": "BearingCarrier",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633757,
+        "area": 243.62312778430143,
+        "bounds": [
+          -38.30839895,
+          -33.710498689999994,
+          -24.2,
+          -31.308398949999997,
+          -29.1,
+          -13.5
+        ],
+        "centre": [
+          -34.80839895,
+          -30.590237545557997,
+          -19.46117959521869
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "da668d02499bfdb9871883ef71942c85359b5c2b5e813b66c24ad6af7ab94329",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Carrier__1_1",
+        "source_name": "BearingCarrier",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          -36.30839895,
+          11.1,
+          3.8,
+          -29.308398949999997,
+          15.710498689999998,
+          14.5
+        ],
+        "centre": [
+          -32.80839895,
+          12.590237545557997,
+          8.538820404781301
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "e2c6282409da5dd06bce5e7e891d0eb22d9cf12cc60733ba1c6fb551e512b037",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Carrier__1_1",
+        "source_name": "BearingCarrier",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          -38.30839895,
+          29.1,
+          -24.2,
+          -31.308398949999997,
+          33.710498689999994,
+          -13.5
+        ],
+        "centre": [
+          -34.80839895,
+          30.590237545557997,
+          -19.4611795952187
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "5fde577533b9f715113176439800555709561de34e347163a2f6ecb65c376f9f",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Carrier_1__1",
+        "source_name": "BearingCarrier",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          29.308398949999997,
+          -15.710498689999998,
+          3.8,
+          36.30839895,
+          -11.1,
+          14.5
+        ],
+        "centre": [
+          32.80839895,
+          -12.590237545557997,
+          8.538820404781301
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "765b04a733957f61b9ac08900ca33e68870d3e707fd4d52e01cb31ec4d48dd01",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Carrier_1__1",
+        "source_name": "BearingCarrier",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          31.308398949999997,
+          -33.710498689999994,
+          -24.2,
+          38.30839895,
+          -29.1,
+          -13.5
+        ],
+        "centre": [
+          34.80839895,
+          -30.590237545557997,
+          -19.4611795952187
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "0065b825518525149fb6b95b1424fb9b434a0b123349c68ccefef31a4054259a",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Carrier_1_1",
+        "source_name": "BearingCarrier",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633762,
+        "area": 243.62312778430143,
+        "bounds": [
+          29.308398949999997,
+          11.1,
+          3.8,
+          36.30839895,
+          15.710498689999998,
+          14.5
+        ],
+        "centre": [
+          32.80839895,
+          12.590237545557994,
+          8.538820404781301
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "2315019c7c5ac1a171b70d0ed20a86ac9dac1689e0aad68958c79ac9427cb4d2",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Carrier_1_1",
+        "source_name": "BearingCarrier",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 167.53129777633757,
+        "area": 243.62312778430143,
+        "bounds": [
+          31.308398949999997,
+          29.1,
+          -24.2,
+          38.30839895,
+          33.710498689999994,
+          -13.5
+        ],
+        "centre": [
+          34.80839895,
+          30.590237545558,
+          -19.46117959521869
+        ],
+        "solids": 1,
+        "faces": 15,
+        "edges": 38,
+        "vertices": 26,
+        "vertex_position_signature": "812a3f52b82604d88e1b305dc29bc7328940effe157578a96a6e4beefee90f8e",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_AccessLadders",
+        "source_name": "AccessLadders",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 107.83770596653818,
+        "area": 666.676880125804,
+        "bounds": [
+          -55.080088199572245,
+          -17.241535435,
+          8.0,
+          -43.175853019,
+          17.896535435,
+          49.392598425
+        ],
+        "centre": [
+          -48.51245942209409,
+          -0.14006082994630717,
+          32.44532447827653
+        ],
+        "solids": 1,
+        "faces": 116,
+        "edges": 350,
+        "vertices": 236,
+        "vertex_position_signature": "2aa74d7eb1c7c0b05776de0ff850aae887b5704c8b78b50fca9e9ca235e8ef58",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_AccessLadders",
+        "source_name": "AccessLadders",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 107.83770596653838,
+        "area": 666.676880125804,
+        "bounds": [
+          -87.08008819957224,
+          -17.241535435,
+          18.0,
+          -75.175853019,
+          17.896535435,
+          59.392598425
+        ],
+        "centre": [
+          -80.5124594220942,
+          -0.1400608299463223,
+          42.4453244782765
+        ],
+        "solids": 1,
+        "faces": 116,
+        "edges": 350,
+        "vertices": 236,
+        "vertex_position_signature": "9521317f921a913a5828080a58b8108a861a9da3be3c40756b0194f13b8e70b0",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_RoofWalkway",
+        "source_name": "RoofWalkway",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 84.40091996174715,
+        "area": 616.9449107344411,
+        "bounds": [
+          -46.66876640500001,
+          -6.1,
+          46.621320125206616,
+          14.0,
+          6.1,
+          50.01259842500003
+        ],
+        "centre": [
+          -13.771050059784756,
+          1.2794938162101717,
+          49.70532730194148
+        ],
+        "solids": 1,
+        "faces": 356,
+        "edges": 1062,
+        "vertices": 708,
+        "vertex_position_signature": "662c35fd5584f62ccb7163be55b3b23fa357d434c26aabc56db1f4d61c9a8e2f",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_RoofWalkway",
+        "source_name": "RoofWalkway",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 84.40091996174675,
+        "area": 616.9449107344411,
+        "bounds": [
+          -46.66876640500001,
+          -6.1,
+          86.62132012520661,
+          14.0,
+          6.1,
+          90.01259842500002
+        ],
+        "centre": [
+          -13.771050059784747,
+          1.2794938162101723,
+          89.70532730194145
+        ],
+        "solids": 1,
+        "faces": 356,
+        "edges": 1062,
+        "vertices": 708,
+        "vertex_position_signature": "cac1231e26c271c2d9f80dcb20512ae4f33bb7bbe1fa3218735d9db5fa945d8d",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Manlid",
+        "source_name": "SingleActionManlid",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 37.33638548843013,
+        "area": 113.41762879131463,
+        "bounds": [
+          -4.6,
+          -3.55,
+          49.962598424999996,
+          3.9,
+          3.55,
+          51.66259842499999
+        ],
+        "centre": [
+          0.02979235517519655,
+          -3.7637768457271684e-08,
+          50.67711936438772
+        ],
+        "solids": 1,
+        "faces": 32,
+        "edges": 91,
+        "vertices": 62,
+        "vertex_position_signature": "2464e0758c09b405d1b29e31fd1b2f32d5f7b83a8804d1b465f0a426998a2bbc",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Manlid",
+        "source_name": "SingleActionManlid",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 37.33638548843012,
+        "area": 113.41762879131463,
+        "bounds": [
+          -4.6,
+          -3.55,
+          103.962598425,
+          3.9,
+          3.55,
+          105.662598425
+        ],
+        "centre": [
+          0.0297923551751968,
+          -3.763776854332329e-08,
+          104.67711936438769
+        ],
+        "solids": 1,
+        "faces": 32,
+        "edges": 91,
+        "vertices": 62,
+        "vertex_position_signature": "fa5cedd6fe00c7b23480fffcec91dd0c0abac2ef2fe589b1732b7cd43ff02c66",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_MushroomFitting",
+        "source_name": "MushroomVent",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 4.828216403706761,
+        "area": 23.055960361666905,
+        "bounds": [
+          -10.8,
+          -1.3,
+          49.19361162871295,
+          -8.2,
+          1.3,
+          50.612598425
+        ],
+        "centre": [
+          -9.500000058953017,
+          1.4640354608010831e-09,
+          50.054851404534446
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 12,
+        "vertices": 8,
+        "vertex_position_signature": "639d9490faa0ccc8c810eccfb12094f12b558d8eb631ee295d9b81a261f5f74d",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_MushroomFitting",
+        "source_name": "MushroomVent",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 4.828216403706761,
+        "area": 23.055960361666905,
+        "bounds": [
+          -18.8,
+          -1.3,
+          102.19361162871294,
+          -16.2,
+          1.3,
+          103.612598425
+        ],
+        "centre": [
+          -17.500000058953013,
+          1.4640354432799988e-09,
+          103.05485140453445
+        ],
+        "solids": 1,
+        "faces": 9,
+        "edges": 12,
+        "vertices": 8,
+        "vertex_position_signature": "85450d8bb536cd87f3b4c196b08c4febaf133f7e78d275627d01fd6e6e1b3dec",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_AuxiliaryRoofCover",
+        "source_name": "AuxiliaryRoofCover",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 4.190616995844941,
+        "area": 22.467990843135574,
+        "bounds": [
+          7.9999999999999964,
+          -1.2000000000000048,
+          49.17191170568012,
+          11.400000000000006,
+          1.2000000000000048,
+          49.712598424999996
+        ],
+        "centre": [
+          9.700000000000003,
+          -1.8420483693725787e-16,
+          49.45567720657522
+        ],
+        "solids": 1,
+        "faces": 6,
+        "edges": 12,
+        "vertices": 8,
+        "vertex_position_signature": "5d0068e0a9dc6da3fe37a902370d93ed84d585e1db99d51b576f46f93bdc8c34",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_AuxiliaryRoofCover",
+        "source_name": "AuxiliaryRoofCover",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 4.190616995844894,
+        "area": 22.467990843135574,
+        "bounds": [
+          17.999999999999996,
+          -1.2000000000000048,
+          102.17191170568012,
+          21.400000000000006,
+          1.2000000000000048,
+          102.71259842499998
+        ],
+        "centre": [
+          19.7,
+          -1.787824814546876e-16,
+          102.45567720657519
+        ],
+        "solids": 1,
+        "faces": 6,
+        "edges": 12,
+        "vertices": 8,
+        "vertex_position_signature": "71ab20686c93a0cfd840c4ba1fd32775efd182feb9636215169533f0e529fd67",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Buffer__1__1",
+        "source_name": "HydraulicBuffer",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 54.97922573172561,
+        "area": 148.19356534762048,
+        "bounds": [
+          -59.97375329,
+          -14.015748029999997,
+          11.246719155000001,
+          -51.83727035,
+          -8.687664039999998,
+          16.574803145
+        ],
+        "centre": [
+          -55.579042554467634,
+          -11.351706035,
+          13.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "6179b9e16b080b28ee0a3e341709e395bfa1fe862c7b133b3ee4a0464b826ce1",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Buffer__1__1",
+        "source_name": "HydraulicBuffer",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 54.979225731725634,
+        "area": 148.19356534762048,
+        "bounds": [
+          -79.97375329,
+          -16.015748029999997,
+          6.246719155000001,
+          -71.83727035,
+          -10.687664039999998,
+          11.574803145
+        ],
+        "centre": [
+          -75.57904255446763,
+          -13.351706035000001,
+          8.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "2c960c19fcac3d7c1345f2ce7fc35ef4506bf18cdb3c9abb625aa3dd416b1bfa",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Buffer__1_1",
+        "source_name": "HydraulicBuffer",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 54.97922573172561,
+        "area": 148.19356534762048,
+        "bounds": [
+          -59.97375329,
+          8.687664040000001,
+          11.246719155000001,
+          -51.83727035,
+          14.015748030000001,
+          16.574803145
+        ],
+        "centre": [
+          -55.579042554467634,
+          11.351706035,
+          13.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "823c454a75ae8c99428326a7514cc621f27a1a4de0697ab547e8475c5bc5894f",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Buffer__1_1",
+        "source_name": "HydraulicBuffer",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 54.979225731725634,
+        "area": 148.19356534762048,
+        "bounds": [
+          -79.97375329,
+          10.687664040000001,
+          6.246719155000001,
+          -71.83727035,
+          16.01574803,
+          11.574803145
+        ],
+        "centre": [
+          -75.57904255446763,
+          13.351706035000001,
+          8.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "f90731040b10d4203bc681c49558d773d9ab05ef55da2264a5ab4ea347236065",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Buffer_1__1",
+        "source_name": "HydraulicBuffer",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 54.97922573172561,
+        "area": 148.19356534762048,
+        "bounds": [
+          51.83727035,
+          -14.01574803,
+          11.246719155000001,
+          59.97375329,
+          -8.68766404,
+          16.574803145
+        ],
+        "centre": [
+          55.579042554467634,
+          -11.351706035,
+          13.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "49fb744c499962c2dc04c4261f76a10b4c086e9b79254a558c8c8bb32df5ba59",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Buffer_1__1",
+        "source_name": "HydraulicBuffer",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 54.979225731725634,
+        "area": 148.19356534762048,
+        "bounds": [
+          71.83727035,
+          -16.015748029999997,
+          6.246719155000001,
+          79.97375329,
+          -10.68766404,
+          11.574803145
+        ],
+        "centre": [
+          75.57904255446763,
+          -13.351706035000001,
+          8.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "6ce96c60b49d83205e020a1efa6298d25c6c42cb7ee5da1040c0974c8e5937ea",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_Buffer_1_1",
+        "source_name": "HydraulicBuffer",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 54.97922573172561,
+        "area": 148.19356534762048,
+        "bounds": [
+          51.83727035,
+          8.68766404,
+          11.246719155000001,
+          59.97375329,
+          14.01574803,
+          16.574803145
+        ],
+        "centre": [
+          55.579042554467634,
+          11.351706035,
+          13.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "3a4b8e13925892a91a423cecc818628a0607d04981d618ac84d711f91471eeb3",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_Buffer_1_1",
+        "source_name": "HydraulicBuffer",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 54.979225731725634,
+        "area": 148.19356534762048,
+        "bounds": [
+          71.83727035,
+          10.68766404,
+          6.246719155000001,
+          79.97375329,
+          16.015748029999997,
+          11.574803145
+        ],
+        "centre": [
+          75.57904255446763,
+          13.351706035000001,
+          8.91076115
+        ],
+        "solids": 1,
+        "faces": 28,
+        "edges": 45,
+        "vertices": 30,
+        "vertex_position_signature": "bc39b2f5ba3384f8de6ec1b453013e92e6beecb3a20bc0de1a0d9c7f270640aa",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_BrakeLever__1",
+        "source_name": "BrakeLever_L",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 10.634726541729762,
+        "area": 69.32220265310016,
+        "bounds": [
+          -39.808398950000004,
+          -17.160498689999997,
+          7.0,
+          -18.808398949999994,
+          -15.91049869,
+          14.3
+        ],
+        "centre": [
+          -30.339731600021597,
+          -16.32983595310587,
+          12.310369814302229
+        ],
+        "solids": 1,
+        "faces": 21,
+        "edges": 57,
+        "vertices": 38,
+        "vertex_position_signature": "6cd602650b6c3d6bc1d0a211128a68530093f8d4957135f36e454aa6839f1ec8",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_BrakeLever__1",
+        "source_name": "BrakeLever_L",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 10.634726541729764,
+        "area": 69.32220265310016,
+        "bounds": [
+          -39.808398950000004,
+          -53.16049869,
+          2.0,
+          -18.808398949999994,
+          -51.91049869,
+          9.3
+        ],
+        "centre": [
+          -30.339731600021597,
+          -52.32983595310588,
+          7.310369814302232
+        ],
+        "solids": 1,
+        "faces": 21,
+        "edges": 57,
+        "vertices": 38,
+        "vertex_position_signature": "3c9ab3924162384f48e9e2a87290a488e19450b000b4582a86b2ea855b68d770",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_BrakeLever_1",
+        "source_name": "BrakeLever_R",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 10.634726541729844,
+        "area": 69.32220265310049,
+        "bounds": [
+          18.808398949999994,
+          15.910498689999997,
+          7.0,
+          39.80839895000002,
+          17.160498689999997,
+          14.3
+        ],
+        "centre": [
+          30.3397316000216,
+          16.329835953105864,
+          12.310369814302232
+        ],
+        "solids": 1,
+        "faces": 21,
+        "edges": 57,
+        "vertices": 38,
+        "vertex_position_signature": "5d1fc9a36d8751be377170b8921d237991af13ed7fa87bf1c0294b3499e691c2",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_BrakeLever_1",
+        "source_name": "BrakeLever_R",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 10.634726541729849,
+        "area": 69.32220265310049,
+        "bounds": [
+          18.808398949999994,
+          51.91049869,
+          2.0,
+          39.80839895000002,
+          53.16049869,
+          9.3
+        ],
+        "centre": [
+          30.33973160002159,
+          52.329835953105864,
+          7.310369814302229
+        ],
+        "solids": 1,
+        "faces": 21,
+        "edges": 57,
+        "vertices": 38,
+        "vertex_position_signature": "065bb4f7a32b8516b21aa50dd0e790d19f00a6323da9bcd3958af6d6d5621b92",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_AirAndDischargeGear",
+        "source_name": "AirAndDischargeGear",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 406.15532860185556,
+        "area": 896.7481531468374,
+        "bounds": [
+          -11.5,
+          -14.710498689999998,
+          7.500000000000001,
+          11.5,
+          14.710498689999998,
+          14.100000000000001
+        ],
+        "centre": [
+          0.25181115542639754,
+          -0.651298650295635,
+          10.585188909729736
+        ],
+        "solids": 1,
+        "faces": 72,
+        "edges": 216,
+        "vertices": 146,
+        "vertex_position_signature": "15dce710886e9f57b705bca3d4ee97f04c8bac77a47aa1c7532b3ed85a44dc2e",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_AirAndDischargeGear",
+        "source_name": "AirAndDischargeGear",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 406.1553286018556,
+        "area": 896.7481531468374,
+        "bounds": [
+          -11.5,
+          -14.710498689999998,
+          -30.5,
+          11.5,
+          14.710498689999998,
+          -23.9
+        ],
+        "centre": [
+          0.25181115542639754,
+          -0.6512986502956357,
+          -27.414811090270277
+        ],
+        "solids": 1,
+        "faces": 72,
+        "edges": 216,
+        "vertices": 146,
+        "vertex_position_signature": "c80aa8cdf223ec677e3716fd7345777fe446f7b03078d3475af6384280415c30",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_BrakeShoes_1",
+        "source_name": "BrakeShoeSet",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 48.7333818895998,
+        "area": 261.30219159999996,
+        "bounds": [
+          -40.95511811,
+          -11.025,
+          4.8,
+          -24.661679789999997,
+          11.025,
+          12.4
+        ],
+        "centre": [
+          -31.634400031220473,
+          -1.3996997538052408e-14,
+          9.402136750988369
+        ],
+        "solids": 1,
+        "faces": 52,
+        "edges": 132,
+        "vertices": 88,
+        "vertex_position_signature": "dc60eace24502aaab45539318a37f691b2af5db17d9538b3795958bcdc064397",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_BrakeShoes_1",
+        "source_name": "BrakeShoeSet",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 48.73338188959983,
+        "area": 261.30219159999996,
+        "bounds": [
+          -42.95511811,
+          -11.025,
+          -21.2,
+          -26.661679789999997,
+          11.025,
+          -13.6
+        ],
+        "centre": [
+          -33.63440003122048,
+          -1.1664164615043665e-14,
+          -16.59786324901162
+        ],
+        "solids": 1,
+        "faces": 52,
+        "edges": 132,
+        "vertices": 88,
+        "vertex_position_signature": "9f016b1665c9ac11a9c952f564c4ca086ce748447ea62fb6f82183bf7f50bbab",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "A_BrakeShoes1",
+        "source_name": "BrakeShoeSet",
+        "view": "assembled",
+        "known_source": true,
+        "null": false,
+        "volume": 48.73338188959976,
+        "area": 261.30219159999996,
+        "bounds": [
+          24.661679789999997,
+          -11.025,
+          4.8,
+          40.95511811,
+          11.025,
+          12.4
+        ],
+        "centre": [
+          33.98239786877952,
+          -1.1664164615043682e-14,
+          9.40213675098837
+        ],
+        "solids": 1,
+        "faces": 52,
+        "edges": 132,
+        "vertices": 88,
+        "vertex_position_signature": "ccd15ab896fdbba08ad0e9ef1e65aa87829aa1ebe7e0fb36816455490acf56e8",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      },
+      {
+        "name": "E_BrakeShoes1",
+        "source_name": "BrakeShoeSet",
+        "view": "exploded",
+        "known_source": true,
+        "null": false,
+        "volume": 48.733381889599826,
+        "area": 261.30219159999996,
+        "bounds": [
+          26.661679789999997,
+          -11.025,
+          -21.2,
+          42.95511811,
+          11.025,
+          -13.6
+        ],
+        "centre": [
+          35.982397868779515,
+          -1.2830581076548033e-14,
+          -16.59786324901161
+        ],
+        "solids": 1,
+        "faces": 52,
+        "edges": 132,
+        "vertices": 88,
+        "vertex_position_signature": "9d30a67749e146f5211a1039dec6e31fccb29c024b86fd29a1c54dcce38396fd",
+        "signature_quantisation_mm": 1e-05,
+        "volume_matches_source": true,
+        "area_matches_source": true,
+        "source_placement_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "geometry_matches_placed_source": true,
+        "pass": true
+      }
+    ],
+    "counts": {
+      "Underframe": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "TankBarrel": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "TankEndCap": {
+        "quantity": 2,
+        "standalone": false,
+        "expected_assembly_occurrences": 2,
+        "assembled": 2,
+        "exploded": 2,
+        "pass": true
+      },
+      "TankCradle": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "PedestalSuspension": {
+        "quantity": 2,
+        "standalone": false,
+        "expected_assembly_occurrences": 2,
+        "assembled": 2,
+        "exploded": 2,
+        "pass": true
+      },
+      "BearingCarrier": {
+        "quantity": 4,
+        "standalone": false,
+        "expected_assembly_occurrences": 4,
+        "assembled": 4,
+        "exploded": 4,
+        "pass": true
+      },
+      "AccessLadders": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "RoofWalkway": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "SingleActionManlid": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "MushroomVent": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "AuxiliaryRoofCover": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "HydraulicBuffer": {
+        "quantity": 4,
+        "standalone": false,
+        "expected_assembly_occurrences": 4,
+        "assembled": 4,
+        "exploded": 4,
+        "pass": true
+      },
+      "BrakeLever_L": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "BrakeLever_R": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "AirAndDischargeGear": {
+        "quantity": 1,
+        "standalone": false,
+        "expected_assembly_occurrences": 1,
+        "assembled": 1,
+        "exploded": 1,
+        "pass": true
+      },
+      "BrakeShoeSet": {
+        "quantity": 2,
+        "standalone": false,
+        "expected_assembly_occurrences": 2,
+        "assembled": 2,
+        "exploded": 2,
+        "pass": true
+      },
+      "FitCoupon": {
+        "quantity": 1,
+        "standalone": true,
+        "expected_assembly_occurrences": 0,
+        "assembled": 0,
+        "exploded": 0,
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "custom_proxy_objects": [],
+  "object_type_counts": {
+    "App::DocumentObjectGroup": 5,
+    "App::Link": 52,
+    "Part::Box": 199,
+    "Part::Compound": 4,
+    "Part::Cut": 37,
+    "Part::Cylinder": 212,
+    "Part::Ellipsoid": 4,
+    "Part::Extrusion": 5,
+    "Part::MultiCommon": 12,
+    "Part::MultiFuse": 17,
+    "Sketcher::SketchObject": 5,
+    "Spreadsheet::Sheet": 1
+  },
+  "generic_part_features": [],
+  "save_close_reopen": {
+    "changed_geometry": [],
+    "error_states": [],
+    "pass": true
+  },
+  "wheelbase_candidate_pairs": [
+    [
+      "A_Carrier__1__1",
+      "A_Carrier_1__1"
+    ],
+    [
+      "A_Carrier__1_1",
+      "A_Carrier_1_1"
+    ],
+    [
+      "A_BrakeShoes_1",
+      "A_BrakeShoes1"
+    ]
+  ],
+  "edit_tests": [
+    {
+      "alias": "Wheelbase",
+      "original_mm": 65.6167979,
+      "edited_mm": 66.6167979,
+      "changed_sources": [
+        "BrakeLever_L",
+        "BrakeLever_R",
+        "PedestalSuspension",
+        "Underframe"
+      ],
+      "changed_assembled_links": [
+        "A_BrakeLever_1",
+        "A_BrakeLever__1",
+        "A_BrakeShoes1",
+        "A_BrakeShoes_1",
+        "A_Carrier_1_1",
+        "A_Carrier_1__1",
+        "A_Carrier__1_1",
+        "A_Carrier__1__1",
+        "A_Suspension_L",
+        "A_Suspension_R",
+        "A_Underframe"
+      ],
+      "changed_exploded_links": [
+        "E_BrakeLever_1",
+        "E_BrakeLever__1",
+        "E_BrakeShoes1",
+        "E_BrakeShoes_1",
+        "E_Carrier_1_1",
+        "E_Carrier_1__1",
+        "E_Carrier__1_1",
+        "E_Carrier__1__1",
+        "E_Suspension_L",
+        "E_Suspension_R",
+        "E_Underframe"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "A_BrakeLever_1": {
+          "volume_before": 10.634726541729844,
+          "volume_after": 10.63472654172982,
+          "bounds_before": [
+            18.808398949999994,
+            15.910498689999997,
+            7.0,
+            39.80839895000002,
+            17.160498689999997,
+            14.3
+          ],
+          "bounds_after": [
+            19.30839894999999,
+            15.910498689999999,
+            7.0,
+            40.30839895000001,
+            17.160498689999997,
+            14.3
+          ]
+        },
+        "A_BrakeLever__1": {
+          "volume_before": 10.634726541729762,
+          "volume_after": 10.634726541729737,
+          "bounds_before": [
+            -39.808398950000004,
+            -17.160498689999997,
+            7.0,
+            -18.808398949999994,
+            -15.91049869,
+            14.3
+          ],
+          "bounds_after": [
+            -40.30839895,
+            -17.160498689999997,
+            7.0,
+            -19.30839894999999,
+            -15.91049869,
+            14.3
+          ]
+        },
+        "A_BrakeShoes1": {
+          "volume_before": 48.73338188959976,
+          "volume_after": 48.733381889599805,
+          "bounds_before": [
+            24.661679789999997,
+            -11.025,
+            4.8,
+            40.95511811,
+            11.025,
+            12.4
+          ],
+          "bounds_after": [
+            25.161679789999997,
+            -11.025,
+            4.8,
+            41.45511811,
+            11.025,
+            12.4
+          ]
+        },
+        "A_BrakeShoes_1": {
+          "volume_before": 48.7333818895998,
+          "volume_after": 48.73338188959979,
+          "bounds_before": [
+            -40.95511811,
+            -11.025,
+            4.8,
+            -24.661679789999997,
+            11.025,
+            12.4
+          ],
+          "bounds_after": [
+            -41.45511811,
+            -11.025,
+            4.8,
+            -25.161679789999997,
+            11.025,
+            12.4
+          ]
+        },
+        "A_Carrier_1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            29.308398949999997,
+            11.1,
+            3.8,
+            36.30839895,
+            15.710498689999998,
+            14.5
+          ],
+          "bounds_after": [
+            29.808398949999997,
+            11.1,
+            3.8,
+            36.80839895,
+            15.710498689999998,
+            14.5
+          ]
+        },
+        "A_Carrier_1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            29.308398949999997,
+            -15.710498689999998,
+            3.8,
+            36.30839895,
+            -11.1,
+            14.5
+          ],
+          "bounds_after": [
+            29.808398949999997,
+            -15.710498689999998,
+            3.8,
+            36.80839895,
+            -11.1,
+            14.5
+          ]
+        },
+        "A_Carrier__1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            -36.30839895,
+            11.1,
+            3.8,
+            -29.308398949999997,
+            15.710498689999998,
+            14.5
+          ],
+          "bounds_after": [
+            -36.80839895,
+            11.1,
+            3.8,
+            -29.808398949999997,
+            15.710498689999998,
+            14.5
+          ]
+        },
+        "A_Carrier__1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            -36.30839895,
+            -15.710498689999998,
+            3.8,
+            -29.308398949999997,
+            -11.1,
+            14.5
+          ],
+          "bounds_after": [
+            -36.80839895,
+            -15.710498689999998,
+            3.8,
+            -29.808398949999997,
+            -11.1,
+            14.5
+          ]
+        },
+        "A_Suspension_L": {
+          "volume_before": 195.61834848498728,
+          "volume_after": 196.1383484849908,
+          "bounds_before": [
+            -40.30839895,
+            -16.010498690000002,
+            2.2,
+            40.30839895,
+            -13.860498689999995,
+            12.500000000000009
+          ],
+          "bounds_after": [
+            -40.80839895,
+            -16.010498690000002,
+            2.2,
+            40.80839895,
+            -13.860498689999995,
+            12.500000000000005
+          ]
+        },
+        "A_Suspension_R": {
+          "volume_before": 195.61834848498734,
+          "volume_after": 196.13834848499084,
+          "bounds_before": [
+            -40.30839895,
+            13.860498689999998,
+            2.2,
+            40.30839895,
+            16.01049869,
+            12.500000000000009
+          ],
+          "bounds_after": [
+            -40.80839895,
+            13.860498689999998,
+            2.2,
+            40.80839895,
+            16.01049869,
+            12.500000000000005
+          ]
+        },
+        "A_Underframe": {
+          "volume_before": 1363.8115230770827,
+          "volume_after": 1363.8115230770798,
+          "bounds_before": [
+            -51.837270350000004,
+            -16.01049869,
+            11.9,
+            51.83727035,
+            16.01049869,
+            16.45
+          ],
+          "bounds_after": [
+            -51.837270350000004,
+            -16.01049869,
+            11.9,
+            51.83727035,
+            16.01049869,
+            16.45
+          ]
+        },
+        "BrakeLever_L": {
+          "volume_before": 10.634726541729762,
+          "volume_after": 10.634726541729737,
+          "bounds_before": [
+            -39.808398950000004,
+            -17.160498689999997,
+            7.0,
+            -18.808398949999994,
+            -15.91049869,
+            14.3
+          ],
+          "bounds_after": [
+            -40.30839895,
+            -17.160498689999997,
+            7.0,
+            -19.30839894999999,
+            -15.91049869,
+            14.3
+          ]
+        },
+        "BrakeLever_R": {
+          "volume_before": 10.634726541729844,
+          "volume_after": 10.63472654172982,
+          "bounds_before": [
+            18.808398949999994,
+            15.910498689999997,
+            7.0,
+            39.80839895000002,
+            17.160498689999997,
+            14.3
+          ],
+          "bounds_after": [
+            19.30839894999999,
+            15.910498689999999,
+            7.0,
+            40.30839895000001,
+            17.160498689999997,
+            14.3
+          ]
+        },
+        "E_BrakeLever_1": {
+          "volume_before": 10.634726541729849,
+          "volume_after": 10.63472654172982,
+          "bounds_before": [
+            18.808398949999994,
+            51.91049869,
+            2.0,
+            39.80839895000002,
+            53.16049869,
+            9.3
+          ],
+          "bounds_after": [
+            19.30839894999999,
+            51.91049869,
+            2.0,
+            40.30839895000001,
+            53.16049869,
+            9.3
+          ]
+        },
+        "E_BrakeLever__1": {
+          "volume_before": 10.634726541729764,
+          "volume_after": 10.634726541729739,
+          "bounds_before": [
+            -39.808398950000004,
+            -53.16049869,
+            2.0,
+            -18.808398949999994,
+            -51.91049869,
+            9.3
+          ],
+          "bounds_after": [
+            -40.30839895,
+            -53.16049869,
+            2.0,
+            -19.30839894999999,
+            -51.91049869,
+            9.3
+          ]
+        },
+        "E_BrakeShoes1": {
+          "volume_before": 48.733381889599826,
+          "volume_after": 48.733381889599876,
+          "bounds_before": [
+            26.661679789999997,
+            -11.025,
+            -21.2,
+            42.95511811,
+            11.025,
+            -13.6
+          ],
+          "bounds_after": [
+            27.161679789999997,
+            -11.025,
+            -21.2,
+            43.45511811,
+            11.025,
+            -13.6
+          ]
+        },
+        "E_BrakeShoes_1": {
+          "volume_before": 48.73338188959983,
+          "volume_after": 48.73338188959986,
+          "bounds_before": [
+            -42.95511811,
+            -11.025,
+            -21.2,
+            -26.661679789999997,
+            11.025,
+            -13.6
+          ],
+          "bounds_after": [
+            -43.45511811,
+            -11.025,
+            -21.2,
+            -27.161679789999997,
+            11.025,
+            -13.6
+          ]
+        },
+        "E_Carrier_1_1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 167.53129777633757,
+          "bounds_before": [
+            31.308398949999997,
+            29.1,
+            -24.2,
+            38.30839895,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            31.808398949999997,
+            29.1,
+            -24.2,
+            38.80839895,
+            33.710498689999994,
+            -13.5
+          ]
+        },
+        "E_Carrier_1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            31.308398949999997,
+            -33.710498689999994,
+            -24.2,
+            38.30839895,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            31.808398949999997,
+            -33.710498689999994,
+            -24.2,
+            38.80839895,
+            -29.1,
+            -13.5
+          ]
+        },
+        "E_Carrier__1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            -38.30839895,
+            29.1,
+            -24.2,
+            -31.308398949999997,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.80839895,
+            29.1,
+            -24.2,
+            -31.808398949999997,
+            33.710498689999994,
+            -13.5
+          ]
+        },
+        "E_Carrier__1__1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 167.53129777633757,
+          "bounds_before": [
+            -38.30839895,
+            -33.710498689999994,
+            -24.2,
+            -31.308398949999997,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.80839895,
+            -33.710498689999994,
+            -24.2,
+            -31.808398949999997,
+            -29.1,
+            -13.5
+          ]
+        },
+        "E_Suspension_L": {
+          "volume_before": 195.61834848498705,
+          "volume_after": 196.13834848499064,
+          "bounds_before": [
+            -40.30839895,
+            -42.01049869,
+            -9.8,
+            40.30839895,
+            -39.86049868999999,
+            0.5000000000000091
+          ],
+          "bounds_after": [
+            -40.80839895,
+            -42.01049869,
+            -9.8,
+            40.80839895,
+            -39.86049868999999,
+            0.5000000000000053
+          ]
+        },
+        "E_Suspension_R": {
+          "volume_before": 195.618348484987,
+          "volume_after": 196.13834848499062,
+          "bounds_before": [
+            -40.30839895,
+            39.86049869,
+            -9.8,
+            40.30839895,
+            42.01049869,
+            0.5000000000000091
+          ],
+          "bounds_after": [
+            -40.80839895,
+            39.86049869,
+            -9.8,
+            40.80839895,
+            42.01049869,
+            0.5000000000000053
+          ]
+        },
+        "E_Underframe": {
+          "volume_before": 1363.8115230770832,
+          "volume_after": 1363.8115230770825,
+          "bounds_before": [
+            -51.837270350000004,
+            -16.01049869,
+            3.9000000000000004,
+            51.83727035,
+            16.01049869,
+            8.45
+          ],
+          "bounds_after": [
+            -51.837270350000004,
+            -16.01049869,
+            3.9000000000000004,
+            51.83727035,
+            16.01049869,
+            8.45
+          ]
+        },
+        "PedestalSuspension": {
+          "volume_before": 195.61834848498734,
+          "volume_after": 196.13834848499084,
+          "bounds_before": [
+            -40.30839895,
+            13.860498689999998,
+            2.2,
+            40.30839895,
+            16.01049869,
+            12.500000000000009
+          ],
+          "bounds_after": [
+            -40.80839895,
+            13.860498689999998,
+            2.2,
+            40.80839895,
+            16.01049869,
+            12.500000000000005
+          ]
+        },
+        "Underframe": {
+          "volume_before": 1363.8115230770827,
+          "volume_after": 1363.8115230770798,
+          "bounds_before": [
+            -51.837270350000004,
+            -16.01049869,
+            11.9,
+            51.83727035,
+            16.01049869,
+            16.45
+          ],
+          "bounds_after": [
+            -51.837270350000004,
+            -16.01049869,
+            11.9,
+            51.83727035,
+            16.01049869,
+            16.45
+          ]
+        }
+      },
+      "measured_separations": [
+        {
+          "objects": [
+            "A_Carrier__1__1",
+            "A_Carrier_1__1"
+          ],
+          "before": 65.6167979,
+          "after": 66.6167979
+        },
+        {
+          "objects": [
+            "A_Carrier__1_1",
+            "A_Carrier_1_1"
+          ],
+          "before": 65.6167979,
+          "after": 66.6167979
+        },
+        {
+          "objects": [
+            "A_BrakeShoes_1",
+            "A_BrakeShoes1"
+          ],
+          "before": 65.6167979,
+          "after": 66.6167979
+        }
+      ],
+      "dimension_measurement_available": true,
+      "expected_targets": [
+        "Underframe",
+        "PedestalSuspension"
+      ],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "alias": "TankDiameter",
+      "original_mm": 35.43307087,
+      "edited_mm": 35.633070870000005,
+      "changed_sources": [
+        "AccessLadders",
+        "AuxiliaryRoofCover",
+        "MushroomVent",
+        "RoofWalkway",
+        "SingleActionManlid",
+        "TankBarrel",
+        "TankCradle",
+        "TankEndCap"
+      ],
+      "changed_assembled_links": [
+        "A_AccessLadders",
+        "A_AuxiliaryRoofCover",
+        "A_EndCap_A",
+        "A_EndCap_B",
+        "A_Manlid",
+        "A_MushroomFitting",
+        "A_RoofWalkway",
+        "A_TankBarrel",
+        "A_TankCradle"
+      ],
+      "changed_exploded_links": [
+        "E_AccessLadders",
+        "E_AuxiliaryRoofCover",
+        "E_EndCap_A",
+        "E_EndCap_B",
+        "E_Manlid",
+        "E_MushroomFitting",
+        "E_RoofWalkway",
+        "E_TankBarrel",
+        "E_TankCradle"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "A_AccessLadders": {
+          "volume_before": 107.83770596653818,
+          "volume_after": 108.1322186723639,
+          "bounds_before": [
+            -55.080088199572245,
+            -17.241535435,
+            8.0,
+            -43.175853019,
+            17.896535435,
+            49.392598425
+          ],
+          "bounds_after": [
+            -55.08008819957224,
+            -17.341535434999997,
+            8.0,
+            -43.175853018999995,
+            17.996535435000002,
+            49.492598425
+          ]
+        },
+        "A_AuxiliaryRoofCover": {
+          "volume_before": 4.190616995844941,
+          "volume_after": 4.189995279277941,
+          "bounds_before": [
+            7.9999999999999964,
+            -1.2000000000000048,
+            49.17191170568012,
+            11.400000000000006,
+            1.2000000000000048,
+            49.712598424999996
+          ],
+          "bounds_after": [
+            7.9999999999999964,
+            -1.200000000000005,
+            49.272140591839246,
+            11.400000000000002,
+            1.200000000000005,
+            49.812598425
+          ]
+        },
+        "A_EndCap_A": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1423.6598347472832,
+          "bounds_before": [
+            -54.768319054209854,
+            -17.716535435000004,
+            13.779527554999994,
+            -37.379620001395075,
+            35.433070869999995,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -54.768319054209854,
+            -17.816535435000002,
+            13.679527554999996,
+            -37.379620001395075,
+            35.63307086999999,
+            49.312598425
+          ]
+        },
+        "A_EndCap_B": {
+          "volume_before": 1412.2761235285275,
+          "volume_after": 1423.6598347472832,
+          "bounds_before": [
+            37.379620001395075,
+            -35.433070869999995,
+            13.779527554999994,
+            54.768319054209854,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            37.379620001395075,
+            -35.63307086999999,
+            13.679527554999996,
+            54.768319054209854,
+            17.816535435000002,
+            49.312598425
+          ]
+        },
+        "A_Manlid": {
+          "volume_before": 37.33638548843013,
+          "volume_after": 37.336385488430004,
+          "bounds_before": [
+            -4.6,
+            -3.55,
+            49.962598424999996,
+            3.9,
+            3.55,
+            51.66259842499999
+          ],
+          "bounds_after": [
+            -4.6,
+            -3.55,
+            50.062598425,
+            3.9,
+            3.55,
+            51.76259842499999
+          ]
+        },
+        "A_MushroomFitting": {
+          "volume_before": 4.828216403706761,
+          "volume_after": 4.828160110244191,
+          "bounds_before": [
+            -10.8,
+            -1.3,
+            49.19361162871295,
+            -8.2,
+            1.3,
+            50.612598425
+          ],
+          "bounds_after": [
+            -10.8,
+            -1.3,
+            49.29371831048002,
+            -8.2,
+            1.3,
+            50.712598425
+          ]
+        },
+        "A_RoofWalkway": {
+          "volume_before": 84.40091996174715,
+          "volume_after": 84.39156187064738,
+          "bounds_before": [
+            -46.66876640500001,
+            -6.1,
+            46.621320125206616,
+            14.0,
+            6.1,
+            50.01259842500003
+          ],
+          "bounds_after": [
+            -46.66876640500001,
+            -6.1,
+            46.73143992964644,
+            14.0,
+            6.1,
+            50.112598425
+          ]
+        },
+        "A_TankBarrel": {
+          "volume_before": 9336.462252973026,
+          "volume_after": 9390.630039914573,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.886535435,
+            13.609527555,
+            43.17585301900001,
+            17.886535435,
+            50.712598424999996
+          ]
+        },
+        "A_TankCradle": {
+          "volume_before": 1748.0431293281276,
+          "volume_after": 1769.280960557315,
+          "bounds_before": [
+            -43.925853019,
+            -15.210498689999998,
+            12.899527554999999,
+            43.92585301900001,
+            15.210498689999998,
+            18.350000000000023
+          ],
+          "bounds_after": [
+            -43.925853019,
+            -15.210498689999998,
+            12.799527555000001,
+            43.92585301900001,
+            15.210498689999998,
+            18.35000000000003
+          ]
+        },
+        "AccessLadders": {
+          "volume_before": 107.83770596653818,
+          "volume_after": 108.1322186723639,
+          "bounds_before": [
+            -55.080088199572245,
+            -17.241535435,
+            8.0,
+            -43.175853019,
+            17.896535435,
+            49.392598425
+          ],
+          "bounds_after": [
+            -55.08008819957224,
+            -17.341535434999997,
+            8.0,
+            -43.175853018999995,
+            17.996535435000002,
+            49.492598425
+          ]
+        },
+        "AuxiliaryRoofCover": {
+          "volume_before": 4.190616995844941,
+          "volume_after": 4.189995279277941,
+          "bounds_before": [
+            7.9999999999999964,
+            -1.2000000000000048,
+            49.17191170568012,
+            11.400000000000006,
+            1.2000000000000048,
+            49.712598424999996
+          ],
+          "bounds_after": [
+            7.9999999999999964,
+            -1.200000000000005,
+            49.272140591839246,
+            11.400000000000002,
+            1.200000000000005,
+            49.812598425
+          ]
+        },
+        "E_AccessLadders": {
+          "volume_before": 107.83770596653838,
+          "volume_after": 108.1322186723635,
+          "bounds_before": [
+            -87.08008819957224,
+            -17.241535435,
+            18.0,
+            -75.175853019,
+            17.896535435,
+            59.392598425
+          ],
+          "bounds_after": [
+            -87.08008819957224,
+            -17.341535434999997,
+            18.0,
+            -75.175853019,
+            17.996535435000002,
+            59.492598425
+          ]
+        },
+        "E_AuxiliaryRoofCover": {
+          "volume_before": 4.190616995844894,
+          "volume_after": 4.1899952792779205,
+          "bounds_before": [
+            17.999999999999996,
+            -1.2000000000000048,
+            102.17191170568012,
+            21.400000000000006,
+            1.2000000000000048,
+            102.71259842499998
+          ],
+          "bounds_after": [
+            17.999999999999996,
+            -1.200000000000005,
+            102.27214059183925,
+            21.400000000000002,
+            1.200000000000005,
+            102.81259842499999
+          ]
+        },
+        "E_EndCap_A": {
+          "volume_before": 1412.2761235285266,
+          "volume_after": 1423.6598347472832,
+          "bounds_before": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ],
+          "bounds_after": [
+            -77.76831905420985,
+            -17.816535435000002,
+            35.67952755499999,
+            -60.379620001395075,
+            35.63307086999999,
+            71.312598425
+          ]
+        },
+        "E_EndCap_B": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1423.6598347472832,
+          "bounds_before": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ],
+          "bounds_after": [
+            60.379620001395075,
+            -35.63307086999999,
+            35.67952755499999,
+            77.76831905420985,
+            17.816535435000002,
+            71.312598425
+          ]
+        },
+        "E_Manlid": {
+          "volume_before": 37.33638548843012,
+          "volume_after": 37.33638548842995,
+          "bounds_before": [
+            -4.6,
+            -3.55,
+            103.962598425,
+            3.9,
+            3.55,
+            105.662598425
+          ],
+          "bounds_after": [
+            -4.6,
+            -3.55,
+            104.062598425,
+            3.9,
+            3.55,
+            105.762598425
+          ]
+        },
+        "E_MushroomFitting": {
+          "volume_before": 4.828216403706761,
+          "volume_after": 4.828160110244187,
+          "bounds_before": [
+            -18.8,
+            -1.3,
+            102.19361162871294,
+            -16.2,
+            1.3,
+            103.612598425
+          ],
+          "bounds_after": [
+            -18.8,
+            -1.3,
+            102.29371831048002,
+            -16.2,
+            1.3,
+            103.712598425
+          ]
+        },
+        "E_RoofWalkway": {
+          "volume_before": 84.40091996174675,
+          "volume_after": 84.39156187064702,
+          "bounds_before": [
+            -46.66876640500001,
+            -6.1,
+            86.62132012520661,
+            14.0,
+            6.1,
+            90.01259842500002
+          ],
+          "bounds_after": [
+            -46.66876640500001,
+            -6.1,
+            86.73143992964644,
+            14.0,
+            6.1,
+            90.112598425
+          ]
+        },
+        "E_TankBarrel": {
+          "volume_before": 9336.462252973019,
+          "volume_after": 9390.630039914564,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            35.709527554999994,
+            43.17585301900001,
+            17.786535435,
+            72.612598425
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.886535435,
+            35.609527555,
+            43.17585301900001,
+            17.886535435,
+            72.71259842500001
+          ]
+        },
+        "E_TankCradle": {
+          "volume_before": 1748.0431293281317,
+          "volume_after": 1769.2809605573118,
+          "bounds_before": [
+            -43.925853019,
+            -15.210498689999998,
+            19.899527555,
+            43.92585301900001,
+            15.210498689999998,
+            25.350000000000026
+          ],
+          "bounds_after": [
+            -43.925853019,
+            -15.210498689999998,
+            19.799527555,
+            43.92585301900001,
+            15.210498689999998,
+            25.35000000000003
+          ]
+        },
+        "MushroomVent": {
+          "volume_before": 4.828216403706761,
+          "volume_after": 4.828160110244191,
+          "bounds_before": [
+            -10.8,
+            -1.3,
+            49.19361162871295,
+            -8.2,
+            1.3,
+            50.612598425
+          ],
+          "bounds_after": [
+            -10.8,
+            -1.3,
+            49.29371831048002,
+            -8.2,
+            1.3,
+            50.712598425
+          ]
+        },
+        "RoofWalkway": {
+          "volume_before": 84.40091996174715,
+          "volume_after": 84.39156187064738,
+          "bounds_before": [
+            -46.66876640500001,
+            -6.1,
+            46.621320125206616,
+            14.0,
+            6.1,
+            50.01259842500003
+          ],
+          "bounds_after": [
+            -46.66876640500001,
+            -6.1,
+            46.73143992964644,
+            14.0,
+            6.1,
+            50.112598425
+          ]
+        },
+        "SingleActionManlid": {
+          "volume_before": 37.33638548843013,
+          "volume_after": 37.336385488430004,
+          "bounds_before": [
+            -4.6,
+            -3.55,
+            49.962598424999996,
+            3.9,
+            3.55,
+            51.66259842499999
+          ],
+          "bounds_after": [
+            -4.6,
+            -3.55,
+            50.062598425,
+            3.9,
+            3.55,
+            51.76259842499999
+          ]
+        },
+        "TankBarrel": {
+          "volume_before": 9336.462252973026,
+          "volume_after": 9390.630039914573,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.886535435,
+            13.609527555,
+            43.17585301900001,
+            17.886535435,
+            50.712598424999996
+          ]
+        },
+        "TankCradle": {
+          "volume_before": 1748.0431293281276,
+          "volume_after": 1769.280960557315,
+          "bounds_before": [
+            -43.925853019,
+            -15.210498689999998,
+            12.899527554999999,
+            43.92585301900001,
+            15.210498689999998,
+            18.350000000000023
+          ],
+          "bounds_after": [
+            -43.925853019,
+            -15.210498689999998,
+            12.799527555000001,
+            43.92585301900001,
+            15.210498689999998,
+            18.35000000000003
+          ]
+        },
+        "TankEndCap": {
+          "volume_before": 1412.2761235285252,
+          "volume_after": 1423.6598347472823,
+          "bounds_before": [
+            -5.796233017604925,
+            -35.433070869999995,
+            13.779527554999994,
+            11.592466035209853,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -5.796233017604926,
+            -35.63307086999999,
+            13.679527554999996,
+            11.592466035209855,
+            17.816535435000002,
+            49.312598425
+          ]
+        }
+      },
+      "expected_targets": [
+        "TankBarrel",
+        "TankEndCap",
+        "TankCradle",
+        "RoofWalkway",
+        "MushroomVent",
+        "AuxiliaryRoofCover",
+        "SingleActionManlid",
+        "AccessLadders"
+      ],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "alias": "TankWall",
+      "original_mm": 1.0,
+      "edited_mm": 1.2,
+      "changed_sources": [
+        "TankBarrel",
+        "TankEndCap"
+      ],
+      "changed_assembled_links": [
+        "A_EndCap_A",
+        "A_EndCap_B",
+        "A_TankBarrel"
+      ],
+      "changed_exploded_links": [
+        "E_EndCap_A",
+        "E_EndCap_B",
+        "E_TankBarrel"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "A_EndCap_A": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1419.1019066289052,
+          "bounds_before": [
+            -54.768319054209854,
+            -17.716535435000004,
+            13.779527554999994,
+            -37.379620001395075,
+            35.433070869999995,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -54.76831905420986,
+            -17.716535435000004,
+            13.779527554999994,
+            -37.379620001395075,
+            35.433070869999995,
+            49.212598424999996
+          ]
+        },
+        "A_EndCap_B": {
+          "volume_before": 1412.2761235285275,
+          "volume_after": 1419.1019066289045,
+          "bounds_before": [
+            37.379620001395075,
+            -35.433070869999995,
+            13.779527554999994,
+            54.768319054209854,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            37.379620001395075,
+            -35.433070869999995,
+            13.779527554999994,
+            54.768319054209854,
+            17.716535435000004,
+            49.212598424999996
+          ]
+        },
+        "A_TankBarrel": {
+          "volume_before": 9336.462252973026,
+          "volume_after": 11132.804770633971,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ]
+        },
+        "E_EndCap_A": {
+          "volume_before": 1412.2761235285266,
+          "volume_after": 1419.101906628905,
+          "bounds_before": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ],
+          "bounds_after": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ]
+        },
+        "E_EndCap_B": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1419.1019066289064,
+          "bounds_before": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ],
+          "bounds_after": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ]
+        },
+        "E_TankBarrel": {
+          "volume_before": 9336.462252973019,
+          "volume_after": 11132.804770633971,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            35.709527554999994,
+            43.17585301900001,
+            17.786535435,
+            72.612598425
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.786535435,
+            35.709527554999994,
+            43.17585301900001,
+            17.786535435,
+            72.61259842499999
+          ]
+        },
+        "TankBarrel": {
+          "volume_before": 9336.462252973026,
+          "volume_after": 11132.804770633971,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.786535435,
+            13.709527554999998,
+            43.17585301900001,
+            17.786535435,
+            50.612598424999995
+          ]
+        },
+        "TankEndCap": {
+          "volume_before": 1412.2761235285252,
+          "volume_after": 1419.1019066289034,
+          "bounds_before": [
+            -5.796233017604925,
+            -35.433070869999995,
+            13.779527554999994,
+            11.592466035209853,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -5.796233017604926,
+            -35.433070869999995,
+            13.779527554999994,
+            11.592466035209856,
+            17.716535435000004,
+            49.212598424999996
+          ]
+        }
+      },
+      "expected_targets": [
+        "TankBarrel",
+        "TankEndCap"
+      ],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "alias": "BearingBore",
+      "original_mm": 2.0,
+      "edited_mm": 2.1,
+      "changed_sources": [
+        "BearingCarrier",
+        "FitCoupon"
+      ],
+      "changed_assembled_links": [
+        "A_Carrier_1_1",
+        "A_Carrier_1__1",
+        "A_Carrier__1_1",
+        "A_Carrier__1__1"
+      ],
+      "changed_exploded_links": [
+        "E_Carrier_1_1",
+        "E_Carrier_1__1",
+        "E_Carrier__1_1",
+        "E_Carrier__1__1"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "A_Carrier_1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.90337194470138,
+          "bounds_before": [
+            29.308398949999997,
+            11.1,
+            3.8,
+            36.30839895,
+            15.710498689999998,
+            14.5
+          ],
+          "bounds_after": [
+            29.308398949999997,
+            11.1,
+            3.8,
+            36.30839895,
+            15.710498689999998,
+            14.5
+          ]
+        },
+        "A_Carrier_1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.90337194470138,
+          "bounds_before": [
+            29.308398949999997,
+            -15.710498689999998,
+            3.8,
+            36.30839895,
+            -11.1,
+            14.5
+          ],
+          "bounds_after": [
+            29.308398949999997,
+            -15.710498689999998,
+            3.8,
+            36.30839895,
+            -11.1,
+            14.5
+          ]
+        },
+        "A_Carrier__1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.90337194470138,
+          "bounds_before": [
+            -36.30839895,
+            11.1,
+            3.8,
+            -29.308398949999997,
+            15.710498689999998,
+            14.5
+          ],
+          "bounds_after": [
+            -36.30839895,
+            11.1,
+            3.8,
+            -29.308398949999997,
+            15.710498689999998,
+            14.5
+          ]
+        },
+        "A_Carrier__1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.90337194470138,
+          "bounds_before": [
+            -36.30839895,
+            -15.710498689999998,
+            3.8,
+            -29.308398949999997,
+            -11.1,
+            14.5
+          ],
+          "bounds_after": [
+            -36.30839895,
+            -15.710498689999998,
+            3.8,
+            -29.308398949999997,
+            -11.1,
+            14.5
+          ]
+        },
+        "BearingCarrier": {
+          "volume_before": 167.5312977763376,
+          "volume_after": 166.90337194470138,
+          "bounds_before": [
+            -3.5,
+            11.1,
+            3.8,
+            3.5,
+            15.710498689999998,
+            14.5
+          ],
+          "bounds_after": [
+            -3.5,
+            11.1,
+            3.8,
+            3.5,
+            15.710498689999998,
+            14.5
+          ]
+        },
+        "E_Carrier_1_1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 166.90337194470132,
+          "bounds_before": [
+            31.308398949999997,
+            29.1,
+            -24.2,
+            38.30839895,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            31.308398949999997,
+            29.1,
+            -24.2,
+            38.30839895,
+            33.710498689999994,
+            -13.5
+          ]
+        },
+        "E_Carrier_1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.90337194470132,
+          "bounds_before": [
+            31.308398949999997,
+            -33.710498689999994,
+            -24.2,
+            38.30839895,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            31.308398949999997,
+            -33.710498689999994,
+            -24.2,
+            38.30839895,
+            -29.1,
+            -13.5
+          ]
+        },
+        "E_Carrier__1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 166.9033719447013,
+          "bounds_before": [
+            -38.30839895,
+            29.1,
+            -24.2,
+            -31.308398949999997,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.30839895,
+            29.1,
+            -24.2,
+            -31.308398949999997,
+            33.710498689999994,
+            -13.5
+          ]
+        },
+        "E_Carrier__1__1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 166.90337194470132,
+          "bounds_before": [
+            -38.30839895,
+            -33.710498689999994,
+            -24.2,
+            -31.308398949999997,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.30839895,
+            -33.710498689999994,
+            -24.2,
+            -31.308398949999997,
+            -29.1,
+            -13.5
+          ]
+        },
+        "FitCoupon": {
+          "volume_before": 1343.96151257976,
+          "volume_after": 1341.3225747507443,
+          "bounds_before": [
+            0.0,
+            0.0,
+            0.0,
+            30.0,
+            12.0,
+            4.0
+          ],
+          "bounds_after": [
+            0.0,
+            0.0,
+            0.0,
+            30.0,
+            12.0,
+            4.0
+          ]
+        }
+      },
+      "expected_targets": [
+        "BearingCarrier"
+      ],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "alias": "JointClearance",
+      "original_mm": 0.15,
+      "edited_mm": 0.2,
+      "changed_sources": [
+        "TankEndCap"
+      ],
+      "changed_assembled_links": [
+        "A_EndCap_A",
+        "A_EndCap_B"
+      ],
+      "changed_exploded_links": [
+        "E_EndCap_A",
+        "E_EndCap_B"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "A_EndCap_A": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1413.9751237480098,
+          "bounds_before": [
+            -54.768319054209854,
+            -17.716535435000004,
+            13.779527554999994,
+            -37.379620001395075,
+            35.433070869999995,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -54.76831905420986,
+            -17.716535435000004,
+            13.779527554999994,
+            -37.379620001395075,
+            35.433070869999995,
+            49.212598424999996
+          ]
+        },
+        "A_EndCap_B": {
+          "volume_before": 1412.2761235285275,
+          "volume_after": 1413.9751237480093,
+          "bounds_before": [
+            37.379620001395075,
+            -35.433070869999995,
+            13.779527554999994,
+            54.768319054209854,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            37.379620001395075,
+            -35.433070869999995,
+            13.779527554999994,
+            54.768319054209854,
+            17.716535435000004,
+            49.212598424999996
+          ]
+        },
+        "E_EndCap_A": {
+          "volume_before": 1412.2761235285266,
+          "volume_after": 1413.9751237480084,
+          "bounds_before": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ],
+          "bounds_after": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ]
+        },
+        "E_EndCap_B": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1413.9751237480086,
+          "bounds_before": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ],
+          "bounds_after": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ]
+        },
+        "TankEndCap": {
+          "volume_before": 1412.2761235285252,
+          "volume_after": 1413.9751237480082,
+          "bounds_before": [
+            -5.796233017604925,
+            -35.433070869999995,
+            13.779527554999994,
+            11.592466035209853,
+            17.716535435000004,
+            49.212598424999996
+          ],
+          "bounds_after": [
+            -5.796233017604926,
+            -35.433070869999995,
+            13.779527554999994,
+            11.592466035209856,
+            17.716535435000004,
+            49.212598424999996
+          ]
+        }
+      },
+      "expected_targets": [
+        "TankEndCap"
+      ],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "alias": "ExplodeGap",
+      "original_mm": 20.0,
+      "edited_mm": 25.0,
+      "changed_sources": [],
+      "changed_assembled_links": [],
+      "changed_exploded_links": [
+        "E_AccessLadders",
+        "E_AirAndDischargeGear",
+        "E_AuxiliaryRoofCover",
+        "E_BrakeLever_1",
+        "E_BrakeLever__1",
+        "E_BrakeShoes1",
+        "E_BrakeShoes_1",
+        "E_Buffer_1_1",
+        "E_Buffer_1__1",
+        "E_Buffer__1_1",
+        "E_Buffer__1__1",
+        "E_Carrier_1_1",
+        "E_Carrier_1__1",
+        "E_Carrier__1_1",
+        "E_Carrier__1__1",
+        "E_EndCap_A",
+        "E_EndCap_B",
+        "E_Manlid",
+        "E_MushroomFitting",
+        "E_RoofWalkway",
+        "E_Suspension_L",
+        "E_Suspension_R",
+        "E_TankBarrel",
+        "E_TankCradle",
+        "E_Underframe"
+      ],
+      "invalid_components": [],
+      "links_pass": true,
+      "error_states": [],
+      "geometry_deltas": {
+        "E_AccessLadders": {
+          "volume_before": 107.83770596653838,
+          "volume_after": 107.83770596653733,
+          "bounds_before": [
+            -87.08008819957224,
+            -17.241535435,
+            18.0,
+            -75.175853019,
+            17.896535435,
+            59.392598425
+          ],
+          "bounds_after": [
+            -95.08008819957224,
+            -17.241535435,
+            20.5,
+            -83.175853019,
+            17.896535435000004,
+            61.892598425
+          ]
+        },
+        "E_AirAndDischargeGear": {
+          "volume_before": 406.1553286018556,
+          "volume_after": 406.15532860122784,
+          "bounds_before": [
+            -11.5,
+            -14.710498689999998,
+            -30.5,
+            11.5,
+            14.710498689999998,
+            -23.9
+          ],
+          "bounds_after": [
+            -11.5,
+            -14.710498689999998,
+            -40.0,
+            11.5,
+            14.710498689999998,
+            -33.400000000000006
+          ]
+        },
+        "E_AuxiliaryRoofCover": {
+          "volume_before": 4.190616995844894,
+          "volume_after": 4.190616995844876,
+          "bounds_before": [
+            17.999999999999996,
+            -1.2000000000000048,
+            102.17191170568012,
+            21.400000000000006,
+            1.2000000000000048,
+            102.71259842499998
+          ],
+          "bounds_after": [
+            20.499999999999996,
+            -1.2000000000000048,
+            115.42191170568012,
+            23.900000000000002,
+            1.2000000000000048,
+            115.96259842499998
+          ]
+        },
+        "E_BrakeLever_1": {
+          "volume_before": 10.634726541729849,
+          "volume_after": 10.634726541729847,
+          "bounds_before": [
+            18.808398949999994,
+            51.91049869,
+            2.0,
+            39.80839895000002,
+            53.16049869,
+            9.3
+          ],
+          "bounds_after": [
+            18.808398949999994,
+            60.91049869,
+            0.75,
+            39.80839895000002,
+            62.16049869,
+            8.05
+          ]
+        },
+        "E_BrakeLever__1": {
+          "volume_before": 10.634726541729764,
+          "volume_after": 10.634726541729766,
+          "bounds_before": [
+            -39.808398950000004,
+            -53.16049869,
+            2.0,
+            -18.808398949999994,
+            -51.91049869,
+            9.3
+          ],
+          "bounds_after": [
+            -39.808398950000004,
+            -62.16049869,
+            0.75,
+            -18.808398949999994,
+            -60.91049869,
+            8.05
+          ]
+        },
+        "E_BrakeShoes1": {
+          "volume_before": 48.733381889599826,
+          "volume_after": 48.73338188959971,
+          "bounds_before": [
+            26.661679789999997,
+            -11.025,
+            -21.2,
+            42.95511811,
+            11.025,
+            -13.6
+          ],
+          "bounds_after": [
+            27.161679789999997,
+            -11.025,
+            -27.7,
+            43.45511811,
+            11.025,
+            -20.099999999999998
+          ]
+        },
+        "E_BrakeShoes_1": {
+          "volume_before": 48.73338188959983,
+          "volume_after": 48.73338188959971,
+          "bounds_before": [
+            -42.95511811,
+            -11.025,
+            -21.2,
+            -26.661679789999997,
+            11.025,
+            -13.6
+          ],
+          "bounds_after": [
+            -43.45511811,
+            -11.025,
+            -27.7,
+            -27.161679789999997,
+            11.025,
+            -20.099999999999998
+          ]
+        },
+        "E_Buffer_1_1": {
+          "volume_before": 54.979225731725634,
+          "volume_after": 54.97922573172562,
+          "bounds_before": [
+            71.83727035,
+            10.68766404,
+            6.246719155000001,
+            79.97375329,
+            16.015748029999997,
+            11.574803145
+          ],
+          "bounds_after": [
+            76.83727035,
+            11.18766404,
+            4.996719155000001,
+            84.97375329,
+            16.515748029999997,
+            10.324803145
+          ]
+        },
+        "E_Buffer_1__1": {
+          "volume_before": 54.979225731725634,
+          "volume_after": 54.97922573172562,
+          "bounds_before": [
+            71.83727035,
+            -16.015748029999997,
+            6.246719155000001,
+            79.97375329,
+            -10.68766404,
+            11.574803145
+          ],
+          "bounds_after": [
+            76.83727035,
+            -16.515748029999997,
+            4.996719155000001,
+            84.97375329,
+            -11.18766404,
+            10.324803145
+          ]
+        },
+        "E_Buffer__1_1": {
+          "volume_before": 54.979225731725634,
+          "volume_after": 54.97922573172563,
+          "bounds_before": [
+            -79.97375329,
+            10.687664040000001,
+            6.246719155000001,
+            -71.83727035,
+            16.01574803,
+            11.574803145
+          ],
+          "bounds_after": [
+            -84.97375329,
+            11.187664040000001,
+            4.996719155000001,
+            -76.83727035,
+            16.51574803,
+            10.324803145
+          ]
+        },
+        "E_Buffer__1__1": {
+          "volume_before": 54.979225731725634,
+          "volume_after": 54.97922573172563,
+          "bounds_before": [
+            -79.97375329,
+            -16.015748029999997,
+            6.246719155000001,
+            -71.83727035,
+            -10.687664039999998,
+            11.574803145
+          ],
+          "bounds_after": [
+            -84.97375329,
+            -16.515748029999997,
+            4.996719155000001,
+            -76.83727035,
+            -11.187664039999998,
+            10.324803145
+          ]
+        },
+        "E_Carrier_1_1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 167.53129777633757,
+          "bounds_before": [
+            31.308398949999997,
+            29.1,
+            -24.2,
+            38.30839895,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            31.808398949999997,
+            33.599999999999994,
+            -31.2,
+            38.80839895,
+            38.210498689999994,
+            -20.5
+          ]
+        },
+        "E_Carrier_1__1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.53129777633762,
+          "bounds_before": [
+            31.308398949999997,
+            -33.710498689999994,
+            -24.2,
+            38.30839895,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            31.808398949999997,
+            -38.210498689999994,
+            -31.2,
+            38.80839895,
+            -33.599999999999994,
+            -20.5
+          ]
+        },
+        "E_Carrier__1_1": {
+          "volume_before": 167.53129777633762,
+          "volume_after": 167.5312977763376,
+          "bounds_before": [
+            -38.30839895,
+            29.1,
+            -24.2,
+            -31.308398949999997,
+            33.710498689999994,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.80839895,
+            33.599999999999994,
+            -31.2,
+            -31.808398949999997,
+            38.210498689999994,
+            -20.5
+          ]
+        },
+        "E_Carrier__1__1": {
+          "volume_before": 167.53129777633757,
+          "volume_after": 167.53129777633757,
+          "bounds_before": [
+            -38.30839895,
+            -33.710498689999994,
+            -24.2,
+            -31.308398949999997,
+            -29.1,
+            -13.5
+          ],
+          "bounds_after": [
+            -38.80839895,
+            -38.210498689999994,
+            -31.2,
+            -31.808398949999997,
+            -33.599999999999994,
+            -20.5
+          ]
+        },
+        "E_EndCap_A": {
+          "volume_before": 1412.2761235285266,
+          "volume_after": 1412.276123528527,
+          "bounds_before": [
+            -77.76831905420985,
+            -17.716535435000004,
+            35.779527554999994,
+            -60.379620001395075,
+            35.433070869999995,
+            71.212598425
+          ],
+          "bounds_after": [
+            -83.51831905420985,
+            -17.716535435000004,
+            41.279527554999994,
+            -66.12962000139507,
+            35.433070869999995,
+            76.712598425
+          ]
+        },
+        "E_EndCap_B": {
+          "volume_before": 1412.276123528527,
+          "volume_after": 1412.276123528527,
+          "bounds_before": [
+            60.379620001395075,
+            -35.433070869999995,
+            35.779527554999994,
+            77.76831905420985,
+            17.716535435000004,
+            71.212598425
+          ],
+          "bounds_after": [
+            66.12962000139507,
+            -35.433070869999995,
+            41.279527554999994,
+            83.51831905420985,
+            17.716535435000004,
+            76.712598425
+          ]
+        },
+        "E_Manlid": {
+          "volume_before": 37.33638548843012,
+          "volume_after": 37.3363854884301,
+          "bounds_before": [
+            -4.6,
+            -3.55,
+            103.962598425,
+            3.9,
+            3.55,
+            105.662598425
+          ],
+          "bounds_after": [
+            -4.6,
+            -3.55,
+            117.46259842499998,
+            3.9,
+            3.55,
+            119.162598425
+          ]
+        },
+        "E_MushroomFitting": {
+          "volume_before": 4.828216403706761,
+          "volume_after": 4.8282164037067545,
+          "bounds_before": [
+            -18.8,
+            -1.3,
+            102.19361162871294,
+            -16.2,
+            1.3,
+            103.612598425
+          ],
+          "bounds_after": [
+            -20.8,
+            -1.3,
+            115.44361162871297,
+            -18.2,
+            1.3,
+            116.862598425
+          ]
+        },
+        "E_RoofWalkway": {
+          "volume_before": 84.40091996174675,
+          "volume_after": 84.40091996174692,
+          "bounds_before": [
+            -46.66876640500001,
+            -6.1,
+            86.62132012520661,
+            14.0,
+            6.1,
+            90.01259842500002
+          ],
+          "bounds_after": [
+            -46.66876640500001,
+            -6.1,
+            96.62132012520635,
+            14.0,
+            6.1,
+            100.01259842500002
+          ]
+        },
+        "E_Suspension_L": {
+          "volume_before": 195.61834848498705,
+          "volume_after": 195.6183484849914,
+          "bounds_before": [
+            -40.30839895,
+            -42.01049869,
+            -9.8,
+            40.30839895,
+            -39.86049868999999,
+            0.5000000000000091
+          ],
+          "bounds_after": [
+            -40.30839895,
+            -48.51049869,
+            -12.8,
+            40.30839895,
+            -46.36049868999999,
+            -2.499999999999991
+          ]
+        },
+        "E_Suspension_R": {
+          "volume_before": 195.618348484987,
+          "volume_after": 195.61834848499123,
+          "bounds_before": [
+            -40.30839895,
+            39.86049869,
+            -9.8,
+            40.30839895,
+            42.01049869,
+            0.5000000000000091
+          ],
+          "bounds_after": [
+            -40.30839895,
+            46.36049869,
+            -12.8,
+            40.30839895,
+            48.51049869,
+            -2.499999999999991
+          ]
+        },
+        "E_TankBarrel": {
+          "volume_before": 9336.462252973019,
+          "volume_after": 9336.462252973026,
+          "bounds_before": [
+            -43.17585301900001,
+            -17.786535435,
+            35.709527554999994,
+            43.17585301900001,
+            17.786535435,
+            72.612598425
+          ],
+          "bounds_after": [
+            -43.17585301900001,
+            -17.786535435,
+            41.209527554999994,
+            43.17585301900001,
+            17.786535435,
+            78.112598425
+          ]
+        },
+        "E_TankCradle": {
+          "volume_before": 1748.0431293281317,
+          "volume_after": 1748.043129328123,
+          "bounds_before": [
+            -43.925853019,
+            -15.210498689999998,
+            19.899527555,
+            43.92585301900001,
+            15.210498689999998,
+            25.350000000000026
+          ],
+          "bounds_after": [
+            -43.925853019,
+            -15.210498689999998,
+            21.649527555,
+            43.92585301900001,
+            15.210498689999998,
+            27.100000000000026
+          ]
+        },
+        "E_Underframe": {
+          "volume_before": 1363.8115230770832,
+          "volume_after": 1363.8115230770832,
+          "bounds_before": [
+            -51.837270350000004,
+            -16.01049869,
+            3.9000000000000004,
+            51.83727035,
+            16.01049869,
+            8.45
+          ],
+          "bounds_after": [
+            -51.837270350000004,
+            -16.01049869,
+            1.9000000000000004,
+            51.83727035,
+            16.01049869,
+            6.449999999999999
+          ]
+        }
+      },
+      "expected_targets": [],
+      "expected_targets_changed": true,
+      "propagation_pass": true,
+      "restoration_changed_geometry": [],
+      "restoration_pass": true,
+      "pass": true
+    }
+  ],
+  "final_error_states": [],
+  "final_restoration_changes": [],
+  "model_sha256_at_completion": "61ee508e918d963ba4feb0bdf1551ab6369c497c5fa22427dbd491fd37586568",
+  "input_file_unchanged": true,
+  "step_exports": {
+    "components": [
+      {
+        "source_name": "Underframe",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/Underframe.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 1363.8115230770793,
+        "native_volume": 1363.8115230770827,
+        "volume_error": -3.410605131648481e-12,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "946faf9224cb0ab3a2f23b16562599acfa11d7e71803326c619f1f9e4c225b7b"
+      },
+      {
+        "source_name": "TankBarrel",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/TankBarrel.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 9336.467981862923,
+        "native_volume": 9336.462252973026,
+        "volume_error": 0.005728889897000045,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "dd1058029a8497f11114e715e9c20e7aba0aacfc31b1f4079f300cff7eb88f48"
+      },
+      {
+        "source_name": "TankEndCap",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/TankEndCap.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 1412.279761267308,
+        "native_volume": 1412.2761235285252,
+        "volume_error": 0.0036377387827997154,
+        "volume_check_pass": false,
+        "accepted_by_geometric_equivalence": true,
+        "geometric_equivalence": {
+          "native_minus_step_volume": 0.0,
+          "step_minus_native_volume": 0.0,
+          "native_minus_step_solids": 0,
+          "step_minus_native_solids": 0
+        },
+        "pass": true,
+        "file_sha256": "19728c953477d2233cd84504182f4d9a15128fed7f8748bd4a398617d59fccf1"
+      },
+      {
+        "source_name": "TankCradle",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/TankCradle.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 1748.0430708835001,
+        "native_volume": 1748.0431293281276,
+        "volume_error": -5.844462748427759e-05,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "2c4ff9ff9dc20cac6724b81c5ebe5f048e9526df532a624bbbaf2af1562b5d81"
+      },
+      {
+        "source_name": "PedestalSuspension",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/PedestalSuspension.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 195.6183484846844,
+        "native_volume": 195.61834848498734,
+        "volume_error": -3.029470008186763e-10,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "926a4f386aba6ddd6992f0965c9eb411534a4d9eb1a7839544da708f1b8cdf58"
+      },
+      {
+        "source_name": "BearingCarrier",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/BearingCarrier.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 167.53129777633768,
+        "native_volume": 167.5312977763376,
+        "volume_error": 8.526512829121202e-14,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "1d7bce1985452f83014854bdaa8f249ea93226a628f4390d1a9f8fcdcc9156c5"
+      },
+      {
+        "source_name": "AccessLadders",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/AccessLadders.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 107.83811320744427,
+        "native_volume": 107.83770596653818,
+        "volume_error": 0.0004072409060853488,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "60730cf5028c5e6334ef8d884a5d5512b7e01d02a84fb785d62ee6d0efab7b56"
+      },
+      {
+        "source_name": "RoofWalkway",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/RoofWalkway.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 84.40091996171336,
+        "native_volume": 84.40091996174715,
+        "volume_error": -3.3793412512750365e-11,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "fbe4b02e2a5afb8e2def06ef96b3cfc476789a7b4812862a5036beff72e1fbee"
+      },
+      {
+        "source_name": "SingleActionManlid",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/SingleActionManlid.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 37.33638605079062,
+        "native_volume": 37.33638548843013,
+        "volume_error": 5.623604906190849e-07,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "48a928a66e2338762dca014d2307d3642d28b1d50966268996f882582814c708"
+      },
+      {
+        "source_name": "MushroomVent",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/MushroomVent.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 4.828224082121004,
+        "native_volume": 4.828216403706761,
+        "volume_error": 7.678414243095233e-06,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "51136f72ac3dd7a33b088b4b06c90c901c1ea527e8628c593a762265447793e1"
+      },
+      {
+        "source_name": "AuxiliaryRoofCover",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/AuxiliaryRoofCover.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 4.190616995845346,
+        "native_volume": 4.190616995844941,
+        "volume_error": 4.050093593832571e-13,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "a66db4623cf7437e4003e44e8e5766ae9855f437c5b33d5f16a01414709f13cc"
+      },
+      {
+        "source_name": "HydraulicBuffer",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/HydraulicBuffer.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 54.97922573172559,
+        "native_volume": 54.9792257317256,
+        "volume_error": -7.105427357601002e-15,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "68a1e14e48afade00e0c535be1ea687c801251732a3aade4e8b7f0bfd7271c18"
+      },
+      {
+        "source_name": "BrakeLever_L",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/BrakeLever_L.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 10.634726541729961,
+        "native_volume": 10.634726541729762,
+        "volume_error": 1.9895196601282805e-13,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "281788c1f64f26e2928423275608e3ef2b4c94b720caa0d4516056870b85ae73"
+      },
+      {
+        "source_name": "BrakeLever_R",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/BrakeLever_R.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 10.634726541731395,
+        "native_volume": 10.634726541729844,
+        "volume_error": 1.5507595207964187e-12,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "77ac4534992b8f92215a0f28425a6dbad1fe723baac224b21e678d2c8c57206d"
+      },
+      {
+        "source_name": "AirAndDischargeGear",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/AirAndDischargeGear.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 406.15594963957295,
+        "native_volume": 406.15532860185556,
+        "volume_error": 0.0006210377173943016,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "27c0b82e279b2535b50af195e1e99cbab7dea771de13cd4ccc19cc785f022256"
+      },
+      {
+        "source_name": "BrakeShoeSet",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/BrakeShoeSet.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 48.73338188960002,
+        "native_volume": 48.733381889599784,
+        "volume_error": 2.3447910280083306e-13,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "d605b3b3ccb95212b9b70ed0b372353f14f16ba2c928576b85ccbe363dd4b139"
+      },
+      {
+        "source_name": "FitCoupon",
+        "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/FitCoupon.step",
+        "valid": true,
+        "solids": 1,
+        "volume": 1343.96151257976,
+        "native_volume": 1343.96151257976,
+        "volume_error": 0.0,
+        "volume_check_pass": true,
+        "accepted_by_geometric_equivalence": false,
+        "pass": true,
+        "file_sha256": "dd9d8f0bcb1326d86a97a193bde7b0e8581d1db607f9cb29ce6687745e9dc321"
+      }
+    ],
+    "assembly": {
+      "file": "/workspace/scratch/5d6a0463a0d6/TTA_TT077A_R01/STEP/TTA_TT077A_Assembly.step",
+      "valid": true,
+      "solids": 25,
+      "expected_solids": 25,
+      "volume": 17317.647316159368,
+      "expected_volume": 17317.6333337183,
+      "volume_error": 0.013982441068947082,
+      "raw_occt_compound_volume": 17314.649047982304,
+      "raw_compound_minus_sum_of_solids": -2.998268177063437,
+      "measurement_method": "Sum of individual solid volumes; avoids OCCT compound integration discrepancy",
+      "pass": true,
+      "file_sha256": "4cf2bb45df0e0ea9c317b31e24c841a5577c9fbc2260289bf550b6636bfe9124"
+    },
+    "notes": [
+      "STEP volume checks retain a 0.001 mm\u00b3 absolute plus 1 ppm relative allowance for each component, and 0.01 mm\u00b3 plus 1 ppm for the assembly sum.",
+      "Where a valid single solid narrowly exceeds the volume comparison, both native-minus-STEP and STEP-minus-native Boolean differences must contain no solids and zero volume within 1e-8 mm\u00b3 before geometric equivalence is accepted.",
+      "Raw OCCT compound volume is recorded separately; it may differ numerically from the sum of the exact same imported solids."
+    ],
+    "pass": true
+  },
+  "pass": true,
+  "step_readback_note": "STEP readback repeated on the same unchanged master after correcting aggregate-volume measurement. All native six-control results retained from this exact SHA."
+}

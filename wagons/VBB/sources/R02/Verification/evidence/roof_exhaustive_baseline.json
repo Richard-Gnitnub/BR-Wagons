@@ -1,0 +1,113 @@
+{
+  "file": "/workspace/scratch/7d41c1e27b9f/VBB_R02/VBB_R02.FCStd",
+  "sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "checks": [
+    {
+      "name": "R02 production roof envelope and circular rise",
+      "passed": true,
+      "measured_width_mm": 35.32808398950131,
+      "measured_crown_mm": 49.16010498687664,
+      "measured_radius_mm": 31.590590703,
+      "measured_rise_mm": 5.399999999998371,
+      "target_rise_mm": 5.4,
+      "source_uncertainty_mm": 0.3
+    },
+    {
+      "name": "R02 hem bottom and fixed thickness",
+      "passed": true,
+      "measured_hem_bottom_mm": 41.82010498687664,
+      "measured_hem_thickness_mm": 0.25000000000000355
+    },
+    {
+      "name": "body and roof have declared minimum joint allowance",
+      "passed": true,
+      "minimum_mm": 0.1499999999999715,
+      "required_mm": 0.15,
+      "overlap_mm3": 0.0
+    },
+    {
+      "name": "changed components remain valid single solids",
+      "passed": true
+    }
+  ],
+  "status": "SUPERSEDED_DISTANCE_METHOD",
+  "method": "Stock FreeCAD on an independent file copy; each forward edit uses ordinary recompute. Reset between trials by closing without saving and reopening the unchanged copy. Reverse-edit restoration is not repeated here. No build helpers are imported and no native file is saved.",
+  "scope": "Changed body/roof geometry and two representative parameter edits. Unchanged running-gear tests are not duplicated.",
+  "physical_checks": "Not run: print/cure shrinkage, assembly fit, support/slicer and rolling checks.",
+  "baseline": {
+    "body_valid": true,
+    "roof_valid": true,
+    "body_solids": 1,
+    "roof_solids": 1,
+    "body_bbox": [
+      -67.90131233595801,
+      -17.6,
+      15.629291338582677,
+      67.90131233595801,
+      17.6,
+      48.21010498687667
+    ],
+    "roof_bbox": [
+      -67.35131233595801,
+      -17.664041994750654,
+      41.82010498687664,
+      67.35131233595801,
+      17.664041994750654,
+      49.16010498687664
+    ],
+    "actual_hem_thickness_at_section_mm": 0.25000000000000355,
+    "body_volume_mm3": 9134.02398680262,
+    "roof_volume_mm3": 4180.713205016669,
+    "exact_minimum_clearance_mm": 0.1499999999999715,
+    "closest_pair_mm": [
+      [
+        [
+          -66.101312335958,
+          -16.200000000000003,
+          43.577316932864434
+        ],
+        [
+          -66.101312335958,
+          -16.27930656505793,
+          43.70463727192585
+        ]
+      ],
+      [
+        [
+          -67.001312335958,
+          -17.264041994750656,
+          42.437270341207345
+        ],
+        [
+          -67.001312335958,
+          -17.414041994750654,
+          42.437270341207345
+        ]
+      ],
+      [
+        [
+          0.25,
+          -17.264041994750656,
+          42.23727034120734
+        ],
+        [
+          0.25,
+          -17.414041994750654,
+          42.23727034120734
+        ]
+      ]
+    ],
+    "overlap_mm3": 0.0,
+    "roof_cylindrical_face_radii_mm": [
+      29.790590703,
+      30.790590703,
+      31.590590703
+    ],
+    "end_wall_section_top_at_y15_mm": 44.2874071392032,
+    "measurement_seconds": 136.48231950100308
+  },
+  "reason": "JointClearance recompute completed in64.670828 seconds; exhaustive minimum-distance measurement then exceeded6 minutes. Stopped disposable run to use conservative face-bounds exclusion with an exactness certificate. No tolerance or model changes.",
+  "joint_clearance_forward_recompute_seconds": 64.67082832400047,
+  "sha256_after": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "original_unchanged": true
+}

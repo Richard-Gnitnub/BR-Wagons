@@ -1,0 +1,62 @@
+{
+  "scope": "Retain the successful earlier R02 handbrake edit only after final native geometry identity is checked. The earlier body failure is not transferred as a pass.",
+  "earlier_native_sha256": "dafb56e392f03896ff66dfb3140d5d2be03b21fe08fdc2148a7e8def59869f23",
+  "earlier_executed_checker_sha256": "d1ad5b9637f97daf6830d8b82717c48b9930841ea2bc74e54305d7e8e24fac54",
+  "earlier_trial": {
+    "parameter": "HandbrakeLengthL",
+    "before_mm": 42.0,
+    "trial_mm": 44.0,
+    "measured": {
+      "L_final_xmax_delta_mm": 2.0,
+      "L_link_xmax_delta_mm": {
+        "Assembled_": 2.0,
+        "Exploded_": 2.0
+      },
+      "R_geometry_and_links_fixed": true,
+      "L_links_share_definition": true,
+      "L_shape": {
+        "object": "HandbrakeDetailL",
+        "bbox_mm": [
+          15.35,
+          -17.35,
+          5.35,
+          60.0,
+          -16.1,
+          14.1692913385827
+        ],
+        "volume_mm3": 15.843508431943036,
+        "solids": 1,
+        "valid": true
+      },
+      "R_shape": {
+        "object": "HandbrakeDetailR",
+        "bbox_mm": [
+          -58.0,
+          16.1,
+          5.35,
+          -15.35,
+          17.350000000000005,
+          14.1692913385827
+        ],
+        "volume_mm3": 15.403508431943058,
+        "solids": 1,
+        "valid": true
+      }
+    },
+    "native_errors": [],
+    "passed": true,
+    "restored_geometry_and_values": true
+  },
+  "reference_shapes": {
+    "Handbrake_L": {
+      "file": "evidence/retained_handbrake/Handbrake_L_baseline.brep",
+      "sha256": "0aa33b8d300536d1eabad62040ac3eb2cb5ee04aadf12e95a7ad3e92b4a1dca1",
+      "original_brep_entry": "HandbrakeDetailL.Shape.brp"
+    },
+    "Handbrake_R": {
+      "file": "evidence/retained_handbrake/Handbrake_R_baseline.brep",
+      "sha256": "a1b7231a1ed10452b8ad11a5a490878399ea49b86b9a8565df0c15b8e98445ea",
+      "original_brep_entry": "HandbrakeDetailR.Shape.brp"
+    }
+  }
+}

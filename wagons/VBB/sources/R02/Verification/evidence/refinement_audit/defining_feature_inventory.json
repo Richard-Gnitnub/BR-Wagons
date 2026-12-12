@@ -1,0 +1,252 @@
+{
+  "revision": "R02",
+  "status": "REVIEW_COMPLETE_WITH_DECLARED_INFERENCES",
+  "scope": "Short defining-feature visual inventory, independent of native dimension/mesh checks. No physical inspection claimed.",
+  "source_keys": {
+    "D1": {
+      "title": "BR 1/257, experimental Lot 3696 sheet: body/door evidence only",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/BRFreight1Issue.pdf",
+      "page": 220
+    },
+    "D2": {
+      "title": "BR VB003K, production Lot 3726 sheet in later VBA condition",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "page": 39
+    },
+    "P1": {
+      "title": "200260, Westbury, 30 October 2006",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-chwkp8c/A"
+    },
+    "P2": {
+      "title": "200280, Tom Smith, date unknown",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-hBWLRPJ/A"
+    },
+    "P3": {
+      "title": "200292, Bescot, 22 February 2004",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-JtTbwP4/A"
+    }
+  },
+  "views_reviewed": [
+    {
+      "file": "previews/assembled.png",
+      "sha256": "c883113d27d283c365fb745f7449d9e90a38ed05a9ec69f253037f87835761e9"
+    },
+    {
+      "file": "previews/exploded.png",
+      "sha256": "bdbd4a3aa1240bd4424ac55d3dfb7780b14c805bc72321d2099cc20273b4e539"
+    },
+    {
+      "file": "previews/side_a.png",
+      "sha256": "4e53f68c60a857439a7bf466986f93ddbc1199d02f405398067200a80b39fb47"
+    },
+    {
+      "file": "previews/side_b.png",
+      "sha256": "cdf392859fd0f99b9c839a3b187931ba4d0f7202e062219f3cb9ef7cd3a9fe45"
+    },
+    {
+      "file": "previews/end_a.png",
+      "sha256": "7684452948fb5340bd0795c7da6720f5ec15834370361ceae3387366546ba511"
+    },
+    {
+      "file": "previews/end_b.png",
+      "sha256": "85b5a6fd8fd93d5a86dde94204cb49eae4e25c27c4f0baa0e94de82cc8660407"
+    },
+    {
+      "file": "previews/underside.png",
+      "sha256": "0670d96b409d2ef699e4fc0dbab189a4334d04711120fe2793ac1d233a667f98"
+    },
+    {
+      "file": "previews/latch_detail.png",
+      "sha256": "55c236dbb497a25ea6580ea558819c98a83b40c912c575a77149ab0052d5386b"
+    },
+    {
+      "file": "previews/revision_preview.png",
+      "sha256": "2531ff6df0ef9f8d26fc8290c943d61ccb89a9896c681a087118935c7a1cbcfa"
+    }
+  ],
+  "features": [
+    {
+      "id": "SIDE_A_DOOR_LAYOUT",
+      "views": [
+        "previews/side_a.png"
+      ],
+      "expected": "Two closed sliding leaves; seven intermediate horizontal ribs per leaf, eight courses; three operating wells in the outside-view left leaf and one outer grab in the right.",
+      "source_and_inference": "D1/P1/P2/P3 confirm the family layout.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Two leaves, narrow meeting strip and seven intermediate horizontal ribs per leaf are present. Three left-leaf wells and one far-right grab retain the reviewed arrangement."
+      ]
+    },
+    {
+      "id": "SIDE_B_DOOR_LAYOUT",
+      "views": [
+        "previews/side_b.png"
+      ],
+      "expected": "Same family door arrangement, with all offsets rotated consistently for the outside view.",
+      "source_and_inference": "Opposite side of the same original-period van was not photographed; rotational counterpart is inferred.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "The reverse outside view retains the same local left/right operating arrangement through rotational handedness. No unintended reversal of the well/shaft relationship was found."
+      ]
+    },
+    {
+      "id": "SIDE_FIXING_FIELDS",
+      "views": [
+        "previews/side_a.png",
+        "previews/side_b.png",
+        "previews/latch_detail.png"
+      ],
+      "expected": "Seven shallow fixing columns per leaf; nominal 24-site vertical arrays. Dense 63-site horizontal rows at top, middle and bottom only. Whole heads near nominal wells are suppressed by a 0.20 mm guard.",
+      "source_and_inference": "P1/P2 establish density and positions; obscured sites regularised. Guard and head sizes are print/recompute adjustments, not prototype measurements.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Both sides show the seven-column fields and dense top/middle/bottom rows. The deliberate blank sites at well edges avoid partial-head remnants. The retained 1,360-circle count comes from native profiles, not a raster count."
+      ],
+      "native_model_count": {
+        "retained_side_circles": 1360,
+        "source_record": "evidence/r02_targeted_native_edits.json",
+        "count_type": "native model profile geometry, not a surveyed prototype count"
+      }
+    },
+    {
+      "id": "LATCH_AND_GRAB_FORM",
+      "views": [
+        "previews/latch_detail.png",
+        "previews/side_a.png",
+        "previews/side_b.png"
+      ],
+      "expected": "Shafts lie inside the right edge of each operating well, with shank, pivot and fuller bent crank; narrow outer grab on the other leaf.",
+      "source_and_inference": "D1 separates shaft axes from well centres; P1/P2 corroborate form. Small collars/keepers and reverse-side details are simplified/inferred.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "The final oblique close-up clearly shows long right-side shanks, pivots, keepers and fuller cranked grips within the wells. The narrow right-leaf grab is visible in the whole-side views. The initial front-on detail view was replaced because its lighting obscured the relief; no CAD defect was found."
+      ]
+    },
+    {
+      "id": "ROOF_PROFILE",
+      "views": [
+        "previews/end_a.png",
+        "previews/end_b.png",
+        "previews/assembled.png"
+      ],
+      "expected": "Flatter circular approximation with vertical eaves hem; smooth roof surface without unverified bow-end strips.",
+      "source_and_inference": "D2 plus independently rectified P2 support 5.40 mm rise/1.94 mm hem. Numeric envelope is checked separately; source uncertainty about ±0.3 mm.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Both end views show the adopted flatter arc and vertical hem. The outer surface remains smooth; paired fascia fixings are separate from the omitted, unverified bow-end strips. Numerical rise, width, crown and fit are confirmed in the native roof report."
+      ]
+    },
+    {
+      "id": "END_A_PLAIN_SHEET",
+      "views": [
+        "previews/end_a.png"
+      ],
+      "expected": "Plain end sheet, curved upper strap and corner posts; no glazing, vents, corrugations or ladder.",
+      "source_and_inference": "P1/P2 support plain family ends; selected-end repetition remains qualified.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Plain end sheet, curved upper strap and corner posts are present, without invented glazing, vents, corrugations or ladder."
+      ]
+    },
+    {
+      "id": "END_B_PLAIN_SHEET",
+      "views": [
+        "previews/end_b.png"
+      ],
+      "expected": "Plain end sheet with matching structural vocabulary, preserving rotated local fittings.",
+      "source_and_inference": "Both ends of one selected-period vehicle are unavailable; family inference is explicit.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "The second end retains the same plain-sheet structure and rotationally placed local fittings. Its repeated pattern remains explicitly inferred."
+      ]
+    },
+    {
+      "id": "ROOF_AND_CORNER_FIXINGS",
+      "views": [
+        "previews/end_a.png",
+        "previews/end_b.png",
+        "previews/assembled.png"
+      ],
+      "expected": "Four paired head groups on each roof fascia; six close corner pairs alternating with five singles per corner strip.",
+      "source_and_inference": "P2 supplies visible groups and heights. Symmetric/reverse repeats and obscured sites are inferred; head diameters are print allowances.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Four fascia pairs are visible on each end. The corner-strip pairs and alternating singles are present; the high stop partly obscures its local group as expected. Exact hidden repeats remain model choices."
+      ]
+    },
+    {
+      "id": "DOOR_STOPS_AND_LAMP_IRONS",
+      "views": [
+        "previews/end_a.png",
+        "previews/end_b.png"
+      ],
+      "expected": "High corner stop; separate lower inboard lamp bracket on the opposite transverse side.",
+      "source_and_inference": "P1/P2 locate stop and lamp. Nominal floor-relative levels 14.0–15.6 and 0.8–2.5 mm; transverse lamp offset 6.1 mm. Fine shape and reverse end inferred.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Both outside end views show the high stop at the right corner and the separate lower lamp bracket inboard to the left. Their height/offset relationship matches the adopted photo-led correction."
+      ]
+    },
+    {
+      "id": "HEADSTOCK_END_FITTINGS",
+      "views": [
+        "previews/end_a.png",
+        "previews/end_b.png",
+        "previews/assembled.png"
+      ],
+      "expected": "Slimmer buffer barrels with retained head diameter, headstock fixing groups, bought-coupling reference and lower V bracket.",
+      "source_and_inference": "D2 specifies hydraulic buffers/couplings; P1/P2 inform appearance. Exact fixing repeats and V-bracket original VBB carry-over/function are uncertain.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Both ends show the fixing groups, retained round buffer heads, coupling references and one lower V bracket. The assembled view confirms slimmer barrels. Headstock repeats and V-bracket function/original-period carry-over remain qualified."
+      ]
+    },
+    {
+      "id": "HANDBRAKE_SELECTED_VARIANT",
+      "views": [
+        "previews/side_a.png",
+        "previews/side_b.png"
+      ],
+      "expected": "Longer levers extend from inboard pivot to outboard guide/grip, selected from 200260; opposite-side control is independently parameterised.",
+      "source_and_inference": "P1-selected local pivot +16 / guide +52 / grip +58 mm, approximately ±2 mm. P2/P3 show inboard-guide variants; cause unresolved.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "The long levers and outboard guides are visible on both sides, consistent with the selected 200260 arrangement. This does not erase the inboard-guide variation in 200280/200292 or prove the unseen opposite original-period side."
+      ]
+    },
+    {
+      "id": "RUNNING_GEAR_AND_PIPE_REFERENCES",
+      "views": [
+        "previews/side_a.png",
+        "previews/side_b.png",
+        "previews/underside.png"
+      ],
+      "expected": "Block-brake running gear, leaf spring/rounded axlebox forms and air/vacuum reference routes.",
+      "source_and_inference": "D2 later VBA production record and photographs support visible gear. Exact original VBB pipe routing, hose handedness, spring count and hidden fittings remain inferred.",
+      "review_status": "MATCHES_REVIEWED_LAYOUT_WITH_STATED_INFERENCES",
+      "observations": [
+        "Side and underside views show block-brake units, leaf springs, rounded axlebox fronts, reservoir/cylinder and two proposed longitudinal pipe routes. Routing/clamps and schematic bought wheels remain explicitly unqualified for historical exactness or physical running."
+      ]
+    }
+  ],
+  "native_file": "VBB_R02.FCStd",
+  "native_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "review_method": "Inspected final mesh-derived assembled, exploded, both side, both end, underside and oblique latch views against the primary photographs/diagrams and the fresh source audits. Raster appearance establishes visible arrangement; independent native records establish numerical dimensions and counts.",
+  "numeric_evidence": [
+    "evidence/independent_validation.json",
+    "evidence/r02_targeted_native_edits.json",
+    "evidence/roof_native_validation.json"
+  ],
+  "source_audits": [
+    "evidence/refinement_audit/BODY_DETAIL_AUDIT_R02.json",
+    "evidence/refinement_audit/dimension_audit.json",
+    "evidence/refinement_audit/CHASSIS_CHANGES_R02.json"
+  ],
+  "conclusion": "No further consequential external-layout discrepancy was identified in these final views within the declared family-representative and manufacturing scope.",
+  "limitations": [
+    "Later VBA photographs do not establish every original VBB-period brake, pipe or bracket detail.",
+    "Both sides and ends of one selected-period vehicle are unavailable; repeated reverse details are declared inferences.",
+    "The visual inventory does not certify resin slicing, physical print/cure/fit, wheelset or coupling performance, or track running.",
+    "Exchange-format checks are recorded separately; this inventory inspects mesh-derived views and native evidence."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "revision": "R02",
+  "released_utc": "2026-11-24T23:31:39.165792+00:00",
+  "baseline": "Preserved R01, delivered separately; not embedded in this revision pack.",
+  "baseline_sha256": "a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6",
+  "native_file": "VBB_R02.FCStd",
+  "native_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "scope": "Fresh dimensional and fine-detail prototype audit requested by the user; R01 preserved unchanged.",
+  "status": "COMPLETE_DIGITAL_REVISION",
+  "standard": "BR 3D Modelling Reference Pack R01; OO 1:76.2 profile, visible resin and functional FDM.",
+  "digital_evidence": {
+    "evidence/independent_validation.json": {
+      "status": "PASS",
+      "sha256": "57518c8bfad0f005e545dfe87e5867758613929e3967f09eb1eac0506eac8639"
+    },
+    "evidence/r02_targeted_native_edits.json": {
+      "status": "PASS",
+      "sha256": "edb850522cf23133b22adb4c13e64cf2e18c3ef6eebc28bd0fc749b63b442891"
+    },
+    "evidence/roof_native_validation.json": {
+      "status": "PASS",
+      "sha256": "08749cf78b1cefd2c9903745dba677428809ceb54459ab1252b794736fefeb5d"
+    },
+    "evidence/STEP_validation.json": {
+      "status": "PASS",
+      "sha256": "675ef07d57bd3545d10af88380dbc930c168b9deb065f2908cd915198ea3500a"
+    },
+    "evidence/mesh_exchange_validation.json": {
+      "status": "PASS",
+      "sha256": "f01d67a77f5cdfe742a7a0935cfa59ed9c1db9b7a80ef870ccfb6e902e8bfc5f"
+    },
+    "evidence/r02_fdm_evidence_reuse.json": {
+      "status": "PASS",
+      "sha256": "a85b73013d75f0c52bfd49e5c43efe664f3791c2ff8d696b587ecc06dc662cb4"
+    }
+  },
+  "manufacturing_outputs": {
+    "assembly_parts": 25,
+    "resin_assembly_parts": 20,
+    "fdm_assembly_parts": 5,
+    "separate_trial_coupons": 2,
+    "stl_files": 27,
+    "geometry_only_3mf_layouts": 3,
+    "step_solids": 25,
+    "native_metal_references_excluded_from_prints_and_step": 4,
+    "display_tessellation": "Deviation 0.01 percent; angular deflection 5 degrees.",
+    "export_tessellation": "Absolute linear deflection 0.005 mm; angular deflection 2 degrees; Relative=False."
+  },
+  "source_limits": [
+    "Production VB003K supplies metric envelope and later VBA brake-family evidence; exact first-fit VBB detail is qualified.",
+    "Photographic comparisons use later views of former VBBs 200260, 200280 and 200292, not a complete dated survey of one original-period vehicle.",
+    "Dense fixing layout follows visible patterns with regularised repeats and declared printable head sizes; 1,360 retained side circles are a model count.",
+    "Opposite-side mechanisms, unseen corner repeats, original vacuum routing and some fine brackets remain inferred.",
+    "Paul Bartlett collection text was readable; its photographs were blocked and were not visually checked."
+  ],
+  "unperformed_checks": [
+    "Resin layer, support and island review in PreForm; printer-specific resin slicing.",
+    "Bambu Studio machine-qualified job; actual installed nozzle and material confirmation.",
+    "Physical printing, washing, curing, detail survival, strength and dimensional calibration.",
+    "Cured joint fit, bought bearing/axle/hardware/coupling fit and rolling/curve/turnout trials.",
+    "Successful interactive FreeCAD OpenGL viewport inspection; native checks and actual-mesh renders were performed separately.",
+    "Exhaustive parameter range sweep; recorded forward edits are bounded trials with declared reset methods."
+  ],
+  "fdm_evidence_scope": "Six R02 STL files match exact preserved R01 diagnostic inputs byte-for-byte; generic PrusaSlicer results retained explicitly, not claimed as fresh machine-qualified slicing."
+}

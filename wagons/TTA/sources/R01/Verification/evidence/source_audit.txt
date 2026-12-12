@@ -1,0 +1,58 @@
+# Supplied TTA archive audit
+
+This audit describes the uploaded mesh files; it does not independently establish the prototype identity. Dimensions below are STL coordinates interpreted as millimetres. STL files do not declare units.
+
+## Inventory and provenance
+
+The archive contains four binary STL files under `Maridunian_Models/tt-3mm-45t-tta-tank-wagon/` and no native CAD, drawings, instructions, or licence file.
+
+| File | Triangles | XYZ extents, mm | Nonmanifold edges | Degenerate triangles | Connected components |
+|---|---:|---|---:|---:|---:|
+| TT 45T TTA H 20240710.stl | 282,814 | 77.400 × 25.001 × 34.221 | 129 | 161 | 6 |
+| TT TTA No Ladders H 20240801.stl | 266,476 | 77.400 × 25.001 × 34.221 | 139 | 216 | 5 |
+| TT TTA Bare Tank  20240710.stl | 241,072 | 77.400 × 25.001 × 32.422 | 49 | 100 | 10 |
+| TT TTA Fittings 20240925.stl | 27,288 | 41.920 × 41.893 × 8.501 | 19 | 25 | 4 |
+
+The topology audit uses exact duplicate-vertex welding, triangle edge incidence and connected components. Every file has zero boundary edges by this test, but each has nonmanifold edges and degenerate triangles. Most isolated components in the body files are very small slivers, although one disconnected internal circular face is substantial. These results do not establish printability. No slicer repair or physical print has been tested.
+
+## Scale and landmark checks
+
+The filename indicates 3 mm scale, so the intended conversion to 4 mm scale is 4/3, corresponding to 1:101.6 to 1:76.2. The dimensions are consistent with that intended scale; they are not consistently accurate for the selected TT077A prototype.
+
+The complete file has an arbitrary translation. Add (10,30,−88) to its coordinates to align it approximately with the bare and no-ladders files. Useful landmarks below use the bare file's coordinates.
+
+| Landmark | Measured source | At 4/3 | TT077A at 1:76.2 | Interpretation |
+|---|---:|---:|---:|---|
+| Axlebox cap centre separation | 45.030 mm | 60.040 mm | 65.617 mm | Source centres x−24.265/+20.765, z2.399; source is 5.577 mm short against the 5000 mm TT077A wheelbase |
+| Outside buffer mounting pad faces | 77.400 mm | 103.200 mm | — | x−40.4/+37.0; buffers themselves are absent |
+| Outside headstock beam faces, approximately | 77.100 mm | 102.800 mm | 103.675 mm | x−40.3/+36.8, compared with TT077A 7900 mm over headstocks |
+| Tank outer length | 72.650 mm | 96.867 mm | — | x−38.172/+34.478; diagram's 7680 mm overall dimension includes access structure, so do not treat that dimension as directly equivalent |
+| Tank cylindrical body transition plane separation | 62.500 mm | 83.333 mm | — | x−33.134/+29.366; mesh definition only |
+| Tank diameter | Approximately 25.000 mm | 33.333 mm | Overall width 35.643 mm | Diagram width 2716 mm is an overall dimension, not an independently dimensioned tank diameter |
+
+A least-squares fit to cylindrical body vertices gives centre y−2.1403, z19.7192 and radius12.4968 mm. Fitted radius depends on the source's tessellation. The two cap centres are corroborated by identical circular point sets on both wagon sides, so the short wheelbase is not a visual estimate.
+
+## Visible defining features
+
+- Large cylindrical tank with dished ends and a continuous lower saddle/cradle; end and cylinder triangulation is visibly coarse in places.
+- Full-length riveted strip along the cradle edges.
+- Pedestal axleboxes, separate-looking leaf packs and four hanger links per axle visible in the mesh.
+- Side lever brakes, transverse shafts and central air brake components; left and right detail differ.
+- Twin access ladders at one wagon end, one on each side, joined by a curved end bridge. There are no ladders at the opposite end.
+- Offset narrow walkway leading to a broader manlid platform. The separate fittings file contains the walkway/platform, twin ladder assembly, an additional bridge/fitting and small cap/fittings; it is not a fully assembled stock model.
+- Headstocks have buffer mounting pads and central coupling recesses. Wheelsets, full buffers and working couplings are absent.
+
+## Reuse recommendation
+
+Keep the supplied meshes as comparison references. Rebuild native geometry for the chosen TT077A identity: a uniform enlargement would retain the materially short wheelbase, narrower tank envelope and inherited mesh defects. Preserve useful observations of the end access arrangement, platform shape, suspension details and asymmetry only where the prototype photographs corroborate them. Do not represent an STL import or a mesh converted to a faceted B-rep as editable native construction.
+
+The archive has no explicit licence. Preserve authorship/provenance attribution and do not assume redistribution rights for the original files.
+
+## Files produced for the parent task
+
+- `mesh_audit.json`: full machine-readable measurements and connected-component bounds.
+- `side_left.png`, `side_right.png`, `end_a.png`, `end_b.png`, `top.png`, `iso.png`, `fittings.png`: source mesh renders.
+- `source_contact_sheet.png`: labelled overview.
+- `audit.py`, `render_source.py`: reproducible audit and source rendering scripts.
+
+All renders show the supplied mesh with diagnostic flat shading; they do not show a rebuilt FreeCAD model.
