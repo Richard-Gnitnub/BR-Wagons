@@ -1,0 +1,47 @@
+{
+  "scope": "Bounded export-resource diagnostic and resulting requested-tolerance policy; no model geometry or print claim.",
+  "native_sha256": "21c5af32ab911d5696eaf4b0f57e8ad36c03b6041f47e6819bb123606316cf5a",
+  "optional_uniform_fine_attempt": {
+    "linear_deflection_mm": 0.005,
+    "angular_deflection_degrees": 2.0,
+    "relative": false,
+    "first_part": "Panel_Right_B",
+    "result": "Process terminated with exit137 before producing the first STL. Consistent with a resource/memory kill; peak memory was not captured.",
+    "exit_code": 137,
+    "source_model_changed": false,
+    "log": "validation/r03_export_diagnostics/uniform_fine_export.log",
+    "log_sha256": "6bfd35bc41c17b003df79a8e86afb7c799bf2218ceb974803b366d67a049bc5e"
+  },
+  "bounded_standard_probe": {
+    "part": "Panel_Right_B",
+    "timeout_seconds": 75,
+    "linear_deflection_mm": 0.01,
+    "angular_deflection_degrees": 5.0,
+    "relative": false,
+    "mesh_elapsed_seconds": 6.421554061000279,
+    "peak_rss_kib": 986160,
+    "triangles": 87216,
+    "closed_solid": true,
+    "connected_components": 1,
+    "has_nonmanifolds": false,
+    "source_model_changed": false,
+    "log": "validation/r03_export_diagnostics/standard_panel_probe.log",
+    "log_sha256": "a5944a39595c0535757adc7cc306b2570925bc4f62fadb04001b9e9fc80b9943"
+  },
+  "final_policy": {
+    "standard": {
+      "absolute_linear_mm": 0.01,
+      "angular_degrees": 5.0,
+      "components": "Panels, roof, ends, structural parts and panel/comparison coupons"
+    },
+    "fine": {
+      "absolute_linear_mm": 0.005,
+      "angular_degrees": 2.0,
+      "components": "Buffers, suspension, bearing/buffer-bore coupon"
+    },
+    "relative": false,
+    "angular_conversion": "math.radians(degrees)",
+    "reason": "Use the requested standard/fine scheme and inspect the actual exported geometry. Optional uniform refinement gave no delivered result and exhausted available resources. The comparison coupons use the same mesh policy as the wagon panels.",
+    "verification": "See final parts_manifest.json, export_roundtrip.json, resin_geometry diagnostics and mesh_visual_review.json."
+  }
+}

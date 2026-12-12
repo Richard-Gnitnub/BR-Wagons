@@ -1,0 +1,299 @@
+{
+  "project": "OTA Ex-VDA R01",
+  "date": "2026-11-26",
+  "scale": 76.2,
+  "sources": [
+    {
+      "id": "P-OTA-DIAG",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part03Dugdale01_Issue.pdf",
+      "file": "/workspace/scratch/4cd62ef9bc15/research/Book320Part03Dugdale01_Issue.pdf",
+      "pages_inspected": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "description": "Original BR Vehicle Diagram Book320 OT002A–F Issue1; Chris Dugdale2016 scan",
+      "status": "CONTENTS INSPECTED",
+      "sha256": "13970a5392a1b2c864b906ee18ebe54cdce07c2790f36ec4f52061adba4862ea",
+      "bytes": 2934267
+    },
+    {
+      "id": "P-VDA-DIAG",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "file": "/dev/shm/research_ota/Book320part4Issue.pdf",
+      "pages_inspected": [
+        47,
+        49,
+        51
+      ],
+      "description": "Original BR VD001A Issue3, VD001C Issue2 and VD001F Issue2; J.D.Faulkner2013 scan",
+      "status": "CONTENTS INSPECTED",
+      "sha256": "e760eeb52ed3329f7204d14d36f6df811d92573d44b49933d5f2c7b76db81867",
+      "bytes": 3002006
+    },
+    {
+      "id": "P-VDA-SECOND-SCAN",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part04Dugdale01_Issue.pdf",
+      "file": "/dev/shm/research_ota/Book320Part04Dugdale01_Issue.pdf",
+      "pages_inspected": [
+        49,
+        51,
+        52
+      ],
+      "description": "Same original VD001A Issue3, C Issue2 and F Issue2 in ChrisDugdale2016 scan; not independent prototype evidence",
+      "status": "CONTENTS INSPECTED",
+      "sha256": "684edb72f3d9a4ed793053cff9ec791b03975fe18e61b8275fe72c83d6631977",
+      "bytes": 3324705
+    },
+    {
+      "id": "S-OTA-INDEX",
+      "url": "https://www.ltsv.com/rd/design_detail.php?id=DBWN-OT002A",
+      "description": "Index lead to original OT002A Issue1 page26; no dimensions itself"
+    },
+    {
+      "id": "P-FORM-STUDIO",
+      "url": "https://formlabs.com/uk/products/form-studio-1-complete-founders-edition/",
+      "description": "Official Formlabs MSLA FormStudio1 envelope200×125×235mm"
+    },
+    {
+      "id": "P-ALPHA-MODEL",
+      "url": "https://formlabs.com/support/Choosing-the-Right-Material/",
+      "description": "Official compatibility matrix: Alpha Model ResinV1 FormStudio1,30/50µm settings"
+    },
+    {
+      "id": "P-PS34",
+      "url": "https://www.petersspares.com/p/peters-spares-ps34-lima-replacement-115mm-wagon-coach-wheels-x1-pair-one-wheellive-to-axle",
+      "description": "Own-brand PS34 supplier11.5mm wheel24.5mm axle2mm shaftdiameter, brass,one wheel insulated; packtwo wheelsets"
+    },
+    {
+      "id": "P-4M63",
+      "url": "https://www.alangibsonworkshop.com/catalogue.pdf",
+      "description": "Official catalogue p16 names4M63 pinpoint brass bearings; no dimensional drawing published in inspected entry"
+    }
+  ],
+  "OTA_OT002A": {
+    "issue": 1,
+    "individual_wagon_assigned": false,
+    "classification": "OTA-D",
+    "longitudinal_side_elevation_stanchions": 10,
+    "end_structures_counted_separately": 2,
+    "count_scope": "one drawn side; all10 are freestanding between2 end structures; not a count of both sides",
+    "suspension": "long link",
+    "brake": "air disc and hand lever",
+    "couplings": "BR screw",
+    "buffers": "hydraulic,457mm head",
+    "wheels_mm": 860,
+    "journals": "140mm diameter roller bearings",
+    "tare_kg": 16250,
+    "capacity_kg": 24750,
+    "GLW_kg": 41000,
+    "max_speed_mph": 75,
+    "RA_GLW": 6,
+    "excess_length": 8,
+    "brake_formula": "-2.53 + (0.636*t)",
+    "minimum_curve_m_close_coupled": 50,
+    "minimum_curve_m_single": 41,
+    "GA_drawing_field": "blank",
+    "design_sheet_referenced_not_inspected": "W1969",
+    "end_height": "not dimensioned",
+    "stanchion_height_section_spacing": "not dimensioned",
+    "pocket_dimensions_positions": "not dimensioned"
+  },
+  "VDA_VD001A": {
+    "issue": 3,
+    "original_diagram": "1/284 (ALLOCATED)",
+    "lot_numbers": [
+      3855,
+      3908
+    ],
+    "suspension": "long link",
+    "brake": "air disc and hand lever",
+    "GA_referenced_not_inspected": "F-A1-7832",
+    "total_van_height_mm": 3745,
+    "inside_original_van_length_mm": 10156,
+    "inside_original_van_width_mm": 2520,
+    "doorway_height_mm": 1989,
+    "metadata_correction": "Existing VDA source record1/264 conflicts with actual sheet; new project must record1/284 without changing donor."
+  },
+  "dimensions": [
+    {
+      "name": "length_over_buffers",
+      "prototype_mm": 11250,
+      "model_mm": 147.63779527559055,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "headstock_spacing",
+      "prototype_mm": 10210,
+      "model_mm": 133.98950131233596,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "wheelbase",
+      "prototype_mm": 6320,
+      "model_mm": 82.93963254593176,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "buffer_projection",
+      "prototype_mm": 520,
+      "model_mm": 6.824146981627297,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "inside_length_OTA",
+      "prototype_mm": 10157,
+      "model_mm": 133.29396325459317,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "overall_width",
+      "prototype_mm": 2692,
+      "model_mm": 35.32808398950131,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "inside_width_OTA",
+      "prototype_mm": 2366,
+      "model_mm": 31.0498687664042,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "rail_to_deck",
+      "prototype_mm": 1199,
+      "model_mm": 15.73490813648294,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "rail_to_buffer_centres",
+      "prototype_mm": 1041,
+      "model_mm": 13.661417322834644,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "wheel_diameter",
+      "prototype_mm": 860,
+      "model_mm": 11.286089238845143,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "hydraulic_buffer_head_diameter",
+      "prototype_mm": 457,
+      "model_mm": 5.997375328083989,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-OTA-DIAG"
+    },
+    {
+      "name": "buffer_centres_from_VDA",
+      "prototype_mm": 1740,
+      "model_mm": 22.834645669291337,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-VDA-DIAG"
+    },
+    {
+      "name": "journal_centres_from_VDA",
+      "prototype_mm": 2070,
+      "model_mm": 27.16535433070866,
+      "category": "PUBLISHED ORIGINAL DIAGRAM",
+      "source": "P-VDA-DIAG"
+    }
+  ],
+  "variant_distinctions": {
+    "OT002B": {
+      "issue": 1,
+      "suspension": "Taperlite",
+      "wheel_mm": 813,
+      "design_sheet_lead": "W1970"
+    },
+    "OT002C": {
+      "issue": 1,
+      "suspension": "long link",
+      "wheel_mm": 860,
+      "design_sheet_lead": "W1971"
+    },
+    "OT002D": {
+      "issue": 1,
+      "suspension": "long link",
+      "wheel_mm": 860,
+      "tare_kg": 15800,
+      "capacity_kg": 25200,
+      "design_sheet_lead": "W1980"
+    },
+    "OT002E": {
+      "issue": 1,
+      "suspension": "BR friction link",
+      "wheel_mm": 813,
+      "tare_kg": 16000,
+      "capacity_kg": 25000,
+      "design_sheet_lead": "W1986"
+    },
+    "OT002F": {
+      "issue": 1,
+      "suspension": "long link",
+      "wheel_mm": 860,
+      "tare_kg": 16500,
+      "capacity_kg": 24500,
+      "side_stanchions": 6,
+      "design_sheet_lead": "W2043",
+      "warning": "DistinctForestryCommission installation; uneven spacing and winches shown; do not reuse forordinaryA"
+    }
+  },
+  "manufacturing_sources": {
+    "printer_envelope_mm": [
+      200,
+      125,
+      235
+    ],
+    "resin_candidate": "Alpha Model ResinV1",
+    "resin_supported_layer_um": [
+      30,
+      50
+    ],
+    "resin_in_users_stock_confirmed": false,
+    "process_qualified": false,
+    "PS34": {
+      "wheel_mm": 11.5,
+      "axle_length_mm": 24.5,
+      "shaft_diameter_mm": 2,
+      "pack_wheelsets": 2,
+      "prototype_scale_wheel_mm": 11.286089238845143,
+      "diameter_adjustment_mm": 0.21391076115485674,
+      "wheel_width": "unpublished/unmeasured",
+      "flange_profile": "unpublished/unmeasured",
+      "pinpoint_geometry": "unpublished/unmeasured",
+      "back_to_back": "unpublished/unmeasured"
+    },
+    "4M63": {
+      "candidate_confirmed_exists": true,
+      "OD_length_flange_pinpoint_depth": "unpublished/unmeasured; donor nominal2.15bore2.8depth3.2flange0.4flange-depth remain trial"
+    }
+  },
+  "unresolved": [
+    "Individual dated conversion configuration andconversiondate not supplied by genericdiagrams.",
+    "Ten freestandingstanchions inIssue1drawing conflicts withLTSVhistory8 andlaterT200945photointerpretation8; do not resolve by overridingindividualphotograph.",
+    "DetailedGA F-A1-7832 anddesignsheetW1969 not inspected.",
+    "No laterOT002A issue located inavailablecollections.",
+    "Originaldiagram date absent; scan2016 isnotissuedate.",
+    "PrimaryoriginalVDA1/284 doesnotproveindividualwagonhadthatcodedvariantatconversionwithoutlineageevidence.",
+    "Endheight,stanchionheight/sections/spacing,pocketfits,restraintmounts,deckmaterialneedphotoandengineeringinferences."
+  ],
+  "T200945_end_photo_reinspection": {
+    "correction": "26 November 2026 enlarged-photo reinspection corrected an earlier overclaim: two intermediate ribs were not confirmed in the photograph. Three heavy visible members occur at approximately u125,230,350; only u230 is unambiguously intermediate. The flanking members most plausibly act as corners, but overlap with the neighbouring wagon leaves the true far-edge/full-end interpretation uncertain.",
+    "observed_EndA_model": "One central intermediate plus two interpreted corners; occlusion uncertainty retained.",
+    "unseen_EndB_model": "Two intermediate ribs retained as VD001A type inference only.",
+    "historical_alteration_proved": false
+  }
+}

@@ -1,0 +1,26 @@
+09. OPTIONAL PROFILE: FINE-DETAIL RAILWAY MODELS
+
+Familiar defaults for Billy's railway work; replace them when the job requires different settings.
+
+Setting | Starting value or rule
+Scale and units | OO, 1:76.2; model dimensions in millimetres.
+Printer | Bambu Lab X1C.
+Fine-detail process | 0.2 mm nozzle and 0.08 mm layers.
+Material | Specify for the job; do not infer it from nozzle or layer height.
+Walls and joints | Set from geometry, function, process and available fit evidence.
+Part count | Choose for the job; preserve a useful existing split when revising.
+Mechanical interface | Reuse the project's agreed motor/bogie interface only where applicable.
+
+Application | Linear setting | Angular setting
+Final FreeCAD display | 0.01% View Deviation | 5 degrees
+Standard final mesh | 0.01 mm absolute deflection | 5 degrees
+Selective finer mesh | 0.005 mm absolute deflection | 2 degrees
+
+These meshing values are proposed project starting settings [S1], not official FreeCAD or Bambu recommendations and not results measured on every model. Use relative deviation disabled for the absolute mesh targets. Apply the finer option where inspection shows useful improvement; adapt the settings for a different scale or manufacturing requirement.
+
+Typical inspection areas include curved roofs and noses, cab and doorway transitions, grilles, panel recesses, thin underframe details and separate fittings. This list is illustrative. Identify the characteristic shapes and details of the actual subject; retain genuine differences between sides and ends.
+
+Use the source object rather than an assembled or exploded display copy for physical-part export. Scripts using the standard MeshPart mesher should use math.radians(5) for the 5-degree profile and math.radians(2) for the finer option [S4].
+
+
+The full standard contains the referenced technical sources. This is an optional profile extract from R01, not a second independent standard.

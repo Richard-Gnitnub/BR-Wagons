@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "label": "Donor component geometry classifications",
+  "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "tested_snapshot_sha256": "4b80648ade0759e54d89c5657dfd27a3fee3e6058296ec8995ee8090e8fe172b",
+  "method": "Actual independent test executed on the named saved input. Its result is bound to final delivered bytes by the explicitly recorded exact-BRep/native-control adoption chain; this wrapper does not claim a fresh execution on the final file.",
+  "test_execution_route": "exact geometry and native-control adoption",
+  "adoption": {
+    "status": "PASS",
+    "route": "exact geometry and native-control adoption",
+    "chain": [
+      {
+        "path": "records/independent_snapshot_adoption.json",
+        "sha256": "06bc1f698eb8ce3ee36909217677672f7ed91fdf51d92cd4b7b93318219b271c",
+        "status": "PASS",
+        "tested_snapshot_sha256": "4b80648ade0759e54d89c5657dfd27a3fee3e6058296ec8995ee8090e8fe172b",
+        "delivered_native_sha256": "9999c7fa2cf7b463633c0e41c6ff5553d026bb8d9085389a537c3773d97af8b6",
+        "expected_metadata_relocations": []
+      },
+      {
+        "path": "records/metadata_relocation_adoption.json",
+        "sha256": "b1a35568a605c4e7a74f87ffcd4d216fbfff07408eb1ec04f1edab4a45828f7d",
+        "status": "PASS",
+        "tested_snapshot_sha256": "9999c7fa2cf7b463633c0e41c6ff5553d026bb8d9085389a537c3773d97af8b6",
+        "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+        "expected_metadata_relocations": [
+          {
+            "alias": "LoadBandHeight",
+            "expected_move": "Parameters to Metadata only",
+            "old_row": {
+              "value": "=0.7 mm",
+              "name": "'LoadBandHeight",
+              "evidence": "'APPEARANCE",
+              "meaning": "'Pale top treatment in render; material/wrapping identity unresolved."
+            },
+            "new_row": {
+              "value": "=0.7 mm",
+              "name": "'LoadBandHeight",
+              "evidence": "'APPEARANCE",
+              "meaning": "'Pale load top treatment in render; not a native geometry control."
+            },
+            "same_value": true,
+            "absent_from_old_metadata": true,
+            "absent_from_new_parameters": true,
+            "status": "PASS"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_report": {
+    "path": "records/independent_donor_candidate01.json",
+    "sha256": "2571d0ef1f2634700053eac7e06afd5f44d64c931f77fafefdff3bb72071e556",
+    "status": "PASS"
+  },
+  "physical_acceptance": "NOT RUN",
+  "historical_acceptance": "NOT RUN by this numerical verifier",
+  "wrapper_source_sha256": "a4494c413181c4d8b9ccd84f0069d80b6f876053c4179d2a166cce2f198ea32a"
+}

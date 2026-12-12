@@ -1,0 +1,70 @@
+parameter,spreadsheet_cell,delivered_value_or_expression,units,role,evidence,meaning_and_edit_scope
+Scale,B2,76.2,dimensionless,informational,JOB,OO; model units mm. Scale metadata; geometry uses converted dimensions below.
+FrameLength,B3,167.66404199475065,mm,driving geometry / interface,PUBLISHED VJ002A,"Outside headstock faces; geometric control, useful 165–170mm."
+BodyLength,B4,=FrameLength,mm,derived geometry,INFERRED,"Outer end plane aligned to headstock faces. 12738mm drawing dimension is INSIDE, not exterior."
+InsideLengthPrototype,B5,167.16535433070865,mm,informational,PUBLISHED INFORMATION,Informational original interior; thick model end walls deliberately reduce model interior.
+Wheelbase,B6,104.98687664041995,mm,driving geometry / interface,PUBLISHED VJ002A,Axle centres. Original1/227=8001mm; later metric sheet adopted; edit103–107mm.
+OverallWidth,B7,35.0,mm,verification envelope,PUBLISHED ENVELOPE,Extreme width including projections; not an instruction to make the side panel this wide.
+BodyWidth,B8,31.8,mm,driving geometry / interface,INFERRED,Exterior plywood plane; schematic/photographic inference ±1mm OO. Edit31–32.2mm.
+RoofWidth,B9,32.4,mm,driving geometry / interface,INFERRED,Roof outer chord; family end photos and diagram proportions. Edit32–33mm.
+RoofCrown,B10,49.68503937007874,mm,driving geometry / interface,PUBLISHED VJ002A,Rail to roof outer crown; original imperial height agrees within metric rounding.
+RoofRise,B11,4.2,mm,driving geometry / interface,INFERRED,Circular crown-to-eave rise; later sheet trace3.7–4.2mm; earlier sheet4.6–5.0mm.
+RoofEave,B12,=RoofCrown-RoofRise,mm,derived geometry,DERIVED,Outer circular segment clipping datum.
+RoofRadius,B13,=(RoofWidth*RoofWidth/4+RoofRise*RoofRise)/(2*RoofRise),mm,derived geometry,DERIVED,"Exact analytic circular roof radius, not display tessellation."
+RoofCentreZ,B14,=RoofCrown-RoofRadius,mm,derived geometry,DERIVED,Roof arc centre above rail.
+FloorHeight,B15,16.31233595800525,mm,driving geometry / interface,PUBLISHED VJ002A,Top floor datum above rail.
+BufferHeight,B16,13.753280839895012,mm,driving geometry / interface,PUBLISHED VJ002A,Buffer axis above rail; independent of wheel diameter.
+BufferSpacing,B17,22.834645669291337,mm,driving geometry / interface,PUBLISHED VJ002A,Transverse centres.
+BufferProjection,B18,8.136482939632545,mm,driving geometry / interface,PUBLISHED VJ002A,Headstock face to buffer front; overall14016mm.
+BufferHeadWidth,B19,8.005249343832022,mm,driving geometry / interface,PUBLISHED VJ002A,Horizontal oval; original24in.
+BufferHeadHeight,B20,4.671916010498688,mm,driving geometry / interface,PUBLISHED VJ002A,Vertical oval; original14in.
+BufferFaceRadius,B21,25.0,mm,driving geometry / interface,INFERRED SURFACE,Slightly convex spherical contact face; radius not published. Editable20–40mm model.
+DoorOpening,B22,54.00262467191601,mm,driving geometry / interface,PUBLISHED VJ002A,Later doorway adopted; original1/227/E468=3962mm conflict retained in records.
+DoorHeight,B23,26.49606299212598,mm,driving geometry / interface,PUBLISHED VJ002A,Clear opening above floor.
+DoorOverlap,B24,1.15,mm,driving geometry / interface,INFERRED / MANUFACTURING,Overlap each side of opening; closed leaves only; no working door claim.
+Wall,B25,1.0,mm,driving geometry / interface,MANUFACTURING TRIAL,"Resin structural panels, inward. Trial range0.9–1.2mm."
+RoofThickness,B26,0.85,mm,driving geometry / interface,MANUFACTURING TRIAL,Radial shell thickness; trial0.8–1.1mm.
+DoorThickness,B27,0.65,mm,driving geometry / interface,MANUFACTURING TRIAL,Backed resin leaf with perimeter rails; independent of main wall; thin-feature coupon required.
+FloorThickness,B28,1.6,mm,driving geometry / interface,MANUFACTURING TRIAL,Hidden FDM floor; edit1.4–1.9mm.
+JointClearance,B29,0.15,mm,driving geometry / interface,MANUFACTURING TRIAL,"PER SIDE linear allowance, radial for round locator pins; edit0.10–0.25mm."
+DoorFaceGap,B30,0.55,mm,driving geometry / interface,MANUFACTURING TRIAL,Total plywood-to-leaf offset; clears0.50mm projecting body framing by0.05mm.
+RibWidth,B31,0.65,mm,driving geometry / interface,PHOTO / TRIAL,Supported side frame width; exact steel section unmeasured.
+RibRelief,B32,0.5,mm,driving geometry / interface,PHOTO / TRIAL,Outside panel relief; no claim of original steel thickness.
+FastenerDiameter,B33,0.26,mm,driving geometry / interface,MANUFACTURING TRIAL,Supported bolt/rivet head representation; exact fastener type/count unresolved.
+FastenerRelief,B34,0.12,mm,driving geometry / interface,MANUFACTURING TRIAL,Projection on structural rib; coupon provides alternatives.
+VentWidth,B35,12.8,mm,driving geometry / interface,PHOTO INFERENCE,Four closed covers each side. Target photo positions; reverse condition inferred.
+VentHeight,B36,6.4,mm,driving geometry / interface,PHOTO INFERENCE,Closed X-stiffened flaps; dimensions ±0.6mm OO.
+VentTopGap,B37,1.1,mm,driving geometry / interface,PHOTO INFERENCE,Below roof eave; header rail sits above.
+RailfreightBandBottom,B38,35.665,mm,paint only,PHOTO INFERENCE,Observed-side red/grey boundary; ±0.6mm. Rendering/paint only.
+WheelDiameter,B39,13.1,mm,driving geometry / interface,HARDWARE CANDIDATE,1000mm prototype=13.1234mm OO. 13.1mm nominal model envelope; supplier/hardware not yet measured.
+AxleLength,B40,26.0,mm,driving geometry / interface,HARDWARE CANDIDATE,Nominal pinpoint tip-to-tip; selected bought part must be measured.
+AxleDiameter,B41,2.0,mm,driving geometry / interface,HARDWARE CANDIDATE,Shaft envelope; actual cone not specified.
+BackToBack,B42,14.5,mm,driving geometry / interface,TRIAL ENVELOPE,"OO wheel envelope assumption, not a wheel standard certification."
+WheelWidth,B43,2.5,mm,driving geometry / interface,TRIAL ENVELOPE,Includes useful tread envelope; actual profile unmeasured.
+FlangeDepth,B44,0.6,mm,driving geometry / interface,TRIAL ENVELOPE,Radial allowance below tread; actual profile unmeasured.
+BearingMouthSpacing,B45,22.0,mm,driving geometry / interface,TRIAL INTERFACE,Distance between inward-facing bearing mouths; 26mm axle trial only.
+BearingDiameter,B46,2.15,mm,driving geometry / interface,TRIAL INTERFACE,Bearing body bore; supplier not confirmed. Coupon2.05/2.15/2.25mm.
+BearingDepth,B47,2.8,mm,driving geometry / interface,TRIAL INTERFACE,Blind seat length; effective pinpoint cone depth/endplay not established.
+BearingFlangeDia,B48,3.2,mm,driving geometry / interface,TRIAL INTERFACE,Flange recess nominal; confirm bought bearings.
+BearingFlangeDepth,B49,0.4,mm,driving geometry / interface,TRIAL INTERFACE,"Flange depth; total axial, not radial."
+BearingBackWall,B50,0.65,mm,driving geometry / interface,MANUFACTURING,FDM material outside blind cup.
+MountX,B51,=BodyLength/2-11 mm,mm,derived geometry,DERIVED,Four M1.6 body/floor fixing stations.
+MountY,B52,12.0,mm,driving geometry / interface,MANUFACTURING,Four body/floor fixings transverse stations.
+ScrewClearance,B53,1.8,mm,driving geometry / interface,TRIAL HARDWARE,M1.6 through-hole nominal.
+ScrewPilot,B54,1.25,mm,driving geometry / interface,TRIAL HARDWARE,M1.6 hand-tap pilot in FDM; pilot is not a printed thread.
+NutAcrossFlats,B55,3.2,mm,driving geometry / interface,NOMINAL HARDWARE,M1.6 hex nut AF; pocket adds2xJointClearance.
+MagnetDiameter,B56,3.0,mm,driving geometry / interface,NOMINAL HARDWARE,"Four3x1mm magnets for removable roof, two opposing pairs."
+MagnetThickness,B57,1.0,mm,driving geometry / interface,NOMINAL HARDWARE,Nominal axial thickness; recess adds0.10mm total depth.
+SolebarDepth,B58,2.0,mm,driving geometry / interface,PHOTO INFERENCE,"Visible main channel below floor; revised from target photo, ±0.7mm including parallax/datum uncertainty."
+FerryEyeHeight,B59,12.9,mm,driving geometry / interface,PHOTO INFERENCE,"Observed yellow eye centres12.83–12.97mm, uncertainty±0.7mm; opposite-side heights inferred."
+SolebarWeb,B60,0.55,mm,driving geometry / interface,MANUFACTURING,"Resin web, supported0.3mm channel flanges."
+HeadstockThickness,B61,1.2,mm,driving geometry / interface,MANUFACTURING,Inboard thickening of end beam.
+SpringSpan,B62,22.0,mm,driving geometry / interface,FAMILY PHOTO INFERENCE,Original laminated leaf/double-link form; individual1986 suspension obscured.
+SpringSag,B63,0.5,mm,driving geometry / interface,FAMILY PHOTO INFERENCE,Smooth circular leaf camber approximation.
+SpringMidHeight,B64,10.1,mm,driving geometry / interface,FAMILY PHOTO INFERENCE,"Top spring centre above rail, ±0.8mm."
+SpringLeafThickness,B65,0.18,mm,driving geometry / interface,MANUFACTURING,Seven supported leaf bands; exact leaf count unresolved.
+SpringLeafGap,B66,0.07,mm,driving geometry / interface,MANUFACTURING,"Relief separation, not a validated printed gap."
+AirPipeDiameter,B67,0.45,mm,driving geometry / interface,METAL CANDIDATE,"Formed brass wire; working air equipment supported byVJ002A, detailed route inferred."
+VacuumPipeDiameter,B68,0.65,mm,driving geometry / interface,METAL CANDIDATE,"Formed brass wire; working vacuum equipment supported byVJ002A, not mere through pipe."
+WireDiameter,B69,0.35,mm,informational,METAL CANDIDATE,"Handles/handrails; thin operating cables0.25mm. Informational stock size; individual formed-wire reference cylinders use explicit0.25/0.35mm dimensions in their native features, not this alias."
+Explode,B70,1,dimensionless,presentation only,PRESENTATION,Only link placement offsets change; dimensionless0–1.5.

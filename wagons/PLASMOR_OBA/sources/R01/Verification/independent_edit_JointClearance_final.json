@@ -1,0 +1,3697 @@
+{
+  "status": "PASS",
+  "input_file": "/workspace/scratch/480771f574c2/BR_Plasmor_OBA_R01/BR_Plasmor_OBA_R01.FCStd",
+  "native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "tests": [
+    {
+      "parameter": "JointClearance",
+      "from": 0.15,
+      "to": 0.18,
+      "increment": 0.03,
+      "checks": [
+        {
+          "name": "actual floor length change",
+          "measured_mm": -0.059999999999547526,
+          "expected_mm": -0.06,
+          "status": "PASS"
+        },
+        {
+          "name": "actual bolster recess width change",
+          "measured_mm": 0.05999999999999517,
+          "expected_mm": 0.06,
+          "status": "PASS"
+        },
+        {
+          "name": "actual body joints alter both frame and floor material",
+          "frame_volume_delta_mm3": -3.315319999975145,
+          "floor_volume_delta_mm3": -12.610812784465452,
+          "status": "PASS"
+        }
+      ],
+      "changed_components": [
+        {
+          "id": "Primary_Chassis",
+          "volume_delta_mm3": -3.315319999975145,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "Solebar_L",
+          "volume_delta_mm3": -1.1937109625455378,
+          "bbox_delta_max_mm": 0.029999999999773763
+        },
+        {
+          "id": "Solebar_R",
+          "volume_delta_mm3": -1.1937109625451399,
+          "bbox_delta_max_mm": 0.029999999999787974
+        },
+        {
+          "id": "Headstock_A",
+          "volume_delta_mm3": -0.4232492663233103,
+          "bbox_delta_max_mm": 0.030000000000011795
+        },
+        {
+          "id": "Headstock_B",
+          "volume_delta_mm3": -0.42324926632288395,
+          "bbox_delta_max_mm": 0.03000000000002423
+        },
+        {
+          "id": "Door_L1",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Door_L2",
+          "volume_delta_mm3": -1.1368683772161603e-13,
+          "bbox_delta_max_mm": 0.030000000000008242
+        },
+        {
+          "id": "Door_L3",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.03000000000000158
+        },
+        {
+          "id": "Door_L4",
+          "volume_delta_mm3": 2.2737367544323206e-13,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Door_R1",
+          "volume_delta_mm3": -5.684341886080802e-14,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Door_R2",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.030000000000008242
+        },
+        {
+          "id": "Door_R3",
+          "volume_delta_mm3": -1.1368683772161603e-13,
+          "bbox_delta_max_mm": 0.03000000000000158
+        },
+        {
+          "id": "Door_R4",
+          "volume_delta_mm3": 1.7053025658242404e-13,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Post_Outer_L1",
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Inner_L1",
+          "volume_delta_mm3": -6.217248937900877e-15,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Outer_L3",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Inner_L3",
+          "volume_delta_mm3": -6.217248937900877e-15,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Outer_R1",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Inner_R1",
+          "volume_delta_mm3": -5.329070518200751e-15,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Outer_R3",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Post_Inner_R3",
+          "volume_delta_mm3": -5.329070518200751e-15,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Interior_Deck",
+          "volume_delta_mm3": -12.610812784465452,
+          "bbox_delta_max_mm": 0.029999999999773763
+        },
+        {
+          "id": "Optional_Door_L2_Loading",
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "bbox_delta_max_mm": 0.030000000000008242
+        },
+        {
+          "id": "RG_Carrier_AL",
+          "volume_delta_mm3": -0.28345835541637143,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Carrier_AR",
+          "volume_delta_mm3": -0.28345835541628617,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Carrier_BL",
+          "volume_delta_mm3": -0.28345835541637143,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Carrier_BR",
+          "volume_delta_mm3": -0.28345835541628617,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Suspension_AL",
+          "volume_delta_mm3": -0.02219999999968536,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Suspension_AR",
+          "volume_delta_mm3": -0.02220000000016853,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Suspension_BL",
+          "volume_delta_mm3": -0.022199999999273246,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Suspension_BR",
+          "volume_delta_mm3": -0.022199999999884312,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_DiscBrake_A",
+          "volume_delta_mm3": -0.04335000000000733,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_DiscBrake_B",
+          "volume_delta_mm3": -0.04335000000001088,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Reservoir",
+          "volume_delta_mm3": -0.06720000000001392,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_BrakeCylinder",
+          "volume_delta_mm3": -0.046800000000004616,
+          "bbox_delta_max_mm": 0.030000000000011795
+        },
+        {
+          "id": "RG_Distributor",
+          "volume_delta_mm3": -0.10920000000003682,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Handbrake_A",
+          "volume_delta_mm3": -0.0750000000000064,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_Handbrake_B",
+          "volume_delta_mm3": -0.07500000000007034,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_NEM_Spacer_A",
+          "volume_delta_mm3": -0.33929200658779735,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "RG_NEM_Spacer_B",
+          "volume_delta_mm3": -0.33929200658779735,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "Wire_Lifting_Loop_L1",
+          "volume_delta_mm3": -5.551115123125783e-17,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Wire_Lifting_Loop_L3",
+          "volume_delta_mm3": -5.551115123125783e-17,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Wire_Lifting_Loop_R1",
+          "volume_delta_mm3": 0.0,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Wire_Lifting_Loop_R3",
+          "volume_delta_mm3": -5.551115123125783e-17,
+          "bbox_delta_max_mm": 0.060000000000002274
+        },
+        {
+          "id": "Wire_Air_Main",
+          "volume_delta_mm3": -0.014053702922709022,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "Coupon_Actual_Carrier_Frame",
+          "volume_delta_mm3": -0.0023999999953048246,
+          "bbox_delta_max_mm": 0.03000000000001002
+        },
+        {
+          "id": "Wire_Spanset_L1",
+          "volume_delta_mm3": -8.326672684688674e-17,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Wire_Spanset_L2",
+          "volume_delta_mm3": -5.694280602597246e-10,
+          "bbox_delta_max_mm": 0.030000000000001137
+        },
+        {
+          "id": "Wire_Spanset_L3",
+          "volume_delta_mm3": -2.3484719724464753e-10,
+          "bbox_delta_max_mm": 0.030000000000001137
+        },
+        {
+          "id": "Wire_Spanset_L4",
+          "volume_delta_mm3": -4.1843234432903387e-10,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Wire_Spanset_R1",
+          "volume_delta_mm3": -8.326672684688674e-17,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Wire_Spanset_R2",
+          "volume_delta_mm3": -5.69428032504149e-10,
+          "bbox_delta_max_mm": 0.030000000000001137
+        },
+        {
+          "id": "Wire_Spanset_R3",
+          "volume_delta_mm3": -2.348471694890719e-10,
+          "bbox_delta_max_mm": 0.030000000000001137
+        },
+        {
+          "id": "Wire_Spanset_R4",
+          "volume_delta_mm3": -4.1843231657345825e-10,
+          "bbox_delta_max_mm": 0.09000000000000341
+        },
+        {
+          "id": "Optional_Static_Door_Trestle",
+          "volume_delta_mm3": 1.6199999999994361,
+          "bbox_delta_max_mm": 0.030000000000001137
+        }
+      ],
+      "edit_errors": [],
+      "edited_reopen_errors": [],
+      "restore_errors": [],
+      "restored_reopen_errors": [],
+      "edited_reopen_value": 0.18,
+      "restored_reopen_value": 0.15,
+      "edited_reopen_geometry": [
+        {
+          "id": "Primary_Chassis",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_L",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 2.2737367544323206e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_R",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_A",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 7.958078640513122e-13,
+          "area_delta_mm2": 2.2737367544323206e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_B",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 7.958078640513122e-13,
+          "area_delta_mm2": 2.2737367544323206e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L2",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L3",
+          "bounds_delta_mm": 4.440892098500626e-16,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L4",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R2",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R3",
+          "bounds_delta_mm": 4.440892098500626e-16,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R4",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L2",
+          "bounds_delta_mm": 1.1102230246251565e-16,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 3.552713678800501e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Interior_Deck",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_4",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_5",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_6",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Door_L2_Loading",
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bearing_Seats",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_End_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Post_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Door_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Thin_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Wire_Fits",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Hinge_Detail",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bolster_Interfaces",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 2.8421709430404007e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 4.263256414560601e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 2.8421709430404007e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.1368683772161603e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 8.881784197001252e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.7763568394002505e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 8.881784197001252e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Reservoir",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_BrakeCylinder",
+          "bounds_delta_mm": 1.7763568394002505e-15,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Distributor",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_B",
+          "bounds_delta_mm": 1.2434497875801753e-14,
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AL",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AR",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BL",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BR",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_A",
+          "bounds_delta_mm": 8.881784197001252e-16,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BL",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 1.6653345369377348e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BR",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Main",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.220446049250313e-16,
+          "area_delta_mm2": 1.7763568394002505e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_A",
+          "bounds_delta_mm": 9.999997985232767e-08,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.220446049250313e-16,
+          "area_delta_mm2": 1.7763568394002505e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_Carrier_Frame",
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_NEM_Pocket",
+          "bounds_delta_mm": 8.881784197001252e-16,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L4",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R1",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R2",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R3",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R4",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.2737367544323206e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 3.183231456205249e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_A",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 2.2737367544323206e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_B",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 4.547473508864641e-13,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sockets",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Pegs",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Load_Locators",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Static_Door_Trestle",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        }
+      ],
+      "restoration": [
+        {
+          "id": "Primary_Chassis",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.000888343900442e-11,
+          "area_delta_mm2": 2.3646862246096134e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_L",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 9.094947017729282e-13,
+          "area_delta_mm2": 6.821210263296962e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_R",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1937117960769683e-12,
+          "area_delta_mm2": 5.4569682106375694e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.831690603168681e-13,
+          "area_delta_mm2": 1.0800249583553523e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 7.958078640513122e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 9.094947017729282e-13,
+          "area_delta_mm2": 2.2737367544323206e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 6.821210263296962e-13,
+          "area_delta_mm2": 2.2737367544323206e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L4",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.7053025658242404e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R4",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 3.197442310920451e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Interior_Deck",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.000444171950221e-11,
+          "area_delta_mm2": 1.6370904631912708e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_1",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_2",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_3",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.105427357601002e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_4",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.105427357601002e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_5",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.815970093361102e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_6",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Door_L2_Loading",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bearing_Seats",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_End_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Post_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Door_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Thin_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Wire_Fits",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Hinge_Detail",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bolster_Interfaces",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.4210854715202004e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 1.4210854715202004e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.400124791776761e-13,
+          "area_delta_mm2": 8.640199666842818e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.4210854715202004e-13,
+          "area_delta_mm2": 1.1368683772161603e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 9.805489753489383e-13,
+          "area_delta_mm2": 9.72022462519817e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.9895196601282805e-13,
+          "area_delta_mm2": 4.547473508864641e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_A",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 3.410605131648481e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_B",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 3.410605131648481e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.105427357601002e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_A",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.1316282072803006e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_B",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Reservoir",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 1.1368683772161603e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_BrakeCylinder",
+          "bounds_delta_mm": 1.2434497875801753e-14,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 8.526512829121202e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Distributor",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 3.907985046680551e-14,
+          "area_delta_mm2": 8.526512829121202e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_A",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.973799150320701e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_B",
+          "bounds_delta_mm": 1.2434497875801753e-14,
+          "volume_delta_mm3": 7.460698725481052e-14,
+          "area_delta_mm2": 4.263256414560601e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.263256414560601e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 6.394884621840902e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.973799150320701e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Main",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.3050723168817058e-08,
+          "area_delta_mm2": 1.4894681044097524e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.7763568394002505e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_A",
+          "bounds_delta_mm": 1.0000020722600311e-07,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 1.7763568394002505e-15,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_Carrier_Frame",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.1368683772161603e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_NEM_Pocket",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 8.326672684688674e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L4",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.1843231657345825e-10,
+          "area_delta_mm2": 2.3035364726808893e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 8.326672684688674e-17,
+          "area_delta_mm2": 4.440892098500626e-16,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R4",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.1843228881788264e-10,
+          "area_delta_mm2": 2.3035364726808893e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_A",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 4.547473508864641e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_B",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.9117155615240335e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_A",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.092726157978177e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_B",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.2737367544323206e-12,
+          "area_delta_mm2": 3.8198777474462986e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sockets",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Pegs",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Load_Locators",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Static_Door_Trestle",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080801e-13,
+          "area_delta_mm2": 3.410605131648481e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        }
+      ],
+      "restored_reopen_geometry": [
+        {
+          "id": "Primary_Chassis",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.000888343900442e-11,
+          "area_delta_mm2": 2.3646862246096134e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_L",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.0231815394945443e-12,
+          "area_delta_mm2": 6.821210263296962e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Solebar_R",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-12,
+          "area_delta_mm2": 5.229594535194337e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.831690603168681e-13,
+          "area_delta_mm2": 1.0800249583553523e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Headstock_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 7.389644451905042e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 2.0463630789890885e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "End_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 2.0463630789890885e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_L4",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.7053025658242404e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Door_R4",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 3.552713678800501e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_L3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 6.217248937900877e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R1",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 4.440892098500626e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R2",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Outer_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Post_Inner_R3",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 4.440892098500626e-15,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Interior_Deck",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.0913936421275139e-11,
+          "area_delta_mm2": 1.4551915228366852e-11,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_1",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_2",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_3",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.105427357601002e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_4",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.105427357601002e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_5",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 7.815970093361102e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Bolster_6",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.526512829121202e-14,
+          "area_delta_mm2": 2.5579538487363607e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Door_L2_Loading",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080802e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bearing_Seats",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_End_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Post_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Door_Joints",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Thin_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Wire_Fits",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Hinge_Detail",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Bolster_Interfaces",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.7053025658242404e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.7053025658242404e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.7053025658242404e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Carrier_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.7053025658242404e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 4.405364961712621e-13,
+          "area_delta_mm2": 7.844391802791506e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.1316282072803006e-13,
+          "area_delta_mm2": 1.3073986337985843e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 8.810729923425242e-13,
+          "area_delta_mm2": 9.038103598868474e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Suspension_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.2789769243681803e-13,
+          "area_delta_mm2": 4.547473508864641e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_A",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.2737367544323206e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_AR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Wheelset_B",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.2737367544323206e-13,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BL",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "HW_Bearing_BR",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 5.329070518200751e-15,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_A",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 1.7763568394002505e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_DiscBrake_B",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 2.1316282072803006e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Reservoir",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.1368683772161603e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_BrakeCylinder",
+          "bounds_delta_mm": 1.2434497875801753e-14,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 8.526512829121202e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Distributor",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 3.907985046680551e-14,
+          "area_delta_mm2": 7.105427357601002e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_A",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 6.394884621840902e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Handbrake_B",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 6.039613253960852e-14,
+          "area_delta_mm2": 2.842170943040401e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 6.394884621840902e-14,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_AR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.973799150320701e-14,
+          "area_delta_mm2": 1.4210854715202004e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 6.394884621840902e-14,
+          "area_delta_mm2": 4.263256414560601e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_Buffer_BR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.973799150320701e-14,
+          "area_delta_mm2": 4.263256414560601e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.4210854715202004e-14,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "RG_NEM_Spacer_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1368683772161603e-13,
+          "area_delta_mm2": 1.9895196601282805e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Lifting_Loop_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_AR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BL",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_End_Grab_BR",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 5.551115123125783e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Main",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.3050723168817058e-08,
+          "area_delta_mm2": 1.4894681044097524e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.220446049250313e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Air_Cock_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.220446049250313e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Air_Hose_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Drawhook_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 4.440892098500626e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Lamp_Bracket_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 1.1102230246251565e-16,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_Carrier_Frame",
+          "bounds_delta_mm": 2.1316282072803006e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 1.1368683772161603e-12,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Actual_NEM_Pocket",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_A",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 2.842170943040401e-14,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Extension_B",
+          "bounds_delta_mm": 2.2737367544323206e-13,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 5.684341886080802e-14,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_L4",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.18432261062307e-10,
+          "area_delta_mm2": 2.303536916770099e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R1",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R2",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 2.7755575615628914e-17,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R3",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Wire_Spanset_R4",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 4.184322333067314e-10,
+          "area_delta_mm2": 2.303536916770099e-09,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_A",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 2.2737367544323206e-12,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Bank_B",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 2.7284841053187847e-12,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_A",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 1.8189894035458565e-12,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Load_Low_Bank_B",
+          "bounds_delta_mm": 1.0658141036401503e-14,
+          "volume_delta_mm3": 1.8189894035458565e-12,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sockets",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Pegs",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Load_Locators",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Coupon_Extension_Sections",
+          "bounds_delta_mm": 0.0,
+          "volume_delta_mm3": 0.0,
+          "area_delta_mm2": 0.0,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        },
+        {
+          "id": "Optional_Static_Door_Trestle",
+          "bounds_delta_mm": 1.4210854715202004e-14,
+          "volume_delta_mm3": 5.684341886080801e-13,
+          "area_delta_mm2": 3.410605131648481e-13,
+          "topology_counts_equal": true,
+          "all_sorted_vertices_agree": true,
+          "all_sorted_surface_type_area_centroid_bounds_agree": true,
+          "status": "PASS"
+        }
+      ],
+      "comparison_method": "Placed bounds, volume, area, topology counts, every vertex coordinate and each face surface type/area/centroid/bounds, independently after actual saved reopen. Coincident-solid Boolean difference is not used by this bounded method.",
+      "exact_boolean_symmetric_difference": "NOT RUN by this alternate method",
+      "status": "PASS"
+    }
+  ],
+  "source_preserved": true,
+  "method": "Independent targeted actual-interface probes and complete final-part geometric inventory, with edit/restoration save-close-reopen. No builder imported. Resource-limited exact Boolean attempts remain separately recorded and are not claimed complete.",
+  "seconds": 102.72198700904846,
+  "validator_sha256": "7e653731509c3831e615dc3b6e659e843dfb051322f8f4b1120681c89a44a750"
+}

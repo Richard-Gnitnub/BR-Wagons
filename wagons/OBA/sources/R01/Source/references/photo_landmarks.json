@@ -1,0 +1,255 @@
+{
+  "source": "PHOTO-189: OBA110678 at Taynuilt3September1988, fullside,1024x533publishedscan",
+  "method": "Manual pixel landmarks on original1024px image; longitudinal projective fit to five nominal equal-pitch post stations. Do not treat inferred equal pitch as independent proof of door geometry. Cross-check firstdoor with closerPHOTO-188.",
+  "coordinate_datum": "Original image top-left, pixels; u increases left to right. Door1 is photographed left end.",
+  "post_station_u_pixels": [
+    81,
+    331,
+    570,
+    795,
+    994
+  ],
+  "homography": {
+    "form": "u=(a*x+b)/(c*x+1), with x measured in nominal door pitches",
+    "a": 267.8279996472294,
+    "b": 79.32770912790859,
+    "c": 0.03880471681713309,
+    "pixel_residuals": [
+      1.672,
+      -3.188,
+      -0.693,
+      4.244,
+      -2.036
+    ]
+  },
+  "observations": {
+    "hinge_centres": [
+      {
+        "door": 1,
+        "u_pixels": [
+          110,
+          293
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.116,
+          0.833
+        ]
+      },
+      {
+        "door": 2,
+        "u_pixels": [
+          379,
+          534
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.184,
+          0.84
+        ]
+      },
+      {
+        "door": 3,
+        "u_pixels": [
+          601,
+          748
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.134,
+          0.8
+        ]
+      },
+      {
+        "door": 4,
+        "u_pixels": [
+          822,
+          971
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.148,
+          0.874
+        ]
+      }
+    ],
+    "square_stop_and_banger_centres": [
+      {
+        "door": 1,
+        "u_pixels": [
+          100,
+          303
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.078,
+          0.873
+        ]
+      },
+      {
+        "door": 2,
+        "u_pixels": [
+          388,
+          544
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.221,
+          0.883
+        ]
+      },
+      {
+        "door": 3,
+        "u_pixels": [
+          595,
+          741
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.107,
+          0.768
+        ]
+      },
+      {
+        "door": 4,
+        "u_pixels": [
+          813,
+          983
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.105,
+          0.934
+        ]
+      }
+    ],
+    "plain_centre_strap": [
+      {
+        "door": 1,
+        "u_pixels": [
+          203
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.476
+        ]
+      },
+      {
+        "door": 2,
+        "u_pixels": [
+          452
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.489
+        ]
+      },
+      {
+        "door": 3,
+        "u_pixels": [
+          682
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.497
+        ]
+      },
+      {
+        "door": 4,
+        "u_pixels": [
+          897
+        ],
+        "projective_fraction_of_nominal_pitch": [
+          0.509
+        ]
+      }
+    ]
+  },
+  "closer_photo_check": {
+    "source": "PHOTO-188",
+    "door1_u_limits": [
+      177,
+      655
+    ],
+    "hinge_u_centres": [
+      239,
+      594
+    ],
+    "fractions": [
+      0.13,
+      0.872
+    ],
+    "plain_strip_u": 418,
+    "notes": "Two lowerhinge knuckles visible. Centre strip ends without knuckle. Perspective affects direct fractions."
+  },
+  "recommended_construction_fractions": {
+    "status": "Approximate photo inference for initial model, NOT works dimensions. Actual model design decisions should retain its chosen values in parameter inventory.",
+    "hinges": [
+      [
+        0.12,
+        0.86
+      ],
+      [
+        0.19,
+        0.86
+      ],
+      [
+        0.13,
+        0.8
+      ],
+      [
+        0.13,
+        0.88
+      ]
+    ],
+    "stops_and_bangers": [
+      [
+        0.08,
+        0.91
+      ],
+      [
+        0.22,
+        0.91
+      ],
+      [
+        0.1,
+        0.77
+      ],
+      [
+        0.08,
+        0.93
+      ]
+    ],
+    "plain_centre_strip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "uncertainty": "Pixel placement roughly +/-3 to5px; combined projective/feature-definition uncertainty around +/-0.02 to0.03 of door width. Closeandfullside firstdoor results differ by a few percent; no falseprecision should be claimed.",
+  "livery_boxes_in_close_photo": {
+    "door_u": [
+      177,
+      655
+    ],
+    "door_v": [
+      232,
+      401
+    ],
+    "BR_box_uv": [
+      256,
+      235,
+      355,
+      299
+    ],
+    "Railfreight_box_uv": [
+      365,
+      236,
+      582,
+      300
+    ],
+    "TOPS_panel_uv": [
+      267,
+      312,
+      379,
+      371
+    ],
+    "yellow_pictogram_uv": [
+      424,
+      313,
+      465,
+      336
+    ],
+    "status": "Manual approximate boundingboxes for placement only; image is oblique. Tiny text unreadable."
+  }
+}

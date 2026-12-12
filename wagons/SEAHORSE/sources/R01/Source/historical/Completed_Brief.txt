@@ -1,0 +1,114 @@
+SEAHORSE DC112040 - COMPLETED PROJECT BRIEF
+Revision R01 | 24 November 2026 | BR 3D Models
+
+PURPOSE AND STANDARD
+Build a detailed, editable OO model of the OCA-derived ZCA Seahorse ballast and
+spoil wagon, using the BR 3D Modelling Reference Pack R01 core method and its
+fine-detail railway profile. The user's Formlabs Form Studio 1 requirement
+overrides the profile's X1C/nozzle defaults. This brief records the design
+requirements and decisions; it does not certify the checks listed below.
+
+SUBJECT AND CONDITION
+Geometric target: DC112040 at Bristol East, 24 July 2007, photographed by
+Martyn Read. Paul Bartlett's DC112042 at Hoo Junction, 1 October 1989, supplies
+class and period context. Its accessed thumbnail cannot support fine tracing.
+Model the OCA-derived ZCA/ZC515A arrangement: low fixed sides, ten intermediate
+uprights forming eleven bays, and retained high ends. Finescale here describes
+the detail and proportions; the running gear remains OO, not P4 or EM.
+Neutral display colours separate the body, running gear and fittings so their
+geometry can be inspected. Exact paint shades, lettering, weathering and
+both-side livery are outside the verified evidence.
+
+WORK TYPE AND ACCEPTED BASELINE
+Create a new Seahorse body on the established OCA_Wagon_T05.FCStd baseline.
+Preserve the T05 structural deck, solebars, fixed and rocking carriers, bearing
+holders, mounting arrangements and original high ends where applicable.
+Replace the OCA drop doors, intermediate removable door posts and grooved timber
+insert with Seahorse-specific fixed sides and a plain removable floor.
+Keep the accepted source unchanged and deliver a new named revision.
+
+SCALE, DATUMS AND DIMENSIONAL ANCHORS
+Scale 1:76.2; all CAD and mesh coordinates are in millimetres.
+X is longitudinal, Y transverse and Z upwards. The origin lies at the wagon
+centre in plan, with Z=0 at nominal railhead level. End A is at negative X.
+Retain the established T05 datums. The original BR OC001A Issue 1 schematic
+provides the following anchors; Seahorse retention is supported by photographs.
+
+Datum                              Prototype mm       OO mm
+Wheelbase                               6320          82.940
+Length over headstocks                 10450         137.139
+Nominal length over buffers            11490         150.787
+Overall width                           2570          33.727
+Original width between doors            2435          31.955
+Inside body length                     10438         136.982
+Finished floor above rail               1298          17.034
+Original high-end top above rail        2203          28.911
+Buffer centres above rail               1060          13.911
+Buffer centre spacing                   1714          22.493
+
+The retained 12 mm model wheels are an existing running-gear adaptation.
+The prototype drawing specifies 952 mm wheels, equivalent to 12.493 mm in OO.
+Do not change the wheel, bearing or cassette geometry silently to reconcile it.
+
+PHOTO-DERIVED BODY
+Adopt a nominal 6.5 mm side height above the finished floor: top Z=23.534 mm.
+Estimated uncertainty is +/-0.8 mm in this vertical inference.
+Ten upright stations, X in model mm from the centre, are:
+  -60.1, -47.4, -31.7, -17.0, -3.6, 10.1, 22.6, 36.0, 49.6, 61.1.
+Treat their longitudinal uncertainty as +/-1.5 mm. These are approximate
+projectively adjusted photo positions, not measured works dimensions.
+Use shallow rib/channel sections, continuous top and lower rails and the
+visible handbrake lever/guide arrangement. The white brake assembly is not an
+access ladder. Infer a matching side arrangement where the opposite side is
+unseen; retain that limitation in the evidence record.
+
+MANUFACTURE AND INTERFACES
+Primary fine-detail process: resin printing on Formlabs Form Studio 1.
+Manufacturer build envelope: 200 x 125 x 235 mm. This is a machine envelope,
+not proof that a supported, oriented job has passed PreForm checks.
+Provisional starting process: Alpha Model resin at 50 micrometre layers.
+The user has not specified ownership or selection of that resin. Confirm the
+actual material/profile before printing. FDM remains available for the retained
+functional frame/carrier components where its mechanical properties suit them.
+
+New side skins: nominal 0.5 mm, chosen for manufacture rather than as a scaled
+prototype sheet thickness. Plain removable floor: nominal 0.6 mm, maintaining
+the accepted finished floor height and access to the underframe fixings.
+Its material, sheet/plank joints and hidden construction are unverified; the
+smooth surface avoids introducing unsupported joint detail.
+Retain bought wheelsets and existing bearing/hardware interfaces. They are
+model engineering provisions and have not acquired new physical fit evidence.
+Final part divisions, clearances and minimum sections follow the delivered CAD
+and assembly guide. These manufacturing choices remain provisional until the
+final geometry and process review; do not treat them as print-qualified values.
+
+EDITING AND PRESENTATION REQUIREMENTS
+Use saved native features and expressions; ordinary edits must work by recompute
+without an external builder or custom Python proxy. Expose useful body height,
+wall thickness, rib positions/sections, floor and arrangement controls, with
+documented sensible ranges. Preserve the existing running-gear parameters.
+Use one authoritative source for each component and linked assembled/exploded
+arrangements. Explosion controls must alter presentation only.
+
+DELIVERY REQUIREMENTS
+Native FCStd master; linked assembled and exploded views; named component STLs;
+STEP exchange geometry; geometry-only 3MF; actual build source; parameter and
+assembly guidance; source/provenance notes; and the separate validation record.
+Mesh target: 0.005 mm absolute linear deflection, 2 degrees angular deflection,
+Relative=False. This is a meshing target, not measured surface error or printer
+accuracy. Keep display tessellation separate from export settings.
+
+ACCEPTANCE AND OPEN CHECKS
+Verify dimensional anchors, source-informed silhouette, retained baseline
+features, valid solids, meaningful wall/interface checks, linked edit behaviour,
+edit restoration, clean reopen and actual STL/STEP/3MF readback. Record methods,
+runtime versions, triangle counts and coverage in the validation evidence.
+PreForm orientation, supports and layer-preview inspection: NOT RUN.
+Physical resin print, cure distortion, fit, rolling and curve negotiation:
+NOT RUN. Deliver this revision as a documented CAD/manufacturing design with
+those process and physical checks outstanding. Do not infer production readiness
+from native geometry validity alone.
+
+SOURCE RECORD
+See Prototype_Evidence.txt and the supplied R01 standard. Retained source-model
+provenance is recorded in source/Original_Reference_Provenance.txt.

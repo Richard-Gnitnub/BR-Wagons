@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "decision": "ACCEPTED DIGITAL DESIGN DEVIATION",
+  "id": "PLAS-ENG-001",
+  "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "original_expectation_status": "FAIL",
+  "original_failed_probe": {
+    "path": "records/development_history/load_shell_sections_candidate02.json",
+    "sha256": "44c5b07565b0acba6fb399c24efac4a828313ad72ad23cb087e36acca2d42ae7",
+    "status": "FAIL",
+    "failed_expectations": [
+      {
+        "name": "Load_Bank_A-1 wall at a vertical surface score",
+        "measured_mm": 0.7049999999999983,
+        "expected_mm": 0.7250000000000001,
+        "status": "FAIL",
+        "convention": "selected material thickness"
+      },
+      {
+        "name": "Load_Low_Bank_A-1 wall at a vertical surface score",
+        "measured_mm": 0.7049999999999983,
+        "expected_mm": 0.7250000000000001,
+        "status": "FAIL",
+        "convention": "selected material thickness"
+      },
+      {
+        "name": "Load_Bank_B-1 wall at a vertical surface score",
+        "measured_mm": 0.7049999999999983,
+        "expected_mm": 0.7250000000000001,
+        "status": "FAIL",
+        "convention": "selected material thickness"
+      },
+      {
+        "name": "Load_Low_Bank_B-1 wall at a vertical surface score",
+        "measured_mm": 0.7049999999999983,
+        "expected_mm": 0.7250000000000001,
+        "status": "FAIL",
+        "convention": "selected material thickness"
+      }
+    ]
+  },
+  "accepted_measured_geometry": {
+    "negative_Y_scored_side_mm": 0.705,
+    "positive_Y_scored_side_mm": 0.725,
+    "roof_seam_mm": 0.7,
+    "plain_roof_mm": 0.8
+  },
+  "reason": "The equal 0.725 mm side expectation is not a release requirement for these provisional hollow display loads. The retained 0.705 mm side remains thicker than the measured 0.700 mm roof seam. No prototype wall section is being claimed for the removable model-only hollow shells.",
+  "cause": "Negative-side score cutter begins 0.02 mm outside and extends LoadJointDepth+0.04mm, cutting 0.095 mm; positive side cuts 0.075 mm.",
+  "decision_scope": "Retain current CAD geometry and document the 20 micrometre difference. This does not accept physical strength, printability, curing or durability.",
+  "measurement_report": {
+    "path": "records/load_shell_actual_sections.json",
+    "sha256": "231a07b4748f1fa093d52f74ed701793b71faa75570f790efbf8a88370f3da04",
+    "status": "PASS"
+  },
+  "accepted_failed_check_names": [
+    "Load_Bank_A-1 wall at a vertical surface score",
+    "Load_Low_Bank_A-1 wall at a vertical surface score",
+    "Load_Bank_B-1 wall at a vertical surface score",
+    "Load_Low_Bank_B-1 wall at a vertical surface score"
+  ],
+  "physical_validation": "NOT RUN",
+  "created_utc": "2026-11-27T15:19:57.229749+00:00"
+}

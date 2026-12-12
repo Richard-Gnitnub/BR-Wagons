@@ -1,0 +1,155 @@
+{
+  "project": "BR Plasmor OBA R01",
+  "input_file": "BR_Plasmor_OBA_R01.FCStd",
+  "native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "input_status": "Actual native datums plus explicitly provisional bought-coupler reach and idealised planar motion.",
+  "body_length_basis": "Actual fixed body/end/headstock extrema, including model end-panel thickness adjustment; separate from published headstock length.",
+  "width_basis": "Conservative published maximum width,2674/76.2 mm. Does not constitute a surveyed real vehicle outline.",
+  "inputs_mm": {
+    "wheelbase": 82.9396325459318,
+    "body_length": 140.25170603674542,
+    "body_width": 35.0918635170604,
+    "buffer_length": 150.7874015748036,
+    "buffer_centres": 22.49343832021,
+    "buffer_radius": 2.998687664041995,
+    "coupling_pivot_x": 58.569553805774504,
+    "coupler_reach": 20.98
+  },
+  "radii_mm": [
+    505,
+    600,
+    900,
+    1200
+  ],
+  "equations": {
+    "h": "sqrt(R^2-(WB/2)^2)",
+    "beta": "atan2(p,h)+asin(l/sqrt(h^2+p^2))",
+    "inner_buffer_edge_gap": "2*((p-Lbuffer/2)*cos(beta)+l-(buffer_half_spacing+head_radius)*sin(beta))"
+  },
+  "results": [
+    {
+      "radius_mm": 505,
+      "centre_inward_sweep_mm": 1.7055987413664297,
+      "axle_attack_angle_deg": 4.71034463177663,
+      "body_end_centre_outward_sweep_mm": 3.1563633369564172,
+      "outer_body_corner_radius_mm": 525.5399963456487,
+      "outer_corner_extra_beyond_straight_body_side_mm": 2.9940645871184586,
+      "coupler_yaw_each_deg": 9.010850650615005,
+      "relative_wagon_yaw_deg": 18.02170130123001,
+      "inner_buffer_centre_face_gap_mm": 5.204013534718962,
+      "conservative_inner_buffer_edge_gap_mm": 4.264695553381008,
+      "inner_body_corner_longitudinal_gap_mm": 13.636500485012867,
+      "assessment_scope": "Exact idealised planar locus; buffer edge test is conservative. NOT RUN: physical running, flange contact, coupling head articulation, transitions, reverse curves, grades, track tolerances."
+    },
+    {
+      "radius_mm": 600,
+      "centre_inward_sweep_mm": 1.4348370158129455,
+      "axle_attack_angle_deg": 3.963235473856568,
+      "body_end_centre_outward_sweep_mm": 2.659016028003066,
+      "outer_body_corner_radius_mm": 620.0891196647656,
+      "outer_corner_extra_beyond_straight_body_side_mm": 2.5431879062353744,
+      "coupler_yaw_each_deg": 7.587701527821963,
+      "relative_wagon_yaw_deg": 15.175403055643926,
+      "inner_buffer_centre_face_gap_mm": 5.636218547408651,
+      "conservative_inner_buffer_edge_gap_mm": 4.84430337487904,
+      "inner_body_corner_longitudinal_gap_mm": 14.416120826896313,
+      "assessment_scope": "Exact idealised planar locus; buffer edge test is conservative. NOT RUN: physical running, flange contact, coupling head articulation, transitions, reverse curves, grades, track tolerances."
+    },
+    {
+      "radius_mm": 900,
+      "centre_inward_sweep_mm": 0.9559219157903271,
+      "axle_attack_angle_deg": 2.640985593958599,
+      "body_end_centre_outward_sweep_mm": 1.7748552714479047,
+      "outer_body_corner_radius_mm": 919.2686666068132,
+      "outer_corner_extra_beyond_straight_body_side_mm": 1.722734848283011,
+      "coupler_yaw_each_deg": 5.061691825291696,
+      "relative_wagon_yaw_deg": 10.123383650583392,
+      "inner_buffer_centre_face_gap_mm": 6.458366755301873,
+      "conservative_inner_buffer_edge_gap_mm": 5.929228404338104,
+      "inner_body_corner_longitudinal_gap_mm": 15.841438115368646,
+      "assessment_scope": "Exact idealised planar locus; buffer edge test is conservative. NOT RUN: physical running, flange contact, coupling head articulation, transitions, reverse curves, grades, track tolerances."
+    },
+    {
+      "radius_mm": 1200,
+      "centre_inward_sweep_mm": 0.7167747615719691,
+      "axle_attack_angle_deg": 1.9804322025628074,
+      "body_end_centre_outward_sweep_mm": 1.3317150561872495,
+      "outer_body_corner_radius_mm": 1218.848158131062,
+      "outer_corner_extra_beyond_straight_body_side_mm": 1.3022263725318624,
+      "coupler_yaw_each_deg": 3.7971178485036057,
+      "relative_wagon_yaw_deg": 7.594235697007211,
+      "inner_buffer_centre_face_gap_mm": 6.8959718560304335,
+      "conservative_inner_buffer_edge_gap_mm": 6.498803424281679,
+      "inner_body_corner_longitudinal_gap_mm": 16.574225013822897,
+      "assessment_scope": "Exact idealised planar locus; buffer edge test is conservative. NOT RUN: physical running, flange contact, coupling head articulation, transitions, reverse curves, grades, track tolerances."
+    }
+  ],
+  "geometric_calculation": "PASS",
+  "physical_running": "NOT RUN",
+  "assumptions": [
+    "Two identical rigid wagons on constant-radius level track.",
+    "Axle centres lie on the track centreline; no flange, rail or tyre contact model.",
+    "Freely pivoting straight coupler envelopes meet at a common point; bought head shape, centring, spring and knuckle motion unverified.",
+    "Buffer-edge clearance uses a conservative planar envelope; actual buffer compression and mixed stock excluded.",
+    "Transitions, reverse curves, turnouts, cant, vertical curvature and track errors not assessed."
+  ],
+  "load_envelopes": {
+    "Load_Bank_": {
+      "length_mm": 127.65,
+      "width_mm": 28.6,
+      "top_above_rail_mm": 39.002887139107614,
+      "radii": [
+        {
+          "radius_mm": 505,
+          "outside_corner_sweep_mm": 16.51471200655817,
+          "inside_midpoint_sweep_mm": 16.00559874136643
+        },
+        {
+          "radius_mm": 600,
+          "outside_corner_sweep_mm": 16.179631783325135,
+          "inside_midpoint_sweep_mm": 15.734837015812946
+        },
+        {
+          "radius_mm": 900,
+          "outside_corner_sweep_mm": 15.571425720841717,
+          "inside_midpoint_sweep_mm": 15.255921915790328
+        },
+        {
+          "radius_mm": 1200,
+          "outside_corner_sweep_mm": 15.260414563522772,
+          "inside_midpoint_sweep_mm": 15.01677476157197
+        }
+      ],
+      "physical_load_stability": "NOT RUN"
+    },
+    "Load_Low_Bank_": {
+      "length_mm": 127.65,
+      "width_mm": 28.6,
+      "top_above_rail_mm": 27.952887139107613,
+      "radii": [
+        {
+          "radius_mm": 505,
+          "outside_corner_sweep_mm": 16.51471200655817,
+          "inside_midpoint_sweep_mm": 16.00559874136643
+        },
+        {
+          "radius_mm": 600,
+          "outside_corner_sweep_mm": 16.179631783325135,
+          "inside_midpoint_sweep_mm": 15.734837015812946
+        },
+        {
+          "radius_mm": 900,
+          "outside_corner_sweep_mm": 15.571425720841717,
+          "inside_midpoint_sweep_mm": 15.255921915790328
+        },
+        {
+          "radius_mm": 1200,
+          "outside_corner_sweep_mm": 15.260414563522772,
+          "inside_midpoint_sweep_mm": 15.01677476157197
+        }
+      ],
+      "physical_load_stability": "NOT RUN"
+    }
+  },
+  "wheel_clearance_scope": "Actual baseline wheel/suspension interference checked separately. Fixed axles have listed attack angles; no wheel/rail flange contact simulation. Flange clearance, actualback-to-back, axle endfloat and running remain NOT RUN."
+}

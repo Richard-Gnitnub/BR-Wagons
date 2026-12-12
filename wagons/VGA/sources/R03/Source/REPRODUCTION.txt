@@ -1,0 +1,119 @@
+VGA R03 — native construction, export and resin-candidate checks
+==============================================================
+Tested: FreeCAD 1.0.0, Open CASCADE 7.8.1, system Python 3.13.5.
+Plotting/mesh diagnostics: Python 3.12.14. Preview rendering: Blender 4.3.2.
+
+Normal editing
+--------------
+Open CAD/VGA_Native_R03.FCStd in standard FreeCAD. Edit D, Fit, BodyDetails,
+UFrame, ResinCouponControls and AssemblyControls with the Property editor;
+press F5 to recompute. No construction script or external workbench is required.
+Every printable solid uses native sketches, Part features, Booleans, expressions
+and links. There are no FeaturePython geometry proxies or replacement meshes.
+
+PrintedComponents holds assembly definitions. ExplodedParts links to them;
+hide PrintedComponents/BoughtInReferences/MetalDetails when showing ExplodedParts.
+AssemblyControls.Explode=0 reunites the linked instances. FitCoupons is normally
+hidden. SourceReferences contains the rigidly aligned original mesh, also hidden.
+Print exports read the definitions and are independent of display arrangements.
+For R03 orientation, PrintRotation and PrintNote in the Printing group govern.
+The ballast well uses the documented25-degree resin tilt; its brief inherited
+Assembly note identifies the lower face and does not require flat-on-bed printing.
+
+Rebuild and export
+------------------
+Use an extracted working copy of the complete project. Keep source/, CAD/,
+originals/, exports/ and validation/ beside each other. Run source/Rebuild_VGA_R03.FCMacro
+from FreeCAD Macro > Macros. Save and close an already open VGA master first.
+The macro backs up an existing CAD file before rebuilding and applies the saved
+GUI display settings. Native edits thereafter need only the FCStd and F5.
+
+Run source/Export_VGA_R03.FCMacro with the edited model active. It saves the
+native file, then exports the printable component groups and fit coupons.
+Source inputs and R02 are not replaced. Recheck the affected geometry and refresh
+all exports/evidence after an edit; old hashes are not proof of new geometry.
+
+Core dependencies are FreeCAD's supplied FreeCAD, FreeCADGui, Part, Sketcher,
+Mesh and MeshPart modules plus Python standard-library modules. They are not
+pip packages. The tested scripts use Python 3.11 or later. On this Linux system,
+FreeCAD modules are in /usr/lib/freecad/lib and run with /usr/bin/python3.
+Other platforms should use FreeCAD's own Python environment or the GUI macros.
+
+From the project root in a working copy:
+  python3 source/build_model.py
+  python3 source/export_model.py --model CAD/VGA_Native_R03.FCStd --root .
+
+CLI build does not create its own timestamped backup. It writes CAD, component
+mapping and build report. GUI appearance must then be saved by the normal GUI
+macro or gui_appearance.apply_appearance(doc). The optional capture_native_gui.py
+runs inside a live FreeCAD console, saves display/metadata, closes/reopens a copy
+and captures native OpenGL assembled/exploded views. It requires FreeCAD's bundled
+PySide2 compatibility and Pivy modules. It does not change geometry.
+
+Display and meshing
+-------------------
+Native display: 0.01% View Deviation, 5 degrees Angular Deflection.
+Standard current printable STL and geometry-only 3MF: requested absolute linear
+deflection 0.01 mm / 5 degrees. Buffers, suspension modules and the bore coupon use
+0.005 mm / 2 degrees. All use Relative=False; export code converts angles with
+math.radians(). Each part records its settings in the export manifest. Display percentages and absolute mesh millimetres
+are different settings. Requested deflections are not measured error bounds.
+STL/STEP/3MF readback checks record actual delivered file hashes and triangle counts.
+
+Native validation
+-----------------
+The independent validator imports no construction helpers. It edits test copies,
+measures responses, restores values, checks linked views, intersections and
+coupling sweeps, then saves/closes/reopens in a fresh process. Example:
+  python3 source/validate_native.py --model CAD/VGA_Native_R03.FCStd \
+    --mapping source/component_map.json --out validation/native_recheck.json \
+    --work validation/recheck_work --trials body_width panel_split_negative \
+    panel_wall wheelbase detail_fastener_diameter detail_spring_seam
+
+compare_r02_interfaces.py compares retained controls and native interface solids.
+validate_resin_details.py directly measures the fine body/coupon features and
+checks three coupon controls with builder-free fresh-process regeneration.
+validation/r03_underframe/check_underframe.py separately records seven changed
+underframe-control trials and preserved mounting/bearing/coupling geometry.
+The final whole-model report governs the integrated wagon. R02 evidence is kept
+under baseline/R02 and does not qualify the changed R03 geometry or resin process.
+
+Resin diagnostics and actual print preparation
+---------------------------------------------
+See source/RESIN_DIAGNOSTICS_README.txt for the exact commands and algorithm.
+NumPy and Matplotlib support independent intersections of the actual delivered
+STLs at 0.05 mm Z spacing and local 0.035 mm XY grid samples. PrusaSlicer 2.9.2 --info
+provides an actual independent 3MF import check only; its binary is not bundled.
+These checks create no Formlabs supports, exposure profile or printable job.
+PreForm was unavailable. Actual process preparation must use PreForm and the
+selected supported Studio 1/material profile. See RESIN_REPRODUCTION.txt.
+
+Optional guide generation needs ReportLab and Pillow. The guide source is
+build_resin_guide.py with guide/r03/R03_resin_guide_inputs.json. Mark release_ready
+only when the actual validation/results/assets are final. The render_model.py
+script reads exact delivered meshes and native link offsets; it uses flat faces,
+no smoothing or subdivision. Render with Blender, then create contact sheets:
+  python3 source/render_model.py --prepare
+  blender -b -t 6 --python source/render_model.py -- --render
+  python3 source/render_model.py --contact-sheet
+
+Release and physical testing
+----------------------------
+Finish native geometry/display save first. Validate the frozen file and export
+once; use those exact mesh bytes for renders and diagnostics. Run check_release.py
+only after current CAD/reopen/display/native-view/interface/export/diagnostic/import
+reports are complete. package_release.py checks them read-only and then builds
+verified archives and SHA256SUMS.txt. No archive step remeshes or saves the model.
+
+The digital candidate does not establish print, fit, cure stability or running
+performance. Print the two comparison coupons and relevant native interface
+samples before committing to the complete wagon. Measure bought-in components,
+check panel straightness and secure ballast, then trial rolling and coupling
+behaviour at the stated radius. Update only the affected native allowances when
+measured evidence justifies it; no blanket resin shrink factor has been assumed.
+
+Recorded absolute paths identify the original check environment. They are not
+external dependencies of the saved FCStd; current export paths resolve within
+the extracted project. All preserved original/R02 file identities are checked
+before packaging. Temporary validation copies and obsolete development scripts
+are not the editable master.

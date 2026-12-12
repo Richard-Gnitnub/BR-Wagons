@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "scope": "Digital artwork XML, scale declarations and reviewed sheet rendering only. No historical or physical transfer certification.",
+  "checks": [
+    {
+      "id": "All seven SVG documents parse",
+      "status": "PASS",
+      "method": "XML parser; physical root width and height end in mm"
+    },
+    {
+      "id": "Model-placement panel aspect ratio",
+      "status": "PASS",
+      "method": "Uniform scale 20/22 of the retained 14.2 × 22 mm master",
+      "measured_width_mm": 12.909091,
+      "height_mm": 20.0
+    },
+    {
+      "id": "A4 print-sheet render",
+      "status": "PASS",
+      "method": "Inkscape export at 1240 pixels wide; complete rendered page visually inspected after uniform rescaling"
+    },
+    {
+      "id": "Registration check digit",
+      "status": "PASS",
+      "method": "Alternating 2/1 product digit sum of 83804741012 equals 46, giving check digit 4"
+    },
+    {
+      "id": "Candidate 012-4P dated markings",
+      "status": "NOT RUN",
+      "method": "Selected image pixels unavailable; branding comes from 010-8P in 1990"
+    },
+    {
+      "id": "Physical decal printing and application",
+      "status": "NOT RUN",
+      "method": "No physical transfer sample made"
+    },
+    {
+      "id": "Calibrated paint colour",
+      "status": "NOT RUN",
+      "method": "Blue RGB is a display approximation only"
+    },
+    {
+      "id": "Registration placement aspect ratio",
+      "status": "PASS",
+      "method": "Explicit uniform vector scale 12.1/14.2; bottom-aligned in 12.1 × 8.2 mm viewport. Final A4 page rerendered and visually inspected."
+    }
+  ],
+  "render_warnings": {
+    "initial": "Earlier sheet namespace fault produced a blank render; corrected before current output.",
+    "remaining": "Inkscape PangoFT2FontMap and GtkRecentManager wrapper warnings remained; the rendered page contains intact text and vector artwork. No native geometry or mesh repair was involved."
+  },
+  "preview": "reports/review/lettering_placement_A4_review.png",
+  "svg_count": 7,
+  "files": [
+    {
+      "file": "HYDRO_panel_comparative.svg",
+      "width": "14.2mm",
+      "height": "22mm",
+      "viewBox": "0 0 14.2 22",
+      "sha256": "46b83f245403c7a3b481aaf9e303e66d8992e2ad201eca267a183d6f913a8634"
+    },
+    {
+      "file": "HYDRO_panel_model_12_909x20.svg",
+      "width": "12.909091mm",
+      "height": "20mm",
+      "viewBox": "0 0 14.2 22",
+      "sha256": "cdf01bedb5cac120e6d8030fd0f45f1e3bef9a938f4ab4560a551c344382c886"
+    },
+    {
+      "file": "HYDRO_symbol_comparative.svg",
+      "width": "10.8mm",
+      "height": "14.4mm",
+      "viewBox": "0 0 10.8 14.4",
+      "sha256": "3f379fdfc88eb8ccde1490b5722488fdc4e7f4d9679cca139ce28e211398bfe7"
+    },
+    {
+      "file": "ISIS_GROUP_symbol_comparative.svg",
+      "width": "7.4mm",
+      "height": "9.6mm",
+      "viewBox": "0 0 7.4 9.6",
+      "sha256": "9a750b3f3ebd74ff7d8db76827e2303a18e0af2d66db23d2ed34ce907d0f6737"
+    },
+    {
+      "file": "Lettering_Comparison_Sheet_A4.svg",
+      "width": "210mm",
+      "height": "297mm",
+      "viewBox": "0 0 210 297",
+      "sha256": "bdbfd465e0902df86fada6a705a504a318fe2181ebc902617bc04f956d8f62ee"
+    },
+    {
+      "file": "Registration_012-4P_caption_based.svg",
+      "width": "14.2mm",
+      "height": "8mm",
+      "viewBox": "0 0 14.2 8",
+      "sha256": "52168cb31debae8c161b3f8466b0833098523249d8c8823e4e5b1d52d0f4c790"
+    },
+    {
+      "file": "Registration_012-4P_model_12_1x8_2.svg",
+      "width": "12.1mm",
+      "height": "8.2mm",
+      "viewBox": "0 0 12.1 8.2",
+      "sha256": "3c9cbfb8ad4defad2740069763d1d4b120978b941a67bf977ee7d1387a67b5c2"
+    }
+  ]
+}

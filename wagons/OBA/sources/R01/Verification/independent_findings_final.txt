@@ -1,0 +1,112 @@
+BR OBA R 01 — Independent digital verification
+
+Final digital result: PASS
+Native file SHA-256: d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77
+
+Scope
+The final results below apply to the actual delivered painted native file. No authoring module was imported by the independent native verifier. All seven edit tests began from the unchanged delivered file. Temporary edited/restored documents were saved in a separate working directory; the master and donor files were not saved by verification.
+
+Checks
+
+PASS — Native solids and stock feature structure
+93 valid single-solid definitions; 1,453 objects; one fully constrained sketch; no custom proxy or external document link.
+Evidence: records/independent_native_final.json
+
+PASS — Principal dimensions and coordinate datums
+17 numerical/actual geometry checks. Actual maximum width 34.825 mm is inside 35.091864 mm published envelope; this is containment, not exact maximum-width reproduction.
+Evidence: records/independent_native_final.json
+
+PASS — Assembled and exploded definitions
+164 links for 82 fitted definitions; source identity and exact placed BRep comparison.
+Evidence: records/independent_native_final.json
+
+PASS — Raised and static-loading alternatives
+Two complete linked configurations; source identity, intended parameter-driven rigid placements and separate interference audits. Not working mechanisms.
+Evidence: records/independent_native_final.json
+
+PASS — Unintended normal/static-configuration interference
+Exact positive-volume threshold 0.000001 mm 3; normal assembly 3,321 pair screens and 178 exact candidate checks; no exclusions silently applied.
+Evidence: records/independent_native_final.json
+
+PASS — Selected thin sections and bores
+35 exact material/void probes, including 0.30 mm margins around stanchion-cap wire holes. Not a global minimum-wall certification.
+Evidence: records/independent_native_final.json
+
+PASS — Ordinary recompute, save, reopen and restoration
+All seven requested parameter trials on the actual final delivered file; 93 definitions compared after each edited reopen, restoration and restored reopen.
+Evidence: records/independent_edits_final.json
+
+PASS — Documented servicing sequence and pocket yaw
+15 sampled removal trajectories and both pockets at 1 degree samples through −10 to +10 degrees. Remove inner posts+loops before deck; rejected deck-first obstruction retained.
+Evidence: records/independent_service_final.json
+
+PASS — Clean source regeneration
+Fresh initially empty output; 93 exact component BReps and 182 parameter values agree with final delivered native.
+Evidence: records/independent_regeneration_final.json
+
+PASS — Actual STL and STEP readback
+167 actual STLs including 74 manufacturing files and 93 assembled/reference meshes; 77 STEP files. Native geometric agreement, closedness, connectivity, winding, duplicate/degenerate facets and sampled shell distances checked.
+Evidence: records/independent_exports_final.json
+
+PASS — Actual geometry-only 3MF readback
+Seven strict-lib 3mf layouts; all 74 manufacturing instances; actual delivered STL triangles, units, rigid transforms, spacing, edge/support reservations and envelopes agree. No slicer job or supports supplied.
+Evidence: records/independent_3mf_final.json
+
+PASS — Preservation of inspected donors
+All seven original archives and 20 inventoried extracted native files retain initialSHA-256 values.
+Evidence: records/independent_donor_preservation.json
+
+NOT RUN — Physical printing, cleaning and curing
+No parts were printed or cured.
+Evidence: Physical and digital limits stated in reports
+
+NOT RUN — Physical fit, assembly, handling and durability
+Printed fits, brass-wire fitting and repeated disassembly await coupons and actual parts.
+Evidence: Physical and digital limits stated in reports
+
+NOT RUN — Transfers and paint application
+Artwork and locations require physical application trials.
+Evidence: Physical and digital limits stated in reports
+
+NOT RUN — Track running and actual coupling operation
+Curve geometry and sampled cassette freedom do not establish running capability.
+Evidence: Physical and digital limits stated in reports
+
+NOT RUN — Continuous swept-volume paths
+Only stated sampled positions were checked.
+Evidence: Physical and digital limits stated in reports
+
+NOT RUN — Global triangle self-intersection search
+Native validity, mesh topology and sampled geometric fidelity were checked; no global triangle-pair search was run.
+Evidence: Physical and digital limits stated in reports
+
+PASS — Underlying analytic curves
+Actual native round-end, capped-buffer, suspension and wheelset surfaces inspected independently of display tessellation.
+Evidence: records/independent_curves_final.json
+
+Measured principal dimensions
+Length over headstocks 137.139108 mm; length between plain inner end faces 136.351706 mm; wheelbase 82.939633 mm; length over outer buffer-face planes 150.787402 mm; deck top 16.902887 mm above rail; fixed-end top 34.330709 mm above rail; buffer centre height 13.779528 mm; buffer centre spacing 22.493438 mm; between-stanchion inner faces 29.973753 mm. Actual complete-model width 34.825 mm sits 0.266864 mm within the published maximum envelope.
+
+Required servicing order
+1. Withdraw each of six removable inner stanchion modules with its attached wire lifting loop; do not permanently glue inner posts to outer posts.
+2. Remove the deck fasteners and lift the deck with its six bolsters.
+3. Access the carrier screws from above and lower the corresponding wheelset, bearings and carrier pair together.
+
+Deck-first removal is obstructed by the enlarged inner-post caps at 12 mm lift. The initial failed path and exact clash volumes remain recorded; the prescribed post-first sequence passes all sampled positions.
+
+Parameter response
+Wheelbase +1.0 mm; FrameLength +0.6 mm; DoorThickness +0.1 mm; JointClearance +0.05 mm; BolsterPitch +0.2 mm; EndCornerRadius +0.2 mm; StanchionExtension +3.0 mm all PASS. Expected changes are measured on actual component solids. Each trial includes ordinary recompute, save, close, reopen, reverse recompute and another saved reopen, with exact geometry restoration across all 93 definitions. Scale, OverallWidth and CouplerPullingFaceReach are informational/analysis parameters; the other 179 aliases reach geometry or presentation expressions.
+
+Actual file fidelity
+The independent STL reader checked 167 files and the STEP reader checked 77. No mesh repair was performed. The largest distance among the deterministic facet-centroid samples was 0.001277320 mm from the corresponding native shell. This sampled result is not a global approximation-error guarantee. Strict lib 3mf readback found seven valid layouts, closed single-component meshes, positive volume, consistent orientation and exact embedded oriented-triangle agreement with the delivered STL geometry at the stated comparison precision.
+
+Limits
+This independent report assesses actual CAD geometry and exchange files. Prototype evidence and consequential historical uncertainties remain in the research record. Digital PASS is not whole-prototype historical certification.
+Selected material probes do not establish a universal minimum wall thickness.
+Sampled motion and surface-distance checks do not certify intervening continuous paths or a global tessellation error bound.
+Measured digital clearances remain provisional manufacturing allowances until hardware and printed coupons are tested.
+
+Physical printing, fit, durability, paint/transfer application and running remain NOT RUN. Geometry-only 3MF files contain neither supports nor slicer settings or toolpaths.
+
+Reproduction
+Run source/run_independent_checks.py with the supplied FreeCAD-compatible Python interpreter and a Python interpreter containing lib 3mf, NumPy and SciPy. Choose an initially empty output directory. Individual verifier scripts also accept explicit model, manifest and report paths. The verified core CAD source hashes are recorded in independent_acceptance_final.json.

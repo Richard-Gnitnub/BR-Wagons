@@ -1,0 +1,183 @@
+Alias,Initial_value_or_expression,Role,Saved_XML_expression_references,Evidence,Meaning
+Scale,76.2,Informational; not a global rescale control,0,USER,"OO,1:76.2; all geometry in model millimetres. Scale is informational, converted dimensions drive geometry."
+FrameLength,137.13910761154855,Driving geometry/configuration,112,BR OB001C,Published10450mm over outer headstock faces; nominal34ft3.75in is rounded.
+Wheelbase,82.93963254593176,Driving geometry/configuration,213,BR OB001C,"Published6320mm axle-centre spacing, not exact20ft9in."
+DeckHeight,16.902887139107612,Driving geometry/configuration,196,BR OB001C,Published floor top1288mm above rail.
+DeckThickness,1.25,Driving geometry/configuration,14,MANUFACTURING,Resin floor web;0.40mm residual at0.85mm bolster recess before supported detailing.
+JointClearance,0.15,Driving geometry/configuration,118,MANUFACTURING,"PER SIDE unless another parameter explicitly says radial,diametral or total."
+FrameTop,=DeckHeight-DeckThickness-JointClearance,Derived geometry,127,DERIVED,Top of rigid FDM frame beneath detachable floor.
+FrameThickness,1.6,Driving geometry/configuration,97,MANUFACTURING,Main concealed FDM plate before underside stiffening ribs.
+HeadstockThickness,1.2,Driving geometry/configuration,25,MANUFACTURING,Resin beam web and mounting depth.
+WheelDiameter,12.0,Driving geometry/configuration,8,BOUGHT NOMINAL,"AlanGibson4013 catalogue12mm. PrototypeBR952mm=12.4934mm; this is a deliberate hardware allowance, not measured sample."
+AxleHeight,=WheelDiameter/2,Derived geometry,96,DERIVED,Model wheel axle height above rail. Body and buffer heights remain independently fixed.
+AxleDiameter,2.0,Driving geometry/configuration,18,BOUGHT NOMINAL,AlanGibson published2mm steel axle.
+AxleLength,26.0,Driving geometry/configuration,12,BOUGHT NOMINAL,26mm overall pinpoint axle; actual delivered points unmeasured.
+BufferHeight,13.779527559055117,Driving geometry/configuration,48,BR OB001C,1050mm above rail independent of wheel diameter.
+BufferSpacing,22.49343832020997,Driving geometry/configuration,44,BR OB001C,1714mm between centres.
+BufferProjection,6.824146981627297,Driving geometry/configuration,12,BR OB001C,520mm headstock face to buffer-front datum.
+BufferHeadDiameter,5.997375328083989,Driving geometry/configuration,28,BR OB001C,457mm self-contained buffer heads.
+WireDiameter,0.35,Driving geometry/configuration,15,MANUFACTURING,Brass lifting handles; wire holes have separately defined diametral relief.
+InsideLength,=FrameLength-0.78740157480315 mm,Derived geometry,0,BR OB001C / DERIVED,Published10390mm inside at10450mm headstocks; preserves60mm prototype difference when chassis length is edited.
+OverallWidth,35.09186351706037,Informational/comparison,0,BR OB001C,"Maximum prototype envelope; includes fittings, not door panel width."
+BetweenStanchions,29.973753280839894,Driving geometry/configuration,36,BR OB001C,Published transverse clear space between stanchions.
+OverallHeight,34.33070866141732,Informational/comparison,0,BR OB001C,Rail to highest fixed end.
+BodyWidth,33.33333333333333,Driving geometry/configuration,138,PHOTO / FAMILY INFERENCE,Width over door outer faces; +/-0.5mm at OO. Ashford diagram and Shildon photos support estimate; overall 35.092mm is separate.
+DoorHeight,11.55,Driving geometry/configuration,188,PHOTO INFERENCE,Five horizontal planks; +/-0.6mm. Ends are higher.
+DoorThickness,0.75,Driving geometry/configuration,190,MANUFACTURING,Solid resin door web; 0.65-0.95mm trial range.
+DoorPanelWidth,32.55,Driving geometry/configuration,302,PHOTO / DIMENSION INFERENCE,"Four nominally equal panels within the published inside length. BR clear apertures are2405/2445mm, not panel widths; local sections inferred."
+StanchionWidth,1.5,Driving geometry/configuration,45,PHOTO INFERENCE,Intermediate post width along vehicle.
+StanchionDepth,1.5,Driving geometry/configuration,22,PHOTO INFERENCE,Transverse outside section; inner face follows between-stanchion datum.
+DoorPitch,=DoorPanelWidth+StanchionWidth+2*JointClearance,Derived geometry,148,DERIVED,Equal door centres; fixed topology of four per side.
+PlankGap,0.075,Driving geometry/configuration,190,MANUFACTURING,"Shallow joint groove width, TOTAL; no deep grain."
+PlankGrooveDepth,0.075,Driving geometry/configuration,64,MANUFACTURING,Surface recess only; does not separate planks structurally.
+StrapWidth,0.42,Driving geometry/configuration,48,PHOTO / MANUFACTURING,Supported metal strap relief; exact section not measured.
+StrapRelief,0.16,Driving geometry/configuration,72,MANUFACTURING,Raised from door surface; coupon required.
+EndThickness,0.75,Driving geometry/configuration,25,MANUFACTURING,Native end panel thickness; 0.65-1.0mm trial range.
+EndCornerRadius,1.25,Driving geometry/configuration,18,PHOTO INFERENCE,"Analytic circular upper corner radius, +/-0.35mm."
+EndFrameRelief,0.65,Driving geometry/configuration,18,PHOTO INFERENCE,External framing depth; +/-0.25mm.
+EndPosition,=InsideLength/2+EndThickness,Derived geometry,20,DERIVED / MANUFACTURING,Inner panel faces preserve the published inside length. Thickened resin panels place outer faces0.3563mm beyond headstocks; framing projects a further0.65mm.
+EndHeight,=OverallHeight-DeckHeight,Derived geometry,35,DERIVED,Top above deck; total published height held fixed.
+EndPostY,8.0,Driving geometry/configuration,14,PHOTO INFERENCE,"Two main vertical end ribs, each side of centre."
+EndTabWidth,3.0,Driving geometry/configuration,31,MANUFACTURING,Two positive locating tabs per end.
+EndTabDepth,1.5,Driving geometry/configuration,47,MANUFACTURING,Longitudinal locating tongue depth.
+EndTabHeight,2.8,Driving geometry/configuration,8,MANUFACTURING,Insertion depth below deck; dry fit before glue.
+EndTabY,8.0,Driving geometry/configuration,16,MANUFACTURING,"End tongue centres +/-8mm transversely, inboard of the buffer mounting pegs."
+FloorLength,=InsideLength-2*JointClearance,Derived geometry,2,DERIVED,Removable resin deck has0.15mm end clearance PER SIDE from the published end inner planes.
+FloorWidth,31.286089238845143,Driving geometry/configuration,132,PHOTO / FAMILY INFERENCE,Ashford clear-body dimension supports Shildon deck estimate; not a published C floor width.
+FloorPlankPitch,2.15,Driving geometry/configuration,63,PHOTO / FAMILY INFERENCE,Transverse floor timbers. Fixed 62-joint topology; material and exact pitch unverified for110678.
+FloorJointDepth,0.06,Driving geometry/configuration,126,MANUFACTURING,Shallow visible floor joints.
+BolsterPitch,19.0,Driving geometry/configuration,48,FAMILY INFERENCE,"Six transverse turnover timbers at +/-0.5,1.5,2.5 pitch; exact stations unmeasured."
+BolsterWidth,2.3,Driving geometry/configuration,17,FAMILY INFERENCE,Longitudinal timber breadth when stowed; provisional.
+BolsterThickness,0.85,Driving geometry/configuration,61,MANUFACTURING / INFERENCE,Flat timber thickness; whole recess retains a structural base.
+BolsterLength,=FloorWidth-1.7 mm,Derived geometry,52,DERIVED,"Six separate transverse timbers, with0.85mm end space per side for pivots and door-tongue clearance."
+BolsterLift,0.0,Driving geometry/configuration,6,CONFIGURATION,0mm stowed. Vertical removal-study offset only; a deployed turnover state is not established by this parameter.
+StanchionExtension,0.0,Driving geometry/configuration,12,CONFIGURATION,0mm lowered; up to EndHeight-DoorHeight-0.8mm raised. Wire loop adds0.8mm.
+InnerStanchionWidth,0.64,Driving geometry/configuration,16,MANUFACTURING,"Solid replaceable inner post, not a working miniature telescopic tube."
+StanchionCapWidth,2.05,Driving geometry/configuration,2,MANUFACTURING,Widened loop seat leaves0.30mm material beyond each0.45mm wire hole at1.00mm leg spacing; prototype section unmeasured.
+StanchionCapDepth,1.05,Driving geometry/configuration,2,MANUFACTURING,Loop seat depth leaves0.30mm material beside the0.45mm wire holes; handling coupon required.
+PostFootHeight,2.3,Driving geometry/configuration,14,MANUFACTURING,Static outer post tongue depth below deck.
+PostFootDepth,0.9,Driving geometry/configuration,40,MANUFACTURING,Concealed foot narrows inward to clear visible solebar web.
+PostFitClearance,0.15,Driving geometry/configuration,70,MANUFACTURING,PER SIDE clearance in frame/floor sockets.
+BangerDrop,7.8,Driving geometry/configuration,48,PHOTO INFERENCE,Length below solebar top; +/-0.6mm.
+SolebarTop,=DeckHeight-.65 mm,Derived geometry,104,PHOTO INFERENCE,External channel datum independent of thickened resin floor and hidden FDM plate.
+SolebarDepth,2.9,Driving geometry/configuration,66,PHOTO INFERENCE,Open channel depth; +/-0.3mm.
+SolebarWeb,0.55,Driving geometry/configuration,3,MANUFACTURING,Visible resin web.
+SolebarFlange,0.3,Driving geometry/configuration,6,MANUFACTURING,"Supported resin flange, not prototype sheet thickness."
+SolebarInset,1.4,Driving geometry/configuration,21,MANUFACTURING,Inboard channel reach from body face.
+FrameWidth,=BodyWidth-2*SolebarInset,Derived geometry,26,DERIVED,Rigid concealed FDM frame width.
+BallastLength,50.0,Driving geometry/configuration,2,MANUFACTURING,Accessible concealed flat ballast recess length.
+BallastWidth,18.0,Driving geometry/configuration,2,MANUFACTURING,Recess transverse width.
+BallastDepth,0.65,Driving geometry/configuration,2,MANUFACTURING,Recess depth; secure a measured steel/brass strip before deck installation.
+DeckFixX,29.0,Driving geometry/configuration,16,MANUFACTURING,Four removable deck-to-frame M1.6 mounting axes +/-X.
+DeckFixY,8.0,Driving geometry/configuration,16,MANUFACTURING,Four removable deck mounting axes +/-Y.
+DeckScrewClearance,1.8,Driving geometry/configuration,4,MANUFACTURING,DIAMETER through-hole for M1.6; actual hardware unmeasured.
+DeckPilot,1.25,Driving geometry/configuration,4,MANUFACTURING,DIAMETER pilot in resin bosses; hand tap after coupon.
+WireHoleDiameter,=WireDiameter+0.10 mm,Derived geometry,6,MANUFACTURING,0.10mm DIAMETRAL clearance over nominal wire.
+DoorHingeDiameter,0.8,Driving geometry/configuration,8,MANUFACTURING,Supported fixed hinge knuckle; no working hinge claim.
+Explode,1,Driving presentation only,492,PRESENTATION,Dimensionless explosion spacing multiplier.
+Door1HingeLeft,0.12,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1HingeRight,0.87,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1StopLeft,0.07,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1StopRight,0.93,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2HingeLeft,0.19,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2HingeRight,0.87,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2StopLeft,0.23,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2StopRight,0.92,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3HingeLeft,0.12,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3HingeRight,0.81,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3StopLeft,0.09,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3StopRight,0.77,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4HingeLeft,0.12,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4HingeRight,0.88,Driving geometry/configuration,8,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4StopLeft,0.07,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4StopRight,0.93,Driving geometry/configuration,7,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+AirPipeDiameter,0.55,Driving geometry/configuration,22,MANUFACTURING,Nominal brass wire or flexible hose; measured fit remains open.
+AirMainY,=-3 mm,Derived geometry,9,INFERRED ROUTE,"Independent underfloor air-main route, not a recovered BR pipe plan."
+AirMainZ,=FrameTop-FrameThickness-.8 mm,Derived geometry,15,DERIVED,Concealed wire height; clearance bores in structural crossmembers.
+AirPortY,=-5 mm,Derived geometry,14,INFERRED ROUTE,Both end air ports on the same longitudinal main; exact dated hose positions unresolved.
+AirPortZ,=BufferHeight-.9 mm,Derived geometry,12,INFERRED ROUTE,Hose root below buffer centreline.
+LiftingLoopWidth,1.0,Driving geometry/configuration,6,PHOTO / MANUFACTURING,Wire leg-centre spacing; outer width includes wire diameter.
+LiftingLoopRise,0.875,Driving geometry/configuration,5,PHOTO / MANUFACTURING,Centreline height from wire leg bottoms to crossbar.
+EndHandholdY,12.8,Driving geometry/configuration,8,PHOTO INFERENCE,Pair of end handholds; later Shildon geometry supports this representation.
+EndHandholdHeight,3.0,Driving geometry/configuration,3,PHOTO INFERENCE,Between wire leg centres.
+LampAY,=-11.2 mm,Derived geometry,1,INFERRED DETAIL,"End A lamp-bracket transverse location, independently editable."
+LampBY,11.2,Driving geometry/configuration,1,INFERRED DETAIL,End B independent lamp-bracket location; no claim of photographed reverse condition.
+RaisedPostExtension,4.0,Driving geometry/configuration,12,CONFIGURATION,"Additional vertical extension in RaisedStanchions only; static pose, physical locking NOT RUN."
+LoadingDoorAngle,95 deg,Driving geometry/configuration,5,CONFIGURATION,StaticLoading door L2 outward rotation about its hinge line. Display study; support jig and physical attachment NOT RUN.
+BearingMouthSpacing,22.4,Driving geometry/configuration,28,PROVISIONAL hardware,Total separation of inward-facing bearing flange mouths; adjust after measuring cups.
+BearingBodyDiameter,2.0,Driving geometry/configuration,8,SUPPLIER nominal,ScaleLink WPY54 body diameter.
+BearingBodyDepth,2.25,Driving geometry/configuration,14,SUPPLIER nominal,"WPY54 body depth, excluding nominal flange."
+BearingFlangeDiameter,3.15,Driving geometry/configuration,8,SUPPLIER nominal,WPY54 flange diameter.
+BearingFlangeDepth,0.25,Driving geometry/configuration,22,SUPPLIER nominal,WPY54 flange depth.
+BearingBoreAllowance,0.05,Driving geometry/configuration,4,PROVISIONAL fit,DIAMETRAL clearance added to nominal bearing body.
+BearingFlangeAllowance,0.1,Driving geometry/configuration,4,PROVISIONAL fit,DIAMETRAL clearance at flange recess.
+BearingBlindWall,0.65,Driving geometry/configuration,6,DESIGN,Material beyond bearing body in removable carrier.
+BearingFlangeDepthClearance,0.05,Driving geometry/configuration,4,PROVISIONAL fit,TOTAL extra depth at flange counterbore.
+BearingAxialFloat,0.15,Driving geometry/configuration,4,PROVISIONAL hardware,TOTAL axle-tip end float used only for reference-cone envelope.
+CarrierFixOffsetX,3.3,Driving geometry/configuration,20,DESIGN,Mount axis offset from each axle in positive X.
+CarrierFixY,12.8,Driving geometry/configuration,20,DESIGN,Absolute transverse position of carrier mount axes.
+CarrierPilotDiameter,1.35,Driving geometry/configuration,4,PROVISIONAL fit,M1.6 pilot in FDM; test screw retention in chosen material.
+MountClearanceDiameter,1.8,Driving geometry/configuration,10,PROVISIONAL fit,"M1.6 clearance bore,0.20mm diametral over nominal screw."
+CarrierBaseHeight,4.2,Driving geometry/configuration,16,DESIGN,Bearing block height centred on axle.
+CarrierBlockLength,4.8,Driving geometry/configuration,8,DESIGN,Bearing block X length.
+CarrierTowerWidth,3.2,Driving geometry/configuration,8,DESIGN,Mount tower transverse width.
+CarrierTowerLength,3.4,Driving geometry/configuration,8,DESIGN,Mount tower X length.
+SpringOuterY,14.58,Driving geometry/configuration,104,PHOTO INFERENCE,Inward Y face of visible positive-side spring/axlebox module.
+SpringWidth,2.0,Driving geometry/configuration,122,PHOTO / CLEARANCE INFERENCE,"Spring pack transverse width, kept inboard of the documented door bangers."
+SpringSpan,18.0,Driving geometry/configuration,200,PHOTO INFERENCE,Full top-leaf span; four graduated leaves modelled.
+SpringRise,1.55,Driving geometry/configuration,192,PHOTO INFERENCE,Top-leaf rise at ends; analytic circular approximation to parabolic leaf.
+SpringBaseZ,9.7,Driving geometry/configuration,108,PHOTO INFERENCE,Bottom of lowest leaf above rail; clear of independently positioned solebar.
+SpringLeafThickness,0.4,Driving geometry/configuration,44,MANUFACTURING adjustment,"Four separated leaves, resin static representation."
+SpringLeafPitch,0.46,Driving geometry/configuration,108,MANUFACTURING adjustment,Vertical pitch;0.06mm nominal visual relief between leaves.
+SpringLeafShortening,2.0,Driving geometry/configuration,32,PHOTO INFERENCE,Reduction in full span for each lower leaf.
+AxleboxLength,3.7,Driving geometry/configuration,8,PHOTO INFERENCE,External cosmetic axlebox X length.
+AxleboxHeight,3.6,Driving geometry/configuration,16,PHOTO INFERENCE,External cosmetic axlebox height.
+AxleboxDepth,2.4,Driving geometry/configuration,10,PHOTO INFERENCE,External cosmetic axlebox transverse depth.
+AxleboxCapDiameter,2.25,Driving geometry/configuration,4,PHOTO INFERENCE,Circular roller-bearing cover.
+AxleboxCapRelief,0.32,Driving geometry/configuration,4,MANUFACTURING adjustment,Cover protrusion above axlebox face.
+WheelBackToBack,14.4,Driving geometry/configuration,12,PROVISIONAL hardware,Gibson OO sample must be measured;14.4 envelope from Dapol is not a Gibson guarantee.
+WheelTreadWidth,2.2,Driving geometry/configuration,8,PROVISIONAL hardware,Unverified bought wheel width; clearance envelope only.
+WheelFlangeDepth,0.6,Driving geometry/configuration,4,PROVISIONAL hardware,"RADIAL flange depth envelope, not measured."
+WheelFlangeThickness,0.45,Driving geometry/configuration,4,PROVISIONAL hardware,"Axial flange thickness envelope, not measured."
+WheelDiscDiameter,7.2,Driving geometry/configuration,4,PHOTO INFERENCE,Cosmetic wheel-mounted brake-disc reference envelope.
+WheelDiscThickness,0.25,Driving geometry/configuration,4,PROVISIONAL hardware,Disc relief; not an assertion of Gibson4013 actual geometry.
+BrakeCaliperOutboardY,9.95,Driving geometry/configuration,16,PHOTO INFERENCE,Calipers are clear of nominal wheel-face envelope.
+BrakeCrossbeamOffsetX,7.2,Driving geometry/configuration,14,DESIGN clearance,Offset keeps brake bridge clear of wheel envelope.
+ReservoirX,=-10 mm,Derived geometry,5,UNVERIFIED layout,Independently positioned air reservoir; no mirrored counterpart.
+ReservoirY,5.0,Driving geometry/configuration,5,UNVERIFIED layout,Reservoir transverse centre.
+ReservoirZ,11.6,Driving geometry/configuration,7,UNVERIFIED layout,Reservoir centre height.
+ReservoirLength,10.0,Driving geometry/configuration,4,PHOTO INFERENCE,Reservoir cylindrical length.
+ReservoirDiameter,3.6,Driving geometry/configuration,7,PHOTO INFERENCE,Reservoir external diameter.
+CylinderX,12.0,Driving geometry/configuration,5,UNVERIFIED layout,Brake cylinder centre X; independent of reservoir.
+CylinderY,=-4 mm,Derived geometry,5,UNVERIFIED layout,Brake cylinder centre Y.
+CylinderZ,11.5,Driving geometry/configuration,7,UNVERIFIED layout,Brake cylinder centre Z.
+CylinderLength,6.0,Driving geometry/configuration,4,PHOTO INFERENCE,Brake cylinder body length.
+CylinderDiameter,2.7,Driving geometry/configuration,6,PHOTO INFERENCE,Brake cylinder external diameter.
+DistributorX,=-1 mm,Derived geometry,4,UNVERIFIED layout,Distributor position independently defined.
+DistributorY,=-6 mm,Derived geometry,4,UNVERIFIED layout,Distributor position independently defined.
+DistributorZ,10.9,Driving geometry/configuration,5,UNVERIFIED layout,Distributor lower face.
+HandbrakeAPivotX,1.2,Driving geometry/configuration,7,UNVERIFIED layout,"Side A lever pivot, independently parameterised and clear of the adjacent banger."
+HandbrakeALength,30.0,Driving geometry/configuration,3,PHOTO INFERENCE,Side A long lever length; no claim of exact linkage footprint.
+HandbrakeAZ,7.85,Driving geometry/configuration,5,PHOTO / CLEARANCE INFERENCE,Side A lever pivot height; clears the adjacent lower banger foot.
+HandbrakeBPivotX,=-5 mm,Derived geometry,7,UNVERIFIED layout,Side B independent lever pivot.
+HandbrakeBLength,27.0,Driving geometry/configuration,3,PHOTO INFERENCE,Side B lever extends in negative X; not copied by mirroring A.
+HandbrakeBZ,9.0,Driving geometry/configuration,5,PHOTO INFERENCE,Side B independent pivot height.
+HandbrakeFaceY,17.05,Driving geometry/configuration,11,DESIGN clearance,Absolute lever mid-plane; lies within overall2674mm width.
+HandbrakeThickness,0.45,Driving geometry/configuration,19,MANUFACTURING adjustment,Resin lever transverse thickness.
+HandbrakeSlope,4 deg,Driving geometry/configuration,6,PHOTO INFERENCE,Long lever drop angle towards handle.
+BufferPegDiameter,1.8,Driving geometry/configuration,4,DESIGN,Mounting peg diameter; headstock mating hole2.10mm gives0.15mm radial clearance.
+BufferPegLength,1.3,Driving geometry/configuration,8,DESIGN,Peg engagement inward from headstock outer face.
+BufferCapRise,0.25,Driving geometry/configuration,36,MANUFACTURING adjustment,Analytic spherical convex cap rise; not increased mesh faceting.
+BufferFaceBaseThickness,0.4,Driving geometry/configuration,8,MANUFACTURING adjustment,Backing disc under convex buffer face.
+NEMPivotSetback,10.0,Driving geometry/configuration,13,DESIGN,Pivot X setback from headstock plane.
+NEMPocketFrontSetback,0.7,Driving geometry/configuration,7,DESIGN,Pocket front X setback from headstock; buffer plane is6.824mm further out.
+NEMApertureWidth,3.2,Driving geometry/configuration,8,NEM362 nominal,Width before process correction; normative range3.1–3.2mm.
+NEMApertureHeight,1.75,Driving geometry/configuration,22,NEM362 nominal,Height before process correction; normative range1.70–1.75mm.
+NEMApertureRoofZ,8.5,Driving geometry/configuration,18,NEM362 datum,Rail top to TOP of pocket opening; not its centre.
+NEMPocketLength,7.1,Driving geometry/configuration,9,NEM362 nominal,"Pocket insertion length, normative range7.0–7.1mm."
+NEMWall,0.55,Driving geometry/configuration,22,MANUFACTURING adjustment,Resin housing wall; coupon required.
+NEMPivotPlate,1.2,Driving geometry/configuration,14,DESIGN,Swing plate thickness.
+NEMPivotGap,0.15,Driving geometry/configuration,8,PROVISIONAL fit,TOTAL vertical gap below fixed spacer and above swing plate.
+NEMPivotRadius,2.25,Driving geometry/configuration,2,DESIGN,Swing plate radius atM1.6 pivot.
+NEMSpacerDiameter,4.2,Driving geometry/configuration,2,DESIGN,Fixed round FDM spacer diameter;0.10mm radial clearance from pocket rear at all yaw angles.
+CouplerPullingFaceReach,11.68,Informational/comparison,0,KADEE20 published,Pocket-front/shoulder to pulling face; actual hardware envelope still requires checking.

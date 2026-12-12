@@ -1,0 +1,32 @@
+VGA R03 — bounded underframe refinement for resin trials
+
+STATUS AND SCOPE
+This is a resin-development candidate for the Form Studio 1 direction. The listed sizes are engineering trial allowances, not measured printer limits, prototype measurements or proof that the final material/profile will reproduce them. The final whole-wagon report governs delivered geometry and meshes.
+
+WHAT CHANGED
+Axlebox cover heads reduce from 0.32 to 0.24 mm diameter. Their visible relief reduces from 0.13 to 0.10 mm and gains its own native control, UFrame.AxleboxBoltRelief; each head retains 0.05 mm positive overlap with its cap.
+
+The five-leaf packs retain their photo-informed span, camber, centre and long-link arrangement. The nominal leaf step reduces from 0.32 to 0.28 mm; actual native radial leaf section includes a further 0.03 mm overlap. Shallow outer-face separation becomes 0.15 mm wide by 0.18 mm deep. The lowest leaf underside rises from 8.72 to 8.88 mm above rail level as a direct consequence of the thinner stack; the main leaf, link pins, axle and ride-height datums remain fixed. These are connected cosmetic leaves, not functional suspension or compensation.
+
+Long-link straps reduce from 0.45 to 0.35 mm. The two strap faces retain transverse joining bosses, 1.15 mm face width, 0.42 mm slot and the existing pin datums. Supported reservoir-band relief reduces from 0.18 to 0.12 mm, retaining the vessel envelope and 0.70 mm band width.
+
+WHAT REMAINS
+The accepted principal layout, wheelbase, axle centres, nominal wheel clearance, ride height, bearing-seat and module fixings, coupling pivot/socket/latch arrangement, solebar/crossmember sections, 1.10 mm module plate and ballast contacts remain unchanged. Actual bought-in wheelsets, bearings and couplings still need measurement and fit trials. These changes do not improve the evidence for unresolved hidden details or prove that both vehicle sides had identical equipment.
+
+BALLAST AND RESIN ACCESS
+The separate ballast well is an open-through 52 x 20 x 3 mm ring. Its native cavity extends 0.10 mm past both faces. It has no printed floor: the flat chassis deck supplies the assembled floor and the removable cover prints separately. Paired 1.50 mm vent holes would therefore drill the retained chassis rather than solve a trapped cavity in the ring. No vents were added. Print the ring separately and incline it so its opening remains available for drainage. The shallow lip on the separate cover also needs an orientation that avoids a closing cup; support the concealed face and inspect the actual sliced sequence.
+
+CANDIDATE ORIENTATION AND FIRST TRIAL
+The assembly owner sets final PrintRotation and PrintNote. The intended suspension trial exposes the detailed outer face upward: rotate the right-hand modules +90 degrees about X and the left-hand modules -90 degrees about X, then -20 degrees about Y. Support mainly from the concealed mounting-plate and inner faces, keeping the bearing seat and fixing contacts clean. The chassis candidate is deck-side down, tilted 25 degrees. These are starting orientations, not a validated support prescription.
+
+Print one suspension module before committing a complete wagon. Inspect whether all six heads, cap margins, leaf separations and long-link slots remain distinct after washing, curing and the intended primer/paint. Confirm that support removal does not fracture straps or chip the mounting plate. Check real bearing fit and alignment, screw access, wheel flange clearance and post-cure flatness. If fine relief fills or breaks, revise the named controls rather than adding arbitrary mesh subdivisions. Leave cosmetic suspension rigid; do not infer running compliance from the represented leaves.
+
+A representative material/profile and exact layer height must be recorded with the first actual print. Resolution, pixel pitch and requested mesh deflection do not establish physical fit or reproduction. No physical print, fit, cure, support-removal or running result is claimed here.
+
+NATIVE VALIDATION
+validation/r03_underframe/check_underframe.py builds only the underframe subsystem, compares retained R02 interface solids and numeric controls, measures the changed native features, checks single-solid connectivity and nominal-wheel intersections, edits/restores all seven changed controls, then saves/closes/reopens the native document in a fresh FreeCAD process without importing the builders. See underframe_validation.json for the actual status and measurements. R03_Underframe_Development.FCStd is validation evidence, not the delivered whole-wagon master.
+
+All dimensions in the change table are model millimetres. The full dimensional audit remains the authority for prototype dimensions and scale conversion.
+
+RECORDED SUBSYSTEM RESULT
+PASS in FreeCAD 1.0.0 / OCCT 7.8.1: 11 valid, closed, single-solid components; 45 retained interface geometry comparisons; 134 unchanged dimensional controls; seven changed-control edits with successful recompute and restoration; no final-part or nominal-wheel intersections above 0.000001 mm^3. The saved subsystem reopened in a fresh standard FreeCAD process without builder imports and retained its measured geometry. No invalid document objects or FeaturePython objects were present. The preserved R02 master hash remained unchanged. Two 1.50 mm probes at x = +/-13 mm confirmed zero intersection through the open ballast ring. These are CAD checks, not slicing or physical qualification.

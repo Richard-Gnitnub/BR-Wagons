@@ -1,0 +1,87 @@
+{
+  "scope": "Analytical square and square-ring section checks; not printer calibration.",
+  "algorithm_script": "source/review_resin_geometry.py",
+  "algorithm_script_sha256": "edc0d2140c20fd68190052184ba104d0aa5d9c257728adc8f51c458cdbb98186",
+  "endpoint_comparison_decimal_places_mm": 9,
+  "checks": [
+    {
+      "case": "unit_box",
+      "z_mm": 0.0250001,
+      "expected_area_mm2": 1.0,
+      "metrics": {
+        "segments": 8,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 1.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    },
+    {
+      "case": "unit_box",
+      "z_mm": 0.5250001,
+      "expected_area_mm2": 1.0,
+      "metrics": {
+        "segments": 8,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 1.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    },
+    {
+      "case": "unit_box",
+      "z_mm": 0.9750001,
+      "expected_area_mm2": 1.0,
+      "metrics": {
+        "segments": 8,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 1.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    },
+    {
+      "case": "square_ring_section",
+      "z_mm": 0.0250001,
+      "expected_area_mm2": 3.0,
+      "metrics": {
+        "segments": 16,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 3.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    },
+    {
+      "case": "square_ring_section",
+      "z_mm": 0.5250001,
+      "expected_area_mm2": 3.0,
+      "metrics": {
+        "segments": 16,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 3.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    },
+    {
+      "case": "square_ring_section",
+      "z_mm": 0.9750001,
+      "expected_area_mm2": 3.0,
+      "metrics": {
+        "segments": 16,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 3.0,
+        "closed": true
+      },
+      "odd_scanlines": 0,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

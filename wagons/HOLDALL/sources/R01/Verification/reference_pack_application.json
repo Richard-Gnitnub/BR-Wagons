@@ -1,0 +1,95 @@
+{
+  "standard": "BR 3D Modelling Reference Pack R01",
+  "profile": "Fine-Detail Railway Models R01",
+  "files": [
+    {
+      "source": "references/standard/BR_3D_Modelling_Reference_Pack_R01/BR_3D_Modelling_Standard_R01.txt",
+      "pack_file": "standards/BR_3D_Modelling_Standard_R01.txt",
+      "sha256": "9f6588fdf85a156de56bd62bb40b52af33f8b6ec06e3648385efb4f84af737f4",
+      "applied": true
+    },
+    {
+      "source": "references/standard/BR_3D_Modelling_Reference_Pack_R01/BR_3D_Fine_Detail_Railway_Profile_R01.txt",
+      "pack_file": "standards/BR_3D_Fine_Detail_Railway_Profile_R01.txt",
+      "sha256": "08736489466e83ca990396c248b4d08830b7f4e5853fb385786ef236298c45ea",
+      "applied": true
+    }
+  ],
+  "explicit_user_overrides": [
+    "Formlabs Form Studio 1 resin for suitable visible parts; X1C FDM for concealed structural and functional parts"
+  ],
+  "scope": [
+    "Evidence categories and unresolved dimensions",
+    "Native editable self-contained recompute",
+    "Linked exploded presentation",
+    "Dimensional edits and restoration/reopening",
+    "Analytic native surfaces separately from display and export meshes",
+    "Individual part and aggregate export readback",
+    "Manufacturing interfaces and physical NOT RUN gates",
+    "Donor preservation"
+  ],
+  "tessellation_exception": "Selective settings and native corrections are recorded under meshing_adjustments. Acceptance requires the final unchanged-tolerance readback; no repaired mesh substitutes for a defective native shape.",
+  "meshing_adjustments": [
+    {
+      "scope": "Buffers",
+      "linear_deflection_mm": 0.005,
+      "angular_deflection_degrees": 5,
+      "relative": false,
+      "summary": "Buffers use 0.005 mm / 5° after the 2° trial produced crossing facets.",
+      "failed_attempt": "0.005 mm / 2°; retained diagnostics report 60 crossing pairs for AL and 50 for BL.",
+      "resolution": "Fresh native tessellation at 5° retains the fine linear setting. Native clipped spherical geometry is unchanged.",
+      "mesh_repair": false,
+      "final_delivered_readback": {
+        "status": "PASS",
+        "actual_file_records": 12,
+        "maximum_relative_volume_error_percent": 0.1571004332410971,
+        "maximum_bound_error_mm": 2.808257846709239e-06,
+        "detail_record": "records/export_verification.json"
+      }
+    },
+    {
+      "scope": "Side L guide assemblies A and B",
+      "linear_deflection_mm": 0.005,
+      "angular_deflection_degrees": 4,
+      "relative": false,
+      "summary": "Both Side L guide assemblies use 0.005 mm / 4° because the default B mesh exceeded the unchanged 0.5% volume-difference limit.",
+      "failed_attempt": "The B guide at 0.01 mm / 5° had 0.6146% relative volume error.",
+      "resolution": "Fresh native tessellation at 0.005 mm / 4° measured 0.0488% for A and 0.0551% for B in the selective trial; final delivered readback remains authoritative.",
+      "mesh_repair": false,
+      "evidence_record": "records/export_mesh_diagnostics.json, guide_rail_resolution",
+      "final_delivered_readback": {
+        "status": "PASS",
+        "actual_file_records": 6,
+        "maximum_relative_volume_error_percent": 0.05507736626988905,
+        "maximum_bound_error_mm": 2.503082072280449e-06,
+        "detail_record": "records/export_verification.json"
+      }
+    },
+    {
+      "scope": "Bought end B handrail references",
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 5,
+      "relative": false,
+      "summary": "Bought handrail references retain 0.01 mm / 5° after their sharp cylinder elbows were replaced with native 0.60 mm centreline-radius quarter-torus bends.",
+      "failed_attempt": "Sharp intersecting-cylinder elbows produced microscopic facet crossings even where the native solid passed basic validity.",
+      "resolution": "The ordinary native construction now uses tangent quarter-circle bends, retains 0.45 mm wire, socket positions and endpoints, and has the driving EndHandrailBendRadius control. Final native, regeneration and actual delivered export checks cover the corrected source. The curve report separately preserves both passing internal sweeps and restrictive coupled-buffer cases.",
+      "physical_bending": "NOT RUN",
+      "mesh_repair": false,
+      "focused_world_position_trial": {
+        "scope": "Both L and R reference solids; individual pre-integration trial, not the final full readback",
+        "status": "PASS",
+        "self_intersection_pairs": 0,
+        "relative_volume_error_percent": 0.03466,
+        "maximum_bounds_error_mm": 1.53e-06
+      },
+      "evidence_record": "records/export_mesh_diagnostics.json, handrail_resolution; final whole-project native and export records govern delivery",
+      "final_delivered_readback": {
+        "status": "PASS",
+        "actual_file_records": 2,
+        "maximum_relative_volume_error_percent": 0.034521934503403746,
+        "maximum_bound_error_mm": 1.5258789076710855e-06,
+        "detail_record": "records/export_verification.json"
+      }
+    }
+  ]
+}

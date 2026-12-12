@@ -1,0 +1,45 @@
+"""Save and export the active native VGA document in the FreeCAD GUI.
+
+Run from this project's source folder in an extracted working copy. Exported
+geometry comes from PrintedComponents/FitCoupons, independent of the current
+assembled or exploded display. Existing exports and manifests are refreshed.
+"""
+from pathlib import Path
+import importlib.util
+import FreeCAD as App
+
+_source = Path(__file__).resolve().parent
+_root = _source.parent
+_doc = App.ActiveDocument
+if _doc is None:
+    raise RuntimeError('Open the native VGA FCStd and make its tab active first.')
+for _name in ('D', 'Fit', 'AssemblyControls', 'PrintedComponents', 'FitCoupons'):
+    if _doc.getObject(_name) is None:
+        raise RuntimeError('The active document is not the expected native VGA project: missing ' + _name)
+if not _doc.FileName:
+    raise RuntimeError('Save the active VGA document as an FCStd in your working copy before exporting.')
+
+
+def _load_module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+_exporter = _load_module('vga_r02_exporter', _source / 'export_model.py')
+_appearance = _load_module('vga_r02_gui_appearance', _source / 'gui_appearance.py')
+_parts = _exporter.group_parts(_doc, 'PrintedComponents')
+_coupons = _exporter.group_parts(_doc, 'FitCoupons')
+if not _parts or not _coupons:
+    raise RuntimeError('Expected printable components and fit coupons are missing; no export was written.')
+_doc.recompute()
+_errors = [obj.Name for obj in _doc.Objects if any(state in ('Error', 'Invalid') for state in obj.State)]
+if _errors:
+    raise RuntimeError('Resolve these native recompute errors before exporting: ' + ', '.join(_errors))
+_appearance.apply_appearance(_doc, reset_visibility=False)
+_doc.save()
+App.Console.PrintMessage('Exporting native solids, controlled meshes and geometry-only plates.\n')
+_manifest = _exporter.export_model(_doc, _parts, _coupons, _root)
+App.Console.PrintMessage('Export/reimport checks passed. See ' + str(_root / 'parts_manifest.json') + '\n')
+App.Console.PrintMessage('Re-slice the refreshed exports. Earlier slicing evidence applies only to its recorded STL hashes.\n')

@@ -1,0 +1,1015 @@
+{
+  "experiments": [
+    {
+      "name": "body_width",
+      "edits": [
+        {
+          "object": "D",
+          "property": "BodyWidth",
+          "baseline": 35.826771653543304,
+          "candidate": 36.6267716535433
+        }
+      ],
+      "changed_components": [
+        "Panel_Right_B",
+        "Panel_Right_A",
+        "Panel_Left_B",
+        "Panel_Left_A",
+        "Fixed_Roof",
+        "End_A",
+        "End_B",
+        "suspension_BL",
+        "suspension_BR",
+        "suspension_AL",
+        "suspension_AR",
+        "chassis",
+        "Fit_Panel_Foot",
+        "Fit_Deck_Edge",
+        "Fit_Rib_Runner_Detail",
+        "Metal_GrabRail_A_L",
+        "Metal_GrabRail_A_R",
+        "Metal_GrabRail_B_L",
+        "Metal_GrabRail_B_R"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "right outer panel face",
+          "observed_change": 0.3999999999999986,
+          "expected_change": 0.4,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "left outer panel face",
+          "observed_change": -0.3999999999999986,
+          "expected_change": -0.4,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "end actual width",
+          "observed_change": 0.7999999999999972,
+          "expected_change": 0.8,
+          "tolerance": 0.0001,
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 1.0459189070388675e-11,
+        "area_mm2": 3.637978807091713e-12,
+        "bounds_mm": 1.4210854715202004e-14,
+        "centre_mm": 7.105427357601002e-14
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "panel_wall",
+      "edits": [
+        {
+          "object": "Fit",
+          "property": "PanelWall",
+          "baseline": 1.4,
+          "candidate": 1.5999999999999999
+        }
+      ],
+      "changed_components": [
+        "Panel_Right_B",
+        "Panel_Right_A",
+        "Panel_Left_B",
+        "Panel_Left_A",
+        "End_A",
+        "End_B",
+        "suspension_BL",
+        "suspension_BR",
+        "suspension_AL",
+        "suspension_AR",
+        "chassis",
+        "Fit_Roof_Socket",
+        "Fit_Panel_Foot",
+        "Fit_Deck_Edge",
+        "Fit_Rib_Runner_Detail",
+        "Metal_GrabRail_A_L",
+        "Metal_GrabRail_A_R",
+        "Metal_GrabRail_B_L",
+        "Metal_GrabRail_B_R"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "Panel_Right_A inward wall adds native material",
+          "volume_growth_mm3": 494.2968112868939,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B inward wall adds native material",
+          "volume_growth_mm3": 494.2968112868921,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A inward wall adds native material",
+          "volume_growth_mm3": 494.2968112868889,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B inward wall adds native material",
+          "volume_growth_mm3": 494.29681128694847,
+          "pass": true
+        },
+        {
+          "check": "right external envelope preserved",
+          "observed_change": 0.0,
+          "expected_change": 0.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "left external envelope preserved",
+          "observed_change": 0.0,
+          "expected_change": 0.0,
+          "tolerance": 0.0001,
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "wheelbase",
+      "edits": [
+        {
+          "object": "D",
+          "property": "Wheelbase",
+          "baseline": 118.11023622047243,
+          "candidate": 120.11023622047243
+        }
+      ],
+      "changed_components": [
+        "suspension_BL",
+        "suspension_BR",
+        "suspension_AL",
+        "suspension_AR",
+        "chassis",
+        "Fit_Deck_Edge",
+        "wheelset_A",
+        "wheelset_B"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "wheelset_A centre X",
+          "observed_change": 1.0,
+          "expected_change": 1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "wheelset_B centre X",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "suspension_AL centre X",
+          "observed_change": 1.0,
+          "expected_change": 1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "suspension_AR centre X",
+          "observed_change": 1.0,
+          "expected_change": 1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "suspension_BL centre X",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "suspension_BR centre X",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "panel_split_negative",
+      "edits": [
+        {
+          "object": "Fit",
+          "property": "PanelSplit",
+          "baseline": 0.0,
+          "candidate": -1.0
+        }
+      ],
+      "changed_components": [
+        "Panel_Right_B",
+        "Panel_Right_A",
+        "Panel_Left_B",
+        "Panel_Left_A",
+        "Fit_Panel_Foot",
+        "Fit_Deck_Edge",
+        "Fit_Rib_Runner_Detail"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "Right B panel end",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Right A panel start",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Left B panel end",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Left A panel start",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "signed panel split property accepted negative candidate",
+          "observed_change": -1.0,
+          "expected_change": -1.0,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_Rib1 actual rib station follows negative seam shift",
+          "observed_change": -0.8333333333333339,
+          "expected_change": -0.8333333333333334,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_Rib2 actual rib station follows negative seam shift",
+          "observed_change": -0.6666666666666679,
+          "expected_change": -0.6666666666666667,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_Rib3 actual rib station follows negative seam shift",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_Rib4 actual rib station follows negative seam shift",
+          "observed_change": -0.3333333333333357,
+          "expected_change": -0.33333333333333337,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_Rib5 actual rib station follows negative seam shift",
+          "observed_change": -0.1666666666666714,
+          "expected_change": -0.16666666666666663,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_Rib1 actual rib station follows negative seam shift",
+          "observed_change": -0.1666666666666714,
+          "expected_change": -0.16666666666666666,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_Rib2 actual rib station follows negative seam shift",
+          "observed_change": -0.3333333333333428,
+          "expected_change": -0.3333333333333333,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_Rib3 actual rib station follows negative seam shift",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_Rib4 actual rib station follows negative seam shift",
+          "observed_change": -0.6666666666666714,
+          "expected_change": -0.6666666666666666,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_Rib5 actual rib station follows negative seam shift",
+          "observed_change": -0.8333333333333286,
+          "expected_change": -0.8333333333333334,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_Rib1 actual rib station follows negative seam shift",
+          "observed_change": -0.8333333333333339,
+          "expected_change": -0.8333333333333334,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_Rib2 actual rib station follows negative seam shift",
+          "observed_change": -0.6666666666666679,
+          "expected_change": -0.6666666666666667,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_Rib3 actual rib station follows negative seam shift",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_Rib4 actual rib station follows negative seam shift",
+          "observed_change": -0.3333333333333357,
+          "expected_change": -0.33333333333333337,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_Rib5 actual rib station follows negative seam shift",
+          "observed_change": -0.1666666666666714,
+          "expected_change": -0.16666666666666663,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_Rib1 actual rib station follows negative seam shift",
+          "observed_change": -0.1666666666666714,
+          "expected_change": -0.16666666666666666,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_Rib2 actual rib station follows negative seam shift",
+          "observed_change": -0.3333333333333428,
+          "expected_change": -0.3333333333333333,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_Rib3 actual rib station follows negative seam shift",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_Rib4 actual rib station follows negative seam shift",
+          "observed_change": -0.6666666666666714,
+          "expected_change": -0.6666666666666666,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_Rib5 actual rib station follows negative seam shift",
+          "observed_change": -0.8333333333333286,
+          "expected_change": -0.8333333333333334,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Fit_Panel_Foot actual coupon centre follows native panel detail",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Fit_Deck_Edge actual coupon centre follows native panel detail",
+          "observed_change": -0.5,
+          "expected_change": -0.5,
+          "tolerance": 0.0001,
+          "pass": true
+        },
+        {
+          "check": "Fit_Rib_Runner_Detail actual coupon centre follows native panel detail",
+          "observed_change": -0.1666666666666714,
+          "expected_change": -0.16666666666666666,
+          "tolerance": 0.0001,
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "detail_fastener_diameter",
+      "edits": [
+        {
+          "object": "BodyDetails",
+          "property": "FastenerDiameter",
+          "baseline": 0.3,
+          "candidate": 0.38
+        }
+      ],
+      "changed_components": [
+        "Panel_Right_B",
+        "Panel_Right_A",
+        "Panel_Left_B",
+        "Panel_Left_A",
+        "Fit_Panel_Foot",
+        "Fit_Rib_Runner_Detail"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "Panel_Right_A final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.6545160107252741,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.6545160107234551,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.6545160107234551,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.6545160107225456,
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatAL running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatBR running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingSocketVoid running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingPivotFixHole1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "End_A_BufferHole_1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "detail_end_channel_wall",
+      "edits": [
+        {
+          "object": "BodyDetails",
+          "property": "EndChannelWall",
+          "baseline": 0.3,
+          "candidate": 0.36
+        }
+      ],
+      "changed_components": [
+        "End_A",
+        "End_B",
+        "Fit_Roof_Socket"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "End_A final printable solid has measurable native detail response",
+          "volume_change_mm3": 11.185644094487088,
+          "pass": true
+        },
+        {
+          "check": "End_B final printable solid has measurable native detail response",
+          "volume_change_mm3": 11.185644094487543,
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatAL running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatBR running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingSocketVoid running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingPivotFixHole1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "End_A_BufferHole_1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "detail_seal_roof_clearance",
+      "edits": [
+        {
+          "object": "BodyDetails",
+          "property": "SealRoofClearance",
+          "baseline": 0.2,
+          "candidate": 0.30000000000000004
+        }
+      ],
+      "changed_components": [
+        "Panel_Right_B",
+        "Panel_Right_A",
+        "Panel_Left_B",
+        "Panel_Left_A"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "Panel_Right_A final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.06285106256245854,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.06285106256336803,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.06285106256564177,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.06285106256837025,
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatAL running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatBR running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingSocketVoid running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingPivotFixHole1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "End_A_BufferHole_1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A remains clear of roof after junction-clearance edit",
+          "intersection_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_CentreSeal requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.30374143476434723,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_A_CentreBead requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.3000000000000007,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B remains clear of roof after junction-clearance edit",
+          "intersection_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_CentreSeal requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.30374143476434723,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Right_B_CentreBead requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.3000000000000007,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A remains clear of roof after junction-clearance edit",
+          "intersection_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_CentreSeal requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.3037414347643466,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_A_CentreBead requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.29999999999999893,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B remains clear of roof after junction-clearance edit",
+          "intersection_mm3": 0.0,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_CentreSeal requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.3037414347643466,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        },
+        {
+          "check": "Panel_Left_B_CentreBead requested roof gap exists in actual raised geometry",
+          "measured_minimum_distance_mm": 0.29999999999999893,
+          "requested_clearance_mm": 0.30000000000000004,
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "detail_spring_seam",
+      "edits": [
+        {
+          "object": "UFrame",
+          "property": "SpringSeamWidth",
+          "baseline": 0.16,
+          "candidate": 0.2
+        }
+      ],
+      "changed_components": [
+        "suspension_BL",
+        "suspension_BR",
+        "suspension_AL",
+        "suspension_AR"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "suspension_AL final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.341678371054968,
+          "pass": true
+        },
+        {
+          "check": "suspension_AR final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.34167837105530907,
+          "pass": true
+        },
+        {
+          "check": "suspension_BL final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.34167837105474064,
+          "pass": true
+        },
+        {
+          "check": "suspension_BR final printable solid has measurable native detail response",
+          "volume_change_mm3": -0.34167837105582066,
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatAL running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatBR running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingSocketVoid running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingPivotFixHole1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "End_A_BufferHole_1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    },
+    {
+      "name": "detail_link_span",
+      "edits": [
+        {
+          "object": "UFrame",
+          "property": "LinkLowerHalfSpan",
+          "baseline": 11.0,
+          "candidate": 11.4
+        }
+      ],
+      "changed_components": [
+        "suspension_BL",
+        "suspension_BR",
+        "suspension_AL",
+        "suspension_AR"
+      ],
+      "invalid_components": [],
+      "document_errors": [],
+      "measured_expectations": [
+        {
+          "check": "suspension_AL final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.07210219978031773,
+          "pass": true
+        },
+        {
+          "check": "suspension_AR final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.07210219978043142,
+          "pass": true
+        },
+        {
+          "check": "suspension_BL final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.07210219977957877,
+          "pass": true
+        },
+        {
+          "check": "suspension_BR final printable solid has measurable native detail response",
+          "volume_change_mm3": 0.07210219977952192,
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatAL running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "SM_BearingSeatBR running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingSocketVoid running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "CouplingPivotFixHole1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        },
+        {
+          "check": "End_A_BufferHole_1 running/assembly interface preserved during detail edit",
+          "differences": {
+            "volume_mm3": 0.0,
+            "area_mm2": 0.0,
+            "bounds_mm": 0.0,
+            "centre_mm": 0.0
+          },
+          "pass": true
+        }
+      ],
+      "restoration_errors": [],
+      "restoration_max_differences": {
+        "volume_mm3": 0.0,
+        "area_mm2": 0.0,
+        "bounds_mm": 0.0,
+        "centre_mm": 0.0
+      },
+      "restoration_pass": true,
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "complete": false
+}

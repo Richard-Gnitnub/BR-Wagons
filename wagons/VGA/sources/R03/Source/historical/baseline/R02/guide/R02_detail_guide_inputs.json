@@ -1,0 +1,88 @@
+{
+  "release_ready": true,
+  "revision": "VGA R02",
+  "freecad_version": "1.0.0; OCCT 7.8.1",
+  "assembly_parts": 22,
+  "fit_coupons": 7,
+  "metal_reference_parts": 8,
+  "triangle_summary": "594,882 facets: 581,658 in 22 assembly parts and 13,224 in 7 coupons; one geometry-only 3MF layout.",
+  "mesh_settings": "20 parts at 0.01 mm absolute / 5 degrees; 9 at 0.005 mm / 2 degrees (four buffers, four suspension modules and the bearing/buffer-bore coupon)",
+  "assets": {
+    "assembled": "previews/assembled_overview.png",
+    "ribs": "previews/detail_ribs.png",
+    "end": "previews/detail_end_framing.png",
+    "suspension": "previews/detail_suspension.png",
+    "slicer_coupon": "validation/slicing/Fit_Rib_Runner_Detail/layer_previews.png",
+    "coupon": "previews/detail_rib_runner_coupon.png",
+    "before_ribs": "previews/baseline_detail_ribs.png",
+    "before_end": "previews/baseline_detail_end_framing.png",
+    "before_suspension": "previews/baseline_detail_suspension.png"
+  },
+  "validation": [
+    {
+      "check": "Native solids and recompute",
+      "status": "PASS",
+      "detail": "29 valid printable solids; 1,584 objects, 4,388 expressions; no FeaturePython objects or reported assembly/wheel clashes.",
+      "evidence_files": [
+        "validation/independent_native_final_summary.json",
+        "validation/delivered_native_reopen.json"
+      ]
+    },
+    {
+      "check": "Parameter edits and restore",
+      "status": "PASS",
+      "detail": "12 parameter families and restoration passed; 64 assembled/exploded linked-instance checks passed.",
+      "evidence_files": [
+        "validation/independent_native_final_summary.json"
+      ]
+    },
+    {
+      "check": "Envelope and interfaces",
+      "status": "PASS",
+      "detail": "37 controls and 33 measured interfaces match R01. CAD curve assessment: 571.5 radius; coupling swing +/-15 degrees.",
+      "evidence_files": [
+        "validation/r01_interface_preservation.json",
+        "validation/independent_native_final_summary.json"
+      ]
+    },
+    {
+      "check": "Controlled export and reimport",
+      "status": "PASS",
+      "detail": "All STL/STEP round-trips passed. Slicer imported all 29 manifold objects from the 3MF layout.",
+      "evidence_files": [
+        "validation/export_roundtrip.json",
+        "validation/3mf_slicer_import.json"
+      ]
+    },
+    {
+      "check": "Actual slicing",
+      "status": "PASS",
+      "detail": "29/29 PrusaSlicer 2.9.2 diagnostic slices passed: custom X1C/PLA, 0.2 nozzle, 0.08 layers. Fine-detail layers reviewed; no actionable messages.",
+      "evidence_files": [
+        "validation/slicing/slicing_summary.json",
+        "validation/slicing/slicing_visual_review.json",
+        "validation/slice_profile_comparison/comparison.json"
+      ]
+    },
+    {
+      "check": "Save, reopen and display",
+      "status": "PASS",
+      "detail": "Fresh-process reopen matched verified geometry. Saved display settings and actual assembled/exploded FreeCAD viewport captures checked.",
+      "evidence_files": [
+        "validation/delivered_native_reopen.json",
+        "validation/native_display_save.json",
+        "validation/native_viewport/native_viewport_capture.json",
+        "validation/native_viewport/native_assembled_view.png",
+        "validation/native_viewport/native_exploded_view.png"
+      ]
+    },
+    {
+      "check": "Physical print, fit and running",
+      "status": "NOT RUN",
+      "detail": "No physical X1C print, fit trial or running trial has been completed.",
+      "evidence_files": []
+    }
+  ],
+  "limitations": "Bambu Studio machine-profile qualification, bought-part measurements, printed fits and running remain outstanding. The 3MF layout was imported, not sliced as a combined plate. Section depths, hidden pneumatic detail and the opposite-side brake arrangement remain inferred.",
+  "slice_detail_summary": "Selected settings are a 70% minimum bead (0.140 mm) and 0.005 mm slice-closing radius. The initial profile merged the 0.08 runner groove; the selected profile retains separate runner contours. Correctly located leaf-face sections show separate curved paths. Print and paint resolution requires coupon and suspension-module trials."
+}

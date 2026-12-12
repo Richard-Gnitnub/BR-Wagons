@@ -1,0 +1,776 @@
+{
+  "scope": "Performed digital checks only. No physical manufacture or running test.",
+  "phase": "edits",
+  "verifier_sha256": "1954590e8f4d13a7d3950070e11a7566ba251cffc7e68def1cc745fe629b9040",
+  "native_runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "checks": [
+    {
+      "name": "edit_start_valid",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": []
+    },
+    {
+      "name": "FrameLength_ordinary_recompute",
+      "status": "PASS",
+      "criterion": "Expected dimensional change measured in native final geometry and propagated to both linked arrangements",
+      "evidence": {
+        "before_parameter_mm": 133.989501312336,
+        "after_parameter_mm": 135.989501312336,
+        "changed_components": [
+          {
+            "id": "Structural_Floor",
+            "volume_delta_mm3": 57.63000000000238,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Solebar_L",
+            "volume_delta_mm3": 4.619999999997276,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Solebar_R",
+            "volume_delta_mm3": 4.61999999999756,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Headstock_A",
+            "volume_delta_mm3": -5.201172825763933e-12,
+            "bbox_max_delta_mm": 1.0000000000000426
+          },
+          {
+            "id": "Hydraulic_Buffer_AL",
+            "volume_delta_mm3": 3.2720492981752614e-10,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Hydraulic_Buffer_AR",
+            "volume_delta_mm3": 3.2721914067224134e-10,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Headstock_B",
+            "volume_delta_mm3": 7.389644451905042e-13,
+            "bbox_max_delta_mm": 0.9999999999999858
+          },
+          {
+            "id": "Hydraulic_Buffer_BL",
+            "volume_delta_mm3": -8.739675649849232e-13,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Hydraulic_Buffer_BR",
+            "volume_delta_mm3": -8.810729923425242e-13,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Retained_End_A",
+            "volume_delta_mm3": 11.200000000005161,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Retained_End_B",
+            "volume_delta_mm3": 11.199999999995384,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Deck_Panel_A",
+            "volume_delta_mm3": 14.397414698166358,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Deck_Panel_B",
+            "volume_delta_mm3": 14.39741469816363,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Socket_Rail_L",
+            "volume_delta_mm3": 4.492125984251743,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Socket_Rail_R",
+            "volume_delta_mm3": 4.492125984250492,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Lamp_Bracket_A",
+            "volume_delta_mm3": -3.0531133177191805e-15,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Lamp_Bracket_B",
+            "volume_delta_mm3": -8.881784197001252e-16,
+            "bbox_max_delta_mm": 1.0000000000000142
+          }
+        ],
+        "native_errors": [],
+        "all_final_shapes_valid": true,
+        "measured_over_buffer_span_change_mm": 2.000000000000057,
+        "link_failures": []
+      }
+    },
+    {
+      "name": "FrameLength_restoration",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "differences": [],
+        "native_errors": [],
+        "restored_value": "133.989501312336 mm"
+      }
+    },
+    {
+      "name": "Wheelbase_ordinary_recompute",
+      "status": "PASS",
+      "criterion": "Expected dimensional change measured in native final geometry and propagated to both linked arrangements",
+      "evidence": {
+        "before_parameter_mm": 82.9396325459318,
+        "after_parameter_mm": 84.9396325459318,
+        "changed_components": [
+          {
+            "id": "Bearing_Block_AL",
+            "volume_delta_mm3": -4.831690603168681e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Bearing_Block_AR",
+            "volume_delta_mm3": -4.263256414560601e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Bearing_Block_BL",
+            "volume_delta_mm3": -5.115907697472721e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Bearing_Block_BR",
+            "volume_delta_mm3": -4.263256414560601e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Suspension_AL",
+            "volume_delta_mm3": 0.3545190728078609,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Suspension_AR",
+            "volume_delta_mm3": 0.35451907277720807,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Suspension_BL",
+            "volume_delta_mm3": 0.35451907216658185,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Suspension_BR",
+            "volume_delta_mm3": 0.35451907212444667,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Disc_Brakes_A",
+            "volume_delta_mm3": -3.197442310920451e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          },
+          {
+            "id": "Disc_Brakes_B",
+            "volume_delta_mm3": -2.913225216616411e-13,
+            "bbox_max_delta_mm": 1.0000000000000213
+          }
+        ],
+        "native_errors": [],
+        "all_final_shapes_valid": true,
+        "measured_cup_axes_wheelbase_change_mm": 2.0,
+        "link_failures": []
+      }
+    },
+    {
+      "name": "Wheelbase_restoration",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "differences": [],
+        "native_errors": [],
+        "restored_value": "82.9396325459318 mm"
+      }
+    },
+    {
+      "name": "StanchionHeight_ordinary_recompute",
+      "status": "PASS",
+      "criterion": "Expected dimensional change measured in native final geometry and propagated to both linked arrangements",
+      "evidence": {
+        "before_parameter_mm": 27.6,
+        "after_parameter_mm": 28.6,
+        "changed_components": [
+          {
+            "id": "Stanchion_L1",
+            "volume_delta_mm3": 1.9551548263738212,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L2",
+            "volume_delta_mm3": 1.9551548263727483,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L3",
+            "volume_delta_mm3": 1.9551548263730467,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L4",
+            "volume_delta_mm3": 1.9551548263730751,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L5",
+            "volume_delta_mm3": 1.9551548263727199,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L6",
+            "volume_delta_mm3": 1.9551548263729117,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L7",
+            "volume_delta_mm3": 1.9551548263731178,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_L8",
+            "volume_delta_mm3": 1.9551548263730751,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R1",
+            "volume_delta_mm3": 1.955154826373068,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R2",
+            "volume_delta_mm3": 1.9551548263734233,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R3",
+            "volume_delta_mm3": 1.9551548263728904,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R4",
+            "volume_delta_mm3": 1.9551548263730325,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R5",
+            "volume_delta_mm3": 1.9551548263729117,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R6",
+            "volume_delta_mm3": 1.9551548263732101,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R7",
+            "volume_delta_mm3": 1.9551548263734446,
+            "bbox_max_delta_mm": 0.9999999999999645
+          },
+          {
+            "id": "Stanchion_R8",
+            "volume_delta_mm3": 1.955154826373743,
+            "bbox_max_delta_mm": 0.9999999999999645
+          }
+        ],
+        "native_errors": [],
+        "all_final_shapes_valid": true,
+        "measured_stanchions": [
+          {
+            "id": "Stanchion_L1",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L2",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L3",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L4",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L5",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L6",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L7",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_L8",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R1",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R2",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R3",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R4",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R5",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R6",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R7",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          },
+          {
+            "id": "Stanchion_R8",
+            "top_change_mm": 1.0,
+            "bottom_change_mm": 0.0
+          }
+        ],
+        "link_failures": []
+      }
+    },
+    {
+      "name": "StanchionHeight_restoration",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "differences": [],
+        "native_errors": [],
+        "restored_value": "27.6 mm"
+      }
+    },
+    {
+      "name": "PocketClearance_ordinary_recompute",
+      "status": "PASS",
+      "criterion": "Expected dimensional change measured in native final geometry and propagated to both linked arrangements",
+      "evidence": {
+        "before_parameter_mm": 0.15,
+        "after_parameter_mm": 0.2,
+        "changed_components": [
+          {
+            "id": "Socket_Rail_L",
+            "volume_delta_mm3": -6.384000000000185,
+            "bbox_max_delta_mm": 4.263256414560601e-14
+          },
+          {
+            "id": "Socket_Rail_R",
+            "volume_delta_mm3": -6.384000000001265,
+            "bbox_max_delta_mm": 4.263256414560601e-14
+          }
+        ],
+        "native_errors": [],
+        "all_final_shapes_valid": true,
+        "actual_socket_gap_measurements": [
+          {
+            "tool": "OTA_PocketSocketL1",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL1",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL2",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL2",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL3",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.1999999999999993,
+            "gap_change_mm": 0.09999999999999787,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL3",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL4",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.0999999999999996,
+            "after_gap_mm": 2.2,
+            "gap_change_mm": 0.10000000000000053,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL4",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL5",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.0999999999999996,
+            "after_gap_mm": 2.200000000000001,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL5",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL6",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.1999999999999993,
+            "gap_change_mm": 0.09999999999999787,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL6",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL7",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL7",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL8",
+            "part": "Socket_Rail_L",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketL8",
+            "part": "Socket_Rail_L",
+            "axis": "y",
+            "before_gap_mm": 1.5999999999999996,
+            "after_gap_mm": 1.6999999999999993,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR1",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR1",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR2",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR2",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR3",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.1999999999999993,
+            "gap_change_mm": 0.09999999999999787,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR3",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR4",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.0999999999999996,
+            "after_gap_mm": 2.2,
+            "gap_change_mm": 0.10000000000000053,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR4",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR5",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.0999999999999996,
+            "after_gap_mm": 2.200000000000001,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR5",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR6",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.1999999999999993,
+            "gap_change_mm": 0.09999999999999787,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR6",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR7",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR7",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR8",
+            "part": "Socket_Rail_R",
+            "axis": "x",
+            "before_gap_mm": 2.1000000000000014,
+            "after_gap_mm": 2.200000000000003,
+            "gap_change_mm": 0.10000000000000142,
+            "expected_change_mm": 0.1
+          },
+          {
+            "tool": "OTA_PocketSocketR8",
+            "part": "Socket_Rail_R",
+            "axis": "y",
+            "before_gap_mm": 1.6000000000000014,
+            "after_gap_mm": 1.700000000000001,
+            "gap_change_mm": 0.09999999999999964,
+            "expected_change_mm": 0.1
+          }
+        ],
+        "definition": "Clearance is per side: +0.05mm must enlarge each measured full opening by0.10mm.",
+        "link_failures": []
+      }
+    },
+    {
+      "name": "PocketClearance_restoration",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "differences": [],
+        "native_errors": [],
+        "restored_value": "0.15 mm"
+      }
+    },
+    {
+      "name": "explosion_changes_placements_only",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "source_shape_differences": [],
+        "moved_link_count": 59
+      }
+    },
+    {
+      "name": "restored_saved_file_reopening",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "path": "/home/agent/ota_exvda_verification_work/OTA_ExVDA_parameter_trial.FCStd",
+        "shape_differences": [],
+        "native_errors": [],
+        "link_failures": []
+      }
+    },
+    {
+      "name": "delivered_master_preserved",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "path": "/home/agent/ota_ex_vda_r01/OTA_ExVDA_R01.FCStd",
+        "sha256_before": "111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25",
+        "sha256_after": "111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25"
+      }
+    }
+  ],
+  "physical": {
+    "status": "NOT RUN",
+    "items": [
+      "Printing",
+      "washing",
+      "curing",
+      "actual bearing/wheel measurements",
+      "assembly fit",
+      "stanchion durability",
+      "transfers",
+      "loaded stability",
+      "track running",
+      "slicer/support preparation"
+    ]
+  },
+  "master": {
+    "path": "/home/agent/ota_ex_vda_r01/OTA_ExVDA_R01.FCStd",
+    "sha256_before": "111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25",
+    "sha256_after": "111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25"
+  },
+  "counts": {
+    "PASS": 12,
+    "FAIL": 0,
+    "NOT RUN": 0,
+    "NOT APPLICABLE": 0
+  },
+  "status": "PASS",
+  "completed_utc": "2026-11-26T08:13:18Z"
+}

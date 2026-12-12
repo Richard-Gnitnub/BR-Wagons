@@ -1,0 +1,121 @@
+REPRODUCTION AND VERIFICATION — BR PLASMOR OBA R01
+
+Ordinary use
+Open the supplied FCStd, edit Parameters and recompute. Nothing in source/ is
+needed for those ordinary edits. The file has no external document links or
+custom Python proxies. Source regeneration is an independent audit path.
+
+Tested environment
+FreeCAD 1.0.0, OCCT 7.8.1, Linux, /usr/bin/python3 3.13.5 matched to FreeCAD.
+Native library path in this environment: /usr/lib/freecad-python3/lib.
+The added Linux search path is harmless when FreeCAD is already importable;
+other installations should use their own FreeCAD Python console/interpreter.
+No test on FreeCAD 1.1.x, Windows or macOS is claimed.
+
+Use a clean output directory. From the extracted project root:
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/build_plasmor.py \
+      --output-dir /absolute/path/to/new_build
+
+A FreeCAD Python-console alternative (change the two paths):
+  import sys
+  from pathlib import Path
+  project = Path('/absolute/path/to/BR_Plasmor_OBA_R01')
+  sys.path.insert(0, str(project / 'source'))
+  import build_plasmor
+  build_plasmor.main(Path('/absolute/path/to/new_build'))
+
+The builder uses stock features; geometry stays parametric after the builder exits.
+The saved release also received stock appearance/camera settings using:
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/configure_plasmor_view.py \
+      /absolute/path/to/new_build/BR_Plasmor_OBA_R01.FCStd \
+      --manifest /absolute/path/to/new_build/records/build_manifest.json \
+      --evidence /absolute/path/to/new_build/records/view_configuration.json
+
+Numerical validation on a display-less system does not certify the GUI viewport.
+The report records the original runtime's unavailable OpenGL context honestly.
+
+Independent native verification
+Scripts do not import the builder. Output reports and all trial copies should
+remain in a new audit directory. The baseline check includes every definition,
+stock feature/proxy/link checks, dimensions, solid validity and configuration
+intersections. It may take several minutes.
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_plasmor_independent.py \
+      --phase baseline --report /absolute/path/to/audit/native.json
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_plasmor_independent.py \
+      --phase edits --work /absolute/path/to/audit/trials \
+      --report /absolute/path/to/audit/edits.json
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_plasmor_independent.py \
+      --phase donor --report /absolute/path/to/audit/donor.json
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_plasmor_independent.py \
+      --phase compare \
+      --fresh-model /absolute/path/to/new_build/BR_Plasmor_OBA_R01.FCStd \
+      --fresh-manifest /absolute/path/to/new_build/records/build_manifest.json \
+      --report /absolute/path/to/audit/regeneration.json
+
+Run each service/interface script with --help for its independent phases. These
+scripts compare actual BReps/bores/poses rather than trusting build assertions.
+Sampled paths are labelled as such, and an intentionally wrong deck-first order
+is expected to fail. Load-wall nominal/symmetry expectation also fails by 0.020 mm
+on one side; its accepted measured-section disposition remains separate.
+
+JointClearance trial method
+The complete final JointClearance trial uses a bounded independent comparison:
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_joint_clearance_geometry.py
+It measures the actual changed floor/recess clearances and compares the complete
+per-part geometric inventories across edited and restored saved reopening. The
+0.03 mm PER-SIDE trial changed 55 components; all 112 definitions were checked.
+Two earlier exact coincident-solid Boolean comparisons did not complete and remain
+NOT RUN under records/development_history/. They are not reported as passed tests.
+The final report identifies this method separately from the other nine trials.
+
+Evidence adoption
+Four parameter trials and the original comprehensive baseline were performed on
+a preserved pre-presentation snapshot. Exact component BReps and remaining native
+controls were then compared through two explicit adoption steps: stock display
+metadata, then moving the unused appearance LoadBandHeight value to Metadata.
+The six further parameter trials ran directly on the final master. Wrappers name
+the exact native SHA-256 and do not claim that adopted checks were rerun. All tested
+snapshots, raw reports and comparison scripts are included.
+
+Exports and actual-file readback
+Do not overwrite the accepted exports unless deliberately issuing a new release.
+To derive exports in a reconstructed root, the exporter accepts --root (see --help).
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/export_plasmor.py --help
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_exports_independent.py \
+      --report /absolute/path/to/audit/exports.json
+  python3 source/verify_3mf_independent.py \
+      --root . --export-manifest records/export_manifest.json \
+      --report /absolute/path/to/audit/three_mf.json exports/3mf/*.3mf
+
+The independent STEP/STL reader requires NumPy and SciPy in the FreeCAD
+Python environment. The separate 3MF reader also requires NumPy and SciPy,
+plus the lib3mf Python package (tested 2.5.0). It was run with a
+separate standard Python 3.12 runtime in the original environment. The FreeCAD
+interpreter did not have lib3mf installed; that dependency distinction is recorded.
+The strict reader checks actual millimetre units, transforms, named components,
+mesh connectivity/winding and reserved bed space. It compares actual triangles
+with manufacturing STLs. No slicer/support certification is implied.
+
+Views, end comparison, artwork and guide
+The renderer consumes actual exports/assembled_mesh STLs and current manifests.
+It uses Python, NumPy, Pillow and a local C++ compiler for CPU rasterisation.
+No photograph or generated image is substituted for model geometry.
+  python3 source/render_plasmor.py
+The end comparison uses saved actual End_A/Extension_A geometry and the published
+pixel-trace observations; source/make_end_comparison.py --help gives its phases.
+  python3 source/make_plasmor_artwork.py
+  python3 source/export_artwork_pdf.py
+  python3 source/make_project_records.py
+  python3 source/make_guide.py --require-figures
+The guide uses ReportLab and Nimbus Sans fonts. Artwork regeneration requires
+fontTools and installed Nimbus Sans Bold (or its explicit --font override),
+with fontconfig fc-match available for automatic font discovery. Artwork PDF
+export and review used Inkscape. End-comparison PNG rendering uses CairoSVG
+when installed; the supplied Pillow fallback makes CairoSVG optional.
+The source checks fixed paths where necessary and reports missing dependencies.
+
+Integrity
+  python3 source/verify_package.py --root .
+checks all files listed in SHA256SUMS.txt. The separately supplied ZIP .sha256 file
+checks the transport archive. Records retain original execution paths as evidence;
+these paths are not runtime dependencies for ordinary native edits or regeneration.

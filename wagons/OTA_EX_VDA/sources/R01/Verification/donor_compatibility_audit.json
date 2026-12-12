@@ -1,0 +1,188 @@
+{
+  "purpose": "Donor compatibility audit for a separate OTA Ex-VDA R01; candidates, not final new-model reuse claims.",
+  "principal_donor": "VDA R01,210283,VD001A,lot3908",
+  "standard": "BR 3D Modelling Reference Pack R01; Fine-Detail Railway Models; native/editing/evidence requirements with current resin/FDM/metal job override",
+  "primary_sheet_compatibility": {
+    "VDA": "VD001A issue3",
+    "OTA": "OT002A issue1",
+    "confirmed_matching_prototype_mm": {
+      "over_buffers": 11250,
+      "over_headstocks": 10210,
+      "wheelbase": 6320,
+      "overall_width": 2692,
+      "floor_above_rail": 1199,
+      "buffer_height": 1041,
+      "buffer_centres": 1740,
+      "buffer_head_diameter": 457,
+      "buffer_projection": 520,
+      "wheel_diameter_new": 860,
+      "journal_centres": 2070
+    },
+    "type_agreement": [
+      "long-link suspension",
+      "air-disc and hand-lever brakes",
+      "hydraulic buffers",
+      "BR screw coupling"
+    ],
+    "VDA_inside_width_mm": 2520,
+    "OTA_inside_width_mm": 2366,
+    "VDA_inside_length_mm": 10156,
+    "OTA_inside_length_mm": 10157
+  },
+  "metadata_correction": {
+    "field": "Original VDA allocated diagram",
+    "donor_text": "1/264",
+    "fresh_primary_inspection": "1/284",
+    "action": "Record1/284 in new project; donor unchanged",
+    "evidence": "Fresh VD001A issue3 crop and second Chris Dugdale scan confirmed by drawings research agent"
+  },
+  "candidate_decisions": [
+    {
+      "family": "Native authoring helper",
+      "recommendation": "reused unchanged method",
+      "condition": "Ordinary edits self-contained; retain helper source hash"
+    },
+    {
+      "family": "4VDA bearing blocks",
+      "recommendation": "reused unchanged candidate",
+      "condition": "Same floor underside/mount datums;PS34 candidate and trial bearing convention; exact final shape compare"
+    },
+    {
+      "family": "4VDA hydraulic buffers",
+      "recommendation": "reused unchanged candidate",
+      "condition": "Primary dimensions/type match;local inferred barrel/collar and fixed-head treatment remain labelled"
+    },
+    {
+      "family": "2VDA solebars",
+      "recommendation": "unchanged or modified according to actual attachments",
+      "condition": "Correct deep-centre outline;no OCA/VBB transplant;new floor/socket interface verify"
+    },
+    {
+      "family": "4VDA suspension assemblies",
+      "recommendation": "family-compatible candidate",
+      "condition": "Selected ordinaryOT002A retains long-link;leaf/cap/local details remain inference"
+    },
+    {
+      "family": "2VDA disc packs",
+      "recommendation": "modified/qualified interpretation",
+      "condition": "Air-disc documented;static annuli,8bolt sockets/caliper local geometry not selected-wagon proof"
+    },
+    {
+      "family": "2headstocks",
+      "recommendation": "modified",
+      "condition": "Preserve dimensional datums;new end attachment/individual fittings"
+    },
+    {
+      "family": "Structural floor",
+      "recommendation": "modified",
+      "condition": "Expose deck/edges/crossmembers;preserve lower interfaces if reusing running gear"
+    },
+    {
+      "family": "Curved van ends",
+      "recommendation": "new from relevant VDA profile methods",
+      "condition": "Both faces,reinforcement,roof-removal edge;source inner-spacing vs manufacturing thickness separated"
+    },
+    {
+      "family": "Stanchions,pockets,winches",
+      "recommendation": "new ex-VDA geometry",
+      "condition": "Use selectedOT002A/photo stations,counts,sections;OTA112380 methods only"
+    },
+    {
+      "family": "Handbrakes",
+      "recommendation": "modified independently",
+      "condition": "VDA210283 lever pose is donor-specific;selectedOTA photos govern"
+    },
+    {
+      "family": "Pneumatic equipment",
+      "recommendation": "modified/new evidence-labelled interpretation",
+      "condition": "Donor reservoir/cylinder/route not individually proven;distributor not furnished as verified"
+    },
+    {
+      "family": "Load and ballast",
+      "recommendation": "new optional model engineering",
+      "condition": "Do not infer date-specific load;empty wagon independently stable"
+    }
+  ],
+  "hardware": {
+    "wheel_candidate": "Peters SparesPS34",
+    "nominal_wheel_diameter_mm": 11.5,
+    "scale_wheel_diameter_mm": 11.286089238845143,
+    "diameter_manufacturing_adjustment_mm": 0.21391076115485674,
+    "nominal_axle_length_mm": 24.5,
+    "nominal_axle_shaft_diameter_mm": 2.0,
+    "unconfirmed": [
+      "wheel width",
+      "flange geometry",
+      "back-to-back",
+      "pinpoint tip shape",
+      "actual bearing dimensions",
+      "axle endplay"
+    ],
+    "bearing_candidate": "Alan Gibson4M63",
+    "bearing_trial": {
+      "bore_diameter_mm": 2.15,
+      "bore_depth_mm": 2.8,
+      "flange_diameter_mm": 3.2,
+      "flange_depth_mm": 0.4,
+      "mouth_spacing_mm": 20.5
+    },
+    "buffer_peg_fit": {
+      "peg_diameter_mm": 1.1,
+      "hole_diameter_mm": 1.4,
+      "clearance_mm": 0.15,
+      "definition": "radial"
+    }
+  },
+  "comparison_model_mm": {
+    "VDA": {
+      "frame_length": 133.98950131233596,
+      "wheelbase": 82.93963254593176,
+      "floor_height": 15.73490813648294,
+      "buffer_height": 13.661417322834644,
+      "buffer_spacing": 22.834645669291337,
+      "wheel": 11.5,
+      "axle": 24.5
+    },
+    "OTA112380": {
+      "frame_length": 137.13910761154855,
+      "wheelbase": 82.93963254593176,
+      "floor_height": 16.902887139107612,
+      "buffer_height": 13.910761154855642,
+      "buffer_spacing": 22.49343832020997,
+      "wheel": 12,
+      "axle": 26
+    },
+    "VBB_VBA": {
+      "frame_length": 134.002624671916,
+      "wheelbase": 83.00524934383202,
+      "floor_height": 15.669291338582676,
+      "buffer_height": 13.832020997375327,
+      "buffer_spacing": 22.49343832020997,
+      "wheel": 12.5,
+      "axle": 26
+    }
+  },
+  "historical_checks": {
+    "VDA": {
+      "checks": 63,
+      "vehicle_parts": 25,
+      "coupons": 4
+    },
+    "VBB": {
+      "checks": 22
+    },
+    "VBA": {
+      "checks": 97
+    },
+    "OTA112380": {
+      "vehicle_parts": 39
+    },
+    "OCA": {
+      "vehicle_parts": 22
+    },
+    "new_model_validation": "NOT RUN by this audit"
+  },
+  "preservation_record": "donor_preservation.json",
+  "fresh_native_audit": "native_donor_audit.json",
+  "physical_status": "NOT RUN;print,cure,fit,hardware measurements,loading stability,couplings and track running remain unverified"
+}

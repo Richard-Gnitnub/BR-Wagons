@@ -1,0 +1,221 @@
+{
+  "revision": "R02",
+  "title": "BR VGA native OO fine-detail development",
+  "released_at_utc": "2026-11-23T19:05:21.825228+00:00",
+  "status": "Native CAD and exported geometry validated; diagnostic slicing completed. Physical print, fit and running remain untested.",
+  "native_file": "CAD/VGA_Native_R02.FCStd",
+  "native_fcstd_sha256": "bb4c90d1f2fe1e6ed5cd4c8adbd768a5819422a1e34ff6594fdc9ccab62811af",
+  "parts_manifest_sha256": "cb648765b1b82f0d6dfbb1d58435a289722d9d6b5b8e23034f2309d2883e916f",
+  "units": "millimetres",
+  "scale_denominator": 76.2,
+  "datum": "X longitudinal, Y transverse, Z=0 railhead, +X end A. Print exports use the recorded component rotations and minimum XYZ=0.",
+  "prototype_identity": {
+    "selection": "Unnumbered production VG001C clasp-braked VGA",
+    "presentation": "Late-1980s presentation choice; no individually identified vehicle/date has been established.",
+    "limitations": "Photographs of 210550/210633/210650 provide selected shape/detail evidence; their 2010/2015 condition does not establish every late-1980s fitting. No VKA conversion is claimed."
+  },
+  "construction": {
+    "freecad_version": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "occt_version": "7.8.1",
+    "native_objects": 1584,
+    "expressions": 4388,
+    "feature_python_count": 0,
+    "master_profile_fully_constrained": true,
+    "routine_editing": "Native controls and expressions; F5 recompute and save. No external builder or mesh replacement is required.",
+    "shared_exploded_definitions": 32,
+    "parameter_families_tested": [
+      "body_width",
+      "panel_wall",
+      "wheelbase",
+      "panel_split_negative",
+      "detail_fastener_diameter",
+      "detail_end_channel_wall",
+      "detail_seal_roof_clearance",
+      "detail_spring_seam",
+      "detail_link_span",
+      "detail_crossmember_web",
+      "detail_brake_keeper_slot",
+      "detail_brake_pivot_height"
+    ],
+    "mutation_results_pass": true,
+    "validation_session_note": "Twelve completed parameter families across two fresh sessions using identical native input bytes. A lost-process attempt was excluded. The delivered display save was subsequently reopened and matched for component geometry, controls and dependency expressions.",
+    "delivered_save_close_reopen_pass": true
+  },
+  "components": {
+    "printed_assembly": 22,
+    "fit_coupons": 7,
+    "metal_wire_references": 8,
+    "bought_wheelset_references": 2,
+    "wire_references_printed": false,
+    "working_sliding_doors": false,
+    "functional_compensation_or_springing": false
+  },
+  "principal_measured_dimensions_mm": {
+    "overall_length": 184.51443569553805,
+    "overall_width": 35.82677165354331,
+    "crown_height": 50.83989501312338,
+    "headstock_length": 168.24146981627297,
+    "roof_span_including_end_caps": 173.28083989501312,
+    "wheelbase": 118.11023622047243,
+    "floor_top": 15.931758530183727,
+    "buffer_centre_height": 13.753280839895012,
+    "buffer_spacing": 22.965879265091864,
+    "buffer_projection": 8.136482939632543,
+    "wheel_tread_diameter": 11.999999999999993
+  },
+  "detail_development": [
+    "600 native circular head features in fifteen paired rows on each of twenty ribs; 0.30 mm diameter and 0.12 mm relief are deliberate FDM enlargements.",
+    "Continuous centre seals over curved shoulders, a fine shoulder crease, two runner edges with a nominal 0.08 mm recess, and 0.20 mm seal-to-roof clearance.",
+    "Broad 3.40 mm end T-like flange faces at transverse centres +/-8.0 mm, with separate upright/web and cross-channel dimensions.",
+    "Four operating rods and four formed grab references for nominal 0.5 mm wire; 0.6 mm mounting/guide holes.",
+    "Shorter five-leaf suspension relief, outward-sloping long links with windows, tapered axleboxes and six cover heads per axlebox.",
+    "Sectioned crossmembers, reservoir details and a refined 17.30 mm handbrake lever with a slotted keeper. The obscured lever root and opposite-side layout remain inferred.",
+    "A seventh fit/detail coupon cut from the actual panel includes paired heads, runner edges and the internal panel foot."
+  ],
+  "preservation": {
+    "supplied_originals_and_retained_R01_files_unchanged": true,
+    "byte_identity_checks": 57,
+    "R01_controls_unchanged": 37,
+    "R01_actual_interface_geometries_unchanged": 33,
+    "report": "validation/r01_interface_preservation.json"
+  },
+  "dimensional_evidence": {
+    "principal_audit_rows": 48,
+    "detail_actual_measurement_rows": 65,
+    "trace_dimension_rows": 21,
+    "governing_drawing": "BR VG001C Issue 2, Book 320 Part 4, PDF page 58, design V1022. Stated dimensions govern; scale conversion is prototype mm / 76.2.",
+    "photo_calibration": "VGA 210550 axle centres calibrated to the dimensioned 9000 mm wheelbase, with axle-line affine shear removed. Perspective/depth and obscured features retain stated uncertainty.",
+    "photo_access_limit": "Paul Bartlett gallery catalogue text was checked; individual photograph files were inaccessible. Those images are not claimed as traced sources.",
+    "reports": [
+      "guide/dimensional_audit.csv",
+      "guide/r02/detail_dimensional_audit.csv",
+      "guide/r02/detail_trace_dimensions.csv",
+      "guide/r02/prototype_trace_evidence.json",
+      "reference/r02/README.txt"
+    ]
+  },
+  "display": {
+    "view_deviation_percent": 0.01,
+    "angular_deflection_degrees": 5.0,
+    "saved_display_definitions_checked": 37,
+    "actual_native_assembled_and_exploded_views_pass": true,
+    "report": "validation/native_viewport/native_viewport_capture.json"
+  },
+  "exports": {
+    "individual_STLs": 29,
+    "individual_STEPs": 29,
+    "assembled_STEP": "CAD/VGA_R02_Assembly.step",
+    "geometry_only_3MF_plates": 1,
+    "total_triangles_one_copy_of_each_printable": 594882,
+    "standard_mesh_parts": 20,
+    "fine_mesh_parts": 9,
+    "settings": {
+      "standard_absolute_linear_mm": 0.01,
+      "standard_angular_degrees": 5.0,
+      "fine_absolute_linear_mm": 0.005,
+      "fine_angular_degrees": 2.0,
+      "relative_surface_deviation": false,
+      "angular_conversion": "math.radians(degrees)",
+      "meshing_tolerance_status": "Requested values; no maximum deviation measurement is claimed."
+    },
+    "roundtrip_checks_pass": true,
+    "actual_3MF_slicer_import_pass": true,
+    "visual_review": "validation/visual_review.json"
+  },
+  "cad_validation": {
+    "valid_printable_single_solids": 29,
+    "printable_pair_intersections": 0,
+    "nominal_wheel_intersections": 0,
+    "wire_clearance_pass": true,
+    "linked_instance_checks": 64,
+    "coupling_static_positions_per_end": 7,
+    "radius_assessment": {
+      "radius_mm": 571.5,
+      "wheelbase_mm": 118.11023622047243,
+      "tested_coupling_swing_degrees": 15.0,
+      "axle_chord_centre_inward_offset_mm": 3.0593759899051065,
+      "axle_attack_angle_degrees": 5.931163150400099
+    },
+    "limitations": "Sampled clearances and static coupling positions do not establish a continuous swept-volume proof, minimum wall thickness everywhere, physical fit or coupled running."
+  },
+  "slicing": {
+    "software": "PrusaSlicer 2.9.2",
+    "profile": "source/VGA_X1C_02_PLA_diagnostic.ini",
+    "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+    "nozzle_mm": 0.2,
+    "layer_height_mm": 0.08,
+    "material": "Diagnostic PLA, 205 C nozzle / 60 C bed",
+    "perimeter_generator": "Arachne",
+    "minimum_bead_width_percent_of_nozzle": 70,
+    "minimum_bead_width_mm": 0.14,
+    "slice_closing_radius_mm": 0.005,
+    "completed_parts": 29,
+    "all_bounded_checks_passed": true,
+    "actionable_slicer_messages": 0,
+    "scope": "Actual PrusaSlicer2.9.2 CLI with custom X1C256mm envelope/PLA205C-bed60C/0.2mm nozzle/0.08mm layers/0.22mm nominal extrusion/70% nozzle-based minimum bead/0.005mm slice-closing radius/3 walls/15% infill/5mm brim/automatic supports on all surfaces. Not Bambu Studio machine-profile qualification or physical testing.",
+    "comparison": "previews/r02_slice_profile_comparison.png",
+    "detail_layer_review": "previews/r02_slicing_details.png",
+    "limits": "This is actual diagnostic slicing of the delivered STLs, not Bambu Studio printer/material qualification or proof of physical detail survival. No production G-code is delivered.",
+    "visual_review_report": "validation/slicing/slicing_visual_review.json",
+    "diagnostic_gcode_in_delivery": false,
+    "gcode_disposal_report": "validation/slicing/gcode_disposal.json"
+  },
+  "remaining_inferred_geometry": [
+    "Roof rise, shoulder/tangent position and radius, fixed-roof junction width.",
+    "Undimensioned rib/channel sections and the FDM-adjusted small relief.",
+    "Obscured handbrake root, opposite-side handbrake layout and generic small pneumatic fittings.",
+    "Vehicle-specific number, date, livery and modifications remain unassigned."
+  ],
+  "physical_confirmation_needed": [
+    "Print all seven fit/detail coupons and one suspension module using the intended X1C nozzle, filament and finish.",
+    "Check rib/runner relief after primer/paint, spring leaf relief, link windows and support removal.",
+    "Measure purchased wheelsets, axle ends, bearings and coupling clips; bearing seat and coupling retention dimensions remain provisional physical-fit interfaces.",
+    "Fit/assemble the underframe first and confirm axle alignment, ride height, wheel clearance, secured ballast and coupling travel.",
+    "Qualify actual Bambu Studio machine/material settings and test coupled running, including the intended curves and reverse curves."
+  ],
+  "deliverables": {
+    "guide": "guide/VGA_R02_Detail_Development_Guide.pdf",
+    "parts_list": "guide/parts_list.csv",
+    "wire_details": "guide/wire_details.csv",
+    "reproduction": "source/REPRODUCTION.txt",
+    "rebuild_macro": "source/Rebuild_VGA_R02.FCMacro",
+    "export_macro": "source/Export_VGA_R02.FCMacro"
+  },
+  "validation_reports": [
+    "validation/independent_native_final.json",
+    "validation/independent_native_final_summary.json",
+    "validation/delivered_native_reopen.json",
+    "validation/export_roundtrip.json",
+    "validation/r01_interface_preservation.json",
+    "validation/r02_detail_measurements.json",
+    "validation/source_preservation.json",
+    "validation/visual_review.json",
+    "validation/native_viewport/native_viewport_capture.json",
+    "validation/slicing/slicing_summary.json",
+    "validation/release_integrity.json",
+    "validation/slicing/slicing_visual_review.json",
+    "validation/slicing/gcode_disposal.json"
+  ],
+  "release_integrity": {
+    "status": "PASS",
+    "check_count": 249,
+    "all_pass": true,
+    "report": "validation/release_integrity.json"
+  },
+  "guide": {
+    "file": "guide/VGA_R02_Detail_Development_Guide.pdf",
+    "sha256": "70e986aecb5483bf9a42cb637e7acf996ca2ca26b108b9042ef1f52d1d8df42e",
+    "pages": 6,
+    "words": 1966,
+    "review": "guide/R02_guide_review.json",
+    "source_links": 8,
+    "reviewed_exact_final_pages": true
+  }
+}

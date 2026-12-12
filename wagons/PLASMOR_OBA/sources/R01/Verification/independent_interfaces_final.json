@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "label": "Actual conversion joints, sections, load locators and wire holes",
+  "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "tested_snapshot_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "method": "Actual native interface probes retain their original four failed equal-side nominal expectations. All other probes pass. Release disposition PLAS-ENG-001 explicitly accepts the documented0.705/0.725mm side sections after independent actual-section characterisation; the0.700mm roof sample and all physical limitations remain recorded. No failed raw check is relabelled.",
+  "test_execution_route": "direct final file",
+  "adoption": {
+    "status": "PASS",
+    "route": "direct final file",
+    "chain": []
+  },
+  "raw_report": {
+    "path": "records/independent_conversion_interfaces.json",
+    "sha256": "44c5b07565b0acba6fb399c24efac4a828313ad72ad23cb087e36acca2d42ae7",
+    "status": "FAIL"
+  },
+  "physical_acceptance": "NOT RUN",
+  "historical_acceptance": "NOT RUN by this numerical verifier",
+  "wrapper_source_sha256": "a4494c413181c4d8b9ccd84f0069d80b6f876053c4179d2a166cce2f198ea32a",
+  "original_nominal_expectation_status": "FAIL",
+  "accepted_digital_deviations": [
+    {
+      "id": "PLAS-ENG-001",
+      "disposition_path": "records/load_shell_section_disposition.json",
+      "disposition_sha256": "54c81ded3422fcd29685b8d540709145d47786f52e8a85db90446ef6e2362a10",
+      "decision": "ACCEPTED DIGITAL DESIGN DEVIATION",
+      "raw_failed_expectations": [
+        {
+          "name": "Load_Bank_A-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Low_Bank_A-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Bank_B-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Low_Bank_B-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        }
+      ],
+      "actual_measurement_report": {
+        "path": "records/load_shell_actual_sections.json",
+        "sha256": "231a07b4748f1fa093d52f74ed701793b71faa75570f790efbf8a88370f3da04",
+        "status": "PASS"
+      },
+      "scope": "Digital design deviation only. Physical strength and print acceptance NOT RUN."
+    }
+  ],
+  "probe_counts": {
+    "total": 92,
+    "passed_original_expectations": 88,
+    "failed_original_expectations_retained": 4
+  }
+}

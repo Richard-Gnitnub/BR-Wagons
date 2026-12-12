@@ -1,0 +1,85 @@
+BR PLASMOR OBA R01 — PART, ASSEMBLY AND PROVENANCE INDEX
+
+112-component release inventory is generated from the actual manifest; totals:
+{
+  "Empty-wagon printable": 65,
+  "Optional printable": 6,
+  "Fit/detail coupon": 14,
+  "Reference only": 27
+}
+Geometry classification against preserved BR OBA R01:
+{
+  "REUSED UNCHANGED": 90,
+  "MODIFIED": 3,
+  "NEW": 19
+}
+Classification within each use category:
+{
+  "Empty-wagon printable": {
+    "REUSED UNCHANGED": 60,
+    "MODIFIED": 3,
+    "NEW": 2
+  },
+  "Optional printable": {
+    "REUSED UNCHANGED": 1,
+    "NEW": 5
+  },
+  "Fit/detail coupon": {
+    "REUSED UNCHANGED": 10,
+    "NEW": 4
+  },
+  "Reference only": {
+    "REUSED UNCHANGED": 19,
+    "NEW": 8
+  }
+}
+
+The empty wagon uses 65 printable definitions plus
+27 bought/wire references. Coupons and optional load/display
+parts are not extra fitted pieces. High and low load banks are alternatives.
+The static L2 door replaces Door_L2; it is not added beside the closed door.
+
+Native donor: baseline/BR_OBA_R01/BR_OBA_R01.FCStd
+Donor SHA-256: d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77
+Delivered native SHA-256: 52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3
+Delivered geometry binding: PASS: metadata_relocation_adoption.json -> independent_snapshot_adoption.json binds delivered geometry and remaining native controls to tested snapshot; declared metadata relocation is separate
+Current export/native identity binding: PASS
+Independent export-readback identity binding: PASS
+Source manifests and exact-object records are retained in records/ and baseline/.
+
+component_provenance_and_compatibility.csv gives one row per actual component,
+including exact donor part ID, native object, direct link target, authoring master,
+release hash, numerical geometry result and separate prototype compatibility.
+The 90 unchanged solids do not prove that every hidden detail belongs on 110535.
+Changed donor parts: End_A, End_B, Interior_Deck. Added conversion
+geometry is independent; no later PNA or POA geometry is substituted.
+
+part_index.csv maps all 112 IDs to native objects, configuration links,
+STEP, manufacturing STL, assembled reference meshes and geometry-only 3MF layouts.
+The export manifest contains 85 printable instances,
+27 references, 3 assembly
+STEPs and 9 3MF layouts. References have no printable
+STL route. The complete assembly STEP includes reference geometry and is labelled.
+assembly_index.csv lists 18 native/exchange/layout arrangements with
+explicit part IDs and scope. All export coordinates and sizes use millimetres.
+
+parameter_inventory_with_roles.csv lists the live Parameters and Metadata cells,
+with saved contents, resolved numeric values, roles, units, consumers and limits.
+Role totals: {"Derived": 16, "Driving": 200, "Informational": 6}.
+Derived cells depend on other aliases. Literal negative coordinates remain
+driving values even though FreeCAD stores them with an equals sign. Metadata is
+informational; changing Scale alone does not rescale the model. Coupler reach
+drives separate curve analysis and does not alter a native solid by recompute.
+
+family_interfaces.txt retains OBA_UF_R01 where compatible and issues explicit
+OBA_PLASMOR_END_R01 and OBA_PLASMOR_DECK_R01 revisions. The fixed-detail register
+records supported thin sections and allowances that are stock native feature
+dimensions rather than spreadsheet aliases. No blanket minimum-wall claim is made.
+
+These records are generated with standard Python by:
+python3 source/make_project_records.py
+This command reads existing delivered files. It does not rebuild or change CAD,
+rerun geometric checks, prepare slicer supports, or qualify physical manufacture.
+Independent results remain in their original named reports; any source change
+requires the affected checks to be rerun. Printing, assembly, paint, transfers,
+durability and running are NOT RUN.

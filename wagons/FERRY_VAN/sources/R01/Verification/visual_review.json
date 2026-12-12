@@ -1,0 +1,945 @@
+{
+  "schema": "br_ferry_visual_review_v1",
+  "project": "BR Ferry Van R01",
+  "review_utc": "2026-11-25T22:51:35.802653+00:00",
+  "status": "PASS",
+  "scope": "Digital rendering fidelity, input/output integrity, framing and visual feature inspection only. This record does not certify prototype completeness, mesh intersection results, tolerances or physical manufacturing.",
+  "render_provenance": "views/render_provenance.json",
+  "render_provenance_sha256": "5b3366c994855b06b50dcc27737aac84c08b916f43c9455b828b98d46a87f4c1",
+  "renderer": "source/render_ferry.py",
+  "renderer_sha256": "14449a8ada858c0fe7d87f4bea6afc2b62705f2187ae603fcb5afb3ac25eb210",
+  "checks": [
+    {
+      "check": "Assembly mesh input hashes",
+      "status": "PASS",
+      "count": 41
+    },
+    {
+      "check": "Per-view visible component hash agreement and raw-image hash agreement",
+      "status": "PASS",
+      "count": 20
+    },
+    {
+      "check": "Rendered PNG readback and recorded output hashes",
+      "status": "PASS",
+      "count": 43
+    },
+    {
+      "check": "Framing, colour/marking scope and view readability",
+      "status": "PASS",
+      "count": 20
+    },
+    {
+      "check": "Calibrated photographic 3D overlay",
+      "status": "NOT RUN",
+      "reason": "Only approximate comparison camera and documented body-plane trace exist."
+    },
+    {
+      "check": "Physical printing, washing/curing, assembly fit, transfer application and track running",
+      "status": "NOT RUN",
+      "reason": "No physical trials were performed."
+    }
+  ],
+  "inspected_views": [
+    {
+      "name": "assembled",
+      "path": "views/assembled.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Whole wagon, both buffer extremities and wheelsets remain inside the image; correct observed-side colour/text scope. The previous external roof-lip ridges are absent."
+    },
+    {
+      "name": "exploded",
+      "path": "views/exploded.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Actual component definitions translated by the manifest offsets; roof/body/doors/floor and fittings remain present. Reference hardware is blue-grey and is not a print component."
+    },
+    {
+      "name": "photo_comparison",
+      "path": "views/photo_comparison.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Approximately broadside model view comparable with the target photograph. No calibrated 3D camera overlay or independent photo dimension is claimed."
+    },
+    {
+      "name": "side_l",
+      "path": "views/side_l.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Four closed X-stiffened vent covers, side braces, closed door/runner and observed markings visible; four yellow securing eyes and light main grip restricted to this side."
+    },
+    {
+      "name": "side_r",
+      "path": "views/side_r.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Structural counterpart visible with no copied lettering, yellow-eye paint or mirrored weathering. Its individual dated condition is unverified."
+    },
+    {
+      "name": "end_a",
+      "path": "views/end_a.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "End framing, roof arc, headstock, oval buffer faces, coupling and hose references visible. End construction/paint remain family inferences."
+    },
+    {
+      "name": "end_b",
+      "path": "views/end_b.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Opposite end is separately rendered from the same assembly; no invented end lettering. End construction/paint remain family inferences."
+    },
+    {
+      "name": "roof",
+      "path": "views/roof.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Plan view contains the complete roof and supported seam relief; no exterior locating-lip ridges. Seam count/spacing remain inferred."
+    },
+    {
+      "name": "underframe",
+      "path": "views/underframe.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Underside plan displays floor, mounts, bearing/wheel envelopes, air/vacuum equipment and two pipe references. Process/reference colours are schematic."
+    },
+    {
+      "name": "underside",
+      "path": "views/underside.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Oblique underside shows the access arrangement and principal underframe parts. This is not a proof of physical servicing or fit."
+    },
+    {
+      "name": "door_detail",
+      "path": "views/door_detail.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Door perimeter, seams, runner, stops, latch, main grip and flat white artwork are assessable. No raised decal geometry or operational-door claim."
+    },
+    {
+      "name": "suspension_detail",
+      "path": "views/suspension_detail.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Actual leaf bands, hanger supports and roller-box form are visible. Original suspension is inferred for this wagon; Bruninghaus conversion is not asserted."
+    },
+    {
+      "name": "brake_detail",
+      "path": "views/brake_detail.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Air reservoir/cylinder/distributor and vacuum cylinder are separately visible with mounting plates and metal-pipe references. Individual prototype layout remains inferred."
+    },
+    {
+      "name": "end_detail",
+      "path": "views/end_detail.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Buffer bodies and oval heads, headstock opening, handrail and hose/coupling envelopes visible. Exact bought coupling geometry is not represented."
+    },
+    {
+      "name": "roof_interface",
+      "path": "views/roof_interface.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 32,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Roof/body/floor share the definitions used elsewhere; hidden lips, magnet pockets and mounting apertures visible. Physical clearance/retention trials remain NOT RUN."
+    },
+    {
+      "name": "bearing_interface",
+      "path": "views/bearing_interface.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 48,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Both actual carrier definitions and the bought wheelset envelope are shown using recorded offsets; a blind bearing seat is visible. Actual bought dimensions remain provisional."
+    },
+    {
+      "name": "91_RoofFit_Male",
+      "path": "views/91_RoofFit_Male.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 48,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Actual roof-section coupon shows the circular surface and locating lips."
+    },
+    {
+      "name": "92_RoofFit_Female",
+      "path": "views/92_RoofFit_Female.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 48,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Actual body-wall section and connecting bridge are visible for the roof-fit trial."
+    },
+    {
+      "name": "90_DetailCoupon",
+      "path": "views/90_DetailCoupon.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 48,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "The delivered coupon contains ribs, supported fine heads and fit pockets; intended trial geometry is visible."
+    },
+    {
+      "name": "93_BearingCoupon",
+      "path": "views/93_BearingCoupon.png",
+      "status": "PASS",
+      "source_hashes_match_delivered_meshes": true,
+      "raw_image_hash_matches": true,
+      "samples": 48,
+      "inspection": "Visual review of the supplied view and/or a directly assembled inspection contact sheet, including final refreshed geometry.",
+      "result": "Three blind bearing-bore trial blocks are present; dimensions and printing acceptance must be measured physically."
+    }
+  ],
+  "geometry_hash_agreement": [
+    {
+      "id": "01_BodyShell",
+      "path": "exports/assembly/01_BodyShell.stl",
+      "expected_sha256": "12e42aa4efe30a725b4135bcf832c58280d657074a41b68affc2c3512918065b",
+      "actual_sha256": "12e42aa4efe30a725b4135bcf832c58280d657074a41b68affc2c3512918065b",
+      "status": "PASS"
+    },
+    {
+      "id": "02_Roof",
+      "path": "exports/assembly/02_Roof.stl",
+      "expected_sha256": "f43246cf696f49f52d5495eaf0b52785960e95be0a5be517e73ba00fc58630c5",
+      "actual_sha256": "f43246cf696f49f52d5495eaf0b52785960e95be0a5be517e73ba00fc58630c5",
+      "status": "PASS"
+    },
+    {
+      "id": "03_Door_L",
+      "path": "exports/assembly/03_Door_L.stl",
+      "expected_sha256": "5cd500a52a460746c8b23d4a013b960dea815f2619b64d9beba188a234d47646",
+      "actual_sha256": "5cd500a52a460746c8b23d4a013b960dea815f2619b64d9beba188a234d47646",
+      "status": "PASS"
+    },
+    {
+      "id": "03_Door_R",
+      "path": "exports/assembly/03_Door_R.stl",
+      "expected_sha256": "e4f174af3e97cbd543f02bcadb0440cd295a6e84de57fa8a84d40a1da8eb9415",
+      "actual_sha256": "e4f174af3e97cbd543f02bcadb0440cd295a6e84de57fa8a84d40a1da8eb9415",
+      "status": "PASS"
+    },
+    {
+      "id": "14_Bearing_AL",
+      "path": "exports/assembly/14_Bearing_AL.stl",
+      "expected_sha256": "8b8543d3a5de110daaeca56e5a13e19005fe1188632c6070c4f72e70d637d7e1",
+      "actual_sha256": "8b8543d3a5de110daaeca56e5a13e19005fe1188632c6070c4f72e70d637d7e1",
+      "status": "PASS"
+    },
+    {
+      "id": "14_Bearing_AR",
+      "path": "exports/assembly/14_Bearing_AR.stl",
+      "expected_sha256": "162991b226ebdfe4e6f215853628984a15510f36a4ab0414533f9559a8fd789d",
+      "actual_sha256": "162991b226ebdfe4e6f215853628984a15510f36a4ab0414533f9559a8fd789d",
+      "status": "PASS"
+    },
+    {
+      "id": "14_Bearing_BL",
+      "path": "exports/assembly/14_Bearing_BL.stl",
+      "expected_sha256": "a1615d1ed6fc3f105c7a8542b2b0af6b3a94e3811cc9c9453aa8198f1066d3bc",
+      "actual_sha256": "a1615d1ed6fc3f105c7a8542b2b0af6b3a94e3811cc9c9453aa8198f1066d3bc",
+      "status": "PASS"
+    },
+    {
+      "id": "14_Bearing_BR",
+      "path": "exports/assembly/14_Bearing_BR.stl",
+      "expected_sha256": "5cbc76b86b7ef33bf96903641b6cbc621f2474ec9f61992b0ad0d8ce9d4cea4b",
+      "actual_sha256": "5cbc76b86b7ef33bf96903641b6cbc621f2474ec9f61992b0ad0d8ce9d4cea4b",
+      "status": "PASS"
+    },
+    {
+      "id": "05_StructuralFloor",
+      "path": "exports/assembly/05_StructuralFloor.stl",
+      "expected_sha256": "a0e1ab783b9ec78137ef4343ae6bbae47424517e020f87da875511403f7a095b",
+      "actual_sha256": "a0e1ab783b9ec78137ef4343ae6bbae47424517e020f87da875511403f7a095b",
+      "status": "PASS"
+    },
+    {
+      "id": "06_Solebar_L",
+      "path": "exports/assembly/06_Solebar_L.stl",
+      "expected_sha256": "4ba5c281304af2b818f0b68d5836b47230c226034b7d8f47473e254840b79149",
+      "actual_sha256": "4ba5c281304af2b818f0b68d5836b47230c226034b7d8f47473e254840b79149",
+      "status": "PASS"
+    },
+    {
+      "id": "06_Solebar_R",
+      "path": "exports/assembly/06_Solebar_R.stl",
+      "expected_sha256": "c92fe606228d779968251e3405e0ff8da60b4fa23973e50dbef098f8a9e1938c",
+      "actual_sha256": "c92fe606228d779968251e3405e0ff8da60b4fa23973e50dbef098f8a9e1938c",
+      "status": "PASS"
+    },
+    {
+      "id": "08_Headstock_A",
+      "path": "exports/assembly/08_Headstock_A.stl",
+      "expected_sha256": "c9ace12ccca5a18b44dc009e5674d4510fdedffacf797e951e495e52b06cc08c",
+      "actual_sha256": "c9ace12ccca5a18b44dc009e5674d4510fdedffacf797e951e495e52b06cc08c",
+      "status": "PASS"
+    },
+    {
+      "id": "24_Buffer_AL",
+      "path": "exports/assembly/24_Buffer_AL.stl",
+      "expected_sha256": "9b192eb4fb3a580dbfcfe4e50770c3b5fb22aa644f521d85af8c1dcc3e30390b",
+      "actual_sha256": "9b192eb4fb3a580dbfcfe4e50770c3b5fb22aa644f521d85af8c1dcc3e30390b",
+      "status": "PASS"
+    },
+    {
+      "id": "24_Buffer_AR",
+      "path": "exports/assembly/24_Buffer_AR.stl",
+      "expected_sha256": "7e8ec6529a0b7e108553d83c279821dd876cbec7c7c2c496daaa41e0b81773ee",
+      "actual_sha256": "7e8ec6529a0b7e108553d83c279821dd876cbec7c7c2c496daaa41e0b81773ee",
+      "status": "PASS"
+    },
+    {
+      "id": "08_Headstock_B",
+      "path": "exports/assembly/08_Headstock_B.stl",
+      "expected_sha256": "fba5a40a8b159d2892b27cabae86c3c0513e32384ee81386ac65336ebf84a466",
+      "actual_sha256": "fba5a40a8b159d2892b27cabae86c3c0513e32384ee81386ac65336ebf84a466",
+      "status": "PASS"
+    },
+    {
+      "id": "24_Buffer_BL",
+      "path": "exports/assembly/24_Buffer_BL.stl",
+      "expected_sha256": "9b13d2266c4f4f51575a696264b0d126acf5d1904b701cd2076a66bdbd7d8318",
+      "actual_sha256": "9b13d2266c4f4f51575a696264b0d126acf5d1904b701cd2076a66bdbd7d8318",
+      "status": "PASS"
+    },
+    {
+      "id": "24_Buffer_BR",
+      "path": "exports/assembly/24_Buffer_BR.stl",
+      "expected_sha256": "c6e42d9071fac9936c35f7a71270f66a3fcb96b343c843b8da8fc0a97731d0bb",
+      "actual_sha256": "c6e42d9071fac9936c35f7a71270f66a3fcb96b343c843b8da8fc0a97731d0bb",
+      "status": "PASS"
+    },
+    {
+      "id": "10_Suspension_AL",
+      "path": "exports/assembly/10_Suspension_AL.stl",
+      "expected_sha256": "036b304afc0f7d095acaa730b05b7090466775e4bc4c1d13a7904dd45d0dc1f2",
+      "actual_sha256": "036b304afc0f7d095acaa730b05b7090466775e4bc4c1d13a7904dd45d0dc1f2",
+      "status": "PASS"
+    },
+    {
+      "id": "10_Suspension_AR",
+      "path": "exports/assembly/10_Suspension_AR.stl",
+      "expected_sha256": "c5b9caa26f1079750c993c32f46bdd7de3546f862d74b742f24ba420a8d27f60",
+      "actual_sha256": "c5b9caa26f1079750c993c32f46bdd7de3546f862d74b742f24ba420a8d27f60",
+      "status": "PASS"
+    },
+    {
+      "id": "18_TreadBrakes_A",
+      "path": "exports/assembly/18_TreadBrakes_A.stl",
+      "expected_sha256": "fef5f012241183ef9933218936ae21722bf6515a3ba3f4fa8dc6d081aecf429d",
+      "actual_sha256": "fef5f012241183ef9933218936ae21722bf6515a3ba3f4fa8dc6d081aecf429d",
+      "status": "PASS"
+    },
+    {
+      "id": "10_Suspension_BL",
+      "path": "exports/assembly/10_Suspension_BL.stl",
+      "expected_sha256": "9c02c7c3528b55d6d4834efb1c5043d1ff8cc0cf0c7a192b735db7009cd51351",
+      "actual_sha256": "9c02c7c3528b55d6d4834efb1c5043d1ff8cc0cf0c7a192b735db7009cd51351",
+      "status": "PASS"
+    },
+    {
+      "id": "10_Suspension_BR",
+      "path": "exports/assembly/10_Suspension_BR.stl",
+      "expected_sha256": "8b820249537013e7b6ad6d76f5d90b6c8f3c0c4c0497e1e90d6562b2898fa3d0",
+      "actual_sha256": "8b820249537013e7b6ad6d76f5d90b6c8f3c0c4c0497e1e90d6562b2898fa3d0",
+      "status": "PASS"
+    },
+    {
+      "id": "18_TreadBrakes_B",
+      "path": "exports/assembly/18_TreadBrakes_B.stl",
+      "expected_sha256": "cb8c0cf4a75b9c96242be494d4131134e3547ebe9997dd5aacc197c631712382",
+      "actual_sha256": "cb8c0cf4a75b9c96242be494d4131134e3547ebe9997dd5aacc197c631712382",
+      "status": "PASS"
+    },
+    {
+      "id": "20_AirBrakePack",
+      "path": "exports/assembly/20_AirBrakePack.stl",
+      "expected_sha256": "ed01775a3108928cf4b7920eed9416d6fccee8598af2460d56a8c290ec8c0a60",
+      "actual_sha256": "ed01775a3108928cf4b7920eed9416d6fccee8598af2460d56a8c290ec8c0a60",
+      "status": "PASS"
+    },
+    {
+      "id": "21_VacuumBrakePack",
+      "path": "exports/assembly/21_VacuumBrakePack.stl",
+      "expected_sha256": "08dd0d39d17384c58fb072364dfb62d9261b56c1550cef60a0067fd1dd58f9c7",
+      "actual_sha256": "08dd0d39d17384c58fb072364dfb62d9261b56c1550cef60a0067fd1dd58f9c7",
+      "status": "PASS"
+    },
+    {
+      "id": "22_Handbrake_L",
+      "path": "exports/assembly/22_Handbrake_L.stl",
+      "expected_sha256": "564269e26d7d025ef09b1b9a356fec3ce0b3989145780e6beeebcc4a40127bd5",
+      "actual_sha256": "564269e26d7d025ef09b1b9a356fec3ce0b3989145780e6beeebcc4a40127bd5",
+      "status": "PASS"
+    },
+    {
+      "id": "22_Handbrake_R",
+      "path": "exports/assembly/22_Handbrake_R.stl",
+      "expected_sha256": "8001b28728f24e82ea3b00a2052b96ad740ac10c13c285fc706a841d75af3485",
+      "actual_sha256": "8001b28728f24e82ea3b00a2052b96ad740ac10c13c285fc706a841d75af3485",
+      "status": "PASS"
+    },
+    {
+      "id": "91_RoofFit_Male",
+      "path": "exports/assembly/91_RoofFit_Male.stl",
+      "expected_sha256": "509556fc9ce657c6e5dcbb7fcf12c9c7a0172ca03162ec8aa4038751909a4e54",
+      "actual_sha256": "509556fc9ce657c6e5dcbb7fcf12c9c7a0172ca03162ec8aa4038751909a4e54",
+      "status": "PASS"
+    },
+    {
+      "id": "92_RoofFit_Female",
+      "path": "exports/assembly/92_RoofFit_Female.stl",
+      "expected_sha256": "5006d196dc0951e1cb7b8e4640b7fd46c3c89c53642a28b38cfeb276b7ef51c8",
+      "actual_sha256": "5006d196dc0951e1cb7b8e4640b7fd46c3c89c53642a28b38cfeb276b7ef51c8",
+      "status": "PASS"
+    },
+    {
+      "id": "90_DetailCoupon",
+      "path": "exports/assembly/90_DetailCoupon.stl",
+      "expected_sha256": "e16b4745855947f41211cce486c69d5625702398732d4be88d6e7626ff0403c8",
+      "actual_sha256": "e16b4745855947f41211cce486c69d5625702398732d4be88d6e7626ff0403c8",
+      "status": "PASS"
+    },
+    {
+      "id": "93_BearingCoupon",
+      "path": "exports/assembly/93_BearingCoupon.stl",
+      "expected_sha256": "fa4b60c3bf3915bba8438a120e063d66282051e0912b3322cd730bd1321d1d87",
+      "actual_sha256": "fa4b60c3bf3915bba8438a120e063d66282051e0912b3322cd730bd1321d1d87",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Wheelset_A",
+      "path": "exports/assembly/REF_Wheelset_A.stl",
+      "expected_sha256": "86121d2f7cf24c19c43e5f3b9756f9d2c8c2b626aa25a32fe76f197affdb6186",
+      "actual_sha256": "86121d2f7cf24c19c43e5f3b9756f9d2c8c2b626aa25a32fe76f197affdb6186",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Wheelset_B",
+      "path": "exports/assembly/REF_Wheelset_B.stl",
+      "expected_sha256": "37a5d043a7a823397c8873ef51444808bb3cc2dbdff4dd4c39f8f0e72aeec606",
+      "actual_sha256": "37a5d043a7a823397c8873ef51444808bb3cc2dbdff4dd4c39f8f0e72aeec606",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_AirPipe",
+      "path": "exports/assembly/REF_AirPipe.stl",
+      "expected_sha256": "341cd5c17831fb87d66b2fff7cc212de423cba49acc78758be2490dbaf52812c",
+      "actual_sha256": "341cd5c17831fb87d66b2fff7cc212de423cba49acc78758be2490dbaf52812c",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_VacuumPipe",
+      "path": "exports/assembly/REF_VacuumPipe.stl",
+      "expected_sha256": "d1f8de6e6c0617db454854e4a985c4c56045c8b1baba05c5766d037aa48cc856",
+      "actual_sha256": "d1f8de6e6c0617db454854e4a985c4c56045c8b1baba05c5766d037aa48cc856",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Coupling_A",
+      "path": "exports/assembly/REF_Coupling_A.stl",
+      "expected_sha256": "a7baa32364940640d1d1f4d6ec8ac20dd9f957783180637982239a56efd6055d",
+      "actual_sha256": "a7baa32364940640d1d1f4d6ec8ac20dd9f957783180637982239a56efd6055d",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Coupling_B",
+      "path": "exports/assembly/REF_Coupling_B.stl",
+      "expected_sha256": "1fccc79245b97a4e4af82eb28991489cb476a43acec6d0bc12e6f83f411190a0",
+      "actual_sha256": "1fccc79245b97a4e4af82eb28991489cb476a43acec6d0bc12e6f83f411190a0",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Handles_L",
+      "path": "exports/assembly/REF_Handles_L.stl",
+      "expected_sha256": "e93f6ce24102322a4f2a0e68954ae51862e3470912584dd89db7a6ad217e9bdc",
+      "actual_sha256": "e93f6ce24102322a4f2a0e68954ae51862e3470912584dd89db7a6ad217e9bdc",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_Handles_R",
+      "path": "exports/assembly/REF_Handles_R.stl",
+      "expected_sha256": "8d735d4927d2e54612325643cb4d0f7582a46fdde40841ee60b2f7d1f9be1e12",
+      "actual_sha256": "8d735d4927d2e54612325643cb4d0f7582a46fdde40841ee60b2f7d1f9be1e12",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_EndFittings_A",
+      "path": "exports/assembly/REF_EndFittings_A.stl",
+      "expected_sha256": "fadade016e8e8210c677c88c4b02dea0834a088e52fee1f60b96331eb5219da6",
+      "actual_sha256": "fadade016e8e8210c677c88c4b02dea0834a088e52fee1f60b96331eb5219da6",
+      "status": "PASS"
+    },
+    {
+      "id": "REF_EndFittings_B",
+      "path": "exports/assembly/REF_EndFittings_B.stl",
+      "expected_sha256": "c6fb32b654ab786de7d1c45b58911b6dbc8b6edcf8101773b92399dc48a181ae",
+      "actual_sha256": "c6fb32b654ab786de7d1c45b58911b6dbc8b6edcf8101773b92399dc48a181ae",
+      "status": "PASS"
+    }
+  ],
+  "output_readback": [
+    {
+      "path": "views/90_DetailCoupon.png",
+      "pixels": [
+        1400,
+        1052
+      ],
+      "sha256": "a926889de729cf7b1560ff6fff7dd51ac73437341a13bffebfe5712ae7ae686a",
+      "status": "PASS"
+    },
+    {
+      "path": "views/90_DetailCoupon_clean.png",
+      "pixels": [
+        1400,
+        900
+      ],
+      "sha256": "086e5a0fa06b151b19baa792d8d9dcc87e16675a2d27d2b7e464d5ad70eb9b06",
+      "status": "PASS"
+    },
+    {
+      "path": "views/91_RoofFit_Male.png",
+      "pixels": [
+        1400,
+        1052
+      ],
+      "sha256": "7cd7688767ad279b3b2d0f5e467f8474cea6aa56898747f5da1217c773b00ac1",
+      "status": "PASS"
+    },
+    {
+      "path": "views/91_RoofFit_Male_clean.png",
+      "pixels": [
+        1400,
+        900
+      ],
+      "sha256": "e89022a2b80aab7f4414181a90f7b8148fd6546acfabeb21ff150406e2d1cde7",
+      "status": "PASS"
+    },
+    {
+      "path": "views/92_RoofFit_Female.png",
+      "pixels": [
+        1400,
+        1052
+      ],
+      "sha256": "12b5edf12548d6553c5a86fc14878f956a484ace65b81080a253cbe680ff0bd2",
+      "status": "PASS"
+    },
+    {
+      "path": "views/92_RoofFit_Female_clean.png",
+      "pixels": [
+        1400,
+        900
+      ],
+      "sha256": "58cd8d296079523115c38f464c8e22300cc5735fdab4870a0fabdaa9425ecca1",
+      "status": "PASS"
+    },
+    {
+      "path": "views/93_BearingCoupon.png",
+      "pixels": [
+        1400,
+        1052
+      ],
+      "sha256": "6019627e662a1c4ed6f8d4af491cde5f2dcd709f39eec1d5814da6540b738b0d",
+      "status": "PASS"
+    },
+    {
+      "path": "views/93_BearingCoupon_clean.png",
+      "pixels": [
+        1400,
+        900
+      ],
+      "sha256": "a2033b873da7698972b00fc0034beb23fe0b4f870b26cb2b69d740f78201c8cf",
+      "status": "PASS"
+    },
+    {
+      "path": "views/BR_Ferry_Van_R01_Preview.png",
+      "pixels": [
+        2200,
+        2690
+      ],
+      "sha256": "35f883bd26eee41fd87f83e7e920579c473ccad1efd5b88d19378e5ba372eb39",
+      "status": "PASS"
+    },
+    {
+      "path": "views/assembled.png",
+      "pixels": [
+        2200,
+        1232
+      ],
+      "sha256": "c869df31a297c1be67b32a2c8139c3293347e5b0dbb3e3b6def86a45a22c625e",
+      "status": "PASS"
+    },
+    {
+      "path": "views/assembled_clean.png",
+      "pixels": [
+        2200,
+        1080
+      ],
+      "sha256": "c4f3a4a651577e7af1b540b6819269458f3618c5801f6c04d840b2ff184a7d29",
+      "status": "PASS"
+    },
+    {
+      "path": "views/bearing_interface.png",
+      "pixels": [
+        1700,
+        1252
+      ],
+      "sha256": "039f5351fef4163dce8ac0807dde75cd42399bd9e3763af2260344c57f23b293",
+      "status": "PASS"
+    },
+    {
+      "path": "views/bearing_interface_clean.png",
+      "pixels": [
+        1700,
+        1100
+      ],
+      "sha256": "a84d828d87b75a3d6fe4b51ece39ba6fafcbf613666c5619e0948ec3bdcdfe57",
+      "status": "PASS"
+    },
+    {
+      "path": "views/brake_detail.png",
+      "pixels": [
+        1800,
+        1252
+      ],
+      "sha256": "7e166fc2d7ec80fc871d4569926111c218bd0881319c8fd1c92e983a6957b725",
+      "status": "PASS"
+    },
+    {
+      "path": "views/brake_detail_clean.png",
+      "pixels": [
+        1800,
+        1100
+      ],
+      "sha256": "5f855f3ec43dfc83137673c3e0ba8c6c55e856e45d2bb6f692d7ffcfe47e8f43",
+      "status": "PASS"
+    },
+    {
+      "path": "views/door_detail.png",
+      "pixels": [
+        1900,
+        1302
+      ],
+      "sha256": "1162716d2d65f8bdcbc4bc08e666753d46f28d0bae180f3bc6cba6224e46410d",
+      "status": "PASS"
+    },
+    {
+      "path": "views/door_detail_clean.png",
+      "pixels": [
+        1900,
+        1150
+      ],
+      "sha256": "71f427a6006081dc5205ff42acb1e27869179b7d289dc416c42046378c6d6bac",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_a.png",
+      "pixels": [
+        1200,
+        1452
+      ],
+      "sha256": "638d02dddc586faf3d35b0332055c54b0bdaecbc4a809dea5e856855b70c2715",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_a_clean.png",
+      "pixels": [
+        1200,
+        1300
+      ],
+      "sha256": "86f03c3bd7644bc86e0b0cf8da6a7552115638a5a7627f97acac591c51c143cd",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_b.png",
+      "pixels": [
+        1200,
+        1452
+      ],
+      "sha256": "bd7ba57afd03ea95efa761544a9a2376c903cbf81854e896ecfa53eea7ef9986",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_b_clean.png",
+      "pixels": [
+        1200,
+        1300
+      ],
+      "sha256": "10c96202b3857d83512895e33b88a3fb03d2b779831426f2d9a3df69b16f2666",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_detail.png",
+      "pixels": [
+        1700,
+        1352
+      ],
+      "sha256": "bc6fa8ad17fcfbe8240b71b2e525b0959ee4fcc4a1701f7b069aea72c4e62997",
+      "status": "PASS"
+    },
+    {
+      "path": "views/end_detail_clean.png",
+      "pixels": [
+        1700,
+        1200
+      ],
+      "sha256": "f52aac91364ecc752b05d25897c431203a9392e07e55ce25ab648677ccfb6ffd",
+      "status": "PASS"
+    },
+    {
+      "path": "views/exploded.png",
+      "pixels": [
+        2200,
+        1592
+      ],
+      "sha256": "3aabffd21e979ce1260a26d9f4c900eb4d4afd0bc6667efb4bd70c3f49268394",
+      "status": "PASS"
+    },
+    {
+      "path": "views/exploded_clean.png",
+      "pixels": [
+        2200,
+        1440
+      ],
+      "sha256": "f534f40a3132e1718c46f59cfeff780bc722220b31d2f255dc74db4f1e24e303",
+      "status": "PASS"
+    },
+    {
+      "path": "views/orthographic_views.png",
+      "pixels": [
+        2200,
+        2070
+      ],
+      "sha256": "6c7f0dc4ff52ac913b39de94e377c8cbcaabe3b46e1537f702aa1f48f34e34ce",
+      "status": "PASS"
+    },
+    {
+      "path": "views/photo_comparison.png",
+      "pixels": [
+        2200,
+        952
+      ],
+      "sha256": "6ee586edce3984a2c0e7bc61915f824c6fbd0c05e624d9ca6ac3d312a086e08f",
+      "status": "PASS"
+    },
+    {
+      "path": "views/photo_comparison_clean.png",
+      "pixels": [
+        2200,
+        800
+      ],
+      "sha256": "1ddf6cbcbb811e162d140df883a5fa00e9564fee71d0fde24e1e5558df308638",
+      "status": "PASS"
+    },
+    {
+      "path": "views/roof.png",
+      "pixels": [
+        2200,
+        892
+      ],
+      "sha256": "7d3068baee3d3a3622a8c6e408ba44dff1aeb55eb8edbe1142ede468b700dd0a",
+      "status": "PASS"
+    },
+    {
+      "path": "views/roof_clean.png",
+      "pixels": [
+        2200,
+        740
+      ],
+      "sha256": "447fe46c1a6854ee7357c346bf9a7ae7ba0010c0230d712bec1b85ce4f395905",
+      "status": "PASS"
+    },
+    {
+      "path": "views/roof_interface.png",
+      "pixels": [
+        2200,
+        1452
+      ],
+      "sha256": "2991b923bbd29b9e8205884d46bc1ade46f23311a5836422ee718c0bce900f13",
+      "status": "PASS"
+    },
+    {
+      "path": "views/roof_interface_clean.png",
+      "pixels": [
+        2200,
+        1300
+      ],
+      "sha256": "166545e8fc471d1e0d9fa510bf8aa350bc6b8fa47f276a69f7ab642393eb91f8",
+      "status": "PASS"
+    },
+    {
+      "path": "views/side_l.png",
+      "pixels": [
+        2200,
+        942
+      ],
+      "sha256": "0729015c54710234ec9ad747977f9c725e478524eaea99dc516772a9f11007a0",
+      "status": "PASS"
+    },
+    {
+      "path": "views/side_l_clean.png",
+      "pixels": [
+        2200,
+        790
+      ],
+      "sha256": "38ceb3760e2896fb10be613ee7f7d7772b69759a283c2d46d611d6ee49b0f61c",
+      "status": "PASS"
+    },
+    {
+      "path": "views/side_r.png",
+      "pixels": [
+        2200,
+        942
+      ],
+      "sha256": "3c5ff5e40e23eda33ea44a6d15ab3084f1ae5c8bb67c8031b82f58ade2c63392",
+      "status": "PASS"
+    },
+    {
+      "path": "views/side_r_clean.png",
+      "pixels": [
+        2200,
+        790
+      ],
+      "sha256": "109b458ae7a07d5fe1ae6d90ce854cb4519728a04d93ef503cd74f70dc21e360",
+      "status": "PASS"
+    },
+    {
+      "path": "views/suspension_detail.png",
+      "pixels": [
+        1800,
+        1252
+      ],
+      "sha256": "a94071f5d5f82c4363b7df03b3f61d2b956526a1dfd0a10aa40c46dc6364e426",
+      "status": "PASS"
+    },
+    {
+      "path": "views/suspension_detail_clean.png",
+      "pixels": [
+        1800,
+        1100
+      ],
+      "sha256": "1879295f1f43e82e6833a38bbfc56db38ec59d6153de6270ebcc232626fe4cca",
+      "status": "PASS"
+    },
+    {
+      "path": "views/trial_coupons.png",
+      "pixels": [
+        2200,
+        1610
+      ],
+      "sha256": "b1b36f9dd5b2582b5e2ad9e88bbe7a26b81523c069f9df5b1565efa7110970f1",
+      "status": "PASS"
+    },
+    {
+      "path": "views/underframe.png",
+      "pixels": [
+        2200,
+        932
+      ],
+      "sha256": "a9627d643acdf3608bd57a4b6836b3d4c89d83d5d7904f0dc4f14b1b71587417",
+      "status": "PASS"
+    },
+    {
+      "path": "views/underframe_clean.png",
+      "pixels": [
+        2200,
+        780
+      ],
+      "sha256": "fa33b0d13f1fe7b713936a9c5d14575b23438615dd8fee30572473e07deb9acd",
+      "status": "PASS"
+    },
+    {
+      "path": "views/underside.png",
+      "pixels": [
+        2200,
+        1252
+      ],
+      "sha256": "b9260689ef5cdc4864eab0f6d3e28eaecca00ba4572db0c530fd1f41616993e2",
+      "status": "PASS"
+    },
+    {
+      "path": "views/underside_clean.png",
+      "pixels": [
+        2200,
+        1100
+      ],
+      "sha256": "b59fce5600538395aa82090fefecb087411e25119b35be953bfb0ae225beaef5",
+      "status": "PASS"
+    }
+  ],
+  "latest_refresh": {
+    "changed_parts": [
+      "01_BodyShell",
+      "06_Solebar_L",
+      "06_Solebar_R",
+      "22_Handbrake_L",
+      "22_Handbrake_R"
+    ],
+    "refreshed_view_count": 15,
+    "retained_view_count": 5,
+    "retention_basis": "All visible component hashes of the bearing-interface and four coupon views remained identical; their previous 48-sample images were retained. The other 15 views were regenerated at 32 samples."
+  },
+  "limits": [
+    "The selected 28 June 1986 photograph establishes visible VJX/red-grey appearance, not actual traffic/loading/serviceability on that day.",
+    "Reverse side, ends and much underframe are unobserved on the selected wagon; inferred structure is identified in the prototype/feature records.",
+    "Paint shades and Nimbus Sans lettering are practical approximations. Unreadable small label/maintenance content is not reconstructed.",
+    "Livery is flat render/decal artwork, not raised printable relief. Interior colouring in exploded renderings is schematic, not an established prototype paint specification.",
+    "A rendering cannot replace native solid/mesh/interference/dimension checks; use the separate technical verification records.",
+    "The view review covers visible presentation at supplied image resolutions, not every microscopic surface or hidden feature.",
+    "No photographic background, generated illustration, geometry substitution, subdivision or geometric smoothing was used. Inspection/reference colours do not assert real material colour."
+  ],
+  "physical_status": "NOT RUN"
+}

@@ -1,0 +1,4021 @@
+[
+  {
+    "container": "D",
+    "parameter": "Aperture",
+    "value": "82.91338582677164 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "D",
+    "parameter": "BodyHeight",
+    "value": "50.83989501312336 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 3874 mm crown above railhead.",
+    "direct_expression_references": 25,
+    "sample_dependencies": [
+      [
+        "Fit",
+        "RoofCircleZ",
+        "D.BodyHeight - RoofRadius"
+      ],
+      [
+        "Fit",
+        "RoofEdgeZ",
+        "D.BodyHeight - RoofRise"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "BodyWidth",
+    "value": "35.826771653543304 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 2730 mm maximum body width including panel ribs.",
+    "direct_expression_references": 33,
+    "sample_dependencies": [
+      [
+        "Fit",
+        "SideSkinHalf",
+        "D.BodyWidth / 2 - RibDepth"
+      ],
+      [
+        "Panel_Right_B_Range",
+        "Width",
+        "D.BodyWidth - (Fit.FixedRoofWidth / 2 + Fit.JointGap)"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "BufferHeadDiameter",
+    "value": "5.997375328083989 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 457 mm hydraulic buffer head diameter.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "Buffer_HeadBack",
+        "Radius",
+        "D.BufferHeadDiameter / 2"
+      ],
+      [
+        "Buffer_CapLimit",
+        "Radius",
+        "D.BufferHeadDiameter / 2"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "BufferProjection",
+    "value": "8.136482939632545 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 620 mm headstock face to buffer face.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "Buffer_Plunger",
+        "Height",
+        "D.BufferProjection - 5 mm"
+      ],
+      [
+        "Buffer_HeadBack",
+        ".Placement.Base.x",
+        "D.BufferProjection - 0.7 mm"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "BufferSpacing",
+    "value": "22.965879265091864 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 1750 mm transverse buffer centres.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "End_A_BufferHole__1",
+        ".Placement.Base.y",
+        "-1 * D.BufferSpacing / 2"
+      ],
+      [
+        "End_A_BufferHole_1",
+        ".Placement.Base.y",
+        "1 * D.BufferSpacing / 2"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "BufferZ",
+    "value": "13.753280839895012 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 1048 mm buffer centre above railhead.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "End_A_BufferHole__1",
+        ".Placement.Base.z",
+        "D.BufferZ"
+      ],
+      [
+        "End_A_BufferHole_1",
+        ".Placement.Base.z",
+        "D.BufferZ"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "CentrePostWidth",
+    "value": "1.837270341207349 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C central 140 mm between two 6318 mm apertures.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "D",
+    "parameter": "ClearDoorHeight",
+    "value": "28.871391076115483 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 2200 mm vertical opening above floor.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "Fit",
+        "ShoulderZ",
+        "D.FloorZ + D.ClearDoorHeight - ShoulderDrop"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "FloorZ",
+    "value": "15.931758530183727 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 1214 mm top of floor above railhead.",
+    "direct_expression_references": 91,
+    "sample_dependencies": [
+      [
+        "Fit",
+        "DeckBottom",
+        "D.FloorZ - DeckThickness"
+      ],
+      [
+        "Fit",
+        "PanelBottomZ",
+        "D.FloorZ - PanelBottomOffset"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "HeadstockLength",
+    "value": "168.24146981627297 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 12820 mm between outer headstock faces.",
+    "direct_expression_references": 803,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Range",
+        ".Placement.Base.x",
+        "-D.HeadstockLength / 2 + Fit.FitGap"
+      ],
+      [
+        "Panel_Right_B_Range",
+        "Length",
+        "Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "InsideLength",
+    "value": "167.66404199475065 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "D",
+    "parameter": "InsideLengthDeduction",
+    "value": "0.5774278215223096 mm",
+    "group": "Editable dimensions",
+    "description": "12820 - 12776 mm; prototype end sheets differ from inward manufacturing reinforcement.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "D",
+    "parameter": "JournalSpacing",
+    "value": "27.16535433070866 mm",
+    "group": "Reference dimensions",
+    "description": "BR VG001C: 2070 mm between prototype journals. Evidence only; OO bearing positions use Fit.BearingCarrierGap.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "D",
+    "parameter": "OverallLength",
+    "value": "184.51443569553805 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "SocketMouthX",
+        "D.OverallLength / 2 - Fit.CouplingSetback"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "RoofLength",
+    "value": "173.28083989501312 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 20,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Placement.Base.x",
+        "-D.RoofLength / 2"
+      ],
+      [
+        "EnvelopeSolid",
+        "LengthFwd",
+        "D.RoofLength"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "RoofOverhang",
+    "value": "2.5196850393700787 mm",
+    "group": "Editable dimensions",
+    "description": "(13204 mm roof - 12820 mm headstocks)/2, BR VG001C.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "End_A_CapBridge__1",
+        "Length",
+        "D.RoofOverhang + 0.06 mm"
+      ],
+      [
+        "End_A_CapBridge_1",
+        "Length",
+        "D.RoofOverhang + 0.06 mm"
+      ]
+    ]
+  },
+  {
+    "container": "D",
+    "parameter": "Wheelbase",
+    "value": "118.11023622047243 mm",
+    "group": "Editable dimensions",
+    "description": "BR VG001C: 9000 mm between axle centres.",
+    "direct_expression_references": 300,
+    "sample_dependencies": [
+      [
+        "UF_SolebarOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom))"
+      ],
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "AxleDiameter",
+    "value": "2.0 mm",
+    "group": "Editable dimensions",
+    "description": "Published Alan Gibson axle diameter.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "WheelsetAxleA",
+        "Radius",
+        "Fit.AxleDiameter / 2"
+      ],
+      [
+        "WheelsetTipLA",
+        "Radius2",
+        "Fit.AxleDiameter / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "AxleLength",
+    "value": "26.0 mm",
+    "group": "Editable dimensions",
+    "description": "Alan Gibson 4009 OO plain discs: published 26-mm pinpoint axle.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "WheelsetAxleA",
+        ".Placement.Base.y",
+        "-Fit.AxleLength / 2 + 1.3 mm"
+      ],
+      [
+        "WheelsetAxleA",
+        "Height",
+        "Fit.AxleLength - 2.6 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "AxleZ",
+    "value": "6.0 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 234,
+    "sample_dependencies": [
+      [
+        "SM_CaseOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ],
+      [
+        "SM_CaseTaperBL",
+        ".Placement.Base.z",
+        "Fit.AxleZ"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BackToBack",
+    "value": "14.5 mm",
+    "group": "Editable dimensions",
+    "description": "OO envelope assumption; verify actual wheelset.",
+    "direct_expression_references": 40,
+    "sample_dependencies": [
+      [
+        "BrakeOuterBLI",
+        ".Placement.Base.y",
+        "-Fit.BackToBack / 2 - Fit.WheelWidth + 0.35 mm"
+      ],
+      [
+        "BrakeInnerBLI",
+        ".Placement.Base.y",
+        "-Fit.BackToBack / 2 - Fit.WheelWidth + 0.35 mm - 0.2 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BallastDepth",
+    "value": "3.0 mm",
+    "group": "Editable dimensions",
+    "description": "Internal ballast pocket depth.",
+    "direct_expression_references": 13,
+    "sample_dependencies": [
+      [
+        "BallastWellOuter",
+        "Height",
+        "Fit.BallastDepth"
+      ],
+      [
+        "BallastWellVoid",
+        "Height",
+        "Fit.BallastDepth + 0.2 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BallastLength",
+    "value": "52.0 mm",
+    "group": "Editable dimensions",
+    "description": "Internal secured ballast space length.",
+    "direct_expression_references": 18,
+    "sample_dependencies": [
+      [
+        "BallastWellOuter",
+        ".Placement.Base.x",
+        "-Fit.BallastLength / 2 - UFrame.BallastWall"
+      ],
+      [
+        "BallastWellOuter",
+        "Length",
+        "Fit.BallastLength + 2 * UFrame.BallastWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BallastWidth",
+    "value": "20.0 mm",
+    "group": "Editable dimensions",
+    "description": "Internal secured ballast space width.",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "BallastWellOuter",
+        ".Placement.Base.y",
+        "-Fit.BallastWidth / 2 - UFrame.BallastWall"
+      ],
+      [
+        "BallastWellOuter",
+        "Width",
+        "Fit.BallastWidth + 2 * UFrame.BallastWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BearingCarrierGap",
+    "value": "22.82 mm",
+    "group": "Editable dimensions",
+    "description": "Preserved inboard carrier gap; physical bearing/pinpoint seating unresolved.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "CarrierInnerY",
+        "Fit.BearingCarrierGap / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BearingSeatDepth",
+    "value": "2.6 mm",
+    "group": "Editable dimensions",
+    "description": "Preserved mesh-derived seat depth, awaiting physical bearing measurement.",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "SM_BearingSeatBL",
+        "Height",
+        "Fit.BearingSeatDepth + 0.05 mm"
+      ],
+      [
+        "SM_BearingSeatBR",
+        "Height",
+        "Fit.BearingSeatDepth + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BearingSeatDiameter",
+    "value": "2.2 mm",
+    "group": "Editable dimensions",
+    "description": "Preserved nominal source bore; 4M63F dimensions need measurement, coupon first.",
+    "direct_expression_references": 7,
+    "sample_dependencies": [
+      [
+        "SM_BearingSeatBL",
+        "Radius",
+        "Fit.BearingSeatDiameter / 2"
+      ],
+      [
+        "SM_BearingSeatBR",
+        "Radius",
+        "Fit.BearingSeatDiameter / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BrakeGap",
+    "value": "0.85 mm",
+    "group": "Editable dimensions",
+    "description": "Minimum intended radial shoe/tread gap; non-functional brake representation.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "BrakeOuterBLI",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.BrakeGap + 0.8 mm"
+      ],
+      [
+        "BrakeInnerBLI",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.BrakeGap"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "BufferBore",
+    "value": "2.2 mm",
+    "group": "Editable dimensions",
+    "description": "Preserved source buffer-shank bore; measure Lanarkshire BP08 mounting shank.",
+    "direct_expression_references": 5,
+    "sample_dependencies": [
+      [
+        "End_A_BufferHole__1",
+        "Radius",
+        "Fit.BufferBore / 2"
+      ],
+      [
+        "End_A_BufferHole_1",
+        "Radius",
+        "Fit.BufferBore / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingCeiling",
+    "value": "8.5 mm",
+    "group": "Editable dimensions",
+    "description": "NEM362 socket internal ceiling above railhead.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "DrawbarTopZ",
+        "Fit.CouplingCeiling + CouplingWall - Fit.FitGap"
+      ],
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.z",
+        "Fit.CouplingCeiling - Fit.CouplingHeight - UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingHeight",
+    "value": "1.75 mm",
+    "group": "Editable dimensions",
+    "description": "NEM362 maximum nominal socket clear height.",
+    "direct_expression_references": 5,
+    "sample_dependencies": [
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.z",
+        "Fit.CouplingCeiling - Fit.CouplingHeight - UFrame.CouplingWall"
+      ],
+      [
+        "CouplingSocketOuter",
+        "Height",
+        "Fit.CouplingHeight + 2 * UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingLength",
+    "value": "7.1 mm",
+    "group": "Editable dimensions",
+    "description": "NEM362 nominal socket sleeve length.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "CouplingArm",
+        "Length",
+        "UFrame.DrawbarLength - Fit.CouplingLength"
+      ],
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.x",
+        "UFrame.DrawbarLength - Fit.CouplingLength - UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingPivotInset",
+    "value": "17.0 mm",
+    "group": "Editable dimensions",
+    "description": "Pivot behind headstock; model assembly provision, not a prototype dimension.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "PivotX",
+        "D.HeadstockLength / 2 - Fit.CouplingPivotInset"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingSetback",
+    "value": "7.5 mm",
+    "group": "Editable dimensions",
+    "description": "Nominal buffer-face to socket mouth; adjustable for chosen coupling.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "SocketMouthX",
+        "D.OverallLength / 2 - Fit.CouplingSetback"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingSwing",
+    "value": "15.0 deg",
+    "group": "Verification inputs",
+    "description": "Each-way limit consumed by the CAD sweep; actual angle is AssemblyControls.CouplingAngleA/B.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "CouplingWidth",
+    "value": "3.2 mm",
+    "group": "Editable dimensions",
+    "description": "NEM362 maximum nominal H0 socket clear width; physical clip fit untested.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.y",
+        "-Fit.CouplingWidth / 2 - UFrame.CouplingWall"
+      ],
+      [
+        "CouplingSocketOuter",
+        "Width",
+        "Fit.CouplingWidth + 2 * UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "DeckBottom",
+    "value": "14.131758530183726 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 38,
+    "sample_dependencies": [
+      [
+        "UFrame",
+        "ModuleTopZ",
+        "Fit.DeckBottom"
+      ],
+      [
+        "UF_Deck",
+        ".Placement.Base.z",
+        "Fit.DeckBottom"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "DeckThickness",
+    "value": "1.8 mm",
+    "group": "Editable dimensions",
+    "description": "Flat deck; top stays at D.FloorZ.",
+    "direct_expression_references": 15,
+    "sample_dependencies": [
+      [
+        "UF_Deck",
+        "Height",
+        "Fit.DeckThickness"
+      ],
+      [
+        "UF_EndMountHolem1m1",
+        "Height",
+        "Fit.DeckThickness + 6 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "DeckWidth",
+    "value": "31.626771653543308 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 77,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_A_CrossChannel1",
+        "LengthFwd",
+        "Fit.DeckWidth"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "EndWall",
+    "value": "1.4 mm",
+    "group": "Editable dimensions",
+    "description": "Inward end-sheet reinforcement; prototype sheet is thinner.",
+    "direct_expression_references": 37,
+    "sample_dependencies": [
+      [
+        "End_A_Slice",
+        ".Placement.Base.x",
+        "D.HeadstockLength / 2 - Fit.EndWall"
+      ],
+      [
+        "End_A_Slice",
+        "Length",
+        "Fit.EndWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "FitGap",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Clearance per mating face; validate coupon.",
+    "direct_expression_references": 720,
+    "sample_dependencies": [
+      [
+        "EndInsetSection",
+        "Value",
+        "-(Fit.PanelWall + Fit.FitGap)"
+      ],
+      [
+        "Panel_Right_B_Range",
+        ".Placement.Base.x",
+        "-D.HeadstockLength / 2 + Fit.FitGap"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "FixedRoofWidth",
+    "value": "26.8 mm",
+    "group": "Editable dimensions",
+    "description": "Approximate end drawing scaling (about 26.5-27.6 mm); junction width remains inferred.",
+    "direct_expression_references": 36,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G2_2_X",
+        "Fit.FixedRoofWidth / 2"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G3_1_X",
+        "Fit.FixedRoofWidth / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "FlangeDepth",
+    "value": "0.65 mm",
+    "group": "Editable dimensions",
+    "description": "Conservative flange-envelope assumption; measure purchased wheelset.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "WheelFlangeAm1",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.FlangeDepth"
+      ],
+      [
+        "WheelFlangeA1",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.FlangeDepth"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "JointGap",
+    "value": "0.25 mm",
+    "group": "Editable dimensions",
+    "description": "Visible panel/roof seam clearance.",
+    "direct_expression_references": 701,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Range",
+        ".Placement.Base.y",
+        "Fit.FixedRoofWidth / 2 + Fit.JointGap"
+      ],
+      [
+        "Panel_Right_B_Range",
+        "Length",
+        "Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "M16Clearance",
+    "value": "1.8 mm",
+    "group": "Editable dimensions",
+    "description": "Suspension-module fixing hole; drill after printing.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "SM_FixHoleBLm1",
+        "Radius",
+        "Fit.M16Clearance / 2"
+      ],
+      [
+        "UF_SuspensionHoleBLm1",
+        "Radius",
+        "Fit.M16Clearance / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "M2Clearance",
+    "value": "2.2 mm",
+    "group": "Editable dimensions",
+    "description": "Clearance hole; fit coupon and chase after printing.",
+    "direct_expression_references": 15,
+    "sample_dependencies": [
+      [
+        "End_A_DeckScrew__1",
+        "Radius",
+        "Fit.M2Clearance / 2"
+      ],
+      [
+        "End_A_DeckScrew_1",
+        "Radius",
+        "Fit.M2Clearance / 2"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "MinimumRadius",
+    "value": "571.5 mm",
+    "group": "Verification inputs",
+    "description": "Chosen fourth-radius CAD comparison, consumed by curve analysis; no physical running claim.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "PanelBottomOffset",
+    "value": "0.6 mm",
+    "group": "Editable dimensions",
+    "description": "Panel lower edge below nominal floor, drawing-scaled/inferred.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "PanelBottomZ",
+    "value": "15.331758530183727 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 694,
+    "sample_dependencies": [
+      [
+        "BodyDetails",
+        "FastenerRowPitch",
+        "(Fit.ShoulderZ - Fit.PanelBottomZ - 2 * FastenerEndInset) / 14"
+      ],
+      [
+        "Panel_Right_B_Range",
+        ".Placement.Base.z",
+        "Fit.PanelBottomZ"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "PanelSplit",
+    "value": "0.0 mm",
+    "group": "Editable dimensions",
+    "description": "Moves centre seam longitudinally; both panel lengths and ribs follow.",
+    "direct_expression_references": 687,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Range",
+        "Length",
+        "Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)"
+      ],
+      [
+        "Panel_Right_B_Rib1_Section",
+        "Nodes",
+        "list(vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "PanelWall",
+    "value": "1.4 mm",
+    "group": "Editable dimensions",
+    "description": "Inward wall retained for broad-panel stability; deliberate printing adjustment, awaiting resin trials.",
+    "direct_expression_references": 14,
+    "sample_dependencies": [
+      [
+        "PanelWallBand",
+        "Value",
+        "-Fit.PanelWall"
+      ],
+      [
+        "EndInsetSection",
+        "Value",
+        "-(Fit.PanelWall + Fit.FitGap)"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RibDepth",
+    "value": "0.5 mm",
+    "group": "Editable dimensions",
+    "description": "Maximum rib/fastener projection, included within D.BodyWidth. R02 rib face sits behind the fastener relief.",
+    "direct_expression_references": 18,
+    "sample_dependencies": [
+      [
+        "BodyDetails",
+        "RibFaceProjection",
+        "Fit.RibDepth - FastenerRelief"
+      ],
+      [
+        "R02_SealBeadBand",
+        "Value",
+        "Fit.RibDepth"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RibLip",
+    "value": "0.22 mm",
+    "group": "Editable dimensions",
+    "description": "Hat-section flange extension on each side of the rib face; drives every rib section.",
+    "direct_expression_references": 20,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Rib1_Section",
+        "Nodes",
+        "list(vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm))"
+      ],
+      [
+        "Panel_Right_B_Rib2_Section",
+        "Nodes",
+        "list(vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 2 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RibWidth",
+    "value": "0.72 mm",
+    "group": "Editable dimensions",
+    "description": "Main rib face width; photographic estimate reduced from source 1.196 mm.",
+    "direct_expression_references": 621,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Rib1_Section",
+        "Nodes",
+        "list(vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm))"
+      ],
+      [
+        "Panel_Right_B_Rib1_Head_00_L",
+        ".LinkPlacement.Base.x",
+        "-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -1 * (Fit.RibWidth / 2 - BodyDetails.FastenerDiameter / 2 - 0.02 mm)"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RoofCircleZ",
+    "value": "27.810825245681496 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "RoofEdgeZ",
+    "value": "46.53989501312336 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 31,
+    "sample_dependencies": [
+      [
+        "BodyDetails",
+        "OperatingRodTopZ",
+        "Fit.RoofEdgeZ - OperatingRodUpperDrop"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G2_2_Y",
+        "Fit.RoofEdgeZ"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RoofRadius",
+    "value": "23.029069767441865 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G3_Radius",
+        "Fit.RoofRadius"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RoofRise",
+    "value": "4.3 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-estimated crown-to-black-roof-eave rise, about3.8-4.8 mm; native circular surface.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "Roof_LocatorBlank__1__1",
+        "Height",
+        "Fit.RoofRise + 2.2 mm"
+      ],
+      [
+        "Roof_LocatorBlank__1_1",
+        "Height",
+        "Fit.RoofRise + 2.2 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "RoofWall",
+    "value": "1.4 mm",
+    "group": "Editable dimensions",
+    "description": "Radial roof shell wall.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "RoofWallBand",
+        "Value",
+        "-Fit.RoofWall"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderDeltaY",
+    "value": "-1.6133858267716512 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderDeltaZ",
+    "value": "5.4367454068241585 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderDrop",
+    "value": "3.7 mm",
+    "group": "Editable dimensions",
+    "description": "Inferred drop below the clear-opening upper datum to the vertical panel tangent; approximately\u00b10.7 mm. Opening height and visible bend are different features.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderRound",
+    "value": "2.4 mm",
+    "group": "Editable dimensions",
+    "description": "Inferred bend radius at vertical-to-sloping panel transition.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G1_Radius",
+        "Fit.ShoulderRound"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G5_Radius",
+        "Fit.ShoulderRound"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderTangentY",
+    "value": "16.80906579443984 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G1_2_X",
+        "Fit.ShoulderTangentY"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G2_1_X",
+        "Fit.ShoulderTangentY"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderTangentZ",
+    "value": "42.695485454578446 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G1_2_Y",
+        "Fit.ShoulderTangentZ"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G2_1_Y",
+        "Fit.ShoulderTangentZ"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "ShoulderZ",
+    "value": "41.103149606299205 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 42,
+    "sample_dependencies": [
+      [
+        "BodyDetails",
+        "FastenerRowPitch",
+        "(Fit.ShoulderZ - Fit.PanelBottomZ - 2 * FastenerEndInset) / 14"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G0_2_Y",
+        "Fit.ShoulderZ"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "SideSkinHalf",
+    "value": "17.413385826771652 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 675,
+    "sample_dependencies": [
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G0_1_X",
+        "Fit.SideSkinHalf"
+      ],
+      [
+        "WagonEnvelopeSection",
+        ".Constraints.G0_2_X",
+        "Fit.SideSkinHalf"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "WheelDiameter",
+    "value": "12.0 mm",
+    "group": "Editable dimensions",
+    "description": "Selected 12-mm plain disc wheelset; prototype 920/76.2=12.07349 mm.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "BrakeOuterBLI",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.BrakeGap + 0.8 mm"
+      ],
+      [
+        "BrakeInnerBLI",
+        "Radius",
+        "Fit.WheelDiameter / 2 + Fit.BrakeGap"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "WheelWidth",
+    "value": "2.4 mm",
+    "group": "Editable dimensions",
+    "description": "Conservative wheel-envelope assumption; measure purchased wheelset.",
+    "direct_expression_references": 50,
+    "sample_dependencies": [
+      [
+        "BrakeOuterBLI",
+        ".Placement.Base.y",
+        "-Fit.BackToBack / 2 - Fit.WheelWidth + 0.35 mm"
+      ],
+      [
+        "BrakeOuterBLI",
+        "Height",
+        "Fit.WheelWidth - 1 mm"
+      ]
+    ]
+  },
+  {
+    "container": "Fit",
+    "parameter": "WireBore",
+    "value": "0.6 mm",
+    "group": "Editable dimensions",
+    "description": "For nominal0.5 mm lock rods/handrails; drill/ream after printing.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "End_A_WireHole__1_0",
+        "Radius",
+        "Fit.WireBore / 2"
+      ],
+      [
+        "End_A_WireHole__1_1",
+        "Radius",
+        "Fit.WireBore / 2"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "CapRecessDepth",
+    "value": "0.7 mm",
+    "group": "Editable dimensions",
+    "description": "Deeper blind recess, inferred. Maintain material behind it.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "End_A_CapRecessProfile",
+        "Nodes",
+        "list(vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight))"
+      ],
+      [
+        "End_A_CapRecess",
+        "LengthFwd",
+        "BodyDetails.CapRecessDepth + 0.1 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "CapRecessHeight",
+    "value": "3.0 mm",
+    "group": "Editable dimensions",
+    "description": "Drawing/photo estimate of cap opening/recess height.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CapRecessProfile",
+        "Nodes",
+        "list(vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight))"
+      ],
+      [
+        "End_B_CapRecessProfile",
+        "Nodes",
+        "list(vector(-D.RoofLength / 2 - 0.1 mm; -BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(-D.RoofLength / 2 - 0.1 mm; BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(-D.RoofLength / 2 - 0.1 mm; BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight); vector(-D.RoofLength / 2 - 0.1 mm; -BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "CapRecessWidth",
+    "value": "12.0 mm",
+    "group": "Editable dimensions",
+    "description": "BR end drawing outline; blind trapezoid retained because photograph does not establish through depth.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CapRecessProfile",
+        "Nodes",
+        "list(vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight); vector(D.RoofLength / 2 - BodyDetails.CapRecessDepth; -BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight))"
+      ],
+      [
+        "End_B_CapRecessProfile",
+        "Nodes",
+        "list(vector(-D.RoofLength / 2 - 0.1 mm; -BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(-D.RoofLength / 2 - 0.1 mm; BodyDetails.CapRecessWidth / 2; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm); vector(-D.RoofLength / 2 - 0.1 mm; BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight); vector(-D.RoofLength / 2 - 0.1 mm; -BodyDetails.CapRecessWidth * 0.4333333333; D.BodyHeight - BodyDetails.EndCapHeight + 0.55 mm + BodyDetails.CapRecessHeight))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "CentreSealWidth",
+    "value": "0.9 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-scaled width of each silver centre-edge treatment, approximately0.75-1.0 mm.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Edge_Last",
+        ".Placement.Base.x",
+        "Fit.PanelSplit - Fit.JointGap / 2 - BodyDetails.CentreSealWidth"
+      ],
+      [
+        "Panel_Right_B_Edge_Last",
+        "Length",
+        "BodyDetails.CentreSealWidth"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCapHeight",
+    "value": "5.6 mm",
+    "group": "Editable dimensions",
+    "description": "Photo/drawing-estimated arched cap height including its bottom framing; separate from roof skin rise.",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "End_A_CapRange",
+        ".Placement.Base.z",
+        "D.BodyHeight - BodyDetails.EndCapHeight"
+      ],
+      [
+        "End_A_CapRange",
+        "Height",
+        "BodyDetails.EndCapHeight"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCapThickness",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Inward print thickness of arched end cap; cap outer face defines roof extremity.",
+    "direct_expression_references": 9,
+    "sample_dependencies": [
+      [
+        "Roof_CentralRange",
+        ".Placement.Base.x",
+        "-D.RoofLength / 2 + BodyDetails.EndCapThickness + Fit.FitGap"
+      ],
+      [
+        "Roof_CentralRange",
+        "Length",
+        "D.RoofLength - 2 * (BodyDetails.EndCapThickness + Fit.FitGap)"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndChannelDepth",
+    "value": "1.05 mm",
+    "group": "Editable dimensions",
+    "description": "Photographic estimate; external framing depth.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "End_A_Upright__1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ],
+      [
+        "End_A_Upright_1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndChannelWall",
+    "value": "0.25 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial outer T-flange thickness; supports the drawing-traced broad face. Not a measured prototype gauge.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "End_A_Upright__1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ],
+      [
+        "End_A_Upright_1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndChannelWeb",
+    "value": "0.45 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial central supporting web; section depth remains inferred.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "End_A_Upright__1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ],
+      [
+        "End_A_Upright_1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndChannelWidth",
+    "value": "3.4 mm",
+    "group": "Editable dimensions",
+    "description": "BR end-elevation trace of broad outer upright flange, about3.4-3.5 mm OO.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "End_A_Upright__1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ],
+      [
+        "End_A_Upright_1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossDepth",
+    "value": "0.7 mm",
+    "group": "Editable dimensions",
+    "description": "Inferred shallow channel projection behind the broad upright flanges.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_A_CrossChannel2_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossLowerOffset",
+    "value": "2.27 mm",
+    "group": "Editable dimensions",
+    "description": "Lowest cross-channel centre above floor; traced18.2 mm ARL at baseline.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_B_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossSecondOffset",
+    "value": "7.67 mm",
+    "group": "Editable dimensions",
+    "description": "Second cross-channel centre above floor; traced23.6 mm ARL.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel2_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_B_CrossChannel2_Section",
+        "Nodes",
+        "list(vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossSmallHeight",
+    "value": "0.72 mm",
+    "group": "Editable dimensions",
+    "description": "Drawing-scaled lower cross-channel face height; approximate.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_A_CrossChannel2_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossThirdOffset",
+    "value": "14.17 mm",
+    "group": "Editable dimensions",
+    "description": "Third cross-channel centre above floor; traced30.1 mm ARL.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel3_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_B_CrossChannel3_Section",
+        "Nodes",
+        "list(vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2); vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossThirdOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossUpperHeight",
+    "value": "1.6 mm",
+    "group": "Editable dimensions",
+    "description": "Drawing-scaled upper cross-channel face height; approximate.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel4_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2))"
+      ],
+      [
+        "End_B_CrossChannel4_Section",
+        "Nodes",
+        "list(vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossUpperOffset",
+    "value": "21.27 mm",
+    "group": "Editable dimensions",
+    "description": "Upper cross-channel centre above floor; traced37.2 mm ARL.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel4_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2))"
+      ],
+      [
+        "End_B_CrossChannel4_Section",
+        "Nodes",
+        "list(vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + -BodyDetails.EndCrossUpperHeight / 2 + BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2 - BodyDetails.EndCrossWall); vector(-1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2); vector(-1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossUpperOffset + BodyDetails.EndCrossUpperHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndCrossWall",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial channel edge/web thickness; confirm with comparison coupon and paint.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "End_A_CrossChannel1_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossLowerOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ],
+      [
+        "End_A_CrossChannel2_Section",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + -BodyDetails.EndCrossSmallHeight / 2 + BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossWall); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2 - BodyDetails.EndCrossWall); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndCrossDepth); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2); vector(1 * (D.HeadstockLength / 2 + -0.05 mm); -Fit.DeckWidth / 2; D.FloorZ + BodyDetails.EndCrossSecondOffset + BodyDetails.EndCrossSmallHeight / 2))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "EndUprightCentre",
+    "value": "8.0 mm",
+    "group": "Editable dimensions",
+    "description": "BR end-elevation trace: broad upright flange centres approximately +/-8.0 mm.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "End_A_Upright__1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); -1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ],
+      [
+        "End_A_Upright_1_TSection",
+        "Nodes",
+        "list(vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + -BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWidth / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + BodyDetails.EndChannelDepth - BodyDetails.EndChannelWall); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm); vector(1 * (D.HeadstockLength / 2 + -0.06 mm); 1 * BodyDetails.EndUprightCentre + BodyDetails.EndChannelWeb / 2; 11.6 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "FastenerDiameter",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Visible photo marks about0.10-0.20 mm at OO; R03 resin trial at upper estimate, not a dimensioned head size.",
+    "direct_expression_references": 601,
+    "sample_dependencies": [
+      [
+        "R02_RibFastenerDefinition",
+        "Radius",
+        "BodyDetails.FastenerDiameter / 2"
+      ],
+      [
+        "Panel_Right_B_Rib1_Head_00_L",
+        ".LinkPlacement.Base.x",
+        "-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -1 * (Fit.RibWidth / 2 - BodyDetails.FastenerDiameter / 2 - 0.02 mm)"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "FastenerEndInset",
+    "value": "1.25 mm",
+    "group": "Editable dimensions",
+    "description": "Fifteen paired rows distributed between rib ends; photographic pattern, partly obscured.",
+    "direct_expression_references": 600,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Rib1_Head_00_L",
+        ".LinkPlacement.Base.z",
+        "Fit.PanelBottomZ + BodyDetails.FastenerEndInset + 0 * BodyDetails.FastenerRowPitch"
+      ],
+      [
+        "Panel_Right_B_Rib1_Head_00_R",
+        ".LinkPlacement.Base.z",
+        "Fit.PanelBottomZ + BodyDetails.FastenerEndInset + 0 * BodyDetails.FastenerRowPitch"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "FastenerRelief",
+    "value": "0.1 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial relief above rib face; subtracted from face projection to preserve overall width.",
+    "direct_expression_references": 9,
+    "sample_dependencies": [
+      [
+        "R02_RibFastenerDefinition",
+        "Height",
+        "BodyDetails.FastenerRelief + 0.03 mm"
+      ],
+      [
+        "Panel_Right_B_RunnerEdge_0",
+        "Width",
+        "BodyDetails.FastenerRelief + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "FastenerRowPitch",
+    "value": "1.6622422197225342 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 600,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Rib1_Head_00_L",
+        ".LinkPlacement.Base.z",
+        "Fit.PanelBottomZ + BodyDetails.FastenerEndInset + 0 * BodyDetails.FastenerRowPitch"
+      ],
+      [
+        "Panel_Right_B_Rib1_Head_00_R",
+        ".LinkPlacement.Base.z",
+        "Fit.PanelBottomZ + BodyDetails.FastenerEndInset + 0 * BodyDetails.FastenerRowPitch"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "GrabRailLength",
+    "value": "10.8 mm",
+    "group": "Editable dimensions",
+    "description": "Photographic approximate vertical grab length; separate wire fitting.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "End_A_GrabLug__1_1",
+        ".Placement.Base.z",
+        "D.FloorZ + 1.5 mm + BodyDetails.GrabRailLength - 0.55 mm"
+      ],
+      [
+        "End_A_GrabBore__1_1",
+        ".Placement.Base.z",
+        "D.FloorZ + 1.5 mm + BodyDetails.GrabRailLength"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "GrabRailStandOff",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Wire grab stand-off from outer headstock/end-sheet plane.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "Metal_GrabStem_A_L",
+        ".Placement.Base.x",
+        "1 * (D.HeadstockLength / 2 + BodyDetails.GrabRailStandOff)"
+      ],
+      [
+        "Metal_GrabReturn_A_L_0",
+        "Height",
+        "BodyDetails.GrabRailStandOff + 0.35 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "MetalWireDiameter",
+    "value": "0.5 mm",
+    "group": "Editable dimensions",
+    "description": "Chosen bent metal wire, unprinted; validate0.60 mm mounting bores.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "Metal_OperatingRod_A_L",
+        "Radius",
+        "BodyDetails.MetalWireDiameter / 2"
+      ],
+      [
+        "Metal_GrabStem_A_L",
+        "Radius",
+        "BodyDetails.MetalWireDiameter / 2"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "OperatingRodBottomZ",
+    "value": "21.031758530183726 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 28,
+    "sample_dependencies": [
+      [
+        "End_A_WireBracket__1_0",
+        ".Placement.Base.z",
+        "BodyDetails.OperatingRodBottomZ"
+      ],
+      [
+        "End_A_WireHole__1_0",
+        ".Placement.Base.z",
+        "BodyDetails.OperatingRodBottomZ - 0.15 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "OperatingRodLowerOffset",
+    "value": "5.1 mm",
+    "group": "Editable dimensions",
+    "description": "Rod lower point above floor; approximately21.0 mm ARL.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "OperatingRodTopZ",
+    "value": "44.53989501312336 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "End_A_WireBracket__1_2",
+        ".Placement.Base.z",
+        "BodyDetails.OperatingRodTopZ - 1.6 mm"
+      ],
+      [
+        "End_A_WireHole__1_2",
+        ".Placement.Base.z",
+        "BodyDetails.OperatingRodTopZ - 1.6 mm - 0.15 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "OperatingRodUpperDrop",
+    "value": "2.0 mm",
+    "group": "Editable dimensions",
+    "description": "Rod top below fixed-roof eave; approximately44.5 mm ARL.",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "OperatingRodY",
+    "value": "12.2 mm",
+    "group": "Editable dimensions",
+    "description": "BR end-elevation trace of long operating rod stations.",
+    "direct_expression_references": 36,
+    "sample_dependencies": [
+      [
+        "End_A_WireBracket__1_0",
+        ".Placement.Base.y",
+        "-1 * BodyDetails.OperatingRodY - 0.6 mm"
+      ],
+      [
+        "End_A_WireHole__1_0",
+        ".Placement.Base.y",
+        "-1 * BodyDetails.OperatingRodY"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "PanelFootDepth",
+    "value": "2.2 mm",
+    "group": "Editable dimensions",
+    "description": "Internal panel assembly foot inward reach.",
+    "direct_expression_references": 18,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_InternalFoot1",
+        ".Placement.Base.y",
+        "Fit.SideSkinHalf - Fit.PanelWall - BodyDetails.PanelFootDepth"
+      ],
+      [
+        "Panel_Right_B_InternalFoot1",
+        "Width",
+        "BodyDetails.PanelFootDepth + 0.15 mm"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "PanelFootHeight",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Assembly feet rest on chassis floor; glue fixed closed.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_InternalFoot1",
+        "Height",
+        "BodyDetails.PanelFootHeight"
+      ],
+      [
+        "Panel_Right_B_InternalFoot3",
+        "Height",
+        "BodyDetails.PanelFootHeight"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "PanelFootWidth",
+    "value": "4.0 mm",
+    "group": "Editable dimensions",
+    "description": "Internal panel assembly foot length.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_InternalFoot1",
+        ".Placement.Base.x",
+        "-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 - BodyDetails.PanelFootWidth / 2"
+      ],
+      [
+        "Panel_Right_B_InternalFoot1",
+        "Length",
+        "BodyDetails.PanelFootWidth"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RibFaceProjection",
+    "value": "0.4 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 643,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_Rib1_Section",
+        "Nodes",
+        "list(vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2 - Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + -Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + 0.1 mm); Fit.PanelBottomZ + 0.6 mm); vector(-D.HeadstockLength / 2 + Fit.FitGap + (Fit.PanelSplit - Fit.JointGap / 2 - (-D.HeadstockLength / 2 + Fit.FitGap)) * 1 / 6 + Fit.RibWidth / 2 + Fit.RibLip; 1 * (Fit.SideSkinHalf + -0.06 mm); Fit.PanelBottomZ + 0.6 mm))"
+      ],
+      [
+        "Panel_Right_B_Rib1_Head_00_L",
+        ".LinkPlacement.Base.y",
+        "1 * (Fit.SideSkinHalf + BodyDetails.RibFaceProjection - 0.03 mm)"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RoofKeySize",
+    "value": "1.8 mm",
+    "group": "Editable dimensions",
+    "description": "Square roof locator size.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "Roof_LocatorBlank__1__1",
+        ".Placement.Base.x",
+        "-1 * (D.HeadstockLength / 2 - 4.6 mm) - BodyDetails.RoofKeySize / 2"
+      ],
+      [
+        "Roof_LocatorBlank__1__1",
+        ".Placement.Base.y",
+        "-1 * 8 mm - BodyDetails.RoofKeySize / 2"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RunnerFaceHeight",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "R03 finer visible runner edge; printed relief above retained lower rail.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_RunnerEdge_0",
+        "Height",
+        "BodyDetails.RunnerFaceHeight"
+      ],
+      [
+        "Panel_Right_B_RunnerEdge_1",
+        "Height",
+        "BodyDetails.RunnerFaceHeight"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RunnerStep",
+    "value": "0.35 mm",
+    "group": "Editable dimensions",
+    "description": "R03 spacing of lower runner edges: gives0.15 mm visible recess at baseline; trial allowance for separation after painting.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_RunnerEdge_0",
+        ".Placement.Base.z",
+        "Fit.PanelBottomZ + 0 * BodyDetails.RunnerStep"
+      ],
+      [
+        "Panel_Right_B_RunnerEdge_1",
+        ".Placement.Base.z",
+        "Fit.PanelBottomZ + 1 * BodyDetails.RunnerStep"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RunnerStopHeight",
+    "value": "0.85 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-scaled local runner-stop block height; approximate.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_RunnerStop_0",
+        "Height",
+        "BodyDetails.RunnerStopHeight"
+      ],
+      [
+        "Panel_Right_B_RunnerStop_1",
+        "Height",
+        "BodyDetails.RunnerStopHeight"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "RunnerStopWidth",
+    "value": "1.1 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-scaled local runner-stop block length; approximate.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_RunnerStop_0",
+        "Length",
+        "BodyDetails.RunnerStopWidth"
+      ],
+      [
+        "Panel_Right_B_RunnerStop_1",
+        ".Placement.Base.x",
+        "Fit.PanelSplit - Fit.JointGap / 2 - 2 mm - BodyDetails.RunnerStopWidth"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "SealBeadWidth",
+    "value": "0.18 mm",
+    "group": "Editable dimensions",
+    "description": "R03 finer raised lip at centre joint; resin trial manufacturing representation.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_CentreBeadRange",
+        ".Placement.Base.x",
+        "Fit.PanelSplit - Fit.JointGap / 2 - BodyDetails.SealBeadWidth - 0.04 mm"
+      ],
+      [
+        "Panel_Right_B_CentreBeadRange",
+        "Length",
+        "BodyDetails.SealBeadWidth"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "SealProjection",
+    "value": "0.45 mm",
+    "group": "Editable dimensions",
+    "description": "Seal face projection from panel skin, within the accepted maximum rib/body width.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "R02_CentreSealBand",
+        "Value",
+        "BodyDetails.SealProjection"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "SealRoofClearance",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Clearance from the added curved seal/bead to the retained fixed-roof eave lip; concealed assembly allowance.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_CentreSealRange",
+        ".Placement.Base.y",
+        "Fit.FixedRoofWidth / 2 + 0.45 mm + BodyDetails.SealRoofClearance"
+      ],
+      [
+        "Panel_Right_B_CentreSealRange",
+        "Width",
+        "D.BodyWidth - (Fit.FixedRoofWidth / 2 + 0.45 mm + BodyDetails.SealRoofClearance)"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "ShoulderBeadHeight",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial vertical depth of the shoulder crease strip.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "Panel_Right_B_CreaseRange",
+        "Height",
+        "BodyDetails.ShoulderBeadHeight"
+      ],
+      [
+        "Panel_Right_A_CreaseRange",
+        "Height",
+        "BodyDetails.ShoulderBeadHeight"
+      ]
+    ]
+  },
+  {
+    "container": "BodyDetails",
+    "parameter": "ShoulderBeadRelief",
+    "value": "0.1 mm",
+    "group": "Editable dimensions",
+    "description": "Shallow longitudinal shoulder crease; manufacturing representation of photographed fold line.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "R02_ShoulderCreaseBand",
+        "Value",
+        "BodyDetails.ShoulderBeadRelief"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxBoltCircle",
+    "value": "1.42 mm",
+    "group": "Editable dimensions",
+    "description": "Source-derived cover fastener pitch radius; prototype heads not photograph-resolved.",
+    "direct_expression_references": 48,
+    "sample_dependencies": [
+      [
+        "SM_CoverFastenerBL0",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 + UFrame.AxleboxBoltCircle * 1"
+      ],
+      [
+        "SM_CoverFastenerBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.AxleboxBoltCircle * 0"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxBoltRadius",
+    "value": "0.12 mm",
+    "group": "Editable dimensions",
+    "description": "Six source-derived cover heads: R03 trial diameter0.24mm, reduced from R02 diameter0.32mm. Prototype size remains unresolved.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "SM_CoverFastenerBL0",
+        "Radius",
+        "UFrame.AxleboxBoltRadius"
+      ],
+      [
+        "SM_CoverFastenerBL1",
+        "Radius",
+        "UFrame.AxleboxBoltRadius"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxBoltRelief",
+    "value": "0.1 mm",
+    "group": "Editable dimensions",
+    "description": "R03 exposed cover-head relief above the cap face, with0.05mm native overlap retained. Trial printing allowance, not measured prototype relief.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "SM_CoverFastenerBL0",
+        "Height",
+        "UFrame.AxleboxBoltRelief + 0.05 mm"
+      ],
+      [
+        "SM_CoverFastenerBL1",
+        "Height",
+        "UFrame.AxleboxBoltRelief + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxDepth",
+    "value": "4.2 mm",
+    "group": "Editable dimensions",
+    "description": "Inboard seat face to cosmetic axlebox face, inferred/adjusted.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseRearBL",
+        "LengthFwd",
+        "UFrame.AxleboxDepth - UFrame.CaseNoseLength + 0.05 mm"
+      ],
+      [
+        "SM_CaseRearBR",
+        "LengthFwd",
+        "UFrame.AxleboxDepth - UFrame.CaseNoseLength + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxHeight",
+    "value": "4.6 mm",
+    "group": "Editable dimensions",
+    "description": "Case height centred on axle; inferred.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ],
+      [
+        "SM_CaseOutlineBR",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "AxleboxWidth",
+    "value": "5.6 mm",
+    "group": "Editable dimensions",
+    "description": "Axlebox main case length in X; inferred.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ],
+      [
+        "SM_CaseOutlineBR",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "BallastLidThickness",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Removable cover, two M2 screws.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "BallastCoverPlate",
+        "Height",
+        "UFrame.BallastLidThickness"
+      ],
+      [
+        "BallastCoverLugm1",
+        "Height",
+        "UFrame.BallastLidThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "BallastScrewOffset",
+    "value": "4.0 mm",
+    "group": "Editable dimensions",
+    "description": "Screw beyond nominal ballast pocket end.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "BallastLugm1",
+        ".Placement.Base.x",
+        "-1 * (Fit.BallastLength / 2 + UFrame.BallastScrewOffset) - 4 mm"
+      ],
+      [
+        "BallastCoverLugm1",
+        ".Placement.Base.x",
+        "-1 * (Fit.BallastLength / 2 + UFrame.BallastScrewOffset) - 4 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "BallastWall",
+    "value": "1.0 mm",
+    "group": "Editable dimensions",
+    "description": "Separate ballast well wall.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "BallastWellOuter",
+        ".Placement.Base.x",
+        "-Fit.BallastLength / 2 - UFrame.BallastWall"
+      ],
+      [
+        "BallastWellOuter",
+        ".Placement.Base.y",
+        "-Fit.BallastWidth / 2 - UFrame.BallastWall"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CarrierInnerY",
+    "value": "11.41 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "SM_CaseOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ],
+      [
+        "SM_BearingSeatBL",
+        ".Placement.Base.y",
+        "-UFrame.CarrierInnerY + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CarrierOuterY",
+    "value": "15.61 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 36,
+    "sample_dependencies": [
+      [
+        "SM_CaseTaperBL",
+        ".Placement.Base.y",
+        "-1 * (UFrame.CarrierOuterY - UFrame.CaseNoseLength)"
+      ],
+      [
+        "SM_AxleboxCapBL",
+        ".Placement.Base.y",
+        "-UFrame.CarrierOuterY + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CaseCorner",
+    "value": "0.6 mm",
+    "group": "Editable dimensions",
+    "description": "Chamfered axlebox rear casting corners; photographic shape inference.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; -UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ],
+      [
+        "SM_CaseOutlineBR",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + UFrame.AxleboxWidth / 2 - UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2 + UFrame.CaseCorner; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + UFrame.AxleboxHeight / 2 - UFrame.CaseCorner); vector(-1 * D.Wheelbase / 2 + -UFrame.AxleboxWidth / 2; UFrame.CarrierInnerY; Fit.AxleZ + -UFrame.AxleboxHeight / 2 + UFrame.CaseCorner))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CaseFaceRadius",
+    "value": "1.75 mm",
+    "group": "Editable dimensions",
+    "description": "Front casting radius behind the existing circular cover.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseTaperBL",
+        "Radius2",
+        "UFrame.CaseFaceRadius"
+      ],
+      [
+        "SM_CaseTaperBR",
+        "Radius2",
+        "UFrame.CaseFaceRadius"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CaseNoseLength",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Tapered axlebox front casting, within the preserved total depth.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "SM_CaseRearBL",
+        "LengthFwd",
+        "UFrame.AxleboxDepth - UFrame.CaseNoseLength + 0.05 mm"
+      ],
+      [
+        "SM_CaseTaperBL",
+        ".Placement.Base.y",
+        "-1 * (UFrame.CarrierOuterY - UFrame.CaseNoseLength)"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CaseNoseRadius",
+    "value": "2.05 mm",
+    "group": "Editable dimensions",
+    "description": "Rear radius of tapered front casting; photographic approximation.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_CaseTaperBL",
+        "Radius1",
+        "UFrame.CaseNoseRadius"
+      ],
+      [
+        "SM_CaseTaperBR",
+        "Radius1",
+        "UFrame.CaseNoseRadius"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ChassisLength",
+    "value": "165.04146981627298 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "UF_Deck",
+        ".Placement.Base.x",
+        "-UFrame.ChassisLength / 2"
+      ],
+      [
+        "UF_Deck",
+        "Length",
+        "UFrame.ChassisLength"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CouplingArmThickness",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Rigid pivoting drawbar thickness.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "CouplingPivotBoss",
+        "Height",
+        "UFrame.CouplingArmThickness"
+      ],
+      [
+        "CouplingArm",
+        "Height",
+        "UFrame.CouplingArmThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CouplingBossRadius",
+    "value": "3.6 mm",
+    "group": "Editable dimensions",
+    "description": "Drawbar pivot boss outer radius.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "CouplingPivotBoss",
+        "Radius",
+        "UFrame.CouplingBossRadius"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CouplingPivotGap",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Radial clearance; validate fit coupon.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "CouplingPivotVoid",
+        "Radius",
+        "UFrame.CouplingPostDiameter / 2 + UFrame.CouplingPivotGap"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CouplingPostDiameter",
+    "value": "4.6 mm",
+    "group": "Editable dimensions",
+    "description": "Chassis pivot spigot outer diameter.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "CouplingPivotSpigotm1",
+        "Radius",
+        "UFrame.CouplingPostDiameter / 2"
+      ],
+      [
+        "CouplingPivotSpigot1",
+        "Radius",
+        "UFrame.CouplingPostDiameter / 2"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CouplingWall",
+    "value": "0.8 mm",
+    "group": "Editable dimensions",
+    "description": "Printed socket wall; coupon/physical clipping still required.",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.x",
+        "UFrame.DrawbarLength - Fit.CouplingLength - UFrame.CouplingWall"
+      ],
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.y",
+        "-Fit.CouplingWidth / 2 - UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CrossmemberFlange",
+    "value": "0.3 mm",
+    "group": "Editable dimensions",
+    "description": "Retained I-section flange thickness; resin support removal still needs a physical trial.",
+    "direct_expression_references": 5,
+    "sample_dependencies": [
+      [
+        "UF_CrossmemberSection0",
+        "Nodes",
+        "list(vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange))"
+      ],
+      [
+        "UF_CrossmemberSection1",
+        "Nodes",
+        "list(vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "CrossmemberWeb",
+    "value": "0.45 mm",
+    "group": "Editable dimensions",
+    "description": "Retained inward I-section web; R02 printing allowance retained for structural handling.",
+    "direct_expression_references": 5,
+    "sample_dependencies": [
+      [
+        "UF_CrossmemberSection0",
+        "Nodes",
+        "list(vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(-D.Wheelbase / 2 + 19 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange))"
+      ],
+      [
+        "UF_CrossmemberSection1",
+        "Nodes",
+        "list(vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + 0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm - UFrame.CrossmemberFlange); vector(0 mm + -UFrame.CrossmemberWeb / 2; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange); vector(0 mm + -0.6 mm; -Fit.DeckWidth / 2 + UFrame.SolebarWeb; Fit.DeckBottom - 1.45 mm + UFrame.CrossmemberFlange))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "DrawbarBottomZ",
+    "value": "7.900000000000001 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "CouplingPivotBoss",
+        ".Placement.Base.z",
+        "UFrame.DrawbarBottomZ"
+      ],
+      [
+        "CouplingArm",
+        ".Placement.Base.z",
+        "UFrame.DrawbarBottomZ"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "DrawbarLength",
+    "value": "17.636482939632543 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 5,
+    "sample_dependencies": [
+      [
+        "CouplingArm",
+        "Length",
+        "UFrame.DrawbarLength - Fit.CouplingLength"
+      ],
+      [
+        "CouplingSocketOuter",
+        ".Placement.Base.x",
+        "UFrame.DrawbarLength - Fit.CouplingLength - UFrame.CouplingWall"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "DrawbarTopZ",
+    "value": "9.100000000000001 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "CouplingPivotCollarm1",
+        ".Placement.Base.z",
+        "UFrame.DrawbarTopZ + Fit.FitGap"
+      ],
+      [
+        "CouplingPivotCollarm1",
+        "Height",
+        "Fit.DeckBottom - UFrame.DrawbarTopZ - Fit.FitGap + 0.1 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeGripX",
+    "value": "12.0 mm",
+    "group": "Editable dimensions",
+    "description": "Visible-side photo210550 lever tip; opposite side remains inferred.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "HandbrakeLeverOutlineL",
+        "Nodes",
+        "list(vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ],
+      [
+        "HandbrakeLeverOutlineR",
+        "Nodes",
+        "list(vector(1 * UFrame.HandbrakePivotX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(1 * UFrame.HandbrakePivotX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(1 * UFrame.HandbrakeGripX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(1 * UFrame.HandbrakeGripX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeGripZ",
+    "value": "11.7 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-scaled visible lever grip centre ARL, approximate; opposite-side layout remains inferred.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "HandbrakeLeverOutlineL",
+        "Nodes",
+        "list(vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ],
+      [
+        "HandbrakeLeverOutlineR",
+        "Nodes",
+        "list(vector(1 * UFrame.HandbrakePivotX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(1 * UFrame.HandbrakePivotX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(1 * UFrame.HandbrakeGripX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(1 * UFrame.HandbrakeGripX; Fit.DeckWidth / 2 - 0.15 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeKeeperHeight",
+    "value": "5.0 mm",
+    "group": "Editable dimensions",
+    "description": "Photo estimate about5.2mm; retained vertical slot representation.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "HandbrakeKeeperBlankL",
+        "Height",
+        "UFrame.HandbrakeKeeperHeight"
+      ],
+      [
+        "HandbrakeKeeperSlotL",
+        "Height",
+        "UFrame.HandbrakeKeeperHeight - 0.7 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeKeeperSlot",
+    "value": "0.45 mm",
+    "group": "Editable dimensions",
+    "description": "Keeper clear slot width; printing-adjusted approximation.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "HandbrakeKeeperSlotL",
+        ".Placement.Base.x",
+        "-1 * UFrame.HandbrakeKeeperX - UFrame.HandbrakeKeeperSlot / 2"
+      ],
+      [
+        "HandbrakeKeeperSlotL",
+        "Length",
+        "UFrame.HandbrakeKeeperSlot"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeKeeperWidth",
+    "value": "1.25 mm",
+    "group": "Editable dimensions",
+    "description": "Keeper outside width; two supported rails around the slot.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "HandbrakeKeeperBlankL",
+        ".Placement.Base.x",
+        "-1 * UFrame.HandbrakeKeeperX - UFrame.HandbrakeKeeperWidth / 2"
+      ],
+      [
+        "HandbrakeKeeperBlankL",
+        "Length",
+        "UFrame.HandbrakeKeeperWidth"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakeKeeperX",
+    "value": "8.9 mm",
+    "group": "Editable dimensions",
+    "description": "Visible-side scaled photo position of slotted lever keeper.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "HandbrakeKeeperBlankL",
+        ".Placement.Base.x",
+        "-1 * UFrame.HandbrakeKeeperX - UFrame.HandbrakeKeeperWidth / 2"
+      ],
+      [
+        "HandbrakeKeeperSlotL",
+        ".Placement.Base.x",
+        "-1 * UFrame.HandbrakeKeeperX - UFrame.HandbrakeKeeperSlot / 2"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakePivotX",
+    "value": "-5.3 mm",
+    "group": "Editable dimensions",
+    "description": "Visible-side photo210550 lever pivot relative to wagon centre; approximate.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "HandbrakeLeverOutlineL",
+        "Nodes",
+        "list(vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ],
+      [
+        "HandbrakePivotL",
+        ".Placement.Base.x",
+        "-1 * UFrame.HandbrakePivotX"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HandbrakePivotZ",
+    "value": "5.85 mm",
+    "group": "Editable dimensions",
+    "description": "Photo210550/210650 cosmetic lever-root datum ARL, approximate +/-0.8mm; actual pivot pin centre is not resolved.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "HandbrakeLeverOutlineL",
+        "Nodes",
+        "list(vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ - 0.3 mm); vector(-1 * UFrame.HandbrakePivotX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakePivotZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ + 0.3 mm); vector(-1 * UFrame.HandbrakeGripX; -Fit.DeckWidth / 2 - 0.45 mm; UFrame.HandbrakeGripZ - 0.3 mm))"
+      ],
+      [
+        "HandbrakePivotL",
+        ".Placement.Base.z",
+        "UFrame.HandbrakePivotZ"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "HornPlateThickness",
+    "value": "0.6 mm",
+    "group": "Editable dimensions",
+    "description": "Cosmetic U-shaped axleguard plate, behind the spring/cover.",
+    "direct_expression_references": 12,
+    "sample_dependencies": [
+      [
+        "SM_HornPlateOuterBL",
+        "LengthFwd",
+        "UFrame.HornPlateThickness"
+      ],
+      [
+        "SM_HornOpeningBL",
+        "LengthFwd",
+        "UFrame.HornPlateThickness + 0.2 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkFaceWidth",
+    "value": "1.15 mm",
+    "group": "Editable dimensions",
+    "description": "Long-link strap face width; printing-adjusted visual estimate.",
+    "direct_expression_references": 48,
+    "sample_dependencies": [
+      [
+        "SM_UpperLinkMountBLm1",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2"
+      ],
+      [
+        "SM_UpperLinkMountBLm1",
+        "Length",
+        "UFrame.LinkFaceWidth"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkLowerHalfSpan",
+    "value": "11.0 mm",
+    "group": "Editable dimensions",
+    "description": "Scaled photo lower pin offset; outward-sloping long links.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "SM_LinkStrapOutlineBLm1Back",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ))"
+      ],
+      [
+        "SM_LinkStrapOutlineBLm1Front",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkLowerZ",
+    "value": "7.5 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-informed lower pin height; not a drawing dimension.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "SM_LinkStrapOutlineBLm1Back",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ))"
+      ],
+      [
+        "SM_LinkStrapOutlineBLm1Front",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkPinLip",
+    "value": "0.08 mm",
+    "group": "Editable dimensions",
+    "description": "Small positive boss overlap beyond strap edges; avoids tangent-only Boolean contacts.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "SM_LinkPinBLm1Upper",
+        "Radius",
+        "UFrame.LinkFaceWidth / 2 + UFrame.LinkPinLip"
+      ],
+      [
+        "SM_LinkPinBLm1Lower",
+        "Radius",
+        "UFrame.LinkFaceWidth / 2 + UFrame.LinkPinLip"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkSlotWidth",
+    "value": "0.42 mm",
+    "group": "Editable dimensions",
+    "description": "Open slot between the represented pin bosses; printing allowance.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "SM_LinkWindowOutlineBLm1",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) - UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkUpperZ - 0.7 mm); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) + UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkUpperZ - 0.7 mm); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) + UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkLowerZ + 0.7 mm); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) - UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkLowerZ + 0.7 mm))"
+      ],
+      [
+        "SM_LinkWindowOutlineBL1",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan + (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) - UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkUpperZ - 0.7 mm); vector(-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan + (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) + UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkUpperZ - 0.7 mm); vector(-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) + UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkLowerZ + 0.7 mm); vector(-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkLowerHalfSpan - (-1 * D.Wheelbase / 2 + 1 * UFrame.LinkUpperHalfSpan)) * 0.7 mm / (UFrame.LinkUpperZ - UFrame.LinkLowerZ) - UFrame.LinkSlotWidth / 2; -UFrame.MountOuterY - 0.2 mm; UFrame.LinkLowerZ + 0.7 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkStrapThickness",
+    "value": "0.35 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial thickness, reduced from R02 0.45mm; both straps remain connected by transverse pin bosses.",
+    "direct_expression_references": 24,
+    "sample_dependencies": [
+      [
+        "SM_LinkStrapBLm1Back",
+        "LengthFwd",
+        "UFrame.LinkStrapThickness"
+      ],
+      [
+        "SM_LinkStrapOutlineBLm1Front",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY + UFrame.SpringWidth - UFrame.LinkStrapThickness; UFrame.LinkLowerZ))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkUpperHalfSpan",
+    "value": "8.3 mm",
+    "group": "Editable dimensions",
+    "description": "Scaled photo upper long-link pin offset from axle; approximate.",
+    "direct_expression_references": 40,
+    "sample_dependencies": [
+      [
+        "SM_UpperLinkMountBLm1",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2"
+      ],
+      [
+        "SM_LinkStrapOutlineBLm1Back",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkUpperHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkUpperZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan + UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ); vector(-1 * D.Wheelbase / 2 + -1 * UFrame.LinkLowerHalfSpan - UFrame.LinkFaceWidth / 2; -UFrame.MountOuterY; UFrame.LinkLowerZ))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "LinkUpperZ",
+    "value": "11.55 mm",
+    "group": "Editable dimensions",
+    "description": "Photo-informed upper pin height; not a drawing dimension.",
+    "direct_expression_references": 48,
+    "sample_dependencies": [
+      [
+        "SM_UpperLinkMountBLm1",
+        ".Placement.Base.z",
+        "UFrame.LinkUpperZ - 0.1 mm"
+      ],
+      [
+        "SM_UpperLinkMountBLm1",
+        "Height",
+        "UFrame.ModuleBottomZ - UFrame.LinkUpperZ + 0.15 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ModuleBottomZ",
+    "value": "13.031758530183726 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 28,
+    "sample_dependencies": [
+      [
+        "SM_PlateBL",
+        ".Placement.Base.z",
+        "UFrame.ModuleBottomZ"
+      ],
+      [
+        "SM_HornOutlineBL",
+        "Nodes",
+        "list(vector(-1 * D.Wheelbase / 2 + -6.8 mm; -UFrame.MountOuterY; UFrame.ModuleBottomZ + 0.05 mm); vector(-1 * D.Wheelbase / 2 + 6.8 mm; -UFrame.MountOuterY; UFrame.ModuleBottomZ + 0.05 mm); vector(-1 * D.Wheelbase / 2 + 3.8 mm; -UFrame.MountOuterY; Fit.AxleZ - 3.2 mm); vector(-1 * D.Wheelbase / 2 + -3.8 mm; -UFrame.MountOuterY; Fit.AxleZ - 3.2 mm))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ModuleLength",
+    "value": "30.8 mm",
+    "group": "Editable dimensions",
+    "description": "Removable rigid suspension-module upper plate.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "SM_PlateBL",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 - UFrame.ModuleLength / 2"
+      ],
+      [
+        "SM_PlateBL",
+        "Length",
+        "UFrame.ModuleLength"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ModulePlateThickness",
+    "value": "1.1 mm",
+    "group": "Editable dimensions",
+    "description": "Retained structural mounting plate thickness; do not infer a thinner section from pixel size.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "SM_PlateBL",
+        "Height",
+        "UFrame.ModulePlateThickness"
+      ],
+      [
+        "SM_PlateBR",
+        "Height",
+        "UFrame.ModulePlateThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ModuleScrewOffset",
+    "value": "13.3 mm",
+    "group": "Editable dimensions",
+    "description": "Two M1.6 screws per module at +/-this axle offset.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "SM_FixHoleBLm1",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 + -1 * UFrame.ModuleScrewOffset"
+      ],
+      [
+        "UF_SuspensionHoleBLm1",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 + -1 * UFrame.ModuleScrewOffset"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ModuleTopZ",
+    "value": "14.131758530183726 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "UFrame",
+    "parameter": "MountInnerY",
+    "value": "10.61 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "SM_PlateBL",
+        "Width",
+        "UFrame.MountOuterY - UFrame.MountInnerY"
+      ],
+      [
+        "SM_PlateBR",
+        ".Placement.Base.y",
+        "UFrame.MountInnerY"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "MountOuterY",
+    "value": "14.063385826771656 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 190,
+    "sample_dependencies": [
+      [
+        "SM_PlateBL",
+        ".Placement.Base.y",
+        "-UFrame.MountOuterY"
+      ],
+      [
+        "SM_PlateBL",
+        "Width",
+        "UFrame.MountOuterY - UFrame.MountInnerY"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "MountScrewY",
+    "value": "12.336692913385829 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "SM_FixHoleBLm1",
+        ".Placement.Base.y",
+        "-1 * UFrame.MountScrewY"
+      ],
+      [
+        "UF_SuspensionHoleBLm1",
+        ".Placement.Base.y",
+        "-1 * UFrame.MountScrewY"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "PivotPostBottomZ",
+    "value": "7.700000000000001 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "CouplingPivotSpigotm1",
+        ".Placement.Base.z",
+        "UFrame.PivotPostBottomZ"
+      ],
+      [
+        "CouplingPivotSpigotm1",
+        "Height",
+        "UFrame.DrawbarTopZ + Fit.FitGap - UFrame.PivotPostBottomZ + 0.1 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "PivotX",
+    "value": "67.12073490813648 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "CouplingPivotCollarm1",
+        ".Placement.Base.x",
+        "-1 * UFrame.PivotX"
+      ],
+      [
+        "CouplingPivotSpigotm1",
+        ".Placement.Base.x",
+        "-1 * UFrame.PivotX"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "ReservoirStrapThickness",
+    "value": "0.12 mm",
+    "group": "Editable dimensions",
+    "description": "R03 supported band-relief trial, reduced from R02 0.18mm; band width and reservoir envelope retained.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "ReservoirStrapOuterm6",
+        "Radius",
+        "2.25 mm + UFrame.ReservoirStrapThickness"
+      ],
+      [
+        "ReservoirStrapOuter6",
+        "Radius",
+        "2.25 mm + UFrame.ReservoirStrapThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SocketMouthX",
+    "value": "84.75721784776903 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 0,
+    "sample_dependencies": []
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarCentreBottom",
+    "value": "7.1 mm",
+    "group": "Editable dimensions",
+    "description": "Drawing-scaled/inferred ARL; not explicitly dimensioned.",
+    "direct_expression_references": 10,
+    "sample_dependencies": [
+      [
+        "UF_SolebarOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom))"
+      ],
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarEndBottom",
+    "value": "11.1 mm",
+    "group": "Editable dimensions",
+    "description": "Drawing-scaled/inferred ARL; not explicitly dimensioned.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "UF_SolebarOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom))"
+      ],
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarFlangeThickness",
+    "value": "0.42 mm",
+    "group": "Editable dimensions",
+    "description": "Lower channel flange thickness; printing allowance.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ],
+      [
+        "UF_BottomFlangeOutlineR",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarFlangeWidth; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarFlangeWidth",
+    "value": "1.35 mm",
+    "group": "Editable dimensions",
+    "description": "Native inward channel flange width; R01 envelope retained.",
+    "direct_expression_references": 6,
+    "sample_dependencies": [
+      [
+        "UF_SolebarBottomFlangeL",
+        "LengthFwd",
+        "UFrame.SolebarFlangeWidth"
+      ],
+      [
+        "UF_SolebarTopFlangeL",
+        "Width",
+        "UFrame.SolebarFlangeWidth"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarTaperInnerInset",
+    "value": "29.0 mm",
+    "group": "Editable dimensions",
+    "description": "Offset inward from each axle centre to taper finish.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "UF_SolebarOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom))"
+      ],
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarTaperOuterInset",
+    "value": "16.0 mm",
+    "group": "Editable dimensions",
+    "description": "Offset inward from each axle centre to taper start.",
+    "direct_expression_references": 4,
+    "sample_dependencies": [
+      [
+        "UF_SolebarOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom))"
+      ],
+      [
+        "UF_BottomFlangeOutlineL",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom); vector(UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); -Fit.DeckWidth / 2; UFrame.SolebarCentreBottom + UFrame.SolebarFlangeThickness); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness); vector(-UFrame.ChassisLength / 2; -Fit.DeckWidth / 2; UFrame.SolebarEndBottom + UFrame.SolebarFlangeThickness))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SolebarWeb",
+    "value": "0.9 mm",
+    "group": "Editable dimensions",
+    "description": "Retained structural web thickness, inward from deck edge; not reduced for resin.",
+    "direct_expression_references": 13,
+    "sample_dependencies": [
+      [
+        "UF_SolebarWebL",
+        "LengthFwd",
+        "UFrame.SolebarWeb"
+      ],
+      [
+        "UF_SolebarOutlineR",
+        "Nodes",
+        "list(vector(-UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarWeb; Fit.DeckBottom + 0.05 mm); vector(UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset; Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarEndBottom); vector(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset; Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperInnerInset); Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarCentreBottom); vector(-(D.Wheelbase / 2 - UFrame.SolebarTaperOuterInset); Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarEndBottom); vector(-UFrame.ChassisLength / 2; Fit.DeckWidth / 2 - UFrame.SolebarWeb; UFrame.SolebarEndBottom))"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringCentreOffset",
+    "value": "4.0 mm",
+    "group": "Editable dimensions",
+    "description": "Main leaf bottom above axle; inferred.",
+    "direct_expression_references": 72,
+    "sample_dependencies": [
+      [
+        "SM_LeafOuterBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.SpringCentreOffset + UFrame.SpringRadius - 0 * UFrame.SpringLeafThickness"
+      ],
+      [
+        "SM_LeafInnerBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.SpringCentreOffset + UFrame.SpringRadius - 0 * UFrame.SpringLeafThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringHalfLength",
+    "value": "8.5 mm",
+    "group": "Editable dimensions",
+    "description": "Scaled210550 photo leaf-eye half-span about8.5mm, uncertainty approximately1mm.",
+    "direct_expression_references": 72,
+    "sample_dependencies": [
+      [
+        "SM_LeafClipBL0",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 - UFrame.SpringHalfLength + 0 * UFrame.SpringLeafShortening"
+      ],
+      [
+        "SM_LeafClipBL0",
+        "Length",
+        "2 * (UFrame.SpringHalfLength - 0 * UFrame.SpringLeafShortening)"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringLeafShortening",
+    "value": "1.15 mm",
+    "group": "Editable dimensions",
+    "description": "Progressive leaf half-length reduction; visual inference.",
+    "direct_expression_references": 72,
+    "sample_dependencies": [
+      [
+        "SM_LeafClipBL0",
+        ".Placement.Base.x",
+        "-1 * D.Wheelbase / 2 - UFrame.SpringHalfLength + 0 * UFrame.SpringLeafShortening"
+      ],
+      [
+        "SM_LeafClipBL0",
+        "Length",
+        "2 * (UFrame.SpringHalfLength - 0 * UFrame.SpringLeafShortening)"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringLeafThickness",
+    "value": "0.28 mm",
+    "group": "Editable dimensions",
+    "description": "R03 resin trial leaf section, reduced from R02 0.32mm. Five leaves retain native overlaps and a connected rear pack.",
+    "direct_expression_references": 92,
+    "sample_dependencies": [
+      [
+        "SM_LeafOuterBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.SpringCentreOffset + UFrame.SpringRadius - 0 * UFrame.SpringLeafThickness"
+      ],
+      [
+        "SM_LeafInnerBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.SpringCentreOffset + UFrame.SpringRadius - 0 * UFrame.SpringLeafThickness"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringRadius",
+    "value": "35.0 mm",
+    "group": "Editable dimensions",
+    "description": "Representational circular leaf camber radius.",
+    "direct_expression_references": 144,
+    "sample_dependencies": [
+      [
+        "SM_LeafOuterBL0",
+        ".Placement.Base.z",
+        "Fit.AxleZ + UFrame.SpringCentreOffset + UFrame.SpringRadius - 0 * UFrame.SpringLeafThickness"
+      ],
+      [
+        "SM_LeafOuterBL0",
+        "Radius",
+        "UFrame.SpringRadius"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringSeamDepth",
+    "value": "0.18 mm",
+    "group": "Editable dimensions",
+    "description": "R03 outer-face relief trial depth; leaves a connected2.12mm rear pack at baseline.",
+    "direct_expression_references": 48,
+    "sample_dependencies": [
+      [
+        "SM_SeamOuterBL1",
+        "Height",
+        "UFrame.SpringSeamDepth + 0.1 mm"
+      ],
+      [
+        "SM_SeamInnerBL1",
+        "Height",
+        "UFrame.SpringSeamDepth + 0.3 mm"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringSeamWidth",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "R03 shallow visible leaf-separation trial width; no detached leaves or functional springing.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "SM_SeamOuterBL1",
+        "Radius",
+        "UFrame.SpringRadius + UFrame.SpringSeamWidth / 2"
+      ],
+      [
+        "SM_SeamInnerBL1",
+        "Radius",
+        "UFrame.SpringRadius - UFrame.SpringSeamWidth / 2"
+      ]
+    ]
+  },
+  {
+    "container": "UFrame",
+    "parameter": "SpringWidth",
+    "value": "2.3 mm",
+    "group": "Editable dimensions",
+    "description": "Representational leaf pack transverse width.",
+    "direct_expression_references": 220,
+    "sample_dependencies": [
+      [
+        "SM_LeafOuterBL0",
+        "Height",
+        "UFrame.SpringWidth"
+      ],
+      [
+        "SM_LeafInnerBL0",
+        "Height",
+        "UFrame.SpringWidth + 0.4 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "BaseThickness",
+    "value": "1.4 mm",
+    "group": "Editable dimensions",
+    "description": "Backing plate; keep rigid while testing fine surface relief.",
+    "direct_expression_references": 94,
+    "sample_dependencies": [
+      [
+        "ResinFastenerBase",
+        "Height",
+        "ResinCouponControls.BaseThickness"
+      ],
+      [
+        "ResinMatrixRib_0_0",
+        ".Placement.Base.z",
+        "ResinCouponControls.BaseThickness - 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "CellPitch",
+    "value": "4.0 mm",
+    "group": "Editable dimensions",
+    "description": "Spacing of comparison cells, shared by both coupons.",
+    "direct_expression_references": 204,
+    "sample_dependencies": [
+      [
+        "ResinFastenerBase",
+        ".Placement.Base.x",
+        "-2.5 * ResinCouponControls.CellPitch"
+      ],
+      [
+        "ResinFastenerBase",
+        ".Placement.Base.y",
+        "-2.5 * ResinCouponControls.CellPitch"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelGap",
+    "value": "1.2 mm",
+    "group": "Editable dimensions",
+    "description": "Clear channel width between the paired walls.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinChannel_0_L",
+        ".Placement.Base.y",
+        "(0 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.ChannelGap / 2 - ResinCouponControls.ChannelWall1"
+      ],
+      [
+        "ResinChannel_0_R",
+        ".Placement.Base.y",
+        "(0 - 1.5) * ResinCouponControls.CellPitch + ResinCouponControls.ChannelGap / 2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelProjection",
+    "value": "0.7 mm",
+    "group": "Editable dimensions",
+    "description": "Two supported return walls stand this far above the plate.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinChannel_0_L",
+        "Height",
+        "ResinCouponControls.ChannelProjection + 0.03 mm"
+      ],
+      [
+        "ResinChannel_0_R",
+        "Height",
+        "ResinCouponControls.ChannelProjection + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelWall1",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "Supported channel wall row 1. Trial only.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "ResinChannel_0_L",
+        ".Placement.Base.y",
+        "(0 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.ChannelGap / 2 - ResinCouponControls.ChannelWall1"
+      ],
+      [
+        "ResinChannel_0_L",
+        "Width",
+        "ResinCouponControls.ChannelWall1"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelWall2",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Supported channel wall row 2. Trial only.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "ResinChannel_1_L",
+        ".Placement.Base.y",
+        "(1 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.ChannelGap / 2 - ResinCouponControls.ChannelWall2"
+      ],
+      [
+        "ResinChannel_1_L",
+        "Width",
+        "ResinCouponControls.ChannelWall2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelWall3",
+    "value": "0.25 mm",
+    "group": "Editable dimensions",
+    "description": "Supported channel wall row 3. Trial only.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "ResinChannel_2_L",
+        ".Placement.Base.y",
+        "(2 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.ChannelGap / 2 - ResinCouponControls.ChannelWall3"
+      ],
+      [
+        "ResinChannel_2_L",
+        "Width",
+        "ResinCouponControls.ChannelWall3"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "ChannelWall4",
+    "value": "0.3 mm",
+    "group": "Editable dimensions",
+    "description": "Supported channel wall row 4. Trial only.",
+    "direct_expression_references": 3,
+    "sample_dependencies": [
+      [
+        "ResinChannel_3_L",
+        ".Placement.Base.y",
+        "(3 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.ChannelGap / 2 - ResinCouponControls.ChannelWall4"
+      ],
+      [
+        "ResinChannel_3_L",
+        "Width",
+        "ResinCouponControls.ChannelWall4"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "GrooveDepth",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "All engraved test grooves share this depth.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinGroove_0",
+        ".Placement.Base.z",
+        "ResinCouponControls.BaseThickness - ResinCouponControls.GrooveDepth"
+      ],
+      [
+        "ResinGroove_0",
+        "Height",
+        "ResinCouponControls.GrooveDepth + 0.05 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "GrooveWidth1",
+    "value": "0.08 mm",
+    "group": "Editable dimensions",
+    "description": "Engraved groove row 1. Trial only; lower values are not used on the wagon.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "ResinGroove_0",
+        ".Placement.Base.y",
+        "(0 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.GrooveWidth1 / 2"
+      ],
+      [
+        "ResinGroove_0",
+        "Width",
+        "ResinCouponControls.GrooveWidth1"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "GrooveWidth2",
+    "value": "0.12 mm",
+    "group": "Editable dimensions",
+    "description": "Engraved groove row 2. Trial only; lower values are not used on the wagon.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "ResinGroove_1",
+        ".Placement.Base.y",
+        "(1 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.GrooveWidth2 / 2"
+      ],
+      [
+        "ResinGroove_1",
+        "Width",
+        "ResinCouponControls.GrooveWidth2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "GrooveWidth3",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "Engraved groove row 3. Trial only; lower values are not used on the wagon.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "ResinGroove_2",
+        ".Placement.Base.y",
+        "(2 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.GrooveWidth3 / 2"
+      ],
+      [
+        "ResinGroove_2",
+        "Width",
+        "ResinCouponControls.GrooveWidth3"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "GrooveWidth4",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Engraved groove row 4. Trial only; lower values are not used on the wagon.",
+    "direct_expression_references": 2,
+    "sample_dependencies": [
+      [
+        "ResinGroove_3",
+        ".Placement.Base.y",
+        "(3 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.GrooveWidth4 / 2"
+      ],
+      [
+        "ResinGroove_3",
+        "Width",
+        "ResinCouponControls.GrooveWidth4"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadDiameter1",
+    "value": "0.15 mm",
+    "group": "Editable dimensions",
+    "description": "Diameter column 1, left to right viewed from the feature face. Trial only.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_0_0_L",
+        ".Placement.Base.x",
+        "(0 - 1.5) * ResinCouponControls.CellPitch + -1 * (ResinCouponControls.RibWidth / 2 - ResinCouponControls.HeadDiameter1 / 2 - 0.02 mm)"
+      ],
+      [
+        "ResinMatrixHead_0_0_L",
+        "Radius",
+        "ResinCouponControls.HeadDiameter1 / 2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadDiameter2",
+    "value": "0.2 mm",
+    "group": "Editable dimensions",
+    "description": "Diameter column 2, left to right viewed from the feature face. Trial only.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_0_1_L",
+        ".Placement.Base.x",
+        "(1 - 1.5) * ResinCouponControls.CellPitch + -1 * (ResinCouponControls.RibWidth / 2 - ResinCouponControls.HeadDiameter2 / 2 - 0.02 mm)"
+      ],
+      [
+        "ResinMatrixHead_0_1_L",
+        "Radius",
+        "ResinCouponControls.HeadDiameter2 / 2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadDiameter3",
+    "value": "0.25 mm",
+    "group": "Editable dimensions",
+    "description": "Diameter column 3, left to right viewed from the feature face. Trial only.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_0_2_L",
+        ".Placement.Base.x",
+        "(2 - 1.5) * ResinCouponControls.CellPitch + -1 * (ResinCouponControls.RibWidth / 2 - ResinCouponControls.HeadDiameter3 / 2 - 0.02 mm)"
+      ],
+      [
+        "ResinMatrixHead_0_2_L",
+        "Radius",
+        "ResinCouponControls.HeadDiameter3 / 2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadDiameter4",
+    "value": "0.3 mm",
+    "group": "Editable dimensions",
+    "description": "Diameter column 4, left to right viewed from the feature face. Trial only.",
+    "direct_expression_references": 16,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_0_3_L",
+        ".Placement.Base.x",
+        "(3 - 1.5) * ResinCouponControls.CellPitch + -1 * (ResinCouponControls.RibWidth / 2 - ResinCouponControls.HeadDiameter4 / 2 - 0.02 mm)"
+      ],
+      [
+        "ResinMatrixHead_0_3_L",
+        "Radius",
+        "ResinCouponControls.HeadDiameter4 / 2"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadRelief1",
+    "value": "0.06 mm",
+    "group": "Editable dimensions",
+    "description": "Relief row 1, from the notched lower edge upwards. Trial only.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_0_0_L",
+        "Height",
+        "ResinCouponControls.HeadRelief1 + 0.03 mm"
+      ],
+      [
+        "ResinMatrixHead_0_0_R",
+        "Height",
+        "ResinCouponControls.HeadRelief1 + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadRelief2",
+    "value": "0.08 mm",
+    "group": "Editable dimensions",
+    "description": "Relief row 2, from the notched lower edge upwards. Trial only.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_1_0_L",
+        "Height",
+        "ResinCouponControls.HeadRelief2 + 0.03 mm"
+      ],
+      [
+        "ResinMatrixHead_1_0_R",
+        "Height",
+        "ResinCouponControls.HeadRelief2 + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadRelief3",
+    "value": "0.1 mm",
+    "group": "Editable dimensions",
+    "description": "Relief row 3, from the notched lower edge upwards. Trial only.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_2_0_L",
+        "Height",
+        "ResinCouponControls.HeadRelief3 + 0.03 mm"
+      ],
+      [
+        "ResinMatrixHead_2_0_R",
+        "Height",
+        "ResinCouponControls.HeadRelief3 + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "HeadRelief4",
+    "value": "0.12 mm",
+    "group": "Editable dimensions",
+    "description": "Relief row 4, from the notched lower edge upwards. Trial only.",
+    "direct_expression_references": 8,
+    "sample_dependencies": [
+      [
+        "ResinMatrixHead_3_0_L",
+        "Height",
+        "ResinCouponControls.HeadRelief4 + 0.03 mm"
+      ],
+      [
+        "ResinMatrixHead_3_0_R",
+        "Height",
+        "ResinCouponControls.HeadRelief4 + 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "RibLength",
+    "value": "2.4 mm",
+    "group": "Editable dimensions",
+    "description": "Short supported rib beneath each paired test head.",
+    "direct_expression_references": 32,
+    "sample_dependencies": [
+      [
+        "ResinMatrixRib_0_0",
+        ".Placement.Base.y",
+        "(0 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.RibLength / 2"
+      ],
+      [
+        "ResinMatrixRib_0_0",
+        "Width",
+        "ResinCouponControls.RibLength"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "RibProjection",
+    "value": "0.4 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 48,
+    "sample_dependencies": [
+      [
+        "ResinMatrixRib_0_0",
+        "Height",
+        "ResinCouponControls.RibProjection + 0.03 mm"
+      ],
+      [
+        "ResinMatrixHead_0_0_L",
+        ".Placement.Base.z",
+        "ResinCouponControls.BaseThickness + ResinCouponControls.RibProjection - 0.03 mm"
+      ]
+    ]
+  },
+  {
+    "container": "ResinCouponControls",
+    "parameter": "RibWidth",
+    "value": "0.72 mm",
+    "group": "Derived dimensions",
+    "description": "",
+    "direct_expression_references": 64,
+    "sample_dependencies": [
+      [
+        "ResinMatrixRib_0_0",
+        ".Placement.Base.x",
+        "(0 - 1.5) * ResinCouponControls.CellPitch - ResinCouponControls.RibWidth / 2"
+      ],
+      [
+        "ResinMatrixRib_0_0",
+        "Length",
+        "ResinCouponControls.RibWidth"
+      ]
+    ]
+  },
+  {
+    "container": "AssemblyControls",
+    "parameter": "CouplingAngleA",
+    "value": "0.0 deg",
+    "group": "Editable dimensions",
+    "description": "Drawbar A rotation; test only within supported clearance range.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "Coupling_Drawbar_A",
+        ".LinkPlacement.Rotation.Angle",
+        "AssemblyControls.CouplingAngleA"
+      ]
+    ]
+  },
+  {
+    "container": "AssemblyControls",
+    "parameter": "CouplingAngleB",
+    "value": "0.0 deg",
+    "group": "Editable dimensions",
+    "description": "Drawbar B rotation; test only within supported clearance range.",
+    "direct_expression_references": 1,
+    "sample_dependencies": [
+      [
+        "Coupling_Drawbar_B",
+        ".LinkPlacement.Rotation.Angle",
+        "180 deg + AssemblyControls.CouplingAngleB"
+      ]
+    ]
+  },
+  {
+    "container": "AssemblyControls",
+    "parameter": "Explode",
+    "value": "1.0",
+    "group": "Editable dimensions",
+    "description": "0 assembles the exploded links; 1 uses normal exploded offsets.",
+    "direct_expression_references": 92,
+    "sample_dependencies": [
+      [
+        "Exploded_Panel_Right_B",
+        ".LinkPlacement.Base.x",
+        "0 mm * AssemblyControls.Explode"
+      ],
+      [
+        "Exploded_Panel_Right_B",
+        ".LinkPlacement.Base.y",
+        "25 mm * AssemblyControls.Explode"
+      ]
+    ]
+  }
+]

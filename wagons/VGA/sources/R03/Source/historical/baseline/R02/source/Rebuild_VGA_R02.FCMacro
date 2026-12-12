@@ -1,0 +1,64 @@
+"""Rebuild the native VGA in an extracted WORKING COPY of this project.
+
+Normal edits need only the saved FCStd and F5; this macro is for reproduction.
+Run with Macro > Macros > Execute in FreeCAD 1.0.0 / Python 3.11 or later.
+The existing CAD file is backed up before the construction script replaces it.
+"""
+from pathlib import Path
+import datetime
+import importlib.util
+import shutil
+import sys
+import FreeCAD as App
+import FreeCADGui as Gui
+
+_source = Path(__file__).resolve().parent
+_root = _source.parent
+_target = _root / 'CAD' / 'VGA_Native_R02.FCStd'
+if not (_source / 'build_model.py').is_file():
+    raise RuntimeError('Keep this macro beside build_model.py in the project source folder.')
+for _open_doc in App.listDocuments().values():
+    if (_open_doc.FileName and Path(_open_doc.FileName).resolve() == _target) or _open_doc.Name == 'VGA_Native_R02':
+        raise RuntimeError('Save and close the existing VGA document before rebuilding. Use an extracted working copy of the project.')
+for _sub in ('CAD', 'validation'):
+    (_root / _sub).mkdir(parents=True, exist_ok=True)
+if _target.exists():
+    _backup_dir = _root / 'CAD' / 'rebuild_backups'
+    _backup_dir.mkdir(exist_ok=True)
+    _stamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    shutil.copy2(_target, _backup_dir / ('VGA_Native_R02_before_rebuild_' + _stamp + '.FCStd'))
+
+
+def _load_module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+# Load the files next to this macro, even if another project's similarly named
+# module has already been imported in this FreeCAD session. Restore that other
+# session's module table afterwards; the saved model has no Python proxies.
+_names = ('native', 'body_detail', 'body', 'underframe', 'build_model', 'vga_r02_gui_appearance')
+_previous = {name: sys.modules.get(name) for name in _names}
+try:
+    for _name in ('native', 'body_detail', 'body', 'underframe'):
+        _load_module(_name, _source / (_name + '.py'))
+    _builder = _load_module('build_model', _source / 'build_model.py')
+    _appearance = _load_module('vga_r02_gui_appearance', _source / 'gui_appearance.py')
+    App.Console.PrintMessage('Building the VGA native features; this may take a few minutes.\n')
+    _doc, _parts, _coupons = _builder.build()
+    _appearance.apply_appearance(_doc, reset_visibility=True)
+    _doc.recompute()
+    Gui.activeDocument().activeView().viewAxonometric()
+    Gui.activeDocument().activeView().fitAll()
+    _doc.saveAs(str(_target))
+    App.Console.PrintMessage('Saved ' + str(_target) + '\n')
+    App.Console.PrintMessage('Normal parameter edits now use F5. Run Export_VGA_R02.FCMacro when the printable geometry is ready.\n')
+finally:
+    for _name, _old in _previous.items():
+        if _old is None:
+            sys.modules.pop(_name, None)
+        else:
+            sys.modules[_name] = _old

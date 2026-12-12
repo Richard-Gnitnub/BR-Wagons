@@ -1,0 +1,239 @@
+OTA EX-VDA R01 — REGENERATION AND AUDIT
+
+SCOPE
+These commands rebuild the native model, save its display configuration, repeat
+the digital audits, export and reopen STEP/STL/3MF files, recreate the vector
+artwork and render the actual exported meshes. The accepted donor projects and
+the supplied release master do not need to be modified.
+
+The recorded native runtime is FreeCAD 1.0.0 / OpenCascade 7.8.1. This Linux
+environment used /usr/bin/python3 with the installed FreeCAD Python modules.
+The scripts search /usr/lib/freecad-python3/lib, /usr/lib/freecad/lib and
+/usr/share/freecad/Mod as appropriate. Use an interpreter compatible with your
+installed FreeCAD libraries. Ordinary GUI editing needs only stock FreeCAD;
+it does not run these scripts or require an unavailable custom Python proxy.
+
+Dependencies for the complete workflow:
+  Native/build/audit: FreeCAD Part, Mesh, MeshPart, Sketcher and Spreadsheet.
+  View metadata: FreeCADGui and Qt with the offscreen platform available.
+  CPU renderer: Python 3, numpy, Pillow, g++ supporting C++17, and Inkscape.
+  Artwork: Python standard library; Inkscape for the PNG preview.
+  Illustrated report: Python 3 and ReportLab. PDF review uses PyMuPDF and Pillow.
+  A normal system font is used for view captions; vector decal masters need no
+  installed font. The renderer embeds its C++ raster source and compiles a small
+  temporary shared library; no downloaded binary or custom CAD proxy is needed.
+
+The supplied source/donor_vda/ helper files are exact preserved copies of the
+VDA R01 source helpers. They are construction-time dependencies, included here.
+No donor FCStd, source photograph or network connection is needed to build the
+new OTA native document. The actual donor FCStd is needed only when repeating
+the optional geometric donor-comparison audit.
+
+1. PREPARE A SEPARATE WORKING COPY
+Begin in the unpacked release directory. Choose new names if either destination
+already exists; do not merge these instructions into an accepted project.
+
+    OTA_RELEASE="$(pwd -P)"
+    OTA_BASELINE="${OTA_RELEASE}_working"
+    OTA_REGEN="${OTA_RELEASE}_regenerated"
+    cp -a "$OTA_RELEASE" "$OTA_BASELINE"
+    mkdir "$OTA_REGEN"
+    cp -a "$OTA_BASELINE/source" "$OTA_REGEN/"
+    cp -a "$OTA_BASELINE/artwork" "$OTA_REGEN/"
+    mkdir "$OTA_REGEN/reports"
+    cp "$OTA_BASELINE/reports/inspect_parameter_dependencies.py" "$OTA_REGEN/reports/"
+    cd "$OTA_REGEN"
+    export QT_QPA_PLATFORM=offscreen
+    export UCX_VFS_ENABLE=n
+
+The copied baseline retains the delivered master for comparison. The regenerated
+directory begins without a native master or export geometry: only the supplied
+source, vector-artwork geometry and read-only reporting helper are copied in.
+UCX_VFS_ENABLE=n disables an optional process-local diagnostic VFS service that
+reported a denied socket in an earlier host run. It does not change CAD geometry.
+
+2. BUILD THE NATIVE DOCUMENT
+
+    /usr/bin/python3 source/build_ota.py
+
+Outputs include OTA_ExVDA_R01.FCStd and verification/build_manifest.json. A normal
+build contains 68 manifest definitions: 56 printed vehicle parts, seven coupons,
+two optional trays and three hardware-reference parts. Intermediate native
+features, links, wheelset envelopes and representative timber add document
+objects; their object count is not the manufacturing-part count.
+
+An alternative output location is supported by the builder:
+
+    /usr/bin/python3 source/build_ota.py --output-dir /absolute/path/to/new_output
+
+The source files still come from the script's own source directory. Use the
+isolated copied-source sequence above when demonstrating clean regeneration.
+
+3. SAVE DISPLAY SETTINGS BEFORE FREEZING EXPORT INPUTS
+
+    /usr/bin/python3 source/configure_ota_view.py OTA_ExVDA_R01.FCStd --evidence verification/view_configuration.json
+
+This persists 0.01% View Deviation, 5-degree angular deflection, colours,
+visibility and a standard camera record. The script compares geometry before
+and after its view-only changes. Offscreen GUI metadata checks do not establish
+an inspected OpenGL viewport. Actual mesh-derived views are rendered below.
+
+The configurator saves the FCStd. Therefore run it before export/readback and
+before recording final native checksums. Later model or display saves change
+the input-file hash and require the export verification to be repeated.
+
+4. AUDIT BASELINE AND ORDINARY PARAMETER EDITS
+
+    /usr/bin/python3 source/verify_ota_independent.py --phase baseline
+    /usr/bin/python3 source/verify_ota_independent.py --phase edits --work "${OTA_REGEN}_edit_trials"
+
+The baseline audit reopens the saved model and checks geometry, assembly,
+interfaces and recorded clearances. The edit phase works on a separate trial
+copy, changes driving cells, measures resulting geometry, restores the baseline,
+saves, closes and reopens that copy. The delivered/regenerated master remains
+unchanged. Read verification/independent_baseline.json and independent_edits.json;
+do not infer success solely from command completion.
+
+To compare with the preserved actual VDA R01 model, replace the following
+placeholder with the real donor path:
+
+    /usr/bin/python3 source/verify_ota_independent.py --phase reuse --donor /absolute/path/to/VDA_R01.FCStd
+
+This audit opens the donor read-only, checks before/after hashes and distinguishes
+geometric equality from historical equipment compatibility. Without the donor,
+that comparison is NOT RUN; the OTA build itself remains self-contained.
+
+5. EXPORT AND REOPEN THE ACTUAL FILES
+
+    /usr/bin/python3 source/export_ota.py --reference-step
+
+The exporter refuses a native build manifest with errors and checks that it
+matches the reopened native component geometry. It writes individual STEP/STL
+files, the empty printed assembly, a separate DO NOT PRINT hardware STEP,
+assembled-coordinate render meshes and geometry-only 3MF layouts, then reopens
+the actual files through stock FreeCAD readers and ZIP/XML inspection.
+
+Actual main STEP paths:
+  exports/step/OTA_ExVDA_R01_Empty_Assembly.step
+  exports/step/OTA_ExVDA_R01_Hardware_Reference_DO_NOT_PRINT.step
+  exports/step/parts/<part_id>.step
+
+Other outputs:
+  exports/stl/resin/<part_id>.stl
+  exports/stl/fdm/<part_id>.stl
+  exports/assembled_mesh/<part_id>.stl
+  exports/assembled_mesh/render_manifest.json
+  exports/3mf/OTA_ExVDA_R01_Resin_GeometryOnly_01.3mf, etc.
+  exports/3mf/OTA_ExVDA_R01_Fdm_GeometryOnly_01.3mf
+  exports/export_manifest.json
+  verification/export_readback.json
+  verification/print_orientations.csv
+
+For readback alone, without replacing geometry files:
+
+    /usr/bin/python3 source/export_ota.py --phase verify
+
+This checks the native/build-manifest hashes against those used for export.
+After geometry or display saves, regenerate using the full export command.
+
+Resin STL targets are 0.005 mm absolute / 2 degrees; FDM targets are 0.01 mm /
+5 degrees. Angles are converted to radians and Relative=False. Requested mesh
+deflection is not a measured global surface-error bound or printer accuracy.
+Native geometry is never repaired by altering the export mesh. A bad mesh fails.
+
+Resin layouts reserve 10 mm per bed edge and 20 mm TOTAL between part bounds,
+equivalent to 10 mm PER SIDE for later support planning. FDM uses 5 mm edges and
+5 mm TOTAL separation. Printer envelopes are 200 x 125 x 235 mm and
+256 x 256 x 256 mm respectively. Resin height checks reserve 6 mm for a future
+support lift. These geometry-only 3MFs contain no supports, machine profile,
+exposure, layer settings, raft or toolpaths. Slicer preparation remains NOT RUN.
+
+6. REBUILD ARTWORK AND RENDER THE MODEL
+
+    /usr/bin/python3 artwork/rebuild_lettering.py
+    /usr/bin/python3 source/render_ota.py
+
+The artwork script uses supplied vector paths, not live fonts or a photograph,
+and recreates four SVG files plus the preview when Inkscape is available.
+The outlines, dimensions and placements remain qualified photographic
+reconstructions. Read artwork/OTA_T200945_Artwork_Guide.txt before using transfers.
+
+The renderer consumes the actual assembled STL meshes and the render manifest.
+It does not repair or smooth geometry. It applies presentation colours and
+the supported vector masks, and writes views/ plus render_provenance.json with
+mesh hashes and camera records. Current default output includes empty,
+exploded, both-side/both-end, deck, underframe and detail views, an approximate
+photo-comparison angle, a representative load option and a contact sheet.
+The load is not an exact reconstruction of the undated photograph.
+
+Optional partial rendering commands:
+
+    /usr/bin/python3 source/render_ota.py --quick
+    /usr/bin/python3 source/render_ota.py --mode 03_side_L
+
+Run the full renderer afterwards if a complete release view set and provenance
+record are required. Rendering resolution is presentation only; it does not
+alter the native curved surfaces or export tessellation.
+
+7. PARAMETER, MASS AND CLEAN-REGENERATION CHECKS
+
+    /usr/bin/python3 reports/inspect_parameter_dependencies.py
+    /usr/bin/python3 "$OTA_BASELINE/source/compare_clean_regeneration.py" "$OTA_REGEN/OTA_ExVDA_R01.FCStd"
+
+The first command reads native dependencies and material volumes without saving
+the document. It writes the parameter inventory and mass/ballast assessment into
+reports/. Density, bought-part mass and final ballast remain assumptions where
+not measured.
+
+The second command compares the clean build against the delivered native master
+in the separate baseline working copy. It imports no builder and uses
+bidirectional Boolean subtraction for each manifest component, plus measured
+reference/link comparisons. It writes the baseline working copy's
+verification/clean_regeneration.json. The accepted release directory remains
+untouched. Native file bytes need not match because timestamps and document
+metadata can differ; component geometry, native states and interfaces must pass.
+
+8. REPEATING THE HISTORICAL MULTI-PROJECT DONOR AUDIT
+This is optional for rebuilding the OTA, but its executed source is retained.
+source/audit_donors_executed.py expects read-only extracted copies at:
+
+  /dev/shm/ota_donor_audit/VDA/VDA_R01/VDA_R01.FCStd
+  /dev/shm/ota_donor_audit/VBB/VBB_R02/VBB_R02.FCStd
+  /dev/shm/ota_donor_audit/VBA/VBA_R01/VBA_R01.FCStd
+  /dev/shm/ota_donor_audit/OTA/OTA_112380_T01/OTA_112380_T01.FCStd
+  /dev/shm/ota_donor_audit/OCA/OCA_Wagon_T05/OCA_Wagon_T05.FCStd
+
+Extract the actual accepted project packages with their original source and
+manifest folders into that staging structure. Do not substitute a newly built
+generic wagon or a commercial model. Then run:
+
+    /usr/bin/python3 source/audit_donors_executed.py VDA VBB VBA OTA OCA
+    cp /dev/shm/ota_donor_audit/native_donor_audit.json verification/native_donor_audit_repeated.json
+
+The script opens/recomputes the actual saved documents without saving them and
+records native hashes before and after. Missing staged projects are reported as
+unavailable, not accepted by assumption. The portable VDA comparison in step 4
+can be used independently when only that donor is available.
+
+9. REBUILD THE ILLUSTRATED REPORT
+In the complete working copy, retain the source records, reference images,
+artwork, final views and canonical verification records. Then run:
+
+    python3 source/make_project_report.py
+
+This recreates the construction-and-verification PDF and the component
+provenance CSV/JSON. It checks that the final native hash agrees with the
+canonical baseline, edit, reuse, export, dependency and regeneration records.
+After a new native build, update those audits first; do not relabel old evidence
+as a new pass. The geometry-only source-copy build above does not contain all
+the photographic and historical evidence needed for the illustrated report.
+Render every generated PDF page and inspect the layout before release.
+
+FINAL STATUS
+Review the actual reports after each phase. The current verification records are
+the status authority; iteration_archive/ contains explicitly superseded evidence.
+Regeneration does not resolve the photograph's unknown date, hidden-face details,
+eight-versus-ten stanchion history or End A occlusion. Physical printing, washing,
+curing, fit, transfer application, durability, loaded stability and track-running
+remain NOT RUN until actually performed. Record any later physical results as a
+new project revision and create new checksums for changed deliverables.

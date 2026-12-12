@@ -1,0 +1,403 @@
+{
+  "schema": "Norsk-Hydro-Holdall-R01-manufacturing-1",
+  "status": "PROVISIONAL; physical validation NOT RUN",
+  "printers": [
+    {
+      "process": "resin",
+      "printer": "Formlabs Form Studio 1",
+      "envelope_mm": [
+        200,
+        125,
+        235
+      ],
+      "material": "Alpha Model Resin V1 — recovered project-record selection; current data sheet not inspected",
+      "layers": "50 µm proposed; 30 µm only after small-detail trials justify it",
+      "confirmed": "Printer envelope from manufacturer; material availability and exposure profile require confirmation",
+      "parts": "Visible hoods, ends, buffers, solebars, cosmetic bogie frames, operating wheels and selected equipment",
+      "orientation": "Tilt open hood shells so supports touch inner ribs, hidden lower returns or sacrificial pads. Keep exterior panel faces and decal fields clear. Choose actual tilt in the named slicer after suction, support and drain inspection.",
+      "supports": "Provisional support/raft and handling reserve: 10 mm around a part in an initial bounding-box check. This is an allowance, not a generated support layout."
+    },
+    {
+      "process": "fdm",
+      "printer": "Bambu Lab X1C",
+      "envelope_mm": [
+        256,
+        256,
+        256
+      ],
+      "material": "Unfilled PLA — provisional functional trial material",
+      "layers": "0.4 mm nozzle / 0.12 mm layers proposed for concealed structural pieces",
+      "confirmed": "X1C ownership is recorded in the existing project; nominal manufacturer envelope is 256 × 256 × 256 mm. Selected filament, actual usable plate limits and shrinkage remain unqualified [S16].",
+      "parts": "Split frame, splice plates, bogie carriers and bolsters, swivel coupling drawbars",
+      "orientation": "Final candidate bearing-carrier exports rotate R −90° and L +90° about X so their blind cup bores open upwards, matching the ladder’s bore-axis direction. Other FDM orientations remain candidates: inspect frame ribs, pivot shoulders, blind seats, screw / nut passages, bridges and supports in the actual slicer. No unsupported chassis print is claimed.",
+      "supports": "Use local support only where a real sliced bridge / overhang requires it. The default fine-detail profile’s 0.2 mm nozzle / 0.08 mm layers remains an available alternative, not a qualification."
+    }
+  ],
+  "controls": [
+    "The delivered native model is authoritative for current fit dimensions. Parameter values below are manufacturing trials, not proven resin shrinkage compensation.",
+    "Keep the two long resin hood shells separate at the central joint. The split FDM frame uses concealed screwed splice plates. Do not print the whole 272 mm wagon as a single resin part.",
+    "A bare geometry fit inside a printer envelope does not prove that its tilted, supported and rafted job fits. No geometry-only 3MF is a prepared slicer job.",
+    "Use open hood undersides for drainage, washing, support removal and curing access. Orient cavities so uncured resin cannot collect; no full wash/cure cycle has been tested.",
+    "Check long-panel straightness and twist before painting. Cure with the process and support strategy established by a coupon; do not assume symmetric shrinkage or apply an undocumented global scale.",
+    "Protect exterior panels, roof shoulders and artwork zones from support scars. Use replaceable fine parts or formed metal where cured resin proves too brittle.",
+    "Paint hoods, fixed ends, frame, bogie cosmetic parts and small fittings separately. Mask seating faces, bearing cups, screw threads, slide interfaces and coupling cavities. Verify paint and adhesive compatibility on a coupon.",
+    "Use the exploded model for part identification. Explosion changes presentation placements only; export physical definitions, never exploded links.",
+    "The NEM provision uses a nominal internal sleeve 3.2 mm wide × 1.75 mm high × 7.1 mm long; its internal ceiling is 8.5 mm above rail. This ceiling is not the socket centre. Real coupling height and retention still require the selected hardware [S11].",
+    "Bogie retention uses a shoulder extending below the bolster to leave 0.15 mm TOTAL geometric axial play above the bought retaining washer. The 5.0 mm outside diameter / 2.2 mm bore / 0.3 mm thick washer is an unmeasured candidate. Physical play, roll, screw torque and the 0.40 mm radial FDM shoulder wall require the actual pivot-retention coupon. The 0.05 mm centre relief at end A establishes the intended two-pad support; it is not a measured running result.",
+    "The added side L guide channel / lower round run and four yellow fittings are separate resin parts. Protect the 0.65 mm round run, 0.30 mm guide flange and 0.40 mm upper-catch bars during support removal. These sections are inferred / manufacturing choices, with physical strength untested. The two 0.45 mm end B handrails are bought formed-wire references, not functional printed wire.",
+    "The side handbrake keeps its inferred 5.5 mm outside diameter but uses a native annular rim and three square spokes, each nominally 0.30 × 0.30 mm, to avoid tangent contacts that caused real native / mesh failures. The inferred hanger is shifted +0.4 mm in X and 0.8 mm outward relative to the earlier draft for geometric curve clearance; the wheel centre remains fixed. These are manufacturing / clearance adjustments, not measured prototype corrections.",
+    "Print one additional actual 16_Handbrake_L part as a 0.30 mm detail trial alongside Coupon_Fine_Operating_Wheel, whose operating-wheel section is 0.40 mm. The extra handbrake uses the same component definition and does not create a ninth coupon definition. Physical handling and durability remain NOT RUN.",
+    "The bogie leaf packs have 0.22 mm nominal thickness and a 0.25 mm radial step, leaving only 0.03 mm nominal separation before the central clamp. The proposed 50 µm resin process has not demonstrated those gaps. Trial one actual BogieA_LeafSideframe_L, inspect the sliced gaps and cured detail, then decide whether a documented geometric or process change is needed. Their six curved model strips are an inferred visual / manufacturing representation; the DB 665 comparator’s 4+1 leaves do not establish 012-4P’s exact arrangement.",
+    "The bearing ladder is a through-hole diameter matrix, not a replica of the carrier’s blind cup / flange seat. Final export-only carrier rotations are −90° about X for R and +90° for L, putting their cup bores upwards like the ladder. Native assembled geometry is unchanged. An actual carrier trial must still qualify blind depth, flange retention and the now-horizontal screw / nut interfaces. Keep as-printed measurements separate from any drilling or reaming.",
+    "The near-end upper-catch peg and matching bore axes moved 0.30 mm inward along X to remove an exact tangent cut at the end-sheet outer face. The corrected nominal side ligament is 0.30 mm. Visible catch form is retained; extended BRep verification is recorded separately from physical strength.",
+    "The planar curve sweep uses centred pivots and nominal fits. The 0.20 mm diametral pivot allowance allows up to 0.10 mm radial displacement; this and print / assembly variation are not deducted from the reported clearances. The 0.15 mm axial play, cant and track twist also require physical validation.",
+    "The model socket mouth is 7.5 mm behind the buffer face. If the coupling shoulder seats there, two nominal No. 18 heads with 8.63 mm shoulder-to-pulling-face length give only 2.26 mm straight buffer gap: 2 × (8.63 − 7.5). Passing 6 / 8 mm virtual-link cases therefore do not qualify that arrangement. Current official No. 20 data give 12.30 mm, implying a nominal 9.60 mm gap under the same unverified seating assumption; the older 2004 supplier sheet gives 11.68 mm, so the actual part must resolve that conflict [S12/S17/S18]. No. 20 has not been qualified as an actual coupled arrangement; measure seating, height and centring, then assess transitions and track running.",
+    "The end B handrail references use 0.45 mm wire with provisional 0.60 mm centreline-radius quarter-circle bends, controlled by EndHandrailBendRadius. These replace sharp intersecting cylinder elbows while retaining the sockets and endpoint stations. Native recompute and export checks qualify the corrected digital geometry; the actual formed-wire material, bend radius, cut length and physical fit remain NOT RUN."
+  ],
+  "fits": [
+    {
+      "interface": "General hidden locator allowance",
+      "alias": "JointClearance",
+      "nominal_mm": 0.15,
+      "definition": "PER SIDE",
+      "action": "Check both mating materials and paint build-up on the actual joint coupon."
+    },
+    {
+      "interface": "Central structural gap",
+      "alias": "FrameCentreGap",
+      "nominal_mm": 0.3,
+      "definition": "TOTAL axial gap",
+      "action": "Splice plates provide alignment and positive screw retention."
+    },
+    {
+      "interface": "Splice peg/socket",
+      "alias": "JointClearance",
+      "nominal_mm": 0.15,
+      "definition": "RADIAL allowance",
+      "action": "A 3.2 mm peg receives a nominal 3.5 mm socket; check current source and coupon."
+    },
+    {
+      "interface": "Hood centre seam",
+      "alias": "HoodSeamGap",
+      "nominal_mm": 0.3,
+      "definition": "TOTAL axial gap",
+      "action": "Hidden lip provides alignment; hoods remain independently removable."
+    },
+    {
+      "interface": "Hood centre lip",
+      "alias": "HoodLipClearance",
+      "nominal_mm": 0.2,
+      "definition": "PER MATING FACE, normal to interface",
+      "action": "Test both actual A/B interface slices after full cure."
+    },
+    {
+      "interface": "Hood-to-end clearance",
+      "alias": "HoodEndGap",
+      "nominal_mm": 0.2,
+      "definition": "PER END, axial",
+      "action": "Inspect end-frame contact after painting; no force-fit."
+    },
+    {
+      "interface": "Bogie pivot",
+      "alias": "PivotClearance",
+      "nominal_mm": 0.2,
+      "definition": "DIAMETRAL allowance",
+      "action": "Nominal 3.0 mm shoulder / 3.2 mm bore; screw and washer must retain without clamping yaw or roll."
+    },
+    {
+      "interface": "Bogie retaining washer gap",
+      "alias": "PivotAxialPlay",
+      "nominal_mm": 0.15,
+      "definition": "TOTAL vertical axial play",
+      "action": "Defined between bolster underside and washer top. Check the actual washer, shoulder strength and screw stack on 92_PivotRetentionCoupon; physical running play NOT RUN."
+    },
+    {
+      "interface": "Bearing cup bore",
+      "alias": "BearingBoreAllowance",
+      "nominal_mm": 0.15,
+      "definition": "DIAMETRAL allowance",
+      "action": "Nominal cup body 2.0 mm is unmeasured; measure purchased 4M63 parts before choosing fit."
+    },
+    {
+      "interface": "Bearing pocket depth",
+      "alias": "BearingDepthAllowance",
+      "nominal_mm": 0.15,
+      "definition": "TOTAL axial allowance",
+      "action": "Depth is based on a provisional cup body; verify seating and cone position."
+    },
+    {
+      "interface": "Axle endplay",
+      "alias": null,
+      "nominal_mm": 0.1,
+      "definition": "TOTAL axial play, analytical nominal",
+      "action": "Derived from assumed 22 mm cup-mouth spacing and two 2.05 mm cone depths versus a 26 mm axle; not a physical measurement."
+    },
+    {
+      "interface": "M1.6 / M2 clearance holes",
+      "alias": null,
+      "nominal_mm": 0.2,
+      "definition": "DIAMETRAL allowance",
+      "action": "Nominal 1.8 / 2.2 mm holes; test tool access, actual screws and print shrinkage."
+    },
+    {
+      "interface": "Hex nut pockets",
+      "alias": "JointClearance",
+      "nominal_mm": 0.15,
+      "definition": "PER FLAT FACE",
+      "action": "Nominal M1.6 AF 3.2 and M2 AF 4.0 mm before allowance; measure delivered nuts."
+    },
+    {
+      "interface": "Buffer peg/socket",
+      "alias": null,
+      "nominal_mm": 0.15,
+      "definition": "RADIAL allowance",
+      "action": "1.5 mm peg in 1.8 mm bore; use a removable adhesive after alignment."
+    },
+    {
+      "interface": "Air-pipe guide",
+      "alias": null,
+      "nominal_mm": 0.125,
+      "definition": "RADIAL allowance",
+      "action": "0.50 mm wire in 0.75 mm guide; route is inferred and must remain removable."
+    },
+    {
+      "interface": "Brake shoe / wheel tread",
+      "alias": "BrakeTreadGap",
+      "nominal_mm": 0.45,
+      "definition": "RADIAL geometric gap",
+      "action": "Nominal only; flange, lateral play, yaw and real wheel profiles need separate checks."
+    },
+    {
+      "interface": "Swivel coupling vertical gap",
+      "alias": "CouplingAxialGap",
+      "nominal_mm": 0.15,
+      "definition": "TOTAL vertical running gap",
+      "action": "Geometric gap only. Actual screw / washer stack, retention, centring, clip fit and coupling-head operation remain untested."
+    },
+    {
+      "interface": "Added guide / lug / handrail / catch locators",
+      "alias": "DetailSocketAllowance",
+      "nominal_mm": 0.2,
+      "definition": "DIAMETRAL allowance",
+      "action": "Guide and lug pegs 0.60 mm in 0.80 mm sockets; end handrail wire 0.45 mm in 0.65 mm sockets; catch pegs 0.40 mm in 0.60 mm sockets. Adhesive, wire bends and replacement access need physical trials."
+    },
+    {
+      "interface": "End operating-wheel shaft",
+      "alias": null,
+      "nominal_mm": 0.075,
+      "definition": "RADIAL allowance",
+      "action": "Ø0.50 mm shaft in Ø0.65 mm end socket. Confirm printed shaft / real pin, adhesive and replacement access."
+    },
+    {
+      "interface": "Upper-guide mounting locator",
+      "alias": null,
+      "nominal_mm": 0.15,
+      "definition": "RADIAL allowance",
+      "action": "Ø0.50 mm locator in Ø0.80 mm end socket. The bracket’s separate Ø0.65 mm shaft bore is for an unconfirmed wire / shaft, not a verified operating linkage."
+    },
+    {
+      "interface": "End-step pins",
+      "alias": null,
+      "nominal_mm": 0.1,
+      "definition": "RADIAL allowance",
+      "action": "Ø0.60 mm pins in Ø0.80 mm sockets; verify cured pin strength and removable retention."
+    },
+    {
+      "interface": "Bogie cosmetic sideframe locator",
+      "alias": null,
+      "nominal_mm": 0.1,
+      "definition": "RADIAL allowance",
+      "action": "Ø0.80 mm locator in Ø1.00 mm carrier hole; appearance part only, with adhesive / hardware fit untested."
+    }
+  ],
+  "hardware": [
+    {
+      "item": "Metal wheelsets",
+      "quantity": "4",
+      "specification": "Alan Gibson 4009 candidate: OO finescale 12 mm plain-disc, steel tyre / plastic centre, 26 mm pinpoint steel axle, 2 mm shaft",
+      "source": "S10",
+      "status": "Catalogue nominal dimensions; physical profile and candidate applicability unconfirmed"
+    },
+    {
+      "item": "Brass pinpoint bearings",
+      "quantity": "8",
+      "specification": "Alan Gibson 4M63 candidate, supplied as a 40-pack; cup body, flange and cone dimensions unmeasured",
+      "source": "S10",
+      "status": "Provisional model envelope: Ø2.0 mm cup body with 2.4 mm total length including the flange region; flange Ø3.2 × 0.4 mm"
+    },
+    {
+      "item": "M1.6 screws and nuts",
+      "quantity": "21 fixing positions",
+      "specification": "8 bogie carriers + 8 hood feet + 4 end lugs + 1 brake module; M1.6 × 6 mm initial candidates, final length checked against actual stack",
+      "source": "Model construction",
+      "status": "Unconfirmed hardware; nominal nut AF 3.2 mm, thickness about 1.3 mm"
+    },
+    {
+      "item": "M2 splice screws and nuts",
+      "quantity": "4 sets",
+      "specification": "M2 × 6 mm initial candidate",
+      "source": "Model construction",
+      "status": "Confirm head diameter, thread engagement and coupon strength"
+    },
+    {
+      "item": "M2 bogie retention",
+      "quantity": "2 screws, 2 nuts, 2 thin washers",
+      "specification": "M2 × 10 mm initial candidate; retaining washer Ø5.0 mm outside / Ø2.2 mm bore / 0.3 mm thick",
+      "source": "Model construction",
+      "status": "Unmeasured hardware; the shoulder sets 0.15 mm total geometric axial play. Confirm engagement and torque without crushing the shoulder."
+    },
+    {
+      "item": "M2 coupling retention",
+      "quantity": "2 sets",
+      "specification": "M2 × 10 mm initial candidate",
+      "source": "Model construction",
+      "status": "Final screw length, washer and movement require the chosen coupling"
+    },
+    {
+      "item": "Running couplings",
+      "quantity": "2",
+      "specification": "NEM 362 choice remains open. Kadee No. 18 is a dimensional comparison only, not a 600 mm running recommendation; evaluate a longer head after measuring its seating.",
+      "source": "S11/S12/S17/S18",
+      "status": "The No. 18 nominal equal-car gap is only 2.26 mm under the stated shoulder-seating assumption. No. 20 is an untested longer alternative. Clip retention, height, centring, swing and track running remain NOT RUN."
+    },
+    {
+      "item": "Magnets",
+      "quantity": "0",
+      "specification": "Not used in this R01 construction; removable retention uses screws, locators and selected reversible adhesive",
+      "source": "Model construction",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "item": "Wire / replacement fittings",
+      "quantity": "2 near-end handrails plus pipe / replacements as required",
+      "specification": "0.45 mm brass or nickel-silver wire for two end B handrails; provisional model centreline rise 18 mm, approximately 3.05 mm returns and 0.60 mm centreline-radius quarter-circle bends. Use 0.50 mm wire for the inferred through-pipe. Actual bend radius and cut length require a bending trial.",
+      "source": "Engineering proposal",
+      "status": "Handrail wire fits nominal 0.65 mm sockets (0.20 mm diametral allowance). Fragile operating details may use metal after the relevant model interface is checked."
+    },
+    {
+      "item": "Adhesives, paint and transfers",
+      "quantity": "As required",
+      "specification": "Resin / PLA compatible removable adhesive where servicing is required; separate metallic, blue, yellow and dark paint trials; white-capable transfer printing",
+      "source": "Engineering proposal",
+      "status": "All compatibility, adhesion, colour and decal trials NOT RUN"
+    }
+  ],
+  "assembly": [
+    {
+      "step": 1,
+      "title": "Test the interfaces first",
+      "parts": "Coupon_BogieBearingFit; Coupon_Hood_Interface_A/B; Coupon_Thin_Panel_and_Foot; 91_JointCoupon_A/B; Coupon_Fine_Operating_Wheel; 92_PivotRetentionCoupon; one extra 16_Handbrake_L as a fine-detail trial; one actual BogieA_LeafSideframe_L and one actual bearing carrier for process qualification",
+      "instruction": "Measure bought wheels, bearings and fasteners. Print the appropriate small samples in the intended material, orientation and complete cure cycle. Record shrinkage and fit separately; then update the native aliases."
+    },
+    {
+      "step": 2,
+      "title": "Join the split frame",
+      "parts": "10_Frame_A; 10_Frame_B; 11_Splice_L/R",
+      "instruction": "Place both frame halves against a flat datum. Fit the two annular-peg splice plates and four M2 screws / captive nuts. Preserve the total central gap and check twist before tightening."
+    },
+    {
+      "step": 3,
+      "title": "Fit the visible frame and equipment",
+      "parts": "12_Solebar_*; 14_AirEquipment; REF_AirPipe; SideL_Guide_Rail_A/B; Yellow_Lug_A/B; Yellow_Loop_A/B",
+      "instruction": "Paint the separate solebars and equipment before assembly where helpful. Fit the side L guide assemblies and yellow fittings to their own locator sockets; do not copy them to the unobserved side. Retain the brake module with its accessible screw. Use real formed wire for the pipe reference and allow its removal. Retention adhesive and long-guide handling remain untested."
+    },
+    {
+      "step": 4,
+      "title": "Build each bogie around real hardware",
+      "parts": "BogieA_* and BogieB_*",
+      "instruction": "Seat measured brass cups in the FDM carriers. Insert each metal wheelset, attach the carriers to the bolster with four M1.6 screws per bogie and check free rotation. Fit cosmetic sideframes and removable brake detail without allowing them to support axle loads."
+    },
+    {
+      "step": 5,
+      "title": "Set body support and bogie retention",
+      "parts": "BogieA_Bolster; BogieB_Bolster; frame pivots",
+      "instruction": "Install both bogies using M2 screws and the candidate 5.0 × 2.2 × 0.3 mm washers. The shoulder positions the washer top 0.15 mm below the bogie underside, defining total geometric axial play. End A uses two lateral supports; end B uses central support. Check the 0.40 mm radial shoulder wall, screw torque and actual play on the pivot coupon before assembling the frame. The intended three-point support and resistance to rocking still need a physical running trial."
+    },
+    {
+      "step": 6,
+      "title": "Install ends and replaceable fittings",
+      "parts": "Fixed_End_A/B; 13_Buffer_*; Operating_Wheel_*; Upper_Guide_*; End_Step_*; 16_Handbrake_L; REF_EndB_Handrail_L/R; EndB_SideL_Upper_Catch",
+      "instruction": "Fix each end through its two inward lugs. Align buffers to the rail datum and fit replaceable wheels, steps and brackets. Form the two end B handrails from 0.45 mm wire to a trial jig using the provisional 0.60 mm centreline bend radius, then fit the observed upper catch. Qualify the real bend before cutting a batch. Do not add a reflected handrail or catch to the unobserved end. Prototype screw-coupling, hose routing and lower coupling-area detail remain incomplete."
+    },
+    {
+      "step": 7,
+      "title": "Fit and test the coupling choice",
+      "parts": "15_NEM_Drawbar_A/B; bought coupling heads",
+      "instruction": "Retain the swivelling drawbars with accessible M2 fixings. Check the chosen clips, pulling-face height, yaw, buffer interaction and reverse curves using the assembled real stock. The digital sleeve is a dimensional provision only."
+    },
+    {
+      "step": 8,
+      "title": "Paint and letter the hoods separately",
+      "parts": "Hood_A; Hood_B; artwork/*.svg",
+      "instruction": "Finish and inspect the long open shells before painting. Use the supplied one-side comparative artwork only with its uncertainty record. Keep central lip, mounting feet, screw passages and end clearances free of paint build-up."
+    },
+    {
+      "step": 9,
+      "title": "Close the body and preserve service access",
+      "parts": "Hood_A/B and eight hood fixings",
+      "instruction": "Engage the central manufacturing lip without force and lower the hoods onto the frame. Insert the M1.6 screws from below. Verify the removal path after the ends, bogies and fittings are fitted; do not glue the removable hoods shut."
+    },
+    {
+      "step": 10,
+      "title": "Validate the physical model",
+      "parts": "Complete assembly",
+      "instruction": "Record printing, washing, curing, fit, paint and transfer results. Test straight track, the documented curve radii, transitions, reverse curves and representative coupled stock. None of those outcomes follows from a static digital sweep."
+    }
+  ],
+  "physical_checks": [
+    {
+      "id": "Slicer setup and actual layer previews",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Resin printing",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "FDM printing",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Washing and curing",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Long-shell distortion",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Joint and bearing fits",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Bogie rocking and retention",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Wheelset replacement with real hardware",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Coupling clip and height",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Painting and adhesive compatibility",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Transfer printing and application",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Straight and curved track running",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "Reverse-curve running with representative stock",
+      "status": "NOT RUN"
+    }
+  ],
+  "orientation_status": "Proposed orientations only. No support layout, sliced job or physical print has been qualified.",
+  "colour_status": "Photographic colour interpretation only; no calibrated paint match."
+}

@@ -1,0 +1,74 @@
+OTA Ex-VDA R01 - donor compatibility audit
+26 November 2026 | OO, 1:76.2
+
+SCOPE
+Actual saved projects inspected: VDA R01 (principal component candidate), OTA 112380 T01, OCA T05, VBB R02 and VBA R01. The downloaded archives and extracted originals were not edited. This audit evaluates donor compatibility; it does not certify parts in the new OTA. Every component actually reused unchanged needs a final comparison with the new saved native model. Historical donor checks are not new-model test results.
+
+The reference standard is BR 3D Modelling Reference Pack R01, core requirements plus Fine-Detail Railway Models. The new job prioritises resin for visible components and FDM for hidden functional work, while retaining native recompute, source-linked presentations, explicit clearances and independent export validation.
+
+FILES AND METHODS READ
+VDA_R01.FCStd; source/build_vda.py, vda_body.py, vda_chassis.py, body_native.py and native.py; evidence/build_manifest.json, independent_verification.json, SOURCE_AND_PROTOTYPE_RECORD.txt, component_reuse.csv, native_fit_checks.json, native_parameter_edits.json and source_reproduction.json.
+OTA_112380_T01.FCStd; build_ota_t01.py, ota_superstructure_module.py, ota_floor_module.py, ota_frame_module.py; build_manifest.json, verification_ota_t01.json, reference_audit/OTA_Prototype_Selection.json, OTA_Selected_Photo_Manifest.json, oca_reuse_audit.json and the README.
+OCA_Wagon_T05.FCStd; build_oca_t05.py, t04_frame_module.py, t04_suspension_module.py, t05_body_module.py and t05_floor_module.py; reference_audit/OC001A_Dimension_Audit.json and verification_t05.json.
+VBB_R02.FCStd; source/native.py, build_vbb.py, vbb_body.py, vbb_chassis.py, render_vbb.py and validate_vbb.py; evidence/build_manifest.json and independent_validation.json.
+VBA_R01.FCStd; source/native.py, build_vba.py, vba_body.py, vba_chassis.py, validate_vba.py, validate_vba_exports.py and mesh_renderer.py; records/Completed_Brief.json, native_verification.json, component_reuse_final.json and donor audit.
+
+CONSTRUCTION AND PROTOTYPE COMPATIBILITY
+The freshly inspected original BR OT002A issue 1 and VD001A issue 3 agree on 6320 mm wheelbase, 11250 mm over buffers, 10210 mm over headstocks, 2692 mm maximum width, 1199 mm rail-to-floor, 1041 mm buffer height, 1740 mm buffer centres, 457 mm buffer heads, 520 mm buffer projection, 860 mm new wheels and 2070 mm journal centres. Both specify long-link suspension and air-disc plus hand-lever brakes; hydraulic buffers and BR screw couplings also agree. These primary sheets support using VDA as the principal donor for an individually established ordinary OT002A wagon. They do not establish every fitting, spring leaf count, caliper detail or hidden pipe route on the selected date.
+
+The VDA pack's SOURCE_AND_PROTOTYPE_RECORD.txt transcribes the original diagram as 1/264. Fresh high-resolution inspection of both the older and Chris Dugdale scans reads 1/284 (allocated). Record 1/284 in the new OTA history; this metadata correction does not require modifying the preserved donor CAD.
+
+The VDA model represents 210283 at Bridgend on 1 December 1988, a lot 3908 Shildon standard VD001A van. That photograph is evidence for the donor model, not for any later OTA conversion. Supplemental 200955 photographs from 2007 and 2019 inform family detail only. The new OTA needs its own number, original lot/design and dated conversion record. OT002B experimental suspension and exceptional 201070/200944 must not inherit this ordinary long-link assumption.
+
+PRINCIPAL DONOR COMPARISON (model mm)
+Datum                            VDA R01       OTA112380T01      VBB R02/VBA R01
+Over headstocks                  133.989501    137.139108        134.002625
+Wheelbase                         82.939633     82.939633         83.005249
+Floor above rail                  15.734908     16.902887         15.669291
+Buffer height                     13.661417     13.910761         13.832021
+Buffer centres                    22.834646     22.493438         22.493438
+Nominal model wheel diameter       11.5          12.0              12.5
+Nominal model axle length          24.5          26.0              26.0
+
+OCA T05 floor is 1298/76.2 = 17.034121 mm; the OCA-derived OTA uses its own OT001C 1288 mm floor label. OCA-derived OTA112380 uses a 10450 mm frame, angled-top extended OCA ends and nine stake stations per side. The new ex-VDA sheet has a 10210 mm frame and curved van ends. These are material differences despite a shared 6320 mm wheelbase. Do not transplant the OCA chassis, ends or nine-position stake layout.
+
+OT002A's 2366 mm inside width differs from the original van's 2520 mm internal width. Label endpoints: the timber-wagon dimension concerns its converted load-space boundary, not an automatic instruction to narrow the retained van end. The primary OTA inside length is 10157 mm; VD001A says 10156 mm. Keep the sheet readings distinguishable. The VDA model's inward-thickened 0.9 mm end skins and 1.0 mm external framing are manufacturing geometry; their clear inner face spacing must not be represented as an exact scale reading of either printed dimension.
+
+COMPONENT DECISIONS RECOMMENDED FOR THE NEW BUILD
+These are decision rules and candidates, not a claim that the final OTA contains an unchanged copy.
+
+Native authoring helper: reuse unchanged as a build-time method, with its source hash. Saved models use stock Part, Sketcher and Spreadsheet features. An ordinary edit must not depend on this helper being installed.
+Four VDA bearing blocks: candidate unchanged if the new chassis retains their underside and screw datums, the PS34 candidate wheelset and the same bearing trial convention. Check new end/side structures for access. VBB/OCA holders have different wheel/axle arrangements and are not equivalent.
+Four VDA hydraulic buffers: candidate unchanged geometry because the original sheets agree on their principal size and datums. Barrel/collar form, bolts, fixed heads and convex-face treatment remain inferred/model construction; no working buffer mechanism is established.
+Two VDA solebars: candidate unchanged only if retained load-floor and converted structure allow the same native outline and interfaces. Their deep central section differs from VBB's raised axle-bay form. New socket loads or braces may require modified attachment features.
+Four VDA long-link suspension assemblies: compatible type for OT002A, subject to the selected individual retaining ordinary suspension. The cosmetic 11-leaf count, local section sizes, roller-cap details and hidden horn guides remain photo/engineering inferences; no working suspension is claimed.
+Two VDA disc-brake packs: use as a modified or qualified detail variant where appropriate. The reference establishes air-disc equipment. The model's stationary resin annuli with slotted axle-entry openings are deliberate manufacturing substitutes for rotating prototype discs. Their eight bolt sockets and caliper geometry are not independently established on the selected OTA.
+Two headstocks: retain principal buffer/coupling datums and native method; modify for new end attachments and any specifically evidenced conversion fittings. Existing recesses and post lands derive from later supplemental VDA photos, not a selected-OTA survey.
+Structural floor: modified variant. Provide exposed floor edges, cross-members, pocket/end support and an empty-wagon load path. Preserve floor underside and carrier datums deliberately if retaining running gear. Reducing hidden core top to admit a visible deck is preferable to silently raising the diagram's 1199 mm deck datum.
+Van body and roof: not reusable complete components. Build new curved-top retained-end modules using relevant VDA profile controls, with both faces exposed and supported. Do not cut off the roof and doors and treat that alone as a finished conversion.
+Handbrakes: modified, independently controlled variants. The donor 4/38/42 mm outside-view pivot/guide/grip positions describe 210283. They are not evidence for the selected OTA. Keep each photographed side's pose distinct.
+Reservoir, cylinder, distributor and pipe route: evidence-labelled modified/new interpretations unless the selected references prove retained geometry and location. VDA R01 explicitly leaves its representative reservoir/cylinder mounting and concealed route inferred; it does not contain a proved full pneumatic installation.
+Stanchions, sockets, restraint furniture and load: new ex-VDA components. OCA OTA's native open-pocket, triangular-cheek, replaceable-stake and strap-winch construction methods are useful, but its station chain, sections and counts are not ex-VDA geometric authority. Count actual posts, empty pockets and end uprights separately.
+Coupling and wire references: retain only as explicitly non-printing trial envelopes where useful. The donor 1.2 x 2.2 mm headstock slot is a pilot, not a NEM pocket or a qualified screw-coupling fitting.
+Coupons: regenerate changed joints from actual new features. The bearing coupon may be unchanged only if its same bore/flange convention is retained; this does not prove a printed fit.
+
+PRACTICAL DONOR INTERFACES
+VDA's four bearing mounts sit 3.25 mm ahead of each axle centre. Its nominal 2.15 mm diameter x 2.8 mm blind bearing bore has a 3.2 mm diameter x 0.4 mm flange recess and 0.6 mm back wall. The 1.25 mm screw pilot is a proposed M1.6 hand-tapped interface; floor through holes are 1.9 mm. All require actual hardware and printed measurement.
+PS34 is the candidate 11.5 mm wheel / 24.5 mm axle / 2 mm shaft. Its diameter is 0.213911 mm above exact 860/76.2 scale. The supplier's 2 mm value describes shaft diameter, not wheel width. The donor's 2.5 mm wheel width and flange geometry remain provisional envelopes.
+Bearing-mouth spacing 20.5 mm was obtained by reducing the earlier 22 mm convention for the shorter axle. It does not independently establish axle endplay. Alan Gibson 4M63 is a candidate flanged bearing; actual body, flange and cup-effective-depth dimensions remain unmeasured.
+VDA's removable floor/body fixing pattern is X +/-54 mm, Y +/-12.6 mm. Nominal M1.6 holes, counterbores and captive nuts exist, but the new open body needs its own end/deck attachment load path.
+The disc pack's upward nominal 3.4 mm slot allows it to be raised around the assembled axle/bearing interface, after the wheelset is fitted. Remove this cosmetic brake pack before wheelset maintenance. Permanent glue would defeat the intended servicing method.
+The VDA buffer locating peg is 1.1 mm diameter; hole diameter is 1.4 mm at JointClearance0.15, giving 0.15 mm RADIAL clearance. Its shoulder contacts the headstock. Do not describe that as 0.15 mm diametral.
+
+OCA-DERIVED OTA METHOD LIMITS
+The existing 112380 model has 18 separate stakes, 18 braced sockets and 16 winches, based on OT001C. Socket allowance0.10 mm is TOTAL, while floor recess0.10 mm is PER FACE. Its default stake1.2 x0.9 mm, socket walls0.3 mm, winch guide0.2 mm and flat/angled end shape are not measured ex-VDA sections. It includes only the observed-side handbrake and explicitly leaves hidden air-disc brake gear and piping unfinished. It cannot supply missing ex-VDA pneumatic evidence. Its blue livery belongs to Thames Board112380; do not inherit it as Kronospan evidence.
+
+MANUFACTURE AND VALIDATION BOUNDARY
+VDA/VBA records propose Form Studio 1, Alpha Model Resin V1 at50 micrometres, with30 micrometres for detail comparison, plus X1C unfilledPLA at0.4 mm nozzle/0.12 mm layers for functional parts. These are prior trial proposals. Installed resin, actual shrinkage, wash/cure schedule and physical fits remain unconfirmed. No blanket shrink factor is justified. The new task may select metal reinforcement for tall stakes and ends without changing the source evidence category.
+
+Historical checks: VDA63 performed digital checks,25 vehicle parts+4 coupons; VBB22 digital checks; VBA97 native checks. OTA112380 has39 physical components and its own donor-era checks; OCA T05 has22. Slicing, support review, physical printing, cured fit, measured bearings/wheels and running remain NOT RUN. Do not copy these old check counts into the new OTA verification total.
+
+FRESH AUDIT AND PRESERVATION
+native_donor_audit.json contains actual saved-document object/link/component counts, parameters, shape validity and native source hashes. The runner opens/recomputes and closes without saving, never importing a builder. It loads stock PartDesign from FreeCAD's Mod path for OCA/OTA native bodies. An earlier incomplete environment run was superseded; it was not a donor defect.
+donor_preservation.json compares every selectively extracted file with the unchanged ZIP member by SHA256: VDA65,OTA54,VBB87,OCA47,VBA56 files, all matched. Whole archive and native hashes are included. Only files needed for the audit were extracted; omitted exports remain preserved inside the original archives.
+The final new model needs its own geometric component comparison, representative recompute edits, export readback and clean regeneration. No final OTA Ex-VDA result is asserted by this audit.

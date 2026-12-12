@@ -1,0 +1,74 @@
+{
+  "schema": "Norsk-Hydro-Holdall-R01-photographic-detail-inference-1",
+  "source": "S05 in prototype_record.json",
+  "source_wagon": "83 80 4741 010-8P",
+  "source_date": "1990-10-13",
+  "candidate_date_applicability": "NOT RUN: 012-4P on 12 April 1988 was not visually inspected",
+  "method": "Visual local interpolation within the observed side bays, then application to the current model’s eight nominal equal bays per hood. This reduces gross perspective bias but is not a calibrated camera reconstruction or independent full-size measurement.",
+  "model_datums": "X = 0 vehicle midpoint; end A negative X; side L negative Y",
+  "coordinate_basis": {
+    "FrameLength_mm": 256.167979,
+    "EndWall_mm": 1.2,
+    "HoodEndGap_mm": 0.2,
+    "HoodSeamGap_total_mm": 0.3,
+    "bays_per_hood": 8
+  },
+  "yellow_fittings": [
+    {
+      "label": "A outer fitting",
+      "observed_station": "Approximately 70–80% through hood A bay 2, counted from end A",
+      "model_x_mm": -99.0,
+      "model_station_uncertainty_mm": 3.0,
+      "shape": "Small hooked / eye-like plate; precise section and function unverified"
+    },
+    {
+      "label": "A inner loop",
+      "observed_station": "Close to the hood A bay 6/7 boundary",
+      "model_x_mm": -32.0,
+      "model_station_uncertainty_mm": 3.0,
+      "shape": "Simpler projecting loop or lug"
+    },
+    {
+      "label": "B inner loop",
+      "observed_station": "Approximately one-third through hood B bay 3, counted from the centre",
+      "model_x_mm": 37.0,
+      "model_station_uncertainty_mm": 3.0,
+      "shape": "Simpler projecting loop or lug"
+    },
+    {
+      "label": "B outer fitting",
+      "observed_station": "Just into hood B bay 7, near its boundary with bay 6",
+      "model_x_mm": 96.0,
+      "model_station_uncertainty_mm": 3.0,
+      "shape": "Broad plate with central eye and curved outer hooks, visually distinct from the inner loops"
+    }
+  ],
+  "priority_visual_gaps": [
+    {
+      "feature": "Longitudinal hood guides / shaft-like runs",
+      "observation": "Conspicuous dark lines below each hood, with bracket stations and a centre interruption / carrier",
+      "recommendation": "Separate visible upper rail form and lower round run with local support brackets; avoid inventing the hidden transmission or complete opening kinematics."
+    },
+    {
+      "feature": "Near-end handrails and catch",
+      "observation": "Vertical handrail beside the yellow operating wheel and ladder-like small upper catch at the shoulder",
+      "recommendation": "Replaceable formed-wire / plate details on the observed near end, dimensions inferred."
+    },
+    {
+      "feature": "Closed central hood band",
+      "observation": "Comparator reads as a broad double-stile / overlap band rather than a simple hairline joint",
+      "recommendation": "Keep the external geometry unresolved until its relation to the later sheet’s 500 mm centre dimension is established. The concealed manufacturing lip is not evidence of the prototype nesting geometry."
+    }
+  ],
+  "limits": [
+    "No opposite-side fitting was inferred solely by reflection.",
+    "The words securing / lifting describe a functional research lead; exact fitting function is not independently established.",
+    "All proposed physical sizes, brackets, bores, retention and material choices remain engineering interpretations.",
+    "Only source URLs and this derived inference record are supplied; the source photograph is excluded."
+  ],
+  "initial_model_view_reviewed": {
+    "file": "views/assembled.png",
+    "sha256_at_review": "b728b878bb4a190eb1de37a609a6ec5b00d6795dcae51988292654fce79aa702",
+    "scope": "Initial assembled render compared before the proposed guide / yellow-fitting / handrail additions. The final view may have a different hash after those native changes."
+  }
+}

@@ -1,0 +1,43 @@
+OTA EX-VDA R01 — PARAMETER USAGE AND MATERIAL ASSESSMENT
+
+Read-only audit of the saved native document; no parameters changed and no FCStd saved.
+Native objects: 1547; manifest parts: 68; sheet aliases: 133.
+
+PARAMETER CLASSES
+DERIVED_VEHICLE_GEOMETRY: 7
+DRIVING_LOAD_OPTION_GEOMETRY: 1
+DRIVING_VEHICLE_GEOMETRY: 120
+PRESENTATION_ONLY: 1
+REFERENCE_GEOMETRY_ONLY: 2
+UNCONNECTED_CONSTRUCTION_ONLY: 2
+
+DRIVING_VEHICLE_GEOMETRY cells feed at least one final printable wagon component through actual native expressions/dependencies. DERIVED_VEHICLE_GEOMETRY cells compute intermediate sizes; normally edit their inputs. The CSV identifies every affected component, including indirect sheet-formula dependencies.
+A live dependency does not prove every conceivable edit safe. Fixed topology includes eight stanchions per side, 24 joints per deck half and five model floor stiffeners. Some local dimensions remain in editable native stock features rather than sheet controls. Scale 1:76.2 is fixed source configuration, not a global scale slider.
+
+PRESENTATION: Explode changes linked presentation placements only. Component definition shapes remain the export source. Assembled links use zero offset even though their expressions mention Explode.
+REFERENCE ONLY: AxleLength, LoadHeight. These affect displayed bought/load reference geometry, not final printable wagon geometry.
+OTHER SPECIAL SCOPES: Explode: PRESENTATION_ONLY; LoadGap: DRIVING_LOAD_OPTION_GEOMETRY.
+UNCONNECTED CONSTRUCTION ONLY: BodyMountClearance, EndPostSpacing. Expressions remain on unused construction objects; editing them does not alter final delivered parts.
+UNUSED METADATA: None. The two unconnected construction controls listed above still do not change the final parts.
+
+MATERIAL VOLUME AND MASS
+Empty wagon printed parts: resin 7.859807 cm³; FDM 4.596395 cm³; estimated printed mass 14.738–15.524 g.
+Trial coupons: resin 1.201693 cm³; FDM 0.741273 cm³; estimated printed mass 2.301–2.421 g.
+Optional load trays: resin 0.000000 cm³; FDM 2.320490 cm³; estimated printed mass 2.877 g.
+Assumptions: cured resin 1.15–1.25 g/cm³ and solid PLA 1.24 g/cm³. These are provisional density assumptions, not material certificates. Empty-wagon values exclude load, coupons, hardware, paint and glue. Do not derive real bought-part weight from reference shapes. Sixteen assumed 0.60 × 26.5 mm brass cores add about 1.019 g at 8.5 g/cm³; trim to the actual post.
+
+CONCEALED BALLAST OPTION
+Four clear nominal underfloor envelopes: X [−30, −0.8] or [0.8, 30], Y [−13, −5.75] or [5.75, 13], Z [12.134908, 14.134908]. Each measures 29.2 × 7.25 × 2.0 mm. Its upper face leaves 0.10 mm for adhesive below the FDM floor.
+Static native intersections against all printed vehicle parts and reference hardware/wire: AL PASS, AR PASS, BL PASS, BR PASS.
+Choose smaller 28 × 7 mm strips centred in these envelopes. Four 2 mm steel strips would add 12.309 g at assumed 7.85 g/cm³; four 1 mm strips add 6.154 g, and four 0.5 mm strips add 3.077 g. Locate them symmetrically and select the thickness after weighing the complete empty model. Bond retention, actual material weight, extra wire routes and physical access remain NOT RUN.
+This is a checked empty-space provision, not a modelled pocket or fitted/retained ballast. The optional 40 g initial trial target is not a standard or acceptance requirement.
+
+REPRODUCE
+QT_QPA_PLATFORM=offscreen /usr/bin/python3 reports/inspect_parameter_dependencies.py
+The script reads OTA_ExVDA_R01.FCStd and verification/build_manifest.json; outputs only reports. parameter_dependency_paths.json preserves the expression evidence. native_component_volumes.csv lists actual saved source-part volumes. mass_and_ballast_assessment.json records candidate bounds and collision results.
+
+Physical printing, cleaning, curing, fit, measured mass, adhesive retention, balance and track running: NOT RUN.
+
+Native SHA256 at open: 111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25
+Native SHA256 after close: 111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25
+Native file unchanged during audit: True

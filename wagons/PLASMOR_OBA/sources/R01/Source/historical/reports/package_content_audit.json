@@ -1,0 +1,639 @@
+{
+  "project": "BR_Plasmor_OBA_R01",
+  "status": "PASS",
+  "generated_utc": "2026-11-27T15:30:41.430513+00:00",
+  "reviewer": "Independent package content/load-livery review agent",
+  "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "scope": "Content completeness, static source portability and claim consistency against the requested categories. Not a repeat of CAD/mesh/service tests, not archive integrity, not full historical or physical acceptance.",
+  "category_checks": [
+    {
+      "id": "C01",
+      "category": "Reference standard and selected profile",
+      "status": "PASS",
+      "evidence": [
+        "standard/BR_3D_Modelling_Standard_R01.txt",
+        "standard/BR_3D_Modelling_Reference_Guide_R01.pdf",
+        "reports/guide_source.json"
+      ],
+      "missing": [],
+      "scope": "Both supplied R01 standard documents are packaged; guide states Fine-Detail Railway Models profile."
+    },
+    {
+      "id": "C02",
+      "category": "Editable native model and local build source",
+      "status": "PASS",
+      "evidence": [
+        "BR_Plasmor_OBA_R01.FCStd",
+        "source/build_plasmor.py",
+        "source/native.py",
+        "source/body.py",
+        "source/details.py",
+        "source/runninggear.py",
+        "source/conversion.py",
+        "source/configurations.py",
+        "source/organise_native.py"
+      ],
+      "missing": [],
+      "scope": "Native construction and a complete local builder module set are present. Ordinary recompute does not require running source."
+    },
+    {
+      "id": "C03",
+      "category": "Assembly and individual STEP exports",
+      "status": "PASS",
+      "evidence": [
+        "exports/step/BR_Plasmor_OBA_R01_Complete_Assembly_With_References.step",
+        "exports/step/BR_Plasmor_OBA_R01_Empty_Assembly.step",
+        "exports/step/BR_Plasmor_OBA_R01_Hardware_Reference_DO_NOT_PRINT.step",
+        "exports/step/parts/Air_Cock_A.step",
+        "exports/step/parts/Air_Cock_B.step",
+        "exports/step/parts/Bolster_1.step",
+        "exports/step/parts/Bolster_2.step",
+        "exports/step/parts/Bolster_3.step",
+        "exports/step/parts/Bolster_4.step",
+        "exports/step/parts/Bolster_5.step",
+        "exports/step/parts/Bolster_6.step",
+        "exports/step/parts/Coupon_Actual_Carrier_Frame.step",
+        "exports/step/parts/Coupon_Actual_NEM_Pocket.step",
+        "exports/step/parts/Coupon_Bearing_Seats.step",
+        "exports/step/parts/Coupon_Bolster_Interfaces.step",
+        "exports/step/parts/Coupon_Door_Joints.step",
+        "exports/step/parts/Coupon_End_Joints.step",
+        "exports/step/parts/Coupon_Extension_Pegs.step",
+        "exports/step/parts/Coupon_Extension_Sections.step",
+        "exports/step/parts/Coupon_Extension_Sockets.step",
+        "exports/step/parts/Coupon_Hinge_Detail.step",
+        "exports/step/parts/Coupon_Load_Locators.step",
+        "exports/step/parts/Coupon_Post_Joints.step",
+        "exports/step/parts/Coupon_Thin_Sections.step",
+        "exports/step/parts/Coupon_Wire_Fits.step",
+        "exports/step/parts/Door_L1.step",
+        "exports/step/parts/Door_L2.step",
+        "exports/step/parts/Door_L3.step",
+        "exports/step/parts/Door_L4.step",
+        "exports/step/parts/Door_R1.step",
+        "exports/step/parts/Door_R2.step",
+        "exports/step/parts/Door_R3.step",
+        "exports/step/parts/Door_R4.step",
+        "exports/step/parts/Drawhook_A.step",
+        "exports/step/parts/Drawhook_B.step",
+        "exports/step/parts/End_A.step",
+        "exports/step/parts/End_B.step",
+        "exports/step/parts/Extension_A.step",
+        "exports/step/parts/Extension_B.step",
+        "exports/step/parts/Headstock_A.step",
+        "exports/step/parts/Headstock_B.step",
+        "exports/step/parts/Interior_Deck.step",
+        "exports/step/parts/Lamp_Bracket_A.step",
+        "exports/step/parts/Lamp_Bracket_B.step",
+        "exports/step/parts/Load_Bank_A.step",
+        "exports/step/parts/Load_Bank_B.step",
+        "exports/step/parts/Load_Low_Bank_A.step",
+        "exports/step/parts/Load_Low_Bank_B.step",
+        "exports/step/parts/Optional_Door_L2_Loading.step",
+        "exports/step/parts/Optional_Static_Door_Trestle.step",
+        "exports/step/parts/Post_Inner_L1.step",
+        "exports/step/parts/Post_Inner_L2.step",
+        "exports/step/parts/Post_Inner_L3.step",
+        "exports/step/parts/Post_Inner_R1.step",
+        "exports/step/parts/Post_Inner_R2.step",
+        "exports/step/parts/Post_Inner_R3.step",
+        "exports/step/parts/Post_Outer_L1.step",
+        "exports/step/parts/Post_Outer_L2.step",
+        "exports/step/parts/Post_Outer_L3.step",
+        "exports/step/parts/Post_Outer_R1.step",
+        "exports/step/parts/Post_Outer_R2.step",
+        "exports/step/parts/Post_Outer_R3.step",
+        "exports/step/parts/Primary_Chassis.step",
+        "exports/step/parts/RG_BrakeCylinder.step",
+        "exports/step/parts/RG_Buffer_AL.step",
+        "exports/step/parts/RG_Buffer_AR.step",
+        "exports/step/parts/RG_Buffer_BL.step",
+        "exports/step/parts/RG_Buffer_BR.step",
+        "exports/step/parts/RG_Carrier_AL.step",
+        "exports/step/parts/RG_Carrier_AR.step",
+        "exports/step/parts/RG_Carrier_BL.step",
+        "exports/step/parts/RG_Carrier_BR.step",
+        "exports/step/parts/RG_DiscBrake_A.step",
+        "exports/step/parts/RG_DiscBrake_B.step",
+        "exports/step/parts/RG_Distributor.step",
+        "exports/step/parts/RG_Handbrake_A.step",
+        "exports/step/parts/RG_Handbrake_B.step",
+        "exports/step/parts/RG_NEM_A.step",
+        "exports/step/parts/RG_NEM_B.step",
+        "exports/step/parts/RG_NEM_Spacer_A.step",
+        "exports/step/parts/RG_NEM_Spacer_B.step",
+        "exports/step/parts/RG_Reservoir.step",
+        "exports/step/parts/RG_Suspension_AL.step",
+        "exports/step/parts/RG_Suspension_AR.step",
+        "exports/step/parts/RG_Suspension_BL.step",
+        "exports/step/parts/RG_Suspension_BR.step",
+        "exports/step/parts/Solebar_L.step",
+        "exports/step/parts/Solebar_R.step"
+      ],
+      "missing": [],
+      "scope": "88 actual STEP files: 85 individual printable definitions and 3 assemblies. Contents audit; geometric readback belongs to the independent export report."
+    },
+    {
+      "id": "C04",
+      "category": "Individual manufacturing STL exports",
+      "status": "PASS",
+      "evidence": [
+        "exports/stl/fdm/Coupon_Actual_Carrier_Frame.stl",
+        "exports/stl/fdm/Coupon_Bearing_Seats.stl",
+        "exports/stl/fdm/Coupon_End_Joints.stl",
+        "exports/stl/fdm/Optional_Static_Door_Trestle.stl",
+        "exports/stl/fdm/Primary_Chassis.stl",
+        "exports/stl/fdm/RG_Carrier_AL.stl",
+        "exports/stl/fdm/RG_Carrier_AR.stl",
+        "exports/stl/fdm/RG_Carrier_BL.stl",
+        "exports/stl/fdm/RG_Carrier_BR.stl",
+        "exports/stl/fdm/RG_NEM_Spacer_A.stl",
+        "exports/stl/fdm/RG_NEM_Spacer_B.stl",
+        "exports/stl/resin/Air_Cock_A.stl",
+        "exports/stl/resin/Air_Cock_B.stl",
+        "exports/stl/resin/Bolster_1.stl",
+        "exports/stl/resin/Bolster_2.stl",
+        "exports/stl/resin/Bolster_3.stl",
+        "exports/stl/resin/Bolster_4.stl",
+        "exports/stl/resin/Bolster_5.stl",
+        "exports/stl/resin/Bolster_6.stl",
+        "exports/stl/resin/Coupon_Actual_NEM_Pocket.stl",
+        "exports/stl/resin/Coupon_Bolster_Interfaces.stl",
+        "exports/stl/resin/Coupon_Door_Joints.stl",
+        "exports/stl/resin/Coupon_Extension_Pegs.stl",
+        "exports/stl/resin/Coupon_Extension_Sections.stl",
+        "exports/stl/resin/Coupon_Extension_Sockets.stl",
+        "exports/stl/resin/Coupon_Hinge_Detail.stl",
+        "exports/stl/resin/Coupon_Load_Locators.stl",
+        "exports/stl/resin/Coupon_Post_Joints.stl",
+        "exports/stl/resin/Coupon_Thin_Sections.stl",
+        "exports/stl/resin/Coupon_Wire_Fits.stl",
+        "exports/stl/resin/Door_L1.stl",
+        "exports/stl/resin/Door_L2.stl",
+        "exports/stl/resin/Door_L3.stl",
+        "exports/stl/resin/Door_L4.stl",
+        "exports/stl/resin/Door_R1.stl",
+        "exports/stl/resin/Door_R2.stl",
+        "exports/stl/resin/Door_R3.stl",
+        "exports/stl/resin/Door_R4.stl",
+        "exports/stl/resin/Drawhook_A.stl",
+        "exports/stl/resin/Drawhook_B.stl",
+        "exports/stl/resin/End_A.stl",
+        "exports/stl/resin/End_B.stl",
+        "exports/stl/resin/Extension_A.stl",
+        "exports/stl/resin/Extension_B.stl",
+        "exports/stl/resin/Headstock_A.stl",
+        "exports/stl/resin/Headstock_B.stl",
+        "exports/stl/resin/Interior_Deck.stl",
+        "exports/stl/resin/Lamp_Bracket_A.stl",
+        "exports/stl/resin/Lamp_Bracket_B.stl",
+        "exports/stl/resin/Load_Bank_A.stl",
+        "exports/stl/resin/Load_Bank_B.stl",
+        "exports/stl/resin/Load_Low_Bank_A.stl",
+        "exports/stl/resin/Load_Low_Bank_B.stl",
+        "exports/stl/resin/Optional_Door_L2_Loading.stl",
+        "exports/stl/resin/Post_Inner_L1.stl",
+        "exports/stl/resin/Post_Inner_L2.stl",
+        "exports/stl/resin/Post_Inner_L3.stl",
+        "exports/stl/resin/Post_Inner_R1.stl",
+        "exports/stl/resin/Post_Inner_R2.stl",
+        "exports/stl/resin/Post_Inner_R3.stl",
+        "exports/stl/resin/Post_Outer_L1.stl",
+        "exports/stl/resin/Post_Outer_L2.stl",
+        "exports/stl/resin/Post_Outer_L3.stl",
+        "exports/stl/resin/Post_Outer_R1.stl",
+        "exports/stl/resin/Post_Outer_R2.stl",
+        "exports/stl/resin/Post_Outer_R3.stl",
+        "exports/stl/resin/RG_BrakeCylinder.stl",
+        "exports/stl/resin/RG_Buffer_AL.stl",
+        "exports/stl/resin/RG_Buffer_AR.stl",
+        "exports/stl/resin/RG_Buffer_BL.stl",
+        "exports/stl/resin/RG_Buffer_BR.stl",
+        "exports/stl/resin/RG_DiscBrake_A.stl",
+        "exports/stl/resin/RG_DiscBrake_B.stl",
+        "exports/stl/resin/RG_Distributor.stl",
+        "exports/stl/resin/RG_Handbrake_A.stl",
+        "exports/stl/resin/RG_Handbrake_B.stl",
+        "exports/stl/resin/RG_NEM_A.stl",
+        "exports/stl/resin/RG_NEM_B.stl",
+        "exports/stl/resin/RG_Reservoir.stl",
+        "exports/stl/resin/RG_Suspension_AL.stl",
+        "exports/stl/resin/RG_Suspension_AR.stl",
+        "exports/stl/resin/RG_Suspension_BL.stl",
+        "exports/stl/resin/RG_Suspension_BR.stl",
+        "exports/stl/resin/Solebar_L.stl",
+        "exports/stl/resin/Solebar_R.stl"
+      ],
+      "missing": [],
+      "scope": "85 actual manufacturing STL files. Bought metal and brass-wire references are separately identified, not manufacturing exports."
+    },
+    {
+      "id": "C05",
+      "category": "Geometry-only 3MF layouts",
+      "status": "PASS",
+      "evidence": [
+        "exports/3mf/BR_Plasmor_OBA_R01_Fdm_GeometryOnly_01.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_01.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_02.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_03.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_04.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_05.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_06.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_07.3mf",
+        "exports/3mf/BR_Plasmor_OBA_R01_Resin_GeometryOnly_08.3mf"
+      ],
+      "missing": [],
+      "scope": "9 actual layouts, labelled geometry only. Support/brim reservations and orientations are recorded; no prepared slicer job is claimed."
+    },
+    {
+      "id": "C06",
+      "category": "Complete, exploded and orthographic views",
+      "status": "PASS",
+      "evidence": [
+        "views/assembled.png",
+        "views/exploded.png",
+        "views/orthographic.png",
+        "views/side_L.png",
+        "views/side_R.png",
+        "views/end_A.png",
+        "views/end_B.png",
+        "views/render_provenance.json"
+      ],
+      "missing": [],
+      "scope": "Actual saved STL geometry renders cover both sides and ends. Paint and warning motifs are approximate presentation; separate artwork is supplied."
+    },
+    {
+      "id": "C07",
+      "category": "Interior, underframe and end-detail views",
+      "status": "PASS",
+      "evidence": [
+        "views/interior.png",
+        "views/deck_plan.png",
+        "views/underframe.png",
+        "views/underframe_plan.png",
+        "views/suspension_detail.png",
+        "views/extension_detail.png",
+        "views/extension_inner.png"
+      ],
+      "missing": [],
+      "scope": "Required empty, underside, suspension and conversion details are represented. Internal fidelity remains explicitly qualified."
+    },
+    {
+      "id": "C08",
+      "category": "Loaded and separate static poses",
+      "status": "PASS",
+      "evidence": [
+        "views/loaded.png",
+        "views/lower_load.png",
+        "views/loading.png",
+        "views/raised_stanchions.png",
+        "reports/assembly_index.csv"
+      ],
+      "missing": [],
+      "scope": "Two removable load interpretations and supported static configurations are present; static unloading is a provisional display study, not a documented operating scene."
+    },
+    {
+      "id": "C09",
+      "category": "Independent verification scripts and reports",
+      "status": "PASS",
+      "evidence": [
+        "source/verify_plasmor_independent.py",
+        "source/verify_plasmor_service.py",
+        "source/verify_conversion_interfaces.py",
+        "source/verify_exports_independent.py",
+        "source/verify_3mf_independent.py",
+        "source/verify_snapshot_adoption.py",
+        "records/independent_native_final.json",
+        "records/independent_edits_final.json",
+        "records/independent_donor_final.json",
+        "records/independent_service_final.json",
+        "records/independent_interfaces_final.json",
+        "records/independent_exports_final.json",
+        "records/independent_3mf_final.json",
+        "records/independent_regeneration_final.json"
+      ],
+      "missing": [],
+      "scope": "Independent scripts, raw reports and explicit snapshot adoption records are present. This audit did not execute or reclassify their tests; final release acceptance indexes their current statuses."
+    },
+    {
+      "id": "C10",
+      "category": "Parameter roles, part and assembly indices",
+      "status": "PASS",
+      "evidence": [
+        "reports/parameter_inventory_with_roles.csv",
+        "reports/informational_metadata_inventory.csv",
+        "reports/part_index.csv",
+        "reports/assembly_index.csv",
+        "reports/part_and_assembly_index.txt",
+        "source/make_project_records.py"
+      ],
+      "missing": [],
+      "scope": "216 Parameters and 6 separate Metadata entries. Source-driven inventories distinguish driving, derived, informational and analysis/presentation controls."
+    },
+    {
+      "id": "C11",
+      "category": "Component provenance, donor baseline and family interfaces",
+      "status": "PASS",
+      "evidence": [
+        "reports/component_provenance_and_compatibility.csv",
+        "reports/family_interfaces.txt",
+        "reports/fixed_detail_and_clearance_register.csv",
+        "baseline/BR_OBA_R01/BR_OBA_R01.FCStd",
+        "baseline/BR_OBA_R01/records/build_manifest.json",
+        "baseline/BR_OBA_R01/reports/family_interfaces.txt",
+        "baseline/BR_OBA_R01/reports/component_provenance_and_compatibility.csv",
+        "records/independent_donor_candidate01.json",
+        "records/donor_preservation_final.json"
+      ],
+      "missing": [],
+      "scope": "112 current component records distinguish 90 unchanged, 3 modified and 19 new. Geometry reuse and historical compatibility have separate fields; 391 captured original files are reported preserved."
+    },
+    {
+      "id": "C12",
+      "category": "Prototype research, tracing and uncertainty records",
+      "status": "PASS",
+      "evidence": [
+        "research/selection.json",
+        "research/sources.json",
+        "research/uncertainty_register.csv",
+        "research/load_livery_findings.json",
+        "research/LOAD_LIVERY_FINDINGS.txt",
+        "reports/end_comparison.json",
+        "views/end_comparison.svg",
+        "views/end_photo_trace.svg",
+        "source/make_end_comparison.py"
+      ],
+      "missing": [],
+      "scope": "Selected 110535 exhibition condition is explicit. Drawing inspection limits, inferred end/floor geometry and excluded variants remain visible."
+    },
+    {
+      "id": "C13",
+      "category": "Scalable livery artwork and placement guidance",
+      "status": "PASS",
+      "evidence": [
+        "artwork/BR_Plasmor_OBA_R01_Decals_1to1.svg",
+        "artwork/BR_Plasmor_OBA_R01_Livery_Placement.svg",
+        "artwork/BR_Plasmor_OBA_R01_Decals_1to1.pdf",
+        "artwork/BR_Plasmor_OBA_R01_Livery_Placement.pdf",
+        "artwork/LIVERY_GUIDE.txt",
+        "artwork/livery_placement_record.json",
+        "source/make_plasmor_artwork.py"
+      ],
+      "missing": [],
+      "scope": "Physical millimetre sizes and a 50 mm scale check are supplied. Simplified near-end flash and pale stripe are qualified; number/plain OBA spares have no invented painted placement. Unreadable text and later branding are omitted."
+    },
+    {
+      "id": "C14",
+      "category": "Illustrated manufacturing and assembly guide",
+      "status": "PASS",
+      "evidence": [
+        "BR_Plasmor_OBA_R01_Construction_and_Verification.pdf",
+        "reports/guide_source.json",
+        "source/make_guide.py",
+        "reports/guide_build_record.json"
+      ],
+      "missing": [],
+      "scope": "18-page illustrated guide and editable source are present. The separate guide visual-review record governs final layout inspection; this audit reviewed narrative and table consistency, not PDF geometry."
+    },
+    {
+      "id": "C15",
+      "category": "Hardware, wire templates and physical schedule",
+      "status": "PASS",
+      "evidence": [
+        "reports/hardware_and_materials_plasmor.csv",
+        "artwork/BR_Plasmor_OBA_R01_Wire_Templates_1to1.svg",
+        "artwork/BR_Plasmor_OBA_R01_Wire_Templates_1to1.pdf",
+        "artwork/wire_cut_list.csv",
+        "artwork/wire_template_record.json",
+        "reports/physical_validation_schedule.csv",
+        "reports/PHYSICAL_VALIDATION_SCHEDULE.txt"
+      ],
+      "missing": [],
+      "scope": "Bought hardware is nominal/unmeasured. Wire templates cover retained handles/hoops and provisional floor loops. All physical trials remain NOT RUN."
+    },
+    {
+      "id": "C16",
+      "category": "Coupons and clearance conventions",
+      "status": "PASS",
+      "evidence": [
+        "reports/fixed_detail_and_clearance_register.csv",
+        "reports/family_interfaces.txt",
+        "records/independent_interfaces_final.json"
+      ],
+      "missing": [],
+      "scope": "14 native coupons have manufacturing exports. New end/load joints and retained unvalidated interfaces are covered. Per-side, radial, diametral, axial and total meanings are documented; no whole-model minimum-wall claim."
+    },
+    {
+      "id": "C17",
+      "category": "Recovered machine and material evidence",
+      "status": "PASS",
+      "evidence": [
+        "research/formlabs_profile_check.json",
+        "baseline/manufacturing/VGA_R03_Resin_Candidate_Guide.pdf",
+        "baseline/BR_OBA_R01/BR_OBA_R01_Construction_and_Verification.pdf",
+        "records/prior_document_copies.json"
+      ],
+      "missing": [],
+      "scope": "Actual inspected prior project guides are packaged byte-for-byte. Form Studio 1 and Alpha Model Resin V1 remain a candidate profile; 50/30 micrometre trials and no established global shrinkage are explicit."
+    },
+    {
+      "id": "C18",
+      "category": "Curve assessment and service limits",
+      "status": "PASS",
+      "evidence": [
+        "records/curve_assessment.json",
+        "source/run_curve_assessment.py",
+        "source/curve_geometry.py",
+        "records/independent_service_final.json"
+      ],
+      "missing": [],
+      "scope": "505, 600, 900 and 1200 mm radii, high/low load envelopes and sampled service routes are documented. These are geometric assessments, not physical running or continuous swept-volume acceptance."
+    },
+    {
+      "id": "C19",
+      "category": "Readme, reproduction and packaging source",
+      "status": "PASS",
+      "evidence": [
+        "README.txt",
+        "REPRODUCTION_AND_VERIFICATION.txt",
+        "source/make_release.py",
+        "source/verify_package.py",
+        "source/make_release_acceptance.py"
+      ],
+      "missing": [],
+      "scope": "Local use/rebuild instructions and integrity tooling are supplied. Packaging excludes caches, FreeCAD backups and temporary review rasters. Actual ZIP/checksum readback is a separate final step."
+    },
+    {
+      "id": "C20",
+      "category": "Retained failed diagnostics and measured disposition",
+      "status": "PASS",
+      "evidence": [
+        "records/load_shell_section_disposition.json",
+        "records/load_shell_actual_sections.json",
+        "records/development_history/load_shell_sections_candidate02.json",
+        "records/independent_conversion_interfaces.json"
+      ],
+      "missing": [],
+      "scope": "PLAS-ENG-001 retains 0.705/0.725 mm scored sides and 0.700 mm roof seam as accepted digital deviation. Original four nominal/symmetry failures remain FAIL; no physical strength acceptance."
+    }
+  ],
+  "inventory": {
+    "component_definitions": 112,
+    "manufacturing_STLs": 85,
+    "STEP_files": 88,
+    "geometry_only_3MF_layouts": 9,
+    "parameter_roles": {
+      "Driving": 200,
+      "Derived": 16,
+      "Informational": 6
+    },
+    "sheet_rows": {
+      "Parameters": 216,
+      "Metadata": 6
+    },
+    "physical_trial_rows": 14
+  },
+  "source_portability": {
+    "status": "PASS",
+    "scope": "Static source/dependency and native XML inspection only; no geometric checks rerun. Clean source regeneration is reported separately.",
+    "external_native_document_links": [],
+    "active_source_files_inspected": 30,
+    "active_session_input_path_matches": [],
+    "local_builder_module_closure": [
+      "body",
+      "build_plasmor",
+      "configurations",
+      "conversion",
+      "details",
+      "native",
+      "organise_native",
+      "runninggear"
+    ],
+    "normal_environment_dependencies": [
+      "Compatible FreeCAD Python/OCCT runtime; tested Linux FreeCAD 1.0.0 / OCCT 7.8.1",
+      "NumPy and SciPy for independent mesh readers",
+      "lib3mf Python package for independent 3MF readback",
+      "NumPy, Pillow and C++ compiler for CPU renders",
+      "ReportLab plus installed Nimbus Sans Type 1 fonts for guide",
+      "fontTools, Nimbus Sans Bold and fontconfig for artwork regeneration; --font override available",
+      "Inkscape for artwork PDF export/review",
+      "Optional CairoSVG for end comparisons; supplied Pillow fallback"
+    ],
+    "runtime_path_distinction": "Installed FreeCAD/font paths are documented system dependencies. Historical /workspace paths in execution reports identify the original run and are not active inputs. Render caches are generated in the local temporary directory.",
+    "offline_native_and_build_use": "No source URL, historical photograph, remote donor document or session cache is needed for ordinary native editing or source construction. Research URLs remain external evidence references.",
+    "other_machine_execution": "NOT RUN"
+  },
+  "claim_consistency": {
+    "status": "PASS",
+    "reviewed_qualifications": [
+      "110535 is selected for its documented 15 April 1989 Railfreight 89 exhibition appearance; ordinary revenue loading and 1988 appearance are not claimed.",
+      "Later PNA/PLAS, mesh rebuilds, separate POA, OTA and Ashford/prototype OBA arrangements are excluded as automatic substitutes.",
+      "OBA-M photograph metadata conflicts with OBA-N on the inspected OB001E sheet; plain OBA identity artwork leaves the painted suffix unresolved.",
+      "Extended-end rise/width follow a qualified photographic trace; hidden sections, fastening and opposite-end detail remain inferred.",
+      "Six turnover bolsters and eight floor-loop stations remain independently replaceable interpretations; OB001E establishes Spanset loop function, not those stations.",
+      "Selected high load follows the visible exhibition silhouette; hidden pack structure, exact dimensions, supports and band paths remain provisional. The lower load is representative traffic, not a selected-wagon consignment.",
+      "IGG secondary dimensions are explicitly 1200 mm HIGH x 1200 mm LONG x 750 mm WIDE; they do not establish orientation or pack count on 110535.",
+      "Static loading/unloading is a supported display study with a separate door and trestle; working miniature mechanisms and exact historical sequence are not claimed.",
+      "Near-end warning motif and pale stripe are approximations. Unreadable tare/capacity/maintenance text, Plasmor branding and donor 110678 markings are omitted. Number/plain OBA spares remain unassigned.",
+      "All print, cleaning, curing, fit, durability, paint/transfer application and running acceptance remains NOT RUN.",
+      "3MF files are geometry layouts with reserved space, not prepared support or exposure jobs.",
+      "The actual Rolling Stock Recognition 2 OBA drawing and works GA F-S-16931 were not inspected; this limitation is retained."
+    ]
+  },
+  "resolved_findings": [
+    {
+      "issue": "Nominal load wall wording could imply equal actual sections",
+      "resolution": "Registers and family documentation now state measured 0.705/0.725 mm sides and 0.700 mm roof; PLAS-ENG-001 and retained original FAIL are explicitly linked.",
+      "status": "PASS"
+    },
+    {
+      "issue": "Renderer header implied actual SVG transfers were applied",
+      "resolution": "Scope now states approximate colours/stripe/warning motif with separate scalable artwork. Actual geometry/render kernel unchanged; executed-source provenance preserved.",
+      "status": "PASS"
+    },
+    {
+      "issue": "Unused donor service helper in active source defaulted to another native filename",
+      "resolution": "No active AST imports found; byte-identical helper archived in records/development_history/legacy_donor_scripts. Correct Plasmor service verifier remains active.",
+      "status": "PASS"
+    },
+    {
+      "issue": "Reproduction dependencies omitted SciPy and fontTools",
+      "resolution": "Both documented, with optional CairoSVG and Pillow fallback distinguished.",
+      "status": "PASS"
+    },
+    {
+      "issue": "IGG pack dimensions had ambiguous axis ordering",
+      "resolution": "Research and guide now explicitly state source HIGH/LONG/WIDE order and secondary/unverified scope.",
+      "status": "PASS"
+    },
+    {
+      "issue": "Prior inspected manufacturing and donor guides were external to the package",
+      "resolution": "Byte-identical local copies added; original source hashes unchanged and records/prior_document_copies.json supplied.",
+      "status": "PASS"
+    }
+  ],
+  "observed_supporting_records": [
+    {
+      "path": "records/donor_preservation_final.json",
+      "status": "PASS",
+      "sha256": "5f1af29cc47d668632ec54a5d59b07f9da7300ee0ce2362914e059e7a4394e2c"
+    },
+    {
+      "path": "records/prior_document_copies.json",
+      "status": "PASS",
+      "sha256": "fe7a4c1f320f88fe13c689907dc1644f4059d0b9ea66e62e3f2e57cb8cdd10f1"
+    },
+    {
+      "path": "records/visual_review_final.json",
+      "status": "PASS",
+      "sha256": "a9ed6ec60a1e5484de1eb9027fcc25039f0eadd3f4d40f80c610e3dcd6be23dc"
+    },
+    {
+      "path": "records/artwork_pdf_visual_review.json",
+      "status": "PASS",
+      "sha256": "98ada589e08e5703e4af7ae832807d918ce78eb653a958ae3a82a916f1a12c5a"
+    },
+    {
+      "path": "records/independent_regeneration_final.json",
+      "status": "PASS",
+      "sha256": "30e324f0e2d022365059ea683ca7ec411c31b7980083cdcd5da6b293cd02ca71"
+    },
+    {
+      "path": "records/load_shell_section_disposition.json",
+      "status": "PASS",
+      "sha256": "54c81ded3422fcd29685b8d540709145d47786f52e8a85db90446ef6e2362a10"
+    }
+  ],
+  "self_contained_prior_evidence": [
+    {
+      "source_name": "VGA_R03_Resin_Candidate_Guide.pdf",
+      "source_scope": "Recovered user-owned prior project document; original input not modified",
+      "packaged_path": "baseline/manufacturing/VGA_R03_Resin_Candidate_Guide.pdf",
+      "source_sha256_before": "f4a5c422fbf52df39e41484cee4e87b5784d69e2eba5a5fe76ce43b8a6f1541e",
+      "source_sha256_after": "f4a5c422fbf52df39e41484cee4e87b5784d69e2eba5a5fe76ce43b8a6f1541e",
+      "copy_sha256": "f4a5c422fbf52df39e41484cee4e87b5784d69e2eba5a5fe76ce43b8a6f1541e",
+      "status": "PASS"
+    },
+    {
+      "source_name": "BR_OBA_R01_Construction_and_Verification.pdf",
+      "source_scope": "Recovered user-owned prior project document; original input not modified",
+      "packaged_path": "baseline/BR_OBA_R01/BR_OBA_R01_Construction_and_Verification.pdf",
+      "source_sha256_before": "357368a00d15d55fb1d1f21d9f65e1146e5e77300254c00b647e85775d7edb27",
+      "source_sha256_after": "357368a00d15d55fb1d1f21d9f65e1146e5e77300254c00b647e85775d7edb27",
+      "copy_sha256": "357368a00d15d55fb1d1f21d9f65e1146e5e77300254c00b647e85775d7edb27",
+      "status": "PASS"
+    }
+  ],
+  "finalisation": {
+    "zip_and_checksum_readback": {
+      "status": "NOT RUN",
+      "scope": "This content audit intentionally precedes packaging; actual complete-pack ZIP/readback and checksum report are produced by source/make_release.py and source/verify_package.py. Its independent result must accompany delivery."
+    },
+    "release_status_index": "records/release_acceptance.json is authoritative for final independent-check statuses; tests being refreshed at the time of this content review are not reclassified here.",
+    "guide_refresh": "Final guide rendering/review is managed separately after verification inputs settle; this audit reviewed guide_source.json and dynamic source tables for factual consistency."
+  },
+  "remaining_actionable_content_gaps": [],
+  "physical_validation": "NOT RUN",
+  "historical_acceptance": "Qualified interpretation; not blanket PASS",
+  "mutations_in_this_audit": "Only explicitly authorised documentation corrections, legacy-helper archival and byte-identical prior-evidence copies; no native geometry or original donor/input mutation."
+}

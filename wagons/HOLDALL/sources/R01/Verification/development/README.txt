@@ -1,0 +1,1 @@
+Development evidence only. Files here describe earlier geometry or resolved failures and do not establish the final delivery status. The current records in the parent directory and final reports govern. Retained to make the investigation of native, export and interface defects reviewable.

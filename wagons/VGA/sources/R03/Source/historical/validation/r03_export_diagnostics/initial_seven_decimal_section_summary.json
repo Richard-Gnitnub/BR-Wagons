@@ -1,0 +1,2325 @@
+{
+  "scope": "Actual delivered-mesh geometry only. Sections and binary point samples do not simulate exposure, cure, anti-aliasing, optics, shrinkage, paint, supports, peel forces or material strength. No PreForm job or Formlabs process qualification is claimed.",
+  "native_sha256": "21c5af32ab911d5696eaf4b0f57e8ad36c03b6041f47e6819bb123606316cf5a",
+  "manifest_sha256": "46783477f0329ea25010c4a3611cde0c918c9d0e6282e901f658c94e435bf9d2",
+  "method": {
+    "z_spacing_mm": 0.05,
+    "first_plane_mm": 0.0250001,
+    "plane_tie_offset_mm": 1e-07,
+    "endpoint_comparison_decimal_places_mm": 7,
+    "xy_grid_mm": 0.035,
+    "xy_phases_pixels": [
+      [
+        0,
+        0
+      ],
+      [
+        0.5,
+        0
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "raster_rule": "Even-odd point inclusion at grid centres; no anti-aliasing or exposure model.",
+    "full_height_section_scope": "Every 0.05 mm plane centre below each individual print STL maximum Z; boundary endpoint degrees and signed area checked. This is not a complete volume-distance proof.",
+    "supports_generated": false,
+    "preform_used": false,
+    "formlabs_profile_used": false
+  },
+  "parts": [
+    {
+      "name": "Panel_Right_B",
+      "input": "exports/print/Panel_Right_B.stl",
+      "input_sha256": "22dffebf4a2ddc210e4e62bd7a4eeb628e4374241344b71690eb01d9b5b139e7",
+      "facets_read": 87216,
+      "section_count": 786,
+      "failed_sections": [
+        {
+          "sample": 757,
+          "plane_z_mm": 37.8750001,
+          "segments": 135,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 69.11624829879645,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 127.14878314810235,
+      "maximum_area_plane_z_mm": 9.5250001,
+      "section_csv": "validation/resin_geometry/Panel_Right_B/all_sections.csv",
+      "section_csv_sha256": "52cc5ec96e28875a3b8ceed61b7afef01e54dddc83bb2dc03d45233ad3a8b9d1",
+      "preview": "validation/resin_geometry/Panel_Right_B/maximum_area_section.png",
+      "preview_sha256": "7973122fed131de5ff69a8cad925f091e0e82c6b2c0dbcb1237c289851d56078",
+      "pass": false
+    },
+    {
+      "name": "Panel_Right_A",
+      "input": "exports/print/Panel_Right_A.stl",
+      "input_sha256": "ad493f78cdb68069608dfe1aa15956ee3128fb1298b6b715ee281723391a6287",
+      "facets_read": 87216,
+      "section_count": 786,
+      "failed_sections": [
+        {
+          "sample": 427,
+          "plane_z_mm": 21.3750001,
+          "segments": 2266,
+          "bad_endpoint_degrees": 15,
+          "area_mm2": 125.62982142027093,
+          "closed": false
+        },
+        {
+          "sample": 757,
+          "plane_z_mm": 37.8750001,
+          "segments": 118,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 68.4277883054325,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 128.9299791535972,
+      "maximum_area_plane_z_mm": 3.8250001000000005,
+      "section_csv": "validation/resin_geometry/Panel_Right_A/all_sections.csv",
+      "section_csv_sha256": "040e5d69a1d01e5be9d57eeab5f4d3c248a023480e531e60335f7ac1582a65c4",
+      "preview": "validation/resin_geometry/Panel_Right_A/maximum_area_section.png",
+      "preview_sha256": "a44d635441d318839cd879cea34706ed923ae0d7ef5732d93dd1d4a6f4bc7a13",
+      "pass": false
+    },
+    {
+      "name": "Panel_Left_B",
+      "input": "exports/print/Panel_Left_B.stl",
+      "input_sha256": "596131bdff882a934b901c0a8d2cc3f55ce9af0e75fc3ab3454ba6a7fae6baeb",
+      "facets_read": 87216,
+      "section_count": 786,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 127.1487903773278,
+      "maximum_area_plane_z_mm": 9.5250001,
+      "section_csv": "validation/resin_geometry/Panel_Left_B/all_sections.csv",
+      "section_csv_sha256": "8bf76d454506e7f315ed050031b2baa797e7954d41a8eab54e1c0894c6e2d002",
+      "preview": "validation/resin_geometry/Panel_Left_B/maximum_area_section.png",
+      "preview_sha256": "5680e1ee0ed673568a10f5fd215bab8850b13c134d871f1af889038a1269c031",
+      "pass": true
+    },
+    {
+      "name": "Panel_Left_A",
+      "input": "exports/print/Panel_Left_A.stl",
+      "input_sha256": "50bad3822062bd6e333fc10e53ec37839997e0d8eeb9969909adebfa7f4d80d2",
+      "facets_read": 87216,
+      "section_count": 786,
+      "failed_sections": [
+        {
+          "sample": 427,
+          "plane_z_mm": 21.3750001,
+          "segments": 2271,
+          "bad_endpoint_degrees": 15,
+          "area_mm2": 125.62983112494535,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 128.92997993597317,
+      "maximum_area_plane_z_mm": 3.8250001000000005,
+      "section_csv": "validation/resin_geometry/Panel_Left_A/all_sections.csv",
+      "section_csv_sha256": "ef3c17ef2f02a4b72f0e3a503fb5431e7759193683286a7f7d61e31bd87847f9",
+      "preview": "validation/resin_geometry/Panel_Left_A/maximum_area_section.png",
+      "preview_sha256": "5a789adb42a7d57c2cf7feb5717b0bb78a52473277d753142a448948f6652c06",
+      "pass": false
+    },
+    {
+      "name": "Fixed_Roof",
+      "input": "exports/print/Fixed_Roof.stl",
+      "input_sha256": "e798ca2a629d364d529b9f2497f3658e00ddb0041c2240aabf4ec0d34006ec13",
+      "facets_read": 368,
+      "section_count": 1816,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 89.06860697689694,
+      "maximum_area_plane_z_mm": 82.7750001,
+      "section_csv": "validation/resin_geometry/Fixed_Roof/all_sections.csv",
+      "section_csv_sha256": "ba1b8b3b20c60d947b005e1aac717890edd87360e8b046e9c54899d1e234d398",
+      "preview": "validation/resin_geometry/Fixed_Roof/maximum_area_section.png",
+      "preview_sha256": "a7768fa8966d30127d85c3a52e2b6e5ad3bbca26e8bfc3c64d7addda42872ec7",
+      "pass": true
+    },
+    {
+      "name": "End_A",
+      "input": "exports/print/End_A.stl",
+      "input_sha256": "9f416d2117ac1eddad87e8f490327976128e5caffbf156915f6c07398e0e2c5f",
+      "facets_read": 14724,
+      "section_count": 468,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 164.37771313983743,
+      "maximum_area_plane_z_mm": 12.4750001,
+      "section_csv": "validation/resin_geometry/End_A/all_sections.csv",
+      "section_csv_sha256": "20d36e961c5fce49c1111156acea01f3b083798cea8fe78550dbcfac130de970",
+      "preview": "validation/resin_geometry/End_A/maximum_area_section.png",
+      "preview_sha256": "5363788f4de6dd5280bb84d53f2529ab5e4c597b2123c88da0a7c101cb69beac",
+      "pass": true
+    },
+    {
+      "name": "End_B",
+      "input": "exports/print/End_B.stl",
+      "input_sha256": "18410414b6156d5f3512e4491e279394f793469924f9b7541434a18da0cb5220",
+      "facets_read": 14724,
+      "section_count": 468,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 164.3776775444499,
+      "maximum_area_plane_z_mm": 12.4750001,
+      "section_csv": "validation/resin_geometry/End_B/all_sections.csv",
+      "section_csv_sha256": "b6fc275a9131308a088c075556d40816689cd0078267d7ce6fbc493379c57a8e",
+      "preview": "validation/resin_geometry/End_B/maximum_area_section.png",
+      "preview_sha256": "ec069712d4168e975d790e66e6405b0c015e4da7a2786dee723bb6d1ba35f662",
+      "pass": true
+    },
+    {
+      "name": "Buffer_A_L",
+      "input": "exports/print/Buffer_A_L.stl",
+      "input_sha256": "873ba6562075212b693e54f39958a55d0f2789c6e97b46527c940c981440d4fd",
+      "facets_read": 12364,
+      "section_count": 206,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 11.594449431271666,
+      "maximum_area_plane_z_mm": 2.6750001000000005,
+      "section_csv": "validation/resin_geometry/Buffer_A_L/all_sections.csv",
+      "section_csv_sha256": "65b354d718f3bcfca3cd57c9a555f3135c19ab301bcc1052ce6a63b1fd34e01c",
+      "preview": "validation/resin_geometry/Buffer_A_L/maximum_area_section.png",
+      "preview_sha256": "b24cc6676fb554cea07b819158b537e063f1e11349e56fca7891e9596ab4d77e",
+      "pass": true
+    },
+    {
+      "name": "Buffer_A_R",
+      "input": "exports/print/Buffer_A_R.stl",
+      "input_sha256": "035e1e064523454e7c379e7602008b720d1e1b2ac13cc69150a2e0aa646556d4",
+      "facets_read": 12364,
+      "section_count": 206,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 11.59444943127103,
+      "maximum_area_plane_z_mm": 2.6750001000000005,
+      "section_csv": "validation/resin_geometry/Buffer_A_R/all_sections.csv",
+      "section_csv_sha256": "75e020501271007b446f6ddacc2bd4641d230b289e5694cd242f9c5a2a1841d4",
+      "preview": "validation/resin_geometry/Buffer_A_R/maximum_area_section.png",
+      "preview_sha256": "5b4b7eb7b448d83417c8bf03436fabd919ed59562edf3dea77ee50a204c51f4d",
+      "pass": true
+    },
+    {
+      "name": "Buffer_B_L",
+      "input": "exports/print/Buffer_B_L.stl",
+      "input_sha256": "1f3a2d79aba1fd13bd6d2e5ea4e4664237fcf080ab9d44d1f71bd373eed94b12",
+      "facets_read": 12364,
+      "section_count": 206,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 11.594449431271078,
+      "maximum_area_plane_z_mm": 2.6750001000000005,
+      "section_csv": "validation/resin_geometry/Buffer_B_L/all_sections.csv",
+      "section_csv_sha256": "64aa80c14601cc37c29a5f7b07161ab62e4f687dfd69aa36cb637567861f4450",
+      "preview": "validation/resin_geometry/Buffer_B_L/maximum_area_section.png",
+      "preview_sha256": "739767070670162446a0a3acc4807998daf8aaf777fe3d690e567d8102674fa7",
+      "pass": true
+    },
+    {
+      "name": "Buffer_B_R",
+      "input": "exports/print/Buffer_B_R.stl",
+      "input_sha256": "cf7d704dbe5553507cab24d2de31473199773159a1e7bcb616d0c7f3d50f44a3",
+      "facets_read": 12364,
+      "section_count": 206,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 11.594449431271718,
+      "maximum_area_plane_z_mm": 2.6750001000000005,
+      "section_csv": "validation/resin_geometry/Buffer_B_R/all_sections.csv",
+      "section_csv_sha256": "dc6f5cd4354079576de4bf0f385a49b38e0622e8f2e3211a5695716631c610b0",
+      "preview": "validation/resin_geometry/Buffer_B_R/maximum_area_section.png",
+      "preview_sha256": "3621b62d4f1580f76e288b21840201d0467090c0af1885c6f9553c931c7cca86",
+      "pass": true
+    },
+    {
+      "name": "suspension_BL",
+      "input": "exports/print/suspension_BL.stl",
+      "input_sha256": "e78e815bca77b3f0a0168b5a02185fcfcbcd0a94f4578cd4cadfe63128809156",
+      "facets_read": 30680,
+      "section_count": 276,
+      "failed_sections": [
+        {
+          "sample": 219,
+          "plane_z_mm": 10.9750001,
+          "segments": 2572,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 12.308505087403333,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 53.56468706328692,
+      "maximum_area_plane_z_mm": 6.9750001,
+      "section_csv": "validation/resin_geometry/suspension_BL/all_sections.csv",
+      "section_csv_sha256": "f8ecd20ed275bf5fc6d02da078b4a5acbd974c1c16e810b333dc19fc7cef0349",
+      "preview": "validation/resin_geometry/suspension_BL/maximum_area_section.png",
+      "preview_sha256": "bcb5a82c2c3ae4d6265f7657aa41ac1edad4a892a5174cbcc5c098e53522e8d8",
+      "pass": false
+    },
+    {
+      "name": "suspension_BR",
+      "input": "exports/print/suspension_BR.stl",
+      "input_sha256": "a484bc85d1e1ebf7f944498e1e576b0f7a7bf797445553d4fdda0312a4efc684",
+      "facets_read": 30680,
+      "section_count": 276,
+      "failed_sections": [
+        {
+          "sample": 219,
+          "plane_z_mm": 10.9750001,
+          "segments": 2576,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 12.308505303214243,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 53.56469030074458,
+      "maximum_area_plane_z_mm": 6.9750001,
+      "section_csv": "validation/resin_geometry/suspension_BR/all_sections.csv",
+      "section_csv_sha256": "2e1f3481881ba89a5f8b42ed6b73becfa617a0309d016b3afa3764752213b3fc",
+      "preview": "validation/resin_geometry/suspension_BR/maximum_area_section.png",
+      "preview_sha256": "5f4f9939ae47f2081d51855d8a1966d03fd2abe3ba17c10f924d7e96eb1db719",
+      "pass": false
+    },
+    {
+      "name": "suspension_AL",
+      "input": "exports/print/suspension_AL.stl",
+      "input_sha256": "d6be5f0dfb9dff98d2ba4f502bdcbdc5adcb7e34fc0b57726b9ac7340f11b376",
+      "facets_read": 30680,
+      "section_count": 276,
+      "failed_sections": [
+        {
+          "sample": 219,
+          "plane_z_mm": 10.9750001,
+          "segments": 2571,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 12.30851215394992,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 53.56468122269479,
+      "maximum_area_plane_z_mm": 6.9750001,
+      "section_csv": "validation/resin_geometry/suspension_AL/all_sections.csv",
+      "section_csv_sha256": "1f1ad832040d5b29fcd3fc693a745b254cfd6d0089ad6124c1d4f2f13fa06475",
+      "preview": "validation/resin_geometry/suspension_AL/maximum_area_section.png",
+      "preview_sha256": "f0edf6b0a67ce200eb39674b1de15c5400361be7225ab3d8e7f11446f5051fe9",
+      "pass": false
+    },
+    {
+      "name": "suspension_AR",
+      "input": "exports/print/suspension_AR.stl",
+      "input_sha256": "84fe8a867cc3b14108ee21245cd7d5a87ea25dd63dce6003f65533f1636d5e5f",
+      "facets_read": 30680,
+      "section_count": 276,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 53.56468367601278,
+      "maximum_area_plane_z_mm": 6.9750001,
+      "section_csv": "validation/resin_geometry/suspension_AR/all_sections.csv",
+      "section_csv_sha256": "74c97d38ac5e6952f75a0ec7a1610a2707afdbc40ba4c81a661e726d0f83502e",
+      "preview": "validation/resin_geometry/suspension_AR/maximum_area_section.png",
+      "preview_sha256": "0c9a742fbcf937ba9105f5b2fe5eef564e43f00198dbcf9e69c24644bc809688",
+      "pass": true
+    },
+    {
+      "name": "ballast_well",
+      "input": "exports/print/ballast_well.stl",
+      "input_sha256": "ff865b28d1c1148848fc7693a8c4636c22bb1d5848f4c1af5e6987a2244be6af",
+      "facets_read": 1224,
+      "section_count": 629,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 56.04206224743609,
+      "maximum_area_plane_z_mm": 28.0750001,
+      "section_csv": "validation/resin_geometry/ballast_well/all_sections.csv",
+      "section_csv_sha256": "dd2b05cb4a26ca5461463ca60e502f4e678e95e2eb7021f1778d7ada84d0768c",
+      "preview": "validation/resin_geometry/ballast_well/maximum_area_section.png",
+      "preview_sha256": "d5e50aecdd2de30ae783000e3f2c8c1e4d1ff7b84b56f7687e347f5d488b18ee",
+      "pass": true
+    },
+    {
+      "name": "ballast_cover",
+      "input": "exports/print/ballast_cover.stl",
+      "input_sha256": "924212d4eade7ee2698aee47085eb33d1b9733fe12a4f542eee90e4062254540",
+      "facets_read": 1236,
+      "section_count": 597,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 80.5366485979844,
+      "maximum_area_plane_z_mm": 5.0750001000000005,
+      "section_csv": "validation/resin_geometry/ballast_cover/all_sections.csv",
+      "section_csv_sha256": "8845b4b23b24cf43fa21e4bbc8a08f70cea5b4e8921a889f557bc8a07078d2c8",
+      "preview": "validation/resin_geometry/ballast_cover/maximum_area_section.png",
+      "preview_sha256": "8d51fae0572e33f74f10943a4a38d0dc10fea3abd1d255659a03c4f4d98ae8a7",
+      "pass": true
+    },
+    {
+      "name": "chassis",
+      "input": "exports/print/chassis.stl",
+      "input_sha256": "78717cfc3210c098614a150bb4fc3c1f75c557374ab370d0fc43ed06acf790cc",
+      "facets_read": 23590,
+      "section_count": 1483,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 249.88500910203783,
+      "maximum_area_plane_z_mm": 37.5250001,
+      "section_csv": "validation/resin_geometry/chassis/all_sections.csv",
+      "section_csv_sha256": "19e7c14e53824e57d5d33468dc18b049391e2f4d72c1e28204f6b93c201ace8b",
+      "preview": "validation/resin_geometry/chassis/maximum_area_section.png",
+      "preview_sha256": "76296fbb3d4c699ba822b938936a4d3aff138c128e679890e791e1f4598f4116",
+      "pass": true
+    },
+    {
+      "name": "coupling_drawbar_A",
+      "input": "exports/print/coupling_drawbar_A.stl",
+      "input_sha256": "8ed87aa0c15b7b1b5f115676dc09c967da8177404feed836285192aa31a3c08e",
+      "facets_read": 1152,
+      "section_count": 237,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 24.633322974378903,
+      "maximum_area_plane_z_mm": 8.7750001,
+      "section_csv": "validation/resin_geometry/coupling_drawbar_A/all_sections.csv",
+      "section_csv_sha256": "a9d2a6544b2960aaa0d4bea5cf202b662b0c3344dfe32487439a00bed84c3bc6",
+      "preview": "validation/resin_geometry/coupling_drawbar_A/maximum_area_section.png",
+      "preview_sha256": "7e243b2d7a3d85b9a4e5b078fe7ae981070b6ebed9f73333f73002eab72440a1",
+      "pass": true
+    },
+    {
+      "name": "coupling_retainer_A",
+      "input": "exports/print/coupling_retainer_A.stl",
+      "input_sha256": "2d6f8a4c2401ac14789947edb8b66612c925aad03ef841804092ef9eefddd58d",
+      "facets_read": 1152,
+      "section_count": 79,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 14.050192691030155,
+      "maximum_area_plane_z_mm": 2.5750001000000005,
+      "section_csv": "validation/resin_geometry/coupling_retainer_A/all_sections.csv",
+      "section_csv_sha256": "916609f61056004fbe41810db4cb8c7ad0150ef0b2866ba9399738003e07bb97",
+      "preview": "validation/resin_geometry/coupling_retainer_A/maximum_area_section.png",
+      "preview_sha256": "035963dd270ed351da4e28e0ab8528865f372722b575b59094c36a6d0855c1c1",
+      "pass": true
+    },
+    {
+      "name": "coupling_drawbar_B",
+      "input": "exports/print/coupling_drawbar_B.stl",
+      "input_sha256": "e0f014d8bf0d9fa581cf41d3741288dc108adf223b2286f06a195370eed3a88c",
+      "facets_read": 1152,
+      "section_count": 205,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 25.277844756806438,
+      "maximum_area_plane_z_mm": 4.6250001,
+      "section_csv": "validation/resin_geometry/coupling_drawbar_B/all_sections.csv",
+      "section_csv_sha256": "c4adfdbb5c738b300a9a1cf7b55d254ca60cf0c0e710c905037fafc95f78e738",
+      "preview": "validation/resin_geometry/coupling_drawbar_B/maximum_area_section.png",
+      "preview_sha256": "dfd3ff9e9eee1ed14d087f8f237ea2b9e4c0adf1bd42f54ab951e16130e50b65",
+      "pass": true
+    },
+    {
+      "name": "coupling_retainer_B",
+      "input": "exports/print/coupling_retainer_B.stl",
+      "input_sha256": "23bcd98cb8eb199e81c4800ad837588198cf9a0de68f8358b7507db2faba605d",
+      "facets_read": 1152,
+      "section_count": 79,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 14.050190768953232,
+      "maximum_area_plane_z_mm": 2.5750001000000005,
+      "section_csv": "validation/resin_geometry/coupling_retainer_B/all_sections.csv",
+      "section_csv_sha256": "b34f2dedd4fe9d32f838cb96397cfd4488d36c7832c221cabdc2322b2a6d5772",
+      "preview": "validation/resin_geometry/coupling_retainer_B/maximum_area_section.png",
+      "preview_sha256": "c46bc12d264acb2bfb458f3bb6b15c31329b5950510f47f19cc05a563f73ef09",
+      "pass": true
+    },
+    {
+      "name": "Fit_Bearing_Buffer_Bores",
+      "input": "exports/print/Fit_Bearing_Buffer_Bores.stl",
+      "input_sha256": "cdb3abce7ec1c3cca63715196df06d171f660f0cd82b660954bf5435173b8a77",
+      "facets_read": 4428,
+      "section_count": 293,
+      "failed_sections": [
+        {
+          "sample": 140,
+          "plane_z_mm": 7.0250001,
+          "segments": 564,
+          "bad_endpoint_degrees": 1,
+          "area_mm2": 93.65251208092113,
+          "closed": false
+        }
+      ],
+      "maximum_section_area_mm2": 93.75460677902224,
+      "maximum_area_plane_z_mm": 6.9250001,
+      "section_csv": "validation/resin_geometry/Fit_Bearing_Buffer_Bores/all_sections.csv",
+      "section_csv_sha256": "a72f99a4d2f02452946b2ee9336de68ebb32d6891c35b4654b389215069784f8",
+      "preview": "validation/resin_geometry/Fit_Bearing_Buffer_Bores/maximum_area_section.png",
+      "preview_sha256": "7ce1998daea3a9d8a83e5e12a810f463bf79182182efdd226aea9dc0b9818c54",
+      "pass": false
+    },
+    {
+      "name": "Fit_NEM_Socket",
+      "input": "exports/print/Fit_NEM_Socket.stl",
+      "input_sha256": "186f82cb04c67368e35ddbbc46ed52a29e450c32c5058cf323d0aaea0a6ca82f",
+      "facets_read": 84,
+      "section_count": 127,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 24.652623622012754,
+      "maximum_area_plane_z_mm": 3.3250001000000005,
+      "section_csv": "validation/resin_geometry/Fit_NEM_Socket/all_sections.csv",
+      "section_csv_sha256": "ae5305e4c2bcffe33f562ccd536413fb7776fd570d37381407bb52f2f991b075",
+      "preview": "validation/resin_geometry/Fit_NEM_Socket/maximum_area_section.png",
+      "preview_sha256": "bec2da7775507451e1604e99b797b5371f99ccb022cbf545badd2182ea202901",
+      "pass": true
+    },
+    {
+      "name": "Fit_Roof_Key",
+      "input": "exports/print/Fit_Roof_Key.stl",
+      "input_sha256": "fad2c77ac6a0f4f0d92b2688180051f6623d79a35396617a9f64640e5331c6b3",
+      "facets_read": 84,
+      "section_count": 142,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 18.40052140126332,
+      "maximum_area_plane_z_mm": 3.7750001,
+      "section_csv": "validation/resin_geometry/Fit_Roof_Key/all_sections.csv",
+      "section_csv_sha256": "6f561dd2803c36987a29dccd585d2a69713580e15f59ca2cbcf5df5c126d13b6",
+      "preview": "validation/resin_geometry/Fit_Roof_Key/maximum_area_section.png",
+      "preview_sha256": "bf83732d536eb1c8fd46cae0297f4c2b0cf78edad287ad0447a526e334042b06",
+      "pass": true
+    },
+    {
+      "name": "Fit_Roof_Socket",
+      "input": "exports/print/Fit_Roof_Socket.stl",
+      "input_sha256": "8f9a5a491908755ab6d66bd9353575d793cc5e11b0f3e570144e5a18277ba746",
+      "facets_read": 64,
+      "section_count": 157,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 19.763069579588606,
+      "maximum_area_plane_z_mm": 6.1750001,
+      "section_csv": "validation/resin_geometry/Fit_Roof_Socket/all_sections.csv",
+      "section_csv_sha256": "5be90e8c8303fb5d53392f223f6b0627ed86cd1ddcb7882be1d1e83638b5a339",
+      "preview": "validation/resin_geometry/Fit_Roof_Socket/maximum_area_section.png",
+      "preview_sha256": "54ea5927236deda158f89d568d595e2206b23be78940d7ff38f9b16c1df950eb",
+      "pass": true
+    },
+    {
+      "name": "Fit_Panel_Foot",
+      "input": "exports/print/Fit_Panel_Foot.stl",
+      "input_sha256": "ada3aa767f93c0ce2fd8ac2a78b3cf44f7ff8fe5acbc4d58f202a58d17bafd78",
+      "facets_read": 4700,
+      "section_count": 129,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 28.205106246809198,
+      "maximum_area_plane_z_mm": 4.3250001,
+      "section_csv": "validation/resin_geometry/Fit_Panel_Foot/all_sections.csv",
+      "section_csv_sha256": "18f7adc0ad0170d4f7bbec9b2787ca59d4b4f7365b7b04807d39b64297a6ea9d",
+      "preview": "validation/resin_geometry/Fit_Panel_Foot/maximum_area_section.png",
+      "preview_sha256": "ccf156f358cf19bca168056baa7c153afd3cd03279d035793f1825d756448758",
+      "pass": true
+    },
+    {
+      "name": "Fit_Deck_Edge",
+      "input": "exports/print/Fit_Deck_Edge.stl",
+      "input_sha256": "e79ab58042f4c6d1bcdd6569f05c00ecfde0893ef79e3a19d31502863c2c9157",
+      "facets_read": 316,
+      "section_count": 130,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 17.462581977915477,
+      "maximum_area_plane_z_mm": 2.7250001000000004,
+      "section_csv": "validation/resin_geometry/Fit_Deck_Edge/all_sections.csv",
+      "section_csv_sha256": "f0223f90d55e2dc363af319b94fc6985587b410c3e5fb33bf631e76330d41fa0",
+      "preview": "validation/resin_geometry/Fit_Deck_Edge/maximum_area_section.png",
+      "preview_sha256": "8713880d396c8cc71e6ca51dd7caa628e85dffbbf077b6e482939dafd148fda0",
+      "pass": true
+    },
+    {
+      "name": "Fit_Rib_Runner_Detail",
+      "input": "exports/print/Fit_Rib_Runner_Detail.stl",
+      "input_sha256": "31166dd6e64c7ee98316893507cdc686cc072ccef94be267fe634603f1631264",
+      "facets_read": 3548,
+      "section_count": 117,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 22.641595859131947,
+      "maximum_area_plane_z_mm": 4.1250001,
+      "section_csv": "validation/resin_geometry/Fit_Rib_Runner_Detail/all_sections.csv",
+      "section_csv_sha256": "a139cbe5e4ba799eaeddf6a76d905898f39093b93f3b28fe22238a0b96abfd3b",
+      "preview": "validation/resin_geometry/Fit_Rib_Runner_Detail/maximum_area_section.png",
+      "preview_sha256": "c49c5fff81492a4468310d100831a7309d2ac9186a90893ce81990635869b7f3",
+      "pass": true
+    },
+    {
+      "name": "Resin_Fastener_Matrix",
+      "input": "exports/print/Resin_Fastener_Matrix.stl",
+      "input_sha256": "119c9d32221ab48d143dfbf399c65110a5cf56dd8b3d6577e31abf5d56c8b37c",
+      "facets_read": 19028,
+      "section_count": 194,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 73.88019716871666,
+      "maximum_area_plane_z_mm": 4.8250001000000005,
+      "section_csv": "validation/resin_geometry/Resin_Fastener_Matrix/all_sections.csv",
+      "section_csv_sha256": "6e8a659ff85af6cd40be004fb54bd354f349576f89729ab49ccad9b5e3561d92",
+      "preview": "validation/resin_geometry/Resin_Fastener_Matrix/maximum_area_section.png",
+      "preview_sha256": "456b3fb786a309b3b56db5aedf26967d1638e46bb375b1799e1aa2cb426a42b8",
+      "pass": true
+    },
+    {
+      "name": "Resin_Groove_Channel_Matrix",
+      "input": "exports/print/Resin_Groove_Channel_Matrix.stl",
+      "input_sha256": "f78c866633ff5e913162758e5fb0e66c165008740d6ce961de2263b07ba88200",
+      "facets_read": 372,
+      "section_count": 228,
+      "failed_sections": [],
+      "maximum_section_area_mm2": 69.23505606839326,
+      "maximum_area_plane_z_mm": 10.125000100000001,
+      "section_csv": "validation/resin_geometry/Resin_Groove_Channel_Matrix/all_sections.csv",
+      "section_csv_sha256": "47136694181b8642ee8b93d79dea54fc08d8f47182a07b1836d741443b6765c7",
+      "preview": "validation/resin_geometry/Resin_Groove_Channel_Matrix/maximum_area_section.png",
+      "preview_sha256": "4a1354224b33f3581bee0544e0ea55a12a13762426639376346cb21754149f50",
+      "pass": true
+    }
+  ],
+  "targets": [
+    {
+      "name": "Panel_Right_B",
+      "title": "R03 rib fastener and surrounding face",
+      "native_features": [
+        {
+          "object": "Panel_Right_B_Rib1_Head_07_L",
+          "native_bounds_mm": [
+            [
+              -70.29477909011372,
+              17.78338582677165,
+              28.117454068241464
+            ],
+            [
+              -70.09477909011373,
+              17.91338582677165,
+              28.317454068241467
+            ]
+          ],
+          "native_volume_mm3": 0.00408407044966669
+        }
+      ],
+      "requested_geometry_plane_mm": 9.605870545215287,
+      "feature_print_bounds_mm": [
+        [
+          12.349310381670662,
+          18.243043215694083,
+          9.504698712883837
+        ],
+        [
+          12.58551231310426,
+          18.443043215694086,
+          9.707042377546738
+        ]
+      ],
+      "xlim": [
+        11.699310381670662,
+        13.23551231310426
+      ],
+      "ylim": [
+        17.593043215694085,
+        19.093043215694085
+      ],
+      "print_stl_sha256": "22dffebf4a2ddc210e4e62bd7a4eeb628e4374241344b71690eb01d9b5b139e7",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "wide_image": "validation/resin_geometry/rib_head_grid_phases.png",
+      "wide_image_sha256": "3782af678222cbf9305df4ebe4870c97bc58c8c085c445260251221167d23d19",
+      "sample_plane_z_mm": 9.6250001,
+      "distance_from_requested_plane_mm": 0.0191295547847119,
+      "section_metrics": {
+        "segments": 6119,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 118.82592813164094,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            44,
+            45
+          ],
+          "occupied_samples": 690,
+          "sample_area_mm2": 0.8452500000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            44,
+            45
+          ],
+          "occupied_samples": 690,
+          "sample_area_mm2": 0.8452500000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            44,
+            45
+          ],
+          "occupied_samples": 686,
+          "sample_area_mm2": 0.8403500000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            44,
+            45
+          ],
+          "occupied_samples": 688,
+          "sample_area_mm2": 0.8428000000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T01_Panel_Right_B.png",
+      "image_sha256": "f9a79f6b93474e9c06de81e8964b621404b5a8ca3ff328668195160231bfc812",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Panel_Right_B",
+      "title": "Two lower runner edges",
+      "native_features": [
+        {
+          "object": "Panel_Right_B_RunnerEdge_0",
+          "native_bounds_mm": [
+            [
+              -83.92073490813648,
+              17.78338582677165,
+              15.331758530183727
+            ],
+            [
+              -0.125,
+              17.91338582677165,
+              15.531758530183726
+            ]
+          ],
+          "native_volume_mm3": 2.1786891076115404
+        },
+        {
+          "object": "Panel_Right_B_RunnerEdge_1",
+          "native_bounds_mm": [
+            [
+              -83.92073490813648,
+              17.78338582677165,
+              15.681758530183727
+            ],
+            [
+              -0.125,
+              17.91338582677165,
+              15.881758530183726
+            ]
+          ],
+          "native_volume_mm3": 2.1786891076115404
+        }
+      ],
+      "requested_geometry_plane_mm": 21.511834870753432,
+      "feature_print_bounds_mm": [
+        [
+          5.179792879062006e-07,
+          30.678738753751823,
+          3.7461209505154827
+        ],
+        [
+          75.99966795970849,
+          31.228738753751824,
+          39.27754879099138
+        ]
+      ],
+      "xlim": [
+        34.49983423884389,
+        41.49983423884389
+      ],
+      "ylim": [
+        28.95373875375182,
+        32.95373875375182
+      ],
+      "print_stl_sha256": "22dffebf4a2ddc210e4e62bd7a4eeb628e4374241344b71690eb01d9b5b139e7",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 21.525000100000003,
+      "distance_from_requested_plane_mm": 0.01316522924657093,
+      "section_metrics": {
+        "segments": 1951,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 110.53211422792037,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            115,
+            201
+          ],
+          "occupied_samples": 5463,
+          "sample_area_mm2": 6.692175000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            115,
+            201
+          ],
+          "occupied_samples": 5518,
+          "sample_area_mm2": 6.759550000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            115,
+            201
+          ],
+          "occupied_samples": 5477,
+          "sample_area_mm2": 6.709325000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            115,
+            201
+          ],
+          "occupied_samples": 5530,
+          "sample_area_mm2": 6.774250000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T02_Panel_Right_B.png",
+      "image_sha256": "a5a7f26d54c5a9e619276801c18a7b6d5b58efbf5ab7ffcd867c0e83ac548511",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Panel_Right_B",
+      "title": "Centre-joint bead and panel",
+      "native_features": [
+        {
+          "object": "Panel_Right_B_CentreBead",
+          "native_bounds_mm": [
+            [
+              -0.345,
+              14.049999999999997,
+              15.331758530183727
+            ],
+            [
+              -0.16499999999999915,
+              17.91338582677166,
+              46.56049871996771
+            ]
+          ],
+          "native_volume_mm3": 2.8920853079137485
+        }
+      ],
+      "requested_geometry_plane_mm": 37.47190008740001,
+      "feature_print_bounds_mm": [
+        [
+          75.74533987253412,
+          -1.4360321642925555e-06,
+          35.683156114278255
+        ],
+        [
+          77.54121267674462,
+          31.228738753751824,
+          39.26064406052176
+        ]
+      ],
+      "xlim": [
+        72.64327627463936,
+        80.64327627463936
+      ],
+      "ylim": [
+        11.61436865885983,
+        19.61436865885983
+      ],
+      "print_stl_sha256": "22dffebf4a2ddc210e4e62bd7a4eeb628e4374241344b71690eb01d9b5b139e7",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 37.4750001,
+      "distance_from_requested_plane_mm": 0.0031000125999938177,
+      "section_metrics": {
+        "segments": 137,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 92.76043282598573,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            230,
+            230
+          ],
+          "occupied_samples": 21850,
+          "sample_area_mm2": 26.766250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            230,
+            230
+          ],
+          "occupied_samples": 21620,
+          "sample_area_mm2": 26.484500000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            230,
+            230
+          ],
+          "occupied_samples": 21850,
+          "sample_area_mm2": 26.766250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            230,
+            230
+          ],
+          "occupied_samples": 21620,
+          "sample_area_mm2": 26.484500000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T03_Panel_Right_B.png",
+      "image_sha256": "98e7692858b691e4131a7fa9ae32c8100daa563e76fd9288a5fff67c230e88ec",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Panel_Right_B",
+      "title": "Upper panel shoulder and crease",
+      "native_features": [
+        {
+          "object": "Panel_Right_B_ShoulderCrease",
+          "native_bounds_mm": [
+            [
+              -83.92073490813648,
+              15.436474072643872,
+              44.09335958005249
+            ],
+            [
+              -0.125,
+              15.703142067979204,
+              44.24335958005249
+            ]
+          ],
+          "native_volume_mm3": 1.6799466001785663
+        }
+      ],
+      "requested_geometry_plane_mm": 19.446742106705138,
+      "feature_print_bounds_mm": [
+        [
+          0.9340898933433834,
+          2.3171377038830556,
+          1.619096552261638
+        ],
+        [
+          76.99151572569679,
+          2.467137703883054,
+          37.27438766114864
+        ]
+      ],
+      "xlim": [
+        32.962802809520085,
+        44.962802809520085
+      ],
+      "ylim": [
+        -1.607862296116945,
+        6.392137703883055
+      ],
+      "print_stl_sha256": "22dffebf4a2ddc210e4e62bd7a4eeb628e4374241344b71690eb01d9b5b139e7",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 19.425000100000002,
+      "distance_from_requested_plane_mm": -0.021742006705135708,
+      "section_metrics": {
+        "segments": 128,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 107.45929150362173,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            229,
+            344
+          ],
+          "occupied_samples": 16832,
+          "sample_area_mm2": 20.619200000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            229,
+            344
+          ],
+          "occupied_samples": 16774,
+          "sample_area_mm2": 20.548150000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            229,
+            344
+          ],
+          "occupied_samples": 16878,
+          "sample_area_mm2": 20.675550000000005,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            229,
+            344
+          ],
+          "occupied_samples": 16824,
+          "sample_area_mm2": 20.609400000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T04_Panel_Right_B.png",
+      "image_sha256": "2a656c7c1a5612f8a94afb6234cf83b011f5e6a21100cfc4d233b528555896a8",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Fixed_Roof",
+      "title": "Curved roof skin",
+      "native_features": [
+        {
+          "object": "FixedRoofShell",
+          "native_bounds_mm": [
+            [
+              -85.24041994750655,
+              -13.400000000000006,
+              44.429787397552815
+            ],
+            [
+              85.24041994750655,
+              13.400000000000013,
+              50.83989501312338
+            ]
+          ],
+          "native_volume_mm3": 6920.908007387293
+        }
+      ],
+      "requested_geometry_plane_mm": 45.395867320353254,
+      "feature_print_bounds_mm": [
+        [
+          -5.941410861964869e-06,
+          0.4500003814697209,
+          -6.714381584060902e-07
+        ],
+        [
+          150.84578607396335,
+          27.25000038146974,
+          90.79173531214467
+        ]
+      ],
+      "xlim": [
+        69.42289006627624,
+        81.42289006627624
+      ],
+      "ylim": [
+        -1.6499996185302699,
+        29.35000038146973
+      ],
+      "print_stl_sha256": "e798ca2a629d364d529b9f2497f3658e00ddb0041c2240aabf4ec0d34006ec13",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 45.3750001,
+      "distance_from_requested_plane_mm": -0.020867220353252947,
+      "section_metrics": {
+        "segments": 146,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 81.5860868130435,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            887,
+            344
+          ],
+          "occupied_samples": 65119,
+          "sample_area_mm2": 79.77077500000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            887,
+            344
+          ],
+          "occupied_samples": 65092,
+          "sample_area_mm2": 79.73770000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            887,
+            344
+          ],
+          "occupied_samples": 65143,
+          "sample_area_mm2": 79.80017500000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            887,
+            344
+          ],
+          "occupied_samples": 65095,
+          "sample_area_mm2": 79.741375,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T05_Fixed_Roof.png",
+      "image_sha256": "38f950b61d9849f48424d66927aaadbe22eec52967fe29ff64a5e7a6d30304fa",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "End_A",
+      "title": "End cross-channel section",
+      "native_features": [
+        {
+          "object": "End_A_CrossChannel4",
+          "native_bounds_mm": [
+            [
+              84.07073490813649,
+              -15.813385826771654,
+              36.40175853018373
+            ],
+            [
+              84.82073490813649,
+              15.813385826771654,
+              38.00175853018372
+            ]
+          ],
+          "native_volume_mm3": 18.976062992125804
+        }
+      ],
+      "requested_geometry_plane_mm": 15.627795824875243,
+      "feature_print_bounds_mm": [
+        [
+          11.056447032400712,
+          2.0999995644636975,
+          14.949835795343944
+        ],
+        [
+          12.823503187964867,
+          33.726771218007,
+          16.30575585440654
+        ]
+      ],
+      "xlim": [
+        5.93997511018279,
+        17.93997511018279
+      ],
+      "ylim": [
+        15.413385391235352,
+        20.41338539123535
+      ],
+      "print_stl_sha256": "9f416d2117ac1eddad87e8f490327976128e5caffbf156915f6c07398e0e2c5f",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 15.6250001,
+      "distance_from_requested_plane_mm": -0.002795724875243266,
+      "section_metrics": {
+        "segments": 380,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 164.32210983271386,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            144,
+            344
+          ],
+          "occupied_samples": 16416,
+          "sample_area_mm2": 20.109600000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            144,
+            344
+          ],
+          "occupied_samples": 16416,
+          "sample_area_mm2": 20.109600000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            144,
+            344
+          ],
+          "occupied_samples": 16416,
+          "sample_area_mm2": 20.109600000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            144,
+            344
+          ],
+          "occupied_samples": 16416,
+          "sample_area_mm2": 20.109600000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T06_End_A.png",
+      "image_sha256": "775b7974c6ea27a08ca687ae8e1dbd873ccddc8ba9b03caed5e9e112dd74698d",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Buffer_A_L",
+      "title": "Buffer head and shank",
+      "native_features": [
+        {
+          "object": "Buffer_A_L",
+          "native_bounds_mm": [
+            [
+              82.62073490813648,
+              -14.481627296587927,
+              10.754593175853017
+            ],
+            [
+              92.25721784776903,
+              -8.484251968503937,
+              16.751968503937007
+            ]
+          ],
+          "native_volume_mm3": 65.28688723434874
+        }
+      ],
+      "requested_geometry_plane_mm": 4.789428167878661,
+      "feature_print_bounds_mm": [
+        [
+          -1.4484144193161868,
+          1.6770650645980822e-07,
+          -0.8446817641194428
+        ],
+        [
+          8.059607211549224,
+          5.997375495790497,
+          10.423538099876765
+        ]
+      ],
+      "xlim": [
+        -1.9484144193161868,
+        8.559607211549224
+      ],
+      "ylim": [
+        -0.49999983229349354,
+        6.497375495790497
+      ],
+      "print_stl_sha256": "873ba6562075212b693e54f39958a55d0f2789c6e97b46527c940c981440d4fd",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 4.775000100000001,
+      "distance_from_requested_plane_mm": -0.014428067878660578,
+      "section_metrics": {
+        "segments": 720,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 6.3171281266761135,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            201,
+            301
+          ],
+          "occupied_samples": 5158,
+          "sample_area_mm2": 6.318550000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            201,
+            301
+          ],
+          "occupied_samples": 5158,
+          "sample_area_mm2": 6.318550000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            201,
+            301
+          ],
+          "occupied_samples": 5154,
+          "sample_area_mm2": 6.313650000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            201,
+            301
+          ],
+          "occupied_samples": 5155,
+          "sample_area_mm2": 6.314875000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T07_Buffer_A_L.png",
+      "image_sha256": "4d3ea5c81d1ba40a06be7c799f1a367381924ae0453d75047149827829b9913a",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "suspension_AL",
+      "title": "Leaf-pack relief",
+      "native_features": [
+        {
+          "object": "SM_LeafSeamAL2",
+          "native_bounds_mm": [
+            [
+              52.85511811023621,
+              -14.163385826771657,
+              9.654124494032658
+            ],
+            [
+              65.25511811023621,
+              -13.883385826771647,
+              10.349727597820817
+            ]
+          ],
+          "native_volume_mm3": 0.4563571045155584
+        }
+      ],
+      "requested_geometry_plane_mm": 8.47464440626365,
+      "feature_print_bounds_mm": [
+        [
+          8.610972161876568,
+          6.854124541716379,
+          6.222562550734473
+        ],
+        [
+          20.358926299753023,
+          7.549727645504538,
+          10.726726261792827
+        ]
+      ],
+      "xlim": [
+        5.484949230814795,
+        23.484949230814795
+      ],
+      "ylim": [
+        4.201926093610458,
+        10.201926093610458
+      ],
+      "print_stl_sha256": "d6be5f0dfb9dff98d2ba4f502bdcbdc5adcb7e34fc0b57726b9ac7340f11b376",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 8.475000099999999,
+      "distance_from_requested_plane_mm": 0.0003556937363491386,
+      "section_metrics": {
+        "segments": 999,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 43.737497198030816,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            172,
+            515
+          ],
+          "occupied_samples": 14553,
+          "sample_area_mm2": 17.827425,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            172,
+            515
+          ],
+          "occupied_samples": 14525,
+          "sample_area_mm2": 17.793125000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            172,
+            515
+          ],
+          "occupied_samples": 14595,
+          "sample_area_mm2": 17.878875000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            172,
+            515
+          ],
+          "occupied_samples": 14559,
+          "sample_area_mm2": 17.834775000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T08_suspension_AL.png",
+      "image_sha256": "ef2cb0f8e3a90da1e7fef30d7a4bb65ef72b5f3c22d2cc527b98bd35823abd4a",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "suspension_AL",
+      "title": "Suspension link opening",
+      "native_features": [
+        {
+          "object": "SM_LinkWindowAL1",
+          "native_bounds_mm": [
+            [
+              67.6117847769029,
+              -14.263385826771655,
+              8.2
+            ],
+            [
+              69.79845144356953,
+              -11.563385826771654,
+              10.850000000000001
+            ]
+          ],
+          "native_volume_mm3": 3.0050999999999135
+        }
+      ],
+      "requested_geometry_plane_mm": 10.732079980283999,
+      "feature_print_bounds_mm": [
+        [
+          22.443500921608077,
+          5.40000004768372,
+          9.089552918853627
+        ],
+        [
+          25.421749839372538,
+          8.050000047683723,
+          12.37460704171437
+        ]
+      ],
+      "xlim": [
+        21.643500921608076,
+        26.22174983937254
+      ],
+      "ylim": [
+        4.600000047683721,
+        8.850000047683723
+      ],
+      "print_stl_sha256": "d6be5f0dfb9dff98d2ba4f502bdcbdc5adcb7e34fc0b57726b9ac7340f11b376",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 10.7250001,
+      "distance_from_requested_plane_mm": -0.007079880283997753,
+      "section_metrics": {
+        "segments": 3618,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 16.911591508858663,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            122,
+            132
+          ],
+          "occupied_samples": 1537,
+          "sample_area_mm2": 1.8828250000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            122,
+            132
+          ],
+          "occupied_samples": 1524,
+          "sample_area_mm2": 1.8669000000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            122,
+            132
+          ],
+          "occupied_samples": 1531,
+          "sample_area_mm2": 1.8754750000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            122,
+            132
+          ],
+          "occupied_samples": 1521,
+          "sample_area_mm2": 1.8632250000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T09_suspension_AL.png",
+      "image_sha256": "b5fa8eb7c67f31ba6b7a0a980daf975a4daf6be3b6ffc28f9d8e577eeab1a8e0",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "suspension_AL",
+      "title": "Bearing seat opening",
+      "native_features": [
+        {
+          "object": "SM_BearingSeatAL",
+          "native_bounds_mm": [
+            [
+              57.955118110236214,
+              -14.01,
+              4.9
+            ],
+            [
+              60.15511811023622,
+              -11.36,
+              7.100000000000001
+            ]
+          ],
+          "native_volume_mm3": 10.073516843735677
+        }
+      ],
+      "requested_geometry_plane_mm": 7.2169731210818835,
+      "feature_print_bounds_mm": [
+        [
+          13.455865570341274,
+          2.1000000476837197,
+          5.595658240882319
+        ],
+        [
+          16.429542715883294,
+          4.300000047683723,
+          8.838288001281448
+        ]
+      ],
+      "xlim": [
+        12.655865570341273,
+        17.229542715883294
+      ],
+      "ylim": [
+        1.3000000476837197,
+        5.100000047683722
+      ],
+      "print_stl_sha256": "d6be5f0dfb9dff98d2ba4f502bdcbdc5adcb7e34fc0b57726b9ac7340f11b376",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 7.225000100000001,
+      "distance_from_requested_plane_mm": 0.008026978918117322,
+      "section_metrics": {
+        "segments": 1143,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 50.32502554569256,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            109,
+            132
+          ],
+          "occupied_samples": 11079,
+          "sample_area_mm2": 13.571775000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            109,
+            132
+          ],
+          "occupied_samples": 11082,
+          "sample_area_mm2": 13.575450000000002,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            109,
+            132
+          ],
+          "occupied_samples": 11094,
+          "sample_area_mm2": 13.590150000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            109,
+            132
+          ],
+          "occupied_samples": 11086,
+          "sample_area_mm2": 13.580350000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T10_suspension_AL.png",
+      "image_sha256": "829884fd7f30cb42a742f4715e732ef9eb39217353189ad02c7c84c7b73b6820",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "chassis",
+      "title": "Handbrake keeper slot",
+      "native_features": [
+        {
+          "object": "HandbrakeKeeperSlotR",
+          "native_bounds_mm": [
+            [
+              8.675,
+              15.673385826771655,
+              7.949999999999999
+            ],
+            [
+              9.125,
+              16.473385826771654,
+              12.25
+            ]
+          ],
+          "native_volume_mm3": 1.5479999999999985
+        }
+      ],
+      "requested_geometry_plane_mm": 43.92144046855684,
+      "feature_print_bounds_mm": [
+        [
+          81.32015687644791,
+          -0.10999967259684951,
+          41.87778961753638
+        ],
+        [
+          83.5452539060994,
+          0.6900003274031477,
+          45.96509131957729
+        ]
+      ],
+      "xlim": [
+        80.52015687644791,
+        84.3452539060994
+      ],
+      "ylim": [
+        -0.9099996725968496,
+        1.4900003274031477
+      ],
+      "print_stl_sha256": "78717cfc3210c098614a150bb4fc3c1f75c557374ab370d0fc43ed06acf790cc",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 43.925000100000005,
+      "distance_from_requested_plane_mm": 0.003559631443167177,
+      "section_metrics": {
+        "segments": 786,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 183.9271935688977,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            69,
+            110
+          ],
+          "occupied_samples": 3140,
+          "sample_area_mm2": 3.8465000000000007,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            69,
+            110
+          ],
+          "occupied_samples": 3125,
+          "sample_area_mm2": 3.8281250000000004,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            69,
+            110
+          ],
+          "occupied_samples": 3224,
+          "sample_area_mm2": 3.9494000000000007,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            69,
+            110
+          ],
+          "occupied_samples": 3210,
+          "sample_area_mm2": 3.9322500000000007,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T11_chassis.png",
+      "image_sha256": "68bdbcc6d506fd362913227c68f901d4196acfbfc8b569b24b1f05007104e088",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Resin_Fastener_Matrix",
+      "title": "Coupon head: 0.20 mm diameter / 0.10 mm relief",
+      "native_features": [
+        {
+          "object": "ResinMatrixHead_2_1_L",
+          "native_bounds_mm": [
+            [
+              -2.3400000000000003,
+              1.9,
+              1.7699999999999998
+            ],
+            [
+              -2.14,
+              2.1,
+              1.9
+            ]
+          ],
+          "native_volume_mm3": 0.004084070449666733
+        }
+      ],
+      "requested_geometry_plane_mm": 4.942592343697996,
+      "feature_print_bounds_mm": [
+        [
+          6.731008275606988,
+          11.9,
+          4.841420511366543
+        ],
+        [
+          6.967210207040609,
+          12.1,
+          5.043764176029448
+        ]
+      ],
+      "xlim": [
+        6.181008275606988,
+        7.517210207040609
+      ],
+      "ylim": [
+        11.35,
+        12.65
+      ],
+      "print_stl_sha256": "119c9d32221ab48d143dfbf399c65110a5cf56dd8b3d6577e31abf5d56c8b37c",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 4.925000100000001,
+      "distance_from_requested_plane_mm": -0.017592243697994725,
+      "section_metrics": {
+        "segments": 764,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 72.35303009427555,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            38,
+            39
+          ],
+          "occupied_samples": 705,
+          "sample_area_mm2": 0.8636250000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            38,
+            39
+          ],
+          "occupied_samples": 702,
+          "sample_area_mm2": 0.8599500000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            38,
+            39
+          ],
+          "occupied_samples": 702,
+          "sample_area_mm2": 0.8599500000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            38,
+            39
+          ],
+          "occupied_samples": 701,
+          "sample_area_mm2": 0.8587250000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T12_Resin_Fastener_Matrix.png",
+      "image_sha256": "461550507d8ecdecfd1cdceee2164399fdd3577783d7b5fce566fdbed68842d4",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Resin_Fastener_Matrix",
+      "title": "Smallest trial head: 0.15 mm diameter / 0.06 mm relief",
+      "native_features": [
+        {
+          "object": "ResinMatrixHead_0_0_L",
+          "native_bounds_mm": [
+            [
+              -6.34,
+              -6.075,
+              1.7699999999999998
+            ],
+            [
+              -6.1899999999999995,
+              -5.925,
+              1.8599999999999999
+            ]
+          ],
+          "native_volume_mm3": 0.0015904312808798335
+        }
+      ],
+      "requested_geometry_plane_mm": 3.2234276844509453,
+      "feature_print_bounds_mm": [
+        [
+          3.1226818579300177,
+          3.925,
+          3.1509474644037434
+        ],
+        [
+          3.2966636695421787,
+          4.075,
+          3.295907904498147
+        ]
+      ],
+      "xlim": [
+        2.572681857930018,
+        3.8466636695421785
+      ],
+      "ylim": [
+        3.375,
+        4.625
+      ],
+      "print_stl_sha256": "119c9d32221ab48d143dfbf399c65110a5cf56dd8b3d6577e31abf5d56c8b37c",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 3.2250001,
+      "distance_from_requested_plane_mm": 0.0015724155490546288,
+      "section_metrics": {
+        "segments": 872,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 72.55556856549427,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            37,
+            37
+          ],
+          "occupied_samples": 643,
+          "sample_area_mm2": 0.7876750000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            37,
+            37
+          ],
+          "occupied_samples": 677,
+          "sample_area_mm2": 0.8293250000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            37,
+            37
+          ],
+          "occupied_samples": 643,
+          "sample_area_mm2": 0.7876750000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            37,
+            37
+          ],
+          "occupied_samples": 677,
+          "sample_area_mm2": 0.8293250000000001,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T13_Resin_Fastener_Matrix.png",
+      "image_sha256": "080a155834bc1b9e4f6db2ae708f4ac8d09710540c9cb2ec87ec19a82e9cba4f",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Resin_Groove_Channel_Matrix",
+      "title": "Coupon groove: 0.15 mm width / 0.15 mm depth",
+      "native_features": [
+        {
+          "object": "ResinGroove_2",
+          "native_bounds_mm": [
+            [
+              -10.0,
+              1.925,
+              1.25
+            ],
+            [
+              -2.0,
+              2.075,
+              1.45
+            ]
+          ],
+          "native_volume_mm3": 0.24000000000000005
+        }
+      ],
+      "requested_geometry_plane_mm": 3.759225181099467,
+      "feature_print_bounds_mm": [
+        [
+          1.7914842392818535,
+          11.925,
+          1.9781213554330015
+        ],
+        [
+          9.12647018792319,
+          12.075,
+          5.540329006765932
+        ]
+      ],
+      "xlim": [
+        3.4589772136025214,
+        7.458977213602521
+      ],
+      "ylim": [
+        11.15,
+        12.85
+      ],
+      "print_stl_sha256": "f78c866633ff5e913162758e5fb0e66c165008740d6ce961de2263b07ba88200",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 3.7750001,
+      "distance_from_requested_plane_mm": 0.015774918900533397,
+      "section_metrics": {
+        "segments": 44,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 66.05842382629015,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            50,
+            116
+          ],
+          "occupied_samples": 2960,
+          "sample_area_mm2": 3.6260000000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            50,
+            116
+          ],
+          "occupied_samples": 3010,
+          "sample_area_mm2": 3.6872500000000006,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            50,
+            116
+          ],
+          "occupied_samples": 2960,
+          "sample_area_mm2": 3.6260000000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            50,
+            116
+          ],
+          "occupied_samples": 3010,
+          "sample_area_mm2": 3.6872500000000006,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T14_Resin_Groove_Channel_Matrix.png",
+      "image_sha256": "66566384e23ca4c6f85f652f20a48b1f9042ff60eb449a5665c986679f20a1d3",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    },
+    {
+      "name": "Resin_Groove_Channel_Matrix",
+      "title": "Coupon channel wall: 0.25 mm thickness",
+      "native_features": [
+        {
+          "object": "ResinChannel_2_L",
+          "native_bounds_mm": [
+            [
+              2.0,
+              1.15,
+              1.3699999999999999
+            ],
+            [
+              10.0,
+              1.4,
+              2.0999999999999996
+            ]
+          ],
+          "native_volume_mm3": 1.4599999999999997
+        }
+      ],
+      "requested_geometry_plane_mm": 9.179572819996977,
+      "feature_print_bounds_mm": [
+        [
+          12.392475813590192,
+          11.15,
+          7.158297430765799
+        ],
+        [
+          19.9514494409541,
+          11.4,
+          11.200848209228154
+        ]
+      ],
+      "xlim": [
+        14.171962627272144,
+        18.171962627272144
+      ],
+      "ylim": [
+        10.275,
+        12.275
+      ],
+      "print_stl_sha256": "f78c866633ff5e913162758e5fb0e66c165008740d6ce961de2263b07ba88200",
+      "method": "Native feature bounds transformed by the exact delivered-STL rotation and translation. Geometric plane, not nozzle or exposure Z.",
+      "sample_plane_z_mm": 9.1750001,
+      "distance_from_requested_plane_mm": -0.00457271999697717,
+      "section_metrics": {
+        "segments": 73,
+        "bad_endpoint_degrees": 0,
+        "area_mm2": 69.23505317601916,
+        "closed": true
+      },
+      "phases": [
+        {
+          "phase_pixels": [
+            0.0,
+            0.0
+          ],
+          "raster_shape_yx": [
+            58,
+            116
+          ],
+          "occupied_samples": 2417,
+          "sample_area_mm2": 2.9608250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.0
+          ],
+          "raster_shape_yx": [
+            58,
+            116
+          ],
+          "occupied_samples": 2417,
+          "sample_area_mm2": 2.9608250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.0,
+            0.5
+          ],
+          "raster_shape_yx": [
+            58,
+            116
+          ],
+          "occupied_samples": 2417,
+          "sample_area_mm2": 2.9608250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        },
+        {
+          "phase_pixels": [
+            0.5,
+            0.5
+          ],
+          "raster_shape_yx": [
+            58,
+            116
+          ],
+          "occupied_samples": 2417,
+          "sample_area_mm2": 2.9608250000000003,
+          "odd_crossing_scanlines": 0,
+          "pass": true
+        }
+      ],
+      "image": "validation/resin_geometry/targets/T15_Resin_Groove_Channel_Matrix.png",
+      "image_sha256": "e6cc38f4fbb6b7f9ecc06478ba54344b2e9c3f398219e04c12ea16076cde0d6c",
+      "pass": true,
+      "interpretation": "Sampling windows locate the named native features in the actual final STL. Occupied area includes surrounding material; it is not a feature-strength or minimum-feature test."
+    }
+  ],
+  "all_parts_represented": true,
+  "all_requested_targets_represented": true,
+  "total_section_count": 12650,
+  "elapsed_seconds": 28.225121572999342,
+  "all_geometric_checks_passed": false,
+  "status": "REVIEW_REQUIRED",
+  "physical_print_fit_running": "Not tested"
+}

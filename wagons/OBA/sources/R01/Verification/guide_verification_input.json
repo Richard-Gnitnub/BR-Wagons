@@ -1,0 +1,59 @@
+{
+  "release_status": "Digital engineering release verified; historical reconstruction qualified; physical acceptance NOT RUN.",
+  "native_sha256": "d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77",
+  "checks": [
+    {
+      "area": "Native geometry and datums",
+      "status": "PASS",
+      "detail": "93 valid single solids; 1,453 stock objects; published principal datums checked; no custom proxy or external dependency."
+    },
+    {
+      "area": "Native editing and restoration",
+      "status": "PASS",
+      "detail": "Seven parameter changes recomputed, saved, closed, reopened and restored; all definitions compared after restoration."
+    },
+    {
+      "area": "Definitions and clean rebuild",
+      "status": "PASS",
+      "detail": "Assembled, exploded and two static configurations retain their source definitions. Fresh source rebuild matches all 93 BReps and 182 parameters."
+    },
+    {
+      "area": "Interfaces and fine sections",
+      "status": "PASS",
+      "detail": "No unintended overlap in the assembled or static configurations. 35 sampled wall/bore sections include 0.30 mm cap-hole margins; no global minimum-wall claim."
+    },
+    {
+      "area": "Servicing and curve geometry",
+      "status": "PASS",
+      "detail": "15 sampled removal trajectories pass with inner posts removed first. Cassettes clear at 1-degree steps through +/-10 degrees; planar curves assessed at 505/600/900/1,200 mm."
+    },
+    {
+      "area": "Actual exported files",
+      "status": "PASS",
+      "detail": "77 STEP files, 74 manufacturing STLs and seven geometry-only 3MF layouts reopened; separate independent STEP/STL and strict lib3mf checks pass."
+    },
+    {
+      "area": "Donor preservation and views",
+      "status": "PASS",
+      "detail": "All 27 audited donor files retain their hashes. Fourteen views use actual exported geometry and native transforms; saved view metadata checked."
+    },
+    {
+      "area": "Complete historical acceptance",
+      "status": "NOT RUN",
+      "detail": "Identity, dated livery and principal dimensions supported. Local sections, unseen equipment, exact floor/bolster details and works drawing remain unresolved."
+    },
+    {
+      "area": "Physical manufacture and running",
+      "status": "NOT RUN",
+      "detail": "Printing, curing, fit, hardware measurements, assembly, durability, transfers and track trials have not been performed."
+    }
+  ],
+  "curve_file": "records/curve_assessment.json",
+  "export_file": "records/export_readback.json",
+  "notes": [
+    "OpenGL viewport inspection remains NOT RUN; the runtime could not create a graphics context. Actual exported-geometry renders and saved native metadata were checked separately.",
+    "The rejected deck-first removal path is retained as development evidence. Remove six inner stanchions with their hoops before lifting the deck.",
+    "White handbrake-grip colour is observed, but allocation to the Side L lever is inferred from an obscured photograph.",
+    "3MF files contain geometry and placement only; no supports, material settings, slices or toolpaths are supplied."
+  ]
+}

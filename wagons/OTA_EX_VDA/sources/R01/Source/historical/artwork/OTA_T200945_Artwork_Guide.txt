@@ -1,0 +1,42 @@
+OTA T200945 — LETTERING AND PLACEMENT GUIDE
+OTA Ex-VDA R01 | OO 1:76.2 | Photographic reconstruction
+
+SCOPE
+The artwork reproduces only legible lettering on the selected undated Tom Smith photograph of T200945 at Mossend. It includes one near-side number panel reading OTA T200945 24T, with the unreadable final tare field left blank, and two outlined KRONOSPAN wordmarks on the exposed End A. No far-side or far-end lettering is supplied.
+
+The font and logo outlines are photographic reconstructions. They are not exact tracings, a BR lettering specification or a Kronospan brand master. The warning pictogram, tiny warning wording, small lower logos and decorative blocks above the name are omitted because their geometry or text is not securely resolved. The omission must not be read as proof that the prototype lacked them.
+
+FILES AND PRINT SIZE
+OTA_T200945_SideL_NumberPanel.svg — 16.0 x 1.8 mm, one copy.
+OTA_T200945_EndA_Kronospan.svg — 0.8 x 10.8 mm, two copies on the SAME exposed end.
+OTA_T200945_TransferSheet.svg — 50 x 25 mm sheet containing those three items and a separate 5 mm calibration line.
+OTA_T200945_Lettering_Review.svg / .png — annotated enlarged review; not the transfer master.
+
+The individual masters and transfer sheet use white paths on a transparent background. They do not print a guessed blue patch. Match the model paint to the source photograph separately. White artwork needs a white-ink transfer process or an appropriate white-carrier method; an ordinary CMYK printer does not deposit white ink. Use the SVG physical size at 100%, with page fitting disabled, and measure the 5 mm calibration line before committing the transfer. The calibration line is not a wagon marking. All lettering is vector geometry; no external fonts or raster images are needed to open the masters.
+
+PHOTO CALIBRATION AND LIMITS
+The source image is 1840 x 1232 px. The near-side painted number-board area lies approximately within (715,842), (908,838), (910,870), (715,874). A provisional one-dimensional projective interpolation uses the published 10210 mm headstock spacing and 6320 mm wheelbase as calibration inputs. It places the panel approximately from X=-40.19 to -24.17 mm in the OO model, or 16.02 mm wide. Approximate control picks leave residuals up to 5.15 px, and they have unequal lateral/vertical offsets. This is NOT full camera calibration or independent photogrammetry; practical width uncertainty is about +/-2 mm.
+
+The 1.8 mm height is an adopted photographic approximation, not an independently measured height. Both outline wordmark proportions and positions are approximate: 0.8 x 10.8 mm tiles, with about +/-0.15 mm width, +/-2 mm height and +/-2 mm vertical-placement uncertainty. The name is rotated as a whole word, not stacked as nine separate letters. K-at-top is a provisional reading-direction choice requiring source review before physical application. The exact painted wordmark cannot be recovered from the photograph's small oblique lettering.
+
+PLACEMENT DATUMS
+Use the model datums: X along the wagon, Y across it, Z above rail, origin at wagon centre on rail plane. End A is negative X; the photographed Side L is negative Y. The CSV supplies nominal transfer centres, in mm. The side panel centre is approximately (-32.2, -17.664, 16.135), between stanchions L2 and L3. The end wordmark centres are approximately X=-68.10, Y=-16.65 and +16.65, Z=27.0. These values fit the current design's exterior cornerpost faces; update them if principal native dimensions change. Do not mirror the lettering paths.
+
+LOCAL FACE FIT
+The photograph appears to show a local number-board face deeper than the adjacent blue fascia. The final native source provides a 16.0 x 1.8 mm local number-panel face, flush with the overall-width datum; the earlier 1.05 mm fascia-only concern has been addressed in native geometry. The final native panel centre is X=-32.2 mm, a practical rounding of the provisional photographic estimate -32.184 mm. L2-to-L3 centre spacing is 18.7 mm in the final model. Transfer trial fit, substrate conformity and application remain NOT RUN.
+
+REPRODUCTION
+Run python artwork/rebuild_lettering.py from any directory. It reads lettering_geometry.json and recreates all four SVGs without fonts or third-party Python modules. If Inkscape is installed, it also renders the PNG preview. The embedded outlines originated from Open Sans Condensed Bold for the small panel and Liberation Sans Regular contours for the wordmark, fitted to approximate photo proportions; these font choices are disclosed approximations.
+
+EVIDENCE AND RESTRICTIONS
+Source: https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OTA-timber-carriers/i-dqgmPhW/A
+Actual image SHA-256: c32fe148cb8d5b472abc639eb1d9e4f359bbcc9f72010a37a0a1111d5abf6775
+Photograph: Tom Smith, hosted by Martyn Read; no capture date supplied. The artwork is a model interpretation of visible wagon markings, not a reproduction licence for the photograph.
+
+No unreadable tare digits have been restored from the generic OT002A diagram. No dimensional restrictions, logo on End B, Side R number panel, mirrored warning or symmetrical weathering have been invented. Historical exactness, physical print resolution, white-ink opacity and transfer application remain unverified.
+
+END A MEMBER IDENTITY — FINAL PHOTOGRAPHIC QUALIFICATION
+The enlarged photograph shows one prominent intermediate vertical rib between the two exposed logo-bearing members. The member near image u=125 may be the selected wagon's far cornerpost, but an intermediate member with the true far corner hidden by the adjacent wagon cannot be ruled out. The working End A reconstruction uses one central intermediate stiffener and places the two observed logos on its outer-post faces. This is a photographic reconstruction, not a surveyed identification of every member. The original VD001A diagram shows two intermediate end ribs; End B retains that type-based, photographically unverified arrangement. No evidence establishes a date or mechanism for any historical alteration. Exact cornerpost assignment and logo placement remain provisional.
+
+FINAL SIDE-PANEL FACE UPDATE
+The number-board face is flush with the published overall-width datum after the whole-vehicle width correction. Nominal transfer centre Y is now -17.664 mm, replacing the earlier approximate -17.68 mm. SVG dimensions and X placement are unchanged.

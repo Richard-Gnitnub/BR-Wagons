@@ -1,0 +1,21 @@
+Feature,Nominal_model_mm,Convention,Source,Limitation,Coupon_or_trial,Physical_acceptance
+Extension channel cap and top capping,0.25,THICKNESS,source/conversion.py,Supported fine resin section; no universal minimum-wall claim,Coupon_Extension_Sections,NOT RUN
+Extension upper/overlap web,0.32,THICKNESS,source/conversion.py,Distinct from thinner 0.25 mm cap; hidden section inferred,Coupon_Extension_Sections,NOT RUN
+Original end rib cap,0.28,THICKNESS,source/body.py,"Inherited manufacturing section, not measured prototype gauge",Coupon_Thin_Sections,NOT RUN
+Door catch handle transverse section,0.25,THICKNESS,source/body.py,Supported fine detail; cured strength unknown,Coupon_Thin_Sections,NOT RUN
+Air-cock handle section,0.25,THICKNESS,source/details.py,Supported fine detail; replace if fragile,Coupon_Thin_Sections,NOT RUN
+Door bolt relief,0.12,SURFACE RELIEF,source/body.py,Raised detail is not a freestanding wall,Coupon_Hinge_Detail,NOT RUN
+"Door tongue fit, each horizontal axis",0.15,PER SIDE,source/body.py,1.15 x 0.65 tongue in 1.45 x 0.95 slot; 0.30 total,Coupon_Door_Joints,NOT RUN
+Buffer peg fit,0.15,RADIAL,source/body.py; source/runninggear.py,1.80 peg / 2.10 bore; 0.30 diametral,Coupon_End_Joints plus actual buffer trial,NOT RUN
+Nominal lifting/end wire hole relief,0.1,DIAMETRAL,source/body.py,0.35 wire / 0.45 hole; 0.05 radial,Coupon_Wire_Fits,NOT RUN
+Floor loop wire hole relief,0.1,DIAMETRAL,source/conversion.py,0.25 wire / 0.35 hole; 0.05 radial; sixteen holes,Coupon_Wire_Fits plus actual floor-loop trial,NOT RUN
+Floor loop bore bottom relief,0.1,TOTAL AXIAL,source/conversion.py,0.45 insertion / 0.55 depth below deck,Actual floor-loop trial,NOT RUN
+Air main/hose socket relief,0.1,DIAMETRAL,source/details.py,0.55 wire / 0.65 socket; 0.05 radial,Coupon_Wire_Fits plus actual air-cock trial,NOT RUN
+Load locator bottom relief,0.1,TOTAL AXIAL,source/conversion.py,0.60 insertion / 0.70 usable depth below deck,Coupon_Load_Locators plus actual load,NOT RUN
+NEM spacer/pocket rear relief,0.1,RADIAL,source/runninggear.py,Round spacer keeps nominal radial clearance through yaw,Coupon_Actual_NEM_Pocket,NOT RUN
+Spring interleaf visual gap,0.06,TOTAL GAP,source/runninggear.py,"Fine visual separation, not a working sprung mechanism",Coupon_Thin_Sections plus suspension print,NOT RUN
+Bolster pivot seat width,0.68,SLOT WIDTH,source/body.py,Open-top removal seat; historical geometry inferred,Coupon_Bolster_Interfaces,NOT RUN
+Bolster pivot seat axial extent,0.85,TOTAL AXIAL EXTENT,source/body.py,Open-top removal seat; historical geometry inferred,Coupon_Bolster_Interfaces,NOT RUN
+Negative-Y scored load side,0.705,MEASURED LOCAL THICKNESS,records/load_shell_actual_sections.json,Accepted digital deviation PLAS-ENG-001; original equal-side nominal expectation remains FAIL; not a global minimum,Actual load section and strength trial,NOT RUN
+Positive-Y scored load side,0.725,MEASURED LOCAL THICKNESS,records/load_shell_actual_sections.json,Opposite side differs by 0.020 mm; no physical strength acceptance,Actual load section and strength trial,NOT RUN
+Load roof seam,0.7,MEASURED LOCAL THICKNESS,records/load_shell_actual_sections.json,Sampled roof seam only; no global minimum-wall proof,"Actual load cleaning, curing and strength trial",NOT RUN

@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+  "scope": "Native geometry, donor comparison, interfaces, sampled service and parameter edit evidence only. Actual export readback and source regeneration have their own reports. Historical accuracy and physical validation are separate.",
+  "entries": [
+    {
+      "label": "Native model and configurations",
+      "path": "records/independent_native_final.json",
+      "status": "PASS"
+    },
+    {
+      "label": "Native edit and persistence trials",
+      "path": "records/independent_edits_final.json",
+      "status": "PASS"
+    },
+    {
+      "label": "Component provenance comparison",
+      "path": "records/independent_donor_final.json",
+      "status": "PASS"
+    },
+    {
+      "label": "Conversion interfaces",
+      "path": "records/independent_interfaces_final.json",
+      "status": "PASS"
+    },
+    {
+      "label": "Sampled service access",
+      "path": "records/independent_service_final.json",
+      "status": "PASS"
+    }
+  ],
+  "adoption_chain": [
+    {
+      "path": "records/independent_snapshot_adoption.json",
+      "sha256": "06bc1f698eb8ce3ee36909217677672f7ed91fdf51d92cd4b7b93318219b271c",
+      "status": "PASS",
+      "tested_snapshot_sha256": "4b80648ade0759e54d89c5657dfd27a3fee3e6058296ec8995ee8090e8fe172b",
+      "delivered_native_sha256": "9999c7fa2cf7b463633c0e41c6ff5553d026bb8d9085389a537c3773d97af8b6",
+      "expected_metadata_relocations": []
+    },
+    {
+      "path": "records/metadata_relocation_adoption.json",
+      "sha256": "b1a35568a605c4e7a74f87ffcd4d216fbfff07408eb1ec04f1edab4a45828f7d",
+      "status": "PASS",
+      "tested_snapshot_sha256": "9999c7fa2cf7b463633c0e41c6ff5553d026bb8d9085389a537c3773d97af8b6",
+      "delivered_native_sha256": "52605e65896914cb4dfe21c8ed7e6a668d738eb6c3348449588b62cc0f6c71a3",
+      "expected_metadata_relocations": [
+        {
+          "alias": "LoadBandHeight",
+          "expected_move": "Parameters to Metadata only",
+          "old_row": {
+            "value": "=0.7 mm",
+            "name": "'LoadBandHeight",
+            "evidence": "'APPEARANCE",
+            "meaning": "'Pale top treatment in render; material/wrapping identity unresolved."
+          },
+          "new_row": {
+            "value": "=0.7 mm",
+            "name": "'LoadBandHeight",
+            "evidence": "'APPEARANCE",
+            "meaning": "'Pale load top treatment in render; not a native geometry control."
+          },
+          "same_value": true,
+          "absent_from_old_metadata": true,
+          "absent_from_new_parameters": true,
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "accepted_digital_deviations": [
+    {
+      "id": "PLAS-ENG-001",
+      "disposition_path": "records/load_shell_section_disposition.json",
+      "disposition_sha256": "54c81ded3422fcd29685b8d540709145d47786f52e8a85db90446ef6e2362a10",
+      "decision": "ACCEPTED DIGITAL DESIGN DEVIATION",
+      "raw_failed_expectations": [
+        {
+          "name": "Load_Bank_A-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Low_Bank_A-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Bank_B-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        },
+        {
+          "name": "Load_Low_Bank_B-1 wall at a vertical surface score",
+          "measured_mm": 0.7049999999999983,
+          "expected_mm": 0.7250000000000001,
+          "status": "FAIL",
+          "convention": "selected material thickness"
+        }
+      ],
+      "actual_measurement_report": {
+        "path": "records/load_shell_actual_sections.json",
+        "sha256": "231a07b4748f1fa093d52f74ed701793b71faa75570f790efbf8a88370f3da04",
+        "status": "PASS"
+      },
+      "scope": "Digital design deviation only. Physical strength and print acceptance NOT RUN."
+    }
+  ],
+  "physical_validation": "NOT RUN",
+  "historical_verification": "NOT RUN by these scripts",
+  "generated_utc": "2026-11-27T15:34:36.332822+00:00"
+}
