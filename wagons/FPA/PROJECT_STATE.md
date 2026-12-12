@@ -29,7 +29,7 @@ These gaps are sampled overlap results. Running acceptance requires tests with t
 
 ## Reproduce locally
 
-Run from the repository root with the pinned FreeCAD runtime. Build and exports use disposable output paths. The FCStd file can carry save metadata. The build reproducibility record compares the measured geometry and native checks.
+Run from the repository root with the pinned FreeCAD runtime. Build and exports use disposable output paths. FCStd saves and STEP exports can carry timestamps. The build reproducibility record compares the measured geometry and native checks.
 
 ```bash
 source_dir=wagons/FPA/sources/R02

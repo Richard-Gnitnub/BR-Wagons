@@ -12,6 +12,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 import FreeCAD as App
 import MeshPart
+import Part
+
+from spec import CONFIGS
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--repo", type=Path, required=True, help="BR-Wagons trusted checker checkout")
@@ -204,7 +207,7 @@ def main():
             }
             if view != "Exploded":
                 delivered = root / "Manufacture" / "STEP" / f"{view}.step"
-                shutil.copyfile(args.master.parent / f"{view}.step", delivered)
+                Part.export([parts[label] for label in CONFIGS[view]], str(delivered))
                 step_configs.append({"file": delivered.relative_to(root).as_posix(), "exclude_groups": sorted(exclusions)})
         plate_paths = [root / "Manufacture/3MF/BR_FPA_R02_FDM_geometry_only.3mf",
                        root / "Manufacture/3MF/BR_FPA_R02_Resin_geometry_only.3mf"]
