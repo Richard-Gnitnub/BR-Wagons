@@ -36,7 +36,7 @@ def _identity(objects: list[tuple[str, str]]) -> str:
     return hashlib.sha256(encoded).hexdigest()
 
 
-def preflight(master: Path, policy: Record) -> tuple[dict[str, str], ET.Element]:
+def preflight(master: Path, policy: Record) -> tuple[dict[str, str], ET.Element | None]:
     """Accept only the expected native object inventory and a portable local model."""
     with ZipFile(master) as archive:
         names = archive.namelist()
@@ -45,7 +45,12 @@ def preflight(master: Path, policy: Record) -> tuple[dict[str, str], ET.Element]
                     and not PurePosixPath(name).is_absolute() and "\\" not in name) for name in names),
                 "Native document contains non-local ZIP members")
         doc = ET.fromstring(archive.read("Document.xml"))
-        view = ET.fromstring(archive.read("GuiDocument.xml"))
+        if "GuiDocument.xml" in names:
+            view = ET.fromstring(archive.read("GuiDocument.xml"))
+        else:
+            require(policy.get("allow_headless_native") is True and "link_configurations" in policy,
+                    "Native document has no saved GUI. Headless verification requires explicit link configuration policy.")
+            view = None
     objects = [(row.attrib["name"], row.attrib["type"]) for row in doc.findall("Objects/Object")]
     require(len(objects) == len(dict(objects)) == policy["object_count"],
             "Native object count or name uniqueness differs")
@@ -115,7 +120,53 @@ def inventory(doc: Any, expected: dict[str, str], rows: list[Record], policy: Re
     return {"objects": len(actual), "components": len(rows), "reference": "digest-locked historical census"}
 
 
-def placements(doc: Any, rows: list[Record], view: ET.Element, policy: Record) -> Record:
+def link_configurations(doc: Any, rows: list[Record], configurations: Record) -> Record:
+    """Verify exact presentation states against their native definitions."""
+    definitions = {row["name"] for row in rows}
+    require(configurations and definitions, "Empty native presentation contract")
+    linked: set[str] = set()
+    presented: set[str] = set()
+    counts = {}
+    for name, links in configurations.items():
+        group = component(doc, name)
+        require(group.TypeId == "App::Part" and links and {item.Name for item in group.Group} == set(links),
+                f"{name}: native configuration membership differs")
+        require(group.Placement.isIdentity(), f"{name}: unexpected native configuration placement")
+        for link_name, spec in links.items():
+            definition = spec["part"]
+            link = component(doc, link_name)
+            require(definition in definitions and link_name not in linked
+                    and link.TypeId == "App::Link" and link.LinkedObject == component(doc, definition),
+                    f"{link_name}: invalid or repeated native geometry link")
+            linked.add(link_name)
+            presented.add(definition)
+            offset = spec["translate_mm"]
+            require(len(offset) == 3, f"{link_name}: malformed presentation offset")
+            placement = link.LinkPlacement
+            require(maximum_delta(tuple(placement.Base), offset) <= 0.001
+                    and placement.Rotation.isSame(App.Rotation(), 1e-9)
+                    and not link.LinkTransform and link.Scale == 1 and tuple(link.ScaleVector) == (1, 1, 1),
+                    f"{link_name}: unexpected native link transform")
+            original = shape(doc, definition)
+            instance = shape(doc, link_name)
+            expected = [value + offset[index % 3] for index, value in enumerate(bounds(original.BoundBox))]
+            require(instance.isValid() and len(instance.Solids) == len(original.Solids)
+                    and maximum_delta(bounds(instance.BoundBox), expected) <= 0.001,
+                    f"{link_name}: invalid native configuration shape or placement")
+            close(instance.Volume, original.Volume, 1e-5, f"{link_name} linked volume")
+        counts[name] = len(links)
+    require(presented == definitions and linked == {obj.Name for obj in doc.Objects if obj.TypeId == "App::Link"},
+            "Native configuration links do not cover the component and link inventories")
+    return {"configurations": counts, "linked_instances": len(linked)}
+
+
+def placements(doc: Any, rows: list[Record], view: ET.Element | None, policy: Record) -> Record:
+    if "link_configurations" in policy:
+        return {**link_configurations(doc, rows, policy["link_configurations"]),
+                "saved_gui_presentation": "NOT RUN",
+                "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state"}
+    if view is None:
+        raise ValueError("Native document has no saved GUI")
     views = {row.attrib["name"]: row for row in view.findall("ViewProviderData/ViewProvider")}
     require(len(views) == policy["object_count"], "Saved view-provider inventory differs")
     camera = view.find("Camera")

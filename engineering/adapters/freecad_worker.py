@@ -76,7 +76,13 @@ def verify(source: Path, policy: Record, mode: str) -> Record:
                 run("CAD-DIMENSIONS", native.dimensions, doc, policy)
                 run("CAD-FEATURES", native.features, doc, policy)
                 run("CAD-INTERFACES", native.clearances, doc, policy)
-                run("CAD-SWEEP", native.sweeps, doc, rows, policy)
+                no_sweep = policy.get("sweeps_not_applicable")
+                if no_sweep is not None:
+                    require(isinstance(no_sweep, str) and no_sweep.strip() and not policy["sweeps"],
+                            "Invalid sweep applicability policy")
+                    checks["CAD-SWEEP"] = {"status": "NOT APPLICABLE", "reason": no_sweep}
+                else:
+                    run("CAD-SWEEP", native.sweeps, doc, rows, policy)
                 if "running_inputs" in policy:
                     run("CAD-RUNNING-SCREEN", native.running_screen, doc, rows, source, policy)
                 with TemporaryDirectory(prefix="restore-") as directory:
@@ -97,8 +103,15 @@ def verify(source: Path, policy: Record, mode: str) -> Record:
                 else:
                     checks["MFG-3MF"] = {"status": "BLOCKED", "reason": "STL verification failed"}
                     checks["MFG-FEATURES"] = {"status": "BLOCKED", "reason": "STL verification failed"}
-                archive = trusted_record(source, policy["archived_slice"])
-                run("MFG-ARCHIVED-SLICE", manufacturing.archived_slice, source, policy, archive, contract)
+                not_applicable = policy.get("archived_slice_not_applicable")
+                if not_applicable is not None:
+                    require(isinstance(not_applicable, str) and not_applicable.strip()
+                            and "archived_slice" not in policy, "Invalid archived slicing applicability policy")
+                    checks["MFG-ARCHIVED-SLICE"] = {"status": "NOT APPLICABLE", "reason": not_applicable,
+                                                   "fresh_slice": "NOT RUN", "physical_trials": "NOT RUN"}
+                else:
+                    archive = trusted_record(source, policy["archived_slice"])
+                    run("MFG-ARCHIVED-SLICE", manufacturing.archived_slice, source, policy, archive, contract)
     finally:
         App.closeDocument(doc.Name)
     require(sha256(master) == before, "Verification changed the native source bytes")

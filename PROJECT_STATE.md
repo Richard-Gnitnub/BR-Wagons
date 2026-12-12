@@ -2,7 +2,8 @@
 
 All 25 model records in the live Wagon Family Reference v14 catalogue have an original delivery in this checkout.
 The [migration register](docs/migration-register.md) links each model to its source identity and outstanding scope.
-FPA, SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
+The [FPA R02 native candidate](wagons/FPA/) is in development from the separately retained R01 archive.
+SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
 SEA has a retained checksum and an outstanding archive download.
 
 | Area | State | Evidence |
@@ -11,6 +12,7 @@ SEA has a retained checksum and an outstanding archive download.
 | Selective regression | Available | Git fixtures cover model ownership, revision dependencies and adverse matrix outcomes. See [selection](docs/selection.md). |
 | SPA native and manufacturing geometry | PASS within check scope | Independent native readback and rebuild, actual STL and 3MF build geometry. See [control parity](docs/control-parity.md). |
 | SPA original fresh FDM coupon slicing | FAIL | Bambu Studio rejects the original X1C layout. A disposable rearrangement passes the local toolpath screen. |
+| FPA R02 native and manufacturing geometry | PASS within check scope | Native readback, parameter edits, geometry checks and three STEP, ten STL and two 3MF outputs. [FPA project state](wagons/FPA/PROJECT_STATE.md) |
 | Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
 | Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
 | GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |

@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "checks": {
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "status": "PASS",
+      "objects": 321,
+      "components": 12,
+      "reference": "digest-locked historical census"
+    },
+    "CAD-VIEWS": {
+      "status": "PASS",
+      "configurations": {
+        "Empty_wagon": 10,
+        "Empty_container": 11,
+        "Loaded_carrier": 12,
+        "Exploded": 12
+      },
+      "linked_instances": 45,
+      "saved_gui_presentation": "NOT RUN",
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state"
+    },
+    "CAD-DIMENSIONS": {
+      "status": "PASS",
+      "measured_mm": {
+        "wheelbase": 83.00524934383202,
+        "buffer-span": 147.6509186351706,
+        "container-length": 120.0,
+        "container-width": 32.0,
+        "container-height": 26.0,
+        "container-seat": 17.0,
+        "carrier-length": 116.4
+      }
+    },
+    "CAD-FEATURES": {
+      "status": "PASS",
+      "features": {
+        "open-container-and-floor": {
+          "native_object": "Cut019",
+          "void_samples": 2,
+          "material_samples": 3
+        },
+        "open-ballast-pocket": {
+          "native_object": "Cut004",
+          "void_samples": 1,
+          "material_samples": 1
+        },
+        "blind-bearing-seats-a": {
+          "native_object": "Cut007",
+          "void_samples": 2,
+          "material_samples": 2
+        },
+        "blind-bearing-seats-b": {
+          "native_object": "Cut010",
+          "void_samples": 2,
+          "material_samples": 2
+        }
+      }
+    },
+    "CAD-INTERFACES": {
+      "status": "PASS",
+      "interfaces": {
+        "container-on-runners": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier-to-container": {
+          "clearance_mm": 0.14999999999999858,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    "CAD-SWEEP": {
+      "status": "NOT APPLICABLE",
+      "reason": "No mobile coupler hardware is defined. Curves require separate running verification."
+    },
+    "CAD-PARAMETERS": {
+      "status": "PASS",
+      "edits": {
+        "WB": {
+          "measured_delta_mm": 1.0,
+          "native_volume_delta_mm3": 0.0
+        },
+        "Wall": {
+          "measured_delta_mm": -0.29999999999999716,
+          "native_volume_delta_mm3": -78.89100000000053
+        },
+        "ContainerLength": {
+          "measured_delta_mm": 2.0,
+          "native_volume_delta_mm3": 142.38000000002467
+        }
+      },
+      "restored_copy_reopened": true
+    }
+  },
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  },
+  "master_sha256": "7796da773957d727ddfb4f989d0e353c3a5a73f5d028712d36e70107322d3554",
+  "source_unchanged": true
+}
