@@ -7,6 +7,7 @@ use separately retained R01 archives. The SEA archive was recovered and verified
 The [HFA 358764 R01 native candidate](wagons/HFA/) derives from the retained HAA R02 donor.
 The [ZCA Seahare 460165 R01 native candidate](wagons/ZCA_SEAHARE/) derives from the same-lot Pike R02 donor.
 The [Hays TEA STL 85706 R02 native candidate](wagons/TEA_HAYS/) refines the access gear, bogies and tank profile against BR diagram TE004A and the dated photographs.
+The [Thames Board OTA-C 112380 T02 native candidate](wagons/OTA_C/) has an original underframe and an empty nine-position body based on OT001C.
 
 | Area | State | Evidence |
 | --- | --- | --- |
@@ -21,6 +22,7 @@ The [Hays TEA STL 85706 R02 native candidate](wagons/TEA_HAYS/) refines the acce
 | HFA R01 native and manufacturing geometry | PASS within check scope | Pinned donor geometry, editable canopy, aperture and seat checks, and native-derived STEP, resin STL and 3MF outputs. [HFA project state](wagons/HFA/PROJECT_STATE.md) |
 | ZCA Seahare R01 native and manufacturing geometry | PASS within check scope | Editable fixed sides, plain-floor check, same-lot donor comparison, and native-derived STEP, STL and 3MF outputs. [Seahare project state](wagons/ZCA_SEAHARE/PROJECT_STATE.md) |
 | Hays TEA R02 native and manufacturing geometry | PASS within check scope | Revised body and underframe, sampled bogie movement, and geometry checks for one STEP, 23 STLs and six 3MFs. [Hays project state](wagons/TEA_HAYS/PROJECT_STATE.md) |
+| OTA-C T02 native and manufacturing geometry | PASS within check scope | OT001C datums, sampled rocker travel and native-derived STEP, 35 STLs and two 3MF layouts. [OTA-C project state](wagons/OTA_C/PROJECT_STATE.md) |
 | Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
 | Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
 | GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |
