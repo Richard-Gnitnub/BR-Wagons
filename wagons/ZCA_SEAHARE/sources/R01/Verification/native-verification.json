@@ -1,0 +1,159 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "missing-fitted-fixed-side": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Fitted: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        },
+        "missing-height-on-side-cap": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "left-fixed-side-welds-and-reinforcement: obstructed void samples [], missing walls [[-43.0, -16.57, 25.171864], [0.0, -16.57, 25.171864], [43.0, -16.57, 25.171864], [0.0, -17.02, 25.17]]",
+          "observed_check_status": "FAIL"
+        },
+        "opened-left-seam": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "left-fixed-side-welds-and-reinforcement: obstructed void samples [], missing walls [[-19.88, -16.38, 20.65], [-19.88, -16.38, 20.9]]",
+          "observed_check_status": "FAIL"
+        },
+        "side-intrudes-into-deck": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "FixedSideL-seats-on-deck: clearance 0 mm, overlap 2.8153 mm\u00b3",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "buffer-centre-height": 13.9107611548556,
+        "deck-plug-a-is-flush": 0.0,
+        "deck-plug-b-is-flush": 0.0,
+        "fitted-side-length": 134.539107611549,
+        "floor-height": 16.8372703412073,
+        "length-over-buffers": 150.78740157480314,
+        "outside-cheek-projection": 0.46000000000000085,
+        "overall-side-width": 35.38,
+        "seam-section-depth": 0.6000000000000014,
+        "side-cap-height-above-rail": 25.2318635170604,
+        "wheelbase": 82.93963254593176
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "flush-floor-plug-a": {
+          "material_samples": 1,
+          "native_object": "DeckPlugA",
+          "void_samples": 1
+        },
+        "flush-floor-plug-b": {
+          "material_samples": 1,
+          "native_object": "DeckPlugB",
+          "void_samples": 1
+        },
+        "left-fixed-side-welds-and-reinforcement": {
+          "material_samples": 16,
+          "native_object": "FixedSideL",
+          "void_samples": 8
+        },
+        "plain-unobstructed-deck-floor": {
+          "material_samples": 3,
+          "native_object": "DeckSolebarAssembly",
+          "void_samples": 3
+        },
+        "right-fixed-side-welds-and-reinforcement": {
+          "material_samples": 14,
+          "native_object": "FixedSideR",
+          "void_samples": 8
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "FixedSideL-clears-end-a": {
+          "clearance_mm": 0.06999999999999318,
+          "overlap_mm3": 0.0
+        },
+        "FixedSideL-clears-end-b": {
+          "clearance_mm": 0.06999999999999318,
+          "overlap_mm3": 0.0
+        },
+        "FixedSideL-seats-on-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "FixedSideR-clears-end-a": {
+          "clearance_mm": 0.06999999999999318,
+          "overlap_mm3": 0.0
+        },
+        "FixedSideR-clears-end-b": {
+          "clearance_mm": 0.06999999999999318,
+          "overlap_mm3": 0.0
+        },
+        "FixedSideR-seats-on-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 55,
+      "objects": 465,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "CapHeight": {
+          "measured_delta_mm": 0.120000000000001,
+          "native_volume_delta_mm3": 18.24350299212483
+        },
+        "CheekProjection": {
+          "measured_delta_mm": 0.11999999999999744,
+          "native_volume_delta_mm3": 2.551783307085884
+        },
+        "SeamDepth": {
+          "measured_delta_mm": 0.10999999999999943,
+          "native_volume_delta_mm3": 0.4050204724400146
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "Fixed sides with static assembly checks. Coupler articulation and loaded running require separate trials.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Exploded": 48,
+        "Fit_Coupons": 7,
+        "Fitted": 48
+      },
+      "linked_instances": 103,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "b5c5a61186afdc0f0c524a8aa241a135b63c1387ff518d4663d15aba663e632b",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}

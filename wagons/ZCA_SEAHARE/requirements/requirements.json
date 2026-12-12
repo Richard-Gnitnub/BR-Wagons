@@ -1,0 +1,355 @@
+{
+  "model": "ZCA_SEAHARE",
+  "requirements": [
+    {
+      "acceptance_criteria": "Record the Rugby 2005 prototype and preserve 82.940 mm wheelbase, 150.787 mm over buffers and the retained end geometry.",
+      "approval": "candidate",
+      "change_history": [
+        "Created from the dated Rugby evidence and verified Pike R02 donor. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/BufferAL.stl",
+        "Manufacture/Resin/BufferBR.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/FixedEndA.stl",
+        "Manufacture/Resin/FixedEndB.stl",
+        "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+        "Native/BR_ZCA_Seahare_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Represent ZCA Seahare 460165 with the same-lot Pike chassis and ends.",
+      "evidence": {
+        "research/prototype-evidence.md": "8526ea731d7ead6379b745ca266ab500e6418ecdc8f4ff78086375767c7d99ec",
+        "sources/R01/Verification/donor-baseline-regression.json": "a6db2df0afba6a3d4fe3f991f733ddda3563bad2357b11efbabf4f6b89486f68",
+        "sources/R01/Verification/manufacturing-verification.json": "476b2151bd70cad245690759ef7af9c6291d35a0bb9acc5d6efcc5b6afe17e20",
+        "sources/R01/Verification/native-verification.json": "18ef7460da5b034fe6ffc217394f262f432d4678f31c4492b6843bc5fe9b81ab",
+        "sources/R01/Views/views.json": "365afe1f8cf3f9a91367e2f9c11ce4a3d6db10c22c2582b0d67569cf4357a78a"
+      },
+      "id": "ZCA-SEAHARE-R01-001",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Check the completed chassis dimensions and compare the visible details against the dated photograph."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+            "Manufacture/Resin/FixedEndA.stl",
+            "Manufacture/Resin/FixedEndB.stl",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/BufferAL.stl",
+            "Manufacture/Resin/BufferBR.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS"
+          ],
+          "files": [
+            "Native/BR_ZCA_Seahare_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check the completed chassis dimensions and compare the visible details against the dated photograph."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Machine-specific orientation, supports and fresh slicing remain outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Verify the persisted native assembly, sample conversion features and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Keep each side a continuous printable solid. Preserve the former seams, paired reinforcement and midbay ribs in both sides. Detect missing reinforcement in a disposable export.",
+      "approval": "candidate",
+      "change_history": [
+        "Created from the dated Rugby evidence and verified Pike R02 donor. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/FixedSideL.stl",
+        "Manufacture/Resin/FixedSideR.stl",
+        "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+        "Native/BR_ZCA_Seahare_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Provide two editable fixed sides with three former door bays per side.",
+      "evidence": {
+        "sources/R01/Verification/manufacturing-verification.json": "476b2151bd70cad245690759ef7af9c6291d35a0bb9acc5d6efcc5b6afe17e20",
+        "sources/R01/Verification/native-defects.json": "f46dd307d6ca3482616081f063ffa29f86220c6fa9af6cc5f4fae969d1a61eb8",
+        "sources/R01/Verification/native-verification.json": "18ef7460da5b034fe6ffc217394f262f432d4678f31c4492b6843bc5fe9b81ab",
+        "sources/R01/Verification/printed-features.json": "64c096d84a660364c167c65665b83e8bf46daa05d6949c7ffa72f6056cb306d3"
+      },
+      "id": "ZCA-SEAHARE-R01-002",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Inspect the cured side parts and verify that the coping, visible joints and strengthening survive finishing."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+            "Manufacture/Resin/FixedSideL.stl",
+            "Manufacture/Resin/FixedSideR.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-FEATURES",
+            "CAD-PARAMETERS",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_ZCA_Seahare_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Inspect the cured side parts and verify that the coping, visible joints and strengthening survive finishing."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Fixed_Sides_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Machine-specific orientation, supports and fresh slicing remain outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-FEATURES",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Verify the persisted native assembly, sample conversion features and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Seat the sides without deck or end penetration, retain the nominal clearance at both ends and keep the two deck plugs flush. Confirm that the cargo gauge clears the fitted arrangement.",
+      "approval": "candidate",
+      "change_history": [
+        "Created from the dated Rugby evidence and verified Pike R02 donor. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/DeckPlugA.stl",
+        "Manufacture/Resin/DeckPlugB.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/FixedSideL.stl",
+        "Manufacture/Resin/FixedSideR.stl",
+        "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+        "Native/BR_ZCA_Seahare_R01.FCStd",
+        "Verification/body-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Fit the fixed sides to the deck and keep the cargo floor plain.",
+      "evidence": {
+        "sources/R01/Verification/body-fit.json": "c747194ab7e10ce524b8611f6eaba5e2cff2830dae518377208df6b18141975d",
+        "sources/R01/Verification/manufacturing-verification.json": "476b2151bd70cad245690759ef7af9c6291d35a0bb9acc5d6efcc5b6afe17e20",
+        "sources/R01/Verification/native-verification.json": "18ef7460da5b034fe6ffc217394f262f432d4678f31c4492b6843bc5fe9b81ab",
+        "sources/R01/Verification/printed-features.json": "64c096d84a660364c167c65665b83e8bf46daa05d6949c7ffa72f6056cb306d3"
+      },
+      "id": "ZCA-SEAHARE-R01-003",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Trial-fit the printed sides and plugs after curing and finishing. Establish useful build clearance and verify a level cargo surface."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/DeckPlugA.stl",
+            "Manufacture/Resin/DeckPlugB.stl",
+            "Manufacture/Resin/FixedSideL.stl",
+            "Manufacture/Resin/FixedSideR.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INTERFACES",
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES"
+          ],
+          "files": [
+            "Native/BR_ZCA_Seahare_R01.FCStd",
+            "Verification/body-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Trial-fit the printed sides and plugs after curing and finishing. Establish useful build clearance and verify a level cargo surface."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Fixed_Sides_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Machine-specific orientation, supports and fresh slicing remain outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Verify the persisted native assembly, sample conversion features and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Retain the wheel and bearing envelopes, coupling parts and applicable fit coupons. Establish hardware fit and running clearances on the finished wagon.",
+      "approval": "candidate",
+      "change_history": [
+        "Created from the dated Rugby evidence and verified Pike R02 donor. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CarrierAL.stl",
+        "Manufacture/FDM/CarrierAR.stl",
+        "Manufacture/FDM/CarrierBL.stl",
+        "Manufacture/FDM/CarrierBR.stl",
+        "Manufacture/FDM/CouplerMountA.stl",
+        "Manufacture/FDM/CouplerMountB.stl",
+        "Manufacture/Fit_Trials/FDM/CouponBearing1.stl",
+        "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+        "Native/BR_ZCA_Seahare_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Retain the donor running interfaces for Seahare hardware and running trials.",
+      "evidence": {
+        "sources/R01/Verification/donor-baseline-regression.json": "a6db2df0afba6a3d4fe3f991f733ddda3563bad2357b11efbabf4f6b89486f68",
+        "sources/R01/Verification/manufacturing-reproducibility.json": "793f3f57b8ac00f137ff57187bb0ee8b0084c012fb01bebd8fe48c8a537e8c39",
+        "sources/R01/Verification/manufacturing-verification.json": "476b2151bd70cad245690759ef7af9c6291d35a0bb9acc5d6efcc5b6afe17e20",
+        "sources/R01/Verification/native-verification.json": "18ef7460da5b034fe6ffc217394f262f432d4678f31c4492b6843bc5fe9b81ab"
+      },
+      "id": "ZCA-SEAHARE-R01-004",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Use the intended bearings, wheelsets and couplers to test fit, braking clearances, curves, turnouts and loaded running."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step",
+            "Manufacture/FDM/CarrierAL.stl",
+            "Manufacture/FDM/CarrierAR.stl",
+            "Manufacture/FDM/CarrierBL.stl",
+            "Manufacture/FDM/CarrierBR.stl",
+            "Manufacture/FDM/CouplerMountA.stl",
+            "Manufacture/FDM/CouplerMountB.stl",
+            "Manufacture/Fit_Trials/FDM/CouponBearing1.stl"
+          ]
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_ZCA_Seahare_R01.FCStd"
+          ],
+          "reason": "Donor geometry is retained. Seahare-specific coupling articulation and rolling trials remain outstanding."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Use the intended bearings, wheelsets and couplers to test fit, braking clearances, curves, turnouts and loaded running."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZCA_Seahare_R01_Coupons_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Machine-specific orientation, supports and fresh slicing remain outstanding."
+        }
+      },
+      "test_identifiers": [
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Verify the persisted native assembly, sample conversion features and inspect actual manufacturing exports."
+    }
+  ],
+  "schema": 1
+}

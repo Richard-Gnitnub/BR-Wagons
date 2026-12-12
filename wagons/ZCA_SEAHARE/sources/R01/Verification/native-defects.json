@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "native_master_sha256": "b5c5a61186afdc0f0c524a8aa241a135b63c1387ff518d4663d15aba663e632b",
+  "runtime": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "defects": {
+    "reopened form seam": {
+      "feature": "SeamWebL0",
+      "property": "Height",
+      "scratch_expression": "0.65 mm",
+      "witness_mm": [
+        -19.88,
+        -16.38,
+        20.9
+      ],
+      "CAD-FEATURES": "defect detected"
+    },
+    "lowered cap": {
+      "feature": "SideCapL",
+      "property": "Height",
+      "scratch_expression": "0.06 mm",
+      "witness_mm": [
+        0,
+        -17.02,
+        25.17
+      ],
+      "CAD-FEATURES": "defect detected"
+    },
+    "inboard side shift": {
+      "part": "FixedSideL",
+      "misplacement_mm": [
+        0,
+        0.35,
+        0
+      ],
+      "deck_overlap_mm3": 2.815300000000072,
+      "CAD-INTERFACES": "defect detected"
+    }
+  }
+}

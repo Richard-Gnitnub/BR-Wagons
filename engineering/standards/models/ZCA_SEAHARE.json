@@ -1,0 +1,1628 @@
+{
+  "allow_headless_native": true,
+  "archived_slice_not_applicable": "First Seahare manufacturing candidate. Fresh machine-specific slicing remains outstanding.",
+  "basis": "ZCA Seahare 460165 at Rugby on 21 April 2005. Same-lot Pike R02 donor, documented fixed side conversion and provisional section dimensions.",
+  "census": {
+    "path": "Verification/native_census.json",
+    "sha256": "0d3321cc7db1d364a2b402a3aee83e4f5511875f0afe939542b9d23faeb224e6"
+  },
+  "clearances": [
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "FixedSideL-seats-on-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "FixedSideL"
+    },
+    {
+      "against": "FixedEndA",
+      "id": "FixedSideL-clears-end-a",
+      "maximum_mm": 0.071,
+      "minimum_mm": 0.069,
+      "part": "FixedSideL"
+    },
+    {
+      "against": "FixedEndB",
+      "id": "FixedSideL-clears-end-b",
+      "maximum_mm": 0.071,
+      "minimum_mm": 0.069,
+      "part": "FixedSideL"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "FixedSideR-seats-on-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "FixedSideR"
+    },
+    {
+      "against": "FixedEndA",
+      "id": "FixedSideR-clears-end-a",
+      "maximum_mm": 0.071,
+      "minimum_mm": 0.069,
+      "part": "FixedSideR"
+    },
+    {
+      "against": "FixedEndB",
+      "id": "FixedSideR-clears-end-b",
+      "maximum_mm": 0.071,
+      "minimum_mm": 0.069,
+      "part": "FixedSideR"
+    }
+  ],
+  "component_count": 55,
+  "contract_revision": "R01",
+  "dimensions": [
+    {
+      "expected_mm": 150.78740157480314,
+      "id": "length-over-buffers",
+      "terms": [
+        [
+          "BufferBR",
+          "XMax"
+        ],
+        [
+          "BufferAL",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 82.93963254593176,
+      "id": "wheelbase",
+      "terms": [
+        [
+          "WheelsetB",
+          "Center.x"
+        ],
+        [
+          "WheelsetA",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 16.837270341207347,
+      "id": "floor-height",
+      "terms": [
+        [
+          "DeckSolebarAssembly",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.910761154855642,
+      "id": "buffer-centre-height",
+      "terms": [
+        [
+          "BufferAL",
+          "Center.z"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 35.38,
+      "id": "overall-side-width",
+      "terms": [
+        [
+          "FixedSideR",
+          "YMax"
+        ],
+        [
+          "FixedSideL",
+          "YMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 25.2318635170604,
+      "id": "side-cap-height-above-rail",
+      "terms": [
+        [
+          "FixedSideL",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 134.539107611549,
+      "id": "fitted-side-length",
+      "terms": [
+        [
+          "FixedSideR",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 0.6,
+      "id": "seam-section-depth",
+      "terms": [
+        [
+          "SeamWebL0",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 0.46,
+      "id": "outside-cheek-projection",
+      "terms": [
+        [
+          "SeamCheekL0",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 0.0,
+      "id": "deck-plug-a-is-flush",
+      "terms": [
+        [
+          "DeckPlugA",
+          "ZMax"
+        ],
+        [
+          "DeckSolebarAssembly",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 0.0,
+      "id": "deck-plug-b-is-flush",
+      "terms": [
+        [
+          "DeckPlugB",
+          "ZMax"
+        ],
+        [
+          "DeckSolebarAssembly",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    }
+  ],
+  "document_label": "BR_ZCA_Seahare_R01",
+  "document_uuid": "4dcd0a99-ef42-5cea-99e2-41691db8b6b7",
+  "export_paths": {
+    "Manufacture/3MF/": "Manufacture/3MF/",
+    "Manufacture/FDM/": "Manufacture/FDM/",
+    "Manufacture/Fit_Trials/": "Manufacture/Fit_Trials/",
+    "Manufacture/Resin/": "Manufacture/Resin/",
+    "Manufacture/STEP/": "Manufacture/STEP/"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "014098f18a7b49f1eb8ce91fbe3526b70f5f87cca6f745defc73edb62796d3ff"
+  },
+  "expressions": {
+    "SeamCheekL0": {
+      "Width": "SeahareDims.CheekProjection"
+    },
+    "SeamWebL0": {
+      "Width": "SeahareDims.SeamDepth"
+    },
+    "SideCapL": {
+      "Height": "SeahareDims.CapHeight"
+    }
+  },
+  "features": [
+    {
+      "id": "left-fixed-side-welds-and-reinforcement",
+      "material_points_mm": [
+        [
+          -19.88,
+          -16.38,
+          20.65
+        ],
+        [
+          -18.52,
+          -16.38,
+          20.65
+        ],
+        [
+          18.52,
+          -16.38,
+          20.65
+        ],
+        [
+          19.88,
+          -16.38,
+          20.65
+        ],
+        [
+          -19.88,
+          -17.06,
+          21.5
+        ],
+        [
+          -18.52,
+          -17.06,
+          21.5
+        ],
+        [
+          18.52,
+          -17.06,
+          21.5
+        ],
+        [
+          19.88,
+          -17.06,
+          21.5
+        ],
+        [
+          -43.884777,
+          -17.21,
+          21.31
+        ],
+        [
+          0.0,
+          -17.21,
+          21.31
+        ],
+        [
+          43.884777,
+          -17.21,
+          21.31
+        ],
+        [
+          -43.0,
+          -16.57,
+          25.171864
+        ],
+        [
+          0.0,
+          -16.57,
+          25.171864
+        ],
+        [
+          43.0,
+          -16.57,
+          25.171864
+        ],
+        [
+          -19.88,
+          -16.38,
+          20.9
+        ],
+        [
+          0,
+          -17.02,
+          25.17
+        ]
+      ],
+      "part": "FixedSideL",
+      "void_points_mm": [
+        [
+          -19.88,
+          -15.5,
+          20.65
+        ],
+        [
+          -18.52,
+          -15.5,
+          20.65
+        ],
+        [
+          18.52,
+          -15.5,
+          20.65
+        ],
+        [
+          19.88,
+          -15.5,
+          20.65
+        ],
+        [
+          -19.88,
+          -17.9,
+          21.5
+        ],
+        [
+          -18.52,
+          -17.9,
+          21.5
+        ],
+        [
+          18.52,
+          -17.9,
+          21.5
+        ],
+        [
+          19.88,
+          -17.9,
+          21.5
+        ]
+      ]
+    },
+    {
+      "id": "right-fixed-side-welds-and-reinforcement",
+      "material_points_mm": [
+        [
+          -19.88,
+          16.38,
+          20.65
+        ],
+        [
+          -18.52,
+          16.38,
+          20.65
+        ],
+        [
+          18.52,
+          16.38,
+          20.65
+        ],
+        [
+          19.88,
+          16.38,
+          20.65
+        ],
+        [
+          -19.88,
+          17.06,
+          21.5
+        ],
+        [
+          -18.52,
+          17.06,
+          21.5
+        ],
+        [
+          18.52,
+          17.06,
+          21.5
+        ],
+        [
+          19.88,
+          17.06,
+          21.5
+        ],
+        [
+          -43.884777,
+          17.21,
+          21.31
+        ],
+        [
+          0.0,
+          17.21,
+          21.31
+        ],
+        [
+          43.884777,
+          17.21,
+          21.31
+        ],
+        [
+          -43.0,
+          16.57,
+          25.171864
+        ],
+        [
+          0.0,
+          16.57,
+          25.171864
+        ],
+        [
+          43.0,
+          16.57,
+          25.171864
+        ]
+      ],
+      "part": "FixedSideR",
+      "void_points_mm": [
+        [
+          -19.88,
+          15.5,
+          20.65
+        ],
+        [
+          -18.52,
+          15.5,
+          20.65
+        ],
+        [
+          18.52,
+          15.5,
+          20.65
+        ],
+        [
+          19.88,
+          15.5,
+          20.65
+        ],
+        [
+          -19.88,
+          17.9,
+          21.5
+        ],
+        [
+          -18.52,
+          17.9,
+          21.5
+        ],
+        [
+          18.52,
+          17.9,
+          21.5
+        ],
+        [
+          19.88,
+          17.9,
+          21.5
+        ]
+      ]
+    },
+    {
+      "id": "flush-floor-plug-a",
+      "material_points_mm": [
+        [
+          -32.0,
+          0.0,
+          16.58
+        ]
+      ],
+      "part": "DeckPlugA",
+      "void_points_mm": [
+        [
+          -32.0,
+          0.0,
+          16.95
+        ]
+      ]
+    },
+    {
+      "id": "flush-floor-plug-b",
+      "material_points_mm": [
+        [
+          32.0,
+          0.0,
+          16.58
+        ]
+      ],
+      "part": "DeckPlugB",
+      "void_points_mm": [
+        [
+          32.0,
+          0.0,
+          16.95
+        ]
+      ]
+    },
+    {
+      "id": "plain-unobstructed-deck-floor",
+      "material_points_mm": [
+        [
+          -41.47,
+          0.0,
+          16.58
+        ],
+        [
+          0.0,
+          0.0,
+          16.58
+        ],
+        [
+          41.47,
+          0.0,
+          16.58
+        ]
+      ],
+      "part": "DeckSolebarAssembly",
+      "void_points_mm": [
+        [
+          -41.47,
+          0.0,
+          16.95
+        ],
+        [
+          0.0,
+          0.0,
+          16.95
+        ],
+        [
+          41.47,
+          0.0,
+          16.95
+        ]
+      ]
+    }
+  ],
+  "link_configurations": {
+    "Exploded": {
+      "Exploded_AirEquipment0": {
+        "link_transform": false,
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ]
+      },
+      "Exploded_AirEquipment1": {
+        "link_transform": false,
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ]
+      },
+      "Exploded_AxleBrakeDiscA": {
+        "link_transform": false,
+        "part": "AxleBrakeDiscA",
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "translate_mm": [
+          -41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ]
+      },
+      "Exploded_AxleBrakeDiscB": {
+        "link_transform": false,
+        "part": "AxleBrakeDiscB",
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "translate_mm": [
+          41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ]
+      },
+      "Exploded_BrakeCarrierA": {
+        "link_transform": false,
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ]
+      },
+      "Exploded_BrakeCarrierB": {
+        "link_transform": false,
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ]
+      },
+      "Exploded_BrassCupAL": {
+        "link_transform": false,
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupAR": {
+        "link_transform": false,
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupBL": {
+        "link_transform": false,
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupBR": {
+        "link_transform": false,
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BufferAL": {
+        "link_transform": false,
+        "part": "BufferAL",
+        "translate_mm": [
+          -27.0,
+          -3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferAR": {
+        "link_transform": false,
+        "part": "BufferAR",
+        "translate_mm": [
+          -27.0,
+          3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferBL": {
+        "link_transform": false,
+        "part": "BufferBL",
+        "translate_mm": [
+          27.0,
+          -3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferBR": {
+        "link_transform": false,
+        "part": "BufferBR",
+        "translate_mm": [
+          27.0,
+          3.0,
+          0.0
+        ]
+      },
+      "Exploded_CarrierAL": {
+        "link_transform": false,
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierAR": {
+        "link_transform": false,
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierBL": {
+        "link_transform": false,
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierBR": {
+        "link_transform": false,
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CouplerGaugeA": {
+        "link_transform": false,
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          -83.0,
+          0.0,
+          -18.0
+        ]
+      },
+      "Exploded_CouplerGaugeB": {
+        "link_transform": false,
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          83.0,
+          0.0,
+          -18.0
+        ]
+      },
+      "Exploded_CouplerMountA": {
+        "link_transform": false,
+        "part": "CouplerMountA",
+        "translate_mm": [
+          -15.0,
+          0.0,
+          -13.0
+        ]
+      },
+      "Exploded_CouplerMountB": {
+        "link_transform": false,
+        "part": "CouplerMountB",
+        "translate_mm": [
+          15.0,
+          0.0,
+          -13.0
+        ]
+      },
+      "Exploded_DeckPlugA": {
+        "link_transform": false,
+        "part": "DeckPlugA",
+        "translate_mm": [
+          -32.0,
+          0.0,
+          46.037270341207304
+        ]
+      },
+      "Exploded_DeckPlugB": {
+        "link_transform": false,
+        "part": "DeckPlugB",
+        "translate_mm": [
+          32.0,
+          0.0,
+          46.037270341207304
+        ]
+      },
+      "Exploded_DeckSolebarAssembly": {
+        "link_transform": false,
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "Exploded_DoorLashL1": {
+        "link_transform": false,
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashL2": {
+        "link_transform": false,
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashL3": {
+        "link_transform": false,
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR1": {
+        "link_transform": false,
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR2": {
+        "link_transform": false,
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR3": {
+        "link_transform": false,
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_FixedEndA": {
+        "link_transform": false,
+        "part": "FixedEndA",
+        "translate_mm": [
+          -21.0,
+          0.0,
+          13.0
+        ]
+      },
+      "Exploded_FixedEndB": {
+        "link_transform": false,
+        "part": "FixedEndB",
+        "translate_mm": [
+          21.0,
+          0.0,
+          13.0
+        ]
+      },
+      "Exploded_FixedSideL": {
+        "link_transform": false,
+        "part": "FixedSideL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          16.0
+        ]
+      },
+      "Exploded_FixedSideR": {
+        "link_transform": false,
+        "part": "FixedSideR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          16.0
+        ]
+      },
+      "Exploded_HandLeverL": {
+        "link_transform": false,
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          -12.0,
+          -13.0
+        ]
+      },
+      "Exploded_HandLeverR": {
+        "link_transform": false,
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          12.0,
+          -13.0
+        ]
+      },
+      "Exploded_LongBrakeLinkage": {
+        "link_transform": false,
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          -10.0,
+          -14.0
+        ]
+      },
+      "Exploded_PaintedHandleL": {
+        "link_transform": false,
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_PaintedHandleR": {
+        "link_transform": false,
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_PocketCarrierA": {
+        "link_transform": false,
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          -78.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_PocketCarrierB": {
+        "link_transform": false,
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          78.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_SuspensionAL": {
+        "link_transform": false,
+        "part": "SuspensionAL",
+        "translate_mm": [
+          3.41203e-11,
+          -15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionAR": {
+        "link_transform": false,
+        "part": "SuspensionAR",
+        "translate_mm": [
+          3.41203e-11,
+          15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionBL": {
+        "link_transform": false,
+        "part": "SuspensionBL",
+        "translate_mm": [
+          -3.41203e-11,
+          -15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionBR": {
+        "link_transform": false,
+        "part": "SuspensionBR",
+        "translate_mm": [
+          -3.41203e-11,
+          15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_WheelsetA": {
+        "link_transform": false,
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ]
+      },
+      "Exploded_WheelsetB": {
+        "link_transform": false,
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ]
+      }
+    },
+    "Fit_Coupons": {
+      "Fit_Coupons_CouponBearing0": {
+        "link_transform": true,
+        "part": "CouponBearing0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Fit_Coupons_CouponBearing1": {
+        "link_transform": true,
+        "part": "CouponBearing1",
+        "translate_mm": [
+          11.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Fit_Coupons_CouponBearing2": {
+        "link_transform": true,
+        "part": "CouponBearing2",
+        "translate_mm": [
+          22.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Fit_Coupons_CouponBufferSeat": {
+        "link_transform": true,
+        "part": "CouponBufferSeat",
+        "translate_mm": [
+          36.0,
+          20.75,
+          2.75
+        ]
+      },
+      "Fit_Coupons_CouponEndSocket": {
+        "link_transform": true,
+        "part": "CouponEndSocket",
+        "translate_mm": [
+          18.0,
+          18.9,
+          -0.0
+        ]
+      },
+      "Fit_Coupons_CouponEndTab": {
+        "link_transform": true,
+        "part": "CouponEndTab",
+        "translate_mm": [
+          0.0,
+          18.9,
+          -0.0
+        ]
+      },
+      "Fit_Coupons_CouponPocket": {
+        "link_transform": true,
+        "part": "CouponPocket",
+        "translate_mm": [
+          54.0,
+          20.4,
+          -0.0
+        ]
+      }
+    },
+    "Fitted": {
+      "Fitted_AirEquipment0": {
+        "link_transform": true,
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_AirEquipment1": {
+        "link_transform": true,
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_AxleBrakeDiscA": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_AxleBrakeDiscB": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrakeCarrierA": {
+        "link_transform": true,
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrakeCarrierB": {
+        "link_transform": true,
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrassCupAL": {
+        "link_transform": true,
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrassCupAR": {
+        "link_transform": true,
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrassCupBL": {
+        "link_transform": true,
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BrassCupBR": {
+        "link_transform": true,
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferAL": {
+        "link_transform": true,
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferAR": {
+        "link_transform": true,
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferBL": {
+        "link_transform": true,
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferBR": {
+        "link_transform": true,
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CarrierAL": {
+        "link_transform": true,
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CarrierAR": {
+        "link_transform": true,
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CarrierBL": {
+        "link_transform": true,
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CarrierBR": {
+        "link_transform": true,
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CouplerGaugeA": {
+        "link_transform": true,
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CouplerGaugeB": {
+        "link_transform": true,
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CouplerMountA": {
+        "link_transform": true,
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_CouplerMountB": {
+        "link_transform": true,
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DeckPlugA": {
+        "link_transform": true,
+        "part": "DeckPlugA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DeckPlugB": {
+        "link_transform": true,
+        "part": "DeckPlugB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DeckSolebarAssembly": {
+        "link_transform": true,
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashL1": {
+        "link_transform": true,
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashL2": {
+        "link_transform": true,
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashL3": {
+        "link_transform": true,
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashR1": {
+        "link_transform": true,
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashR2": {
+        "link_transform": true,
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DoorLashR3": {
+        "link_transform": true,
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_FixedEndA": {
+        "link_transform": true,
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_FixedEndB": {
+        "link_transform": true,
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_FixedSideL": {
+        "link_transform": true,
+        "part": "FixedSideL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_FixedSideR": {
+        "link_transform": true,
+        "part": "FixedSideR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HandLeverL": {
+        "link_transform": true,
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HandLeverR": {
+        "link_transform": true,
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_LongBrakeLinkage": {
+        "link_transform": true,
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PaintedHandleL": {
+        "link_transform": true,
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PaintedHandleR": {
+        "link_transform": true,
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PocketCarrierA": {
+        "link_transform": true,
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PocketCarrierB": {
+        "link_transform": true,
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SuspensionAL": {
+        "link_transform": true,
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SuspensionAR": {
+        "link_transform": true,
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SuspensionBL": {
+        "link_transform": true,
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SuspensionBR": {
+        "link_transform": true,
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetA": {
+        "link_transform": true,
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetB": {
+        "link_transform": true,
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "manufacturing_mutations": {
+    "part": "CouponBearing1"
+  },
+  "master": "Native/BR_ZCA_Seahare_R01.FCStd",
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "native_mutations": [
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "left-fixed-side-welds-and-reinforcement: obstructed void samples [], missing walls",
+      "id": "opened-left-seam",
+      "inject": "0.65 mm",
+      "kind": "expression",
+      "object": "SeamWebL0",
+      "property": "Height"
+    },
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "left-fixed-side-welds-and-reinforcement: obstructed void samples [], missing walls",
+      "id": "missing-height-on-side-cap",
+      "inject": "0.06 mm",
+      "kind": "expression",
+      "object": "SideCapL",
+      "property": "Height"
+    },
+    {
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "FixedSideL-seats-on-deck: clearance",
+      "id": "side-intrudes-into-deck",
+      "inject": [
+        0,
+        0.35,
+        0
+      ],
+      "kind": "translation",
+      "object": "FixedSideL"
+    },
+    {
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "Fitted: native configuration membership differs",
+      "id": "missing-fitted-fixed-side",
+      "inject": "Fitted_FixedSideL",
+      "kind": "remove-instance",
+      "object": "Fitted"
+    }
+  ],
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyColor",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyPartShape",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "object_count": 465,
+  "object_inventory_sha256": "019a2ae67275d9efde1f4fb710e83176e72576c5b93d866463deac452d09d094",
+  "overlap_mm3": 1e-05,
+  "parameter_edits": [
+    {
+      "alias": "CapHeight",
+      "change_volume": true,
+      "component": "FixedSideL",
+      "edited": "0.34",
+      "expected_delta": 0.12,
+      "measure": [
+        "SideCapL",
+        "ZLength"
+      ],
+      "original": "0.22"
+    },
+    {
+      "alias": "SeamDepth",
+      "change_volume": true,
+      "component": "FixedSideL",
+      "edited": "0.71",
+      "expected_delta": 0.11,
+      "measure": [
+        "SeamWebL0",
+        "YLength"
+      ],
+      "original": "0.6"
+    },
+    {
+      "alias": "CheekProjection",
+      "change_volume": true,
+      "component": "FixedSideL",
+      "edited": "0.58",
+      "expected_delta": 0.12,
+      "measure": [
+        "SeamCheekL0",
+        "YLength"
+      ],
+      "original": "0.46"
+    }
+  ],
+  "print_envelope_mm": [
+    165,
+    105,
+    100
+  ],
+  "spreadsheet": "SeahareDims",
+  "step_bounds_tolerance_mm": 0.01,
+  "step_configurations": [
+    {
+      "exclude_groups": [
+        "coupon",
+        "markings",
+        "display-only"
+      ],
+      "file": "Manufacture/STEP/BR_ZCA_Seahare_R01_Fitted.step"
+    }
+  ],
+  "step_relative_volume_tolerance": 0.001,
+  "sweeps": [],
+  "sweeps_not_applicable": "Fixed sides with static assembly checks. Coupler articulation and loaded running require separate trials."
+}

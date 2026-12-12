@@ -1,0 +1,13 @@
+# ZCA Seahare 460165 at Rugby
+
+## Dated subject
+
+Martyn Read photographed 460165 at Rugby on 21 April 2005. The near side shows three broad former door panels, two pairs of prominent vertical joint posts and a narrower upright on each bay. A narrow worn top edge continues along the side and across the ribbed end. The far inner wall reads as a continuous sheet above a shallow aggregate load. The visible Loadhaul condition has dark weathered sides and underframe, rust-orange end panels, light warning labels and a pale brake control. The left number panel reads `ZCA` and `DC460165`. Exact paint shades, full lettering, hardware details and the opposite exterior remain open. [Martyn Read, dated photograph and gallery](https://ukrailwaypics.smugmug.com/UKRailRollingstock/Z-Tops-codes/ZCA/ZCA-Sea-Hare/i-F5RNQzs/A) · [LTSV caption](https://www.ltsv.com/w_profile_031.php#photos)
+
+## Conversion and donor
+
+Rail Data lists DC 460165 as ZAA to design ZA008A on 1 August 1994. On 8 January 1999 its listing records ZCA in pool 6456 with the design field empty. The first York conversions of former ZAAs strengthened the sides and welded the doors shut. Martyn Read's Seahare gallery also records the addition of a plain floor. Paul Bartlett's label for DC460082 at Washwood Heath on 6 July 1991 independently records sealed side doors. ZC010A is documented for the first York group. The exact diagram and conversion date of 460165 remain open. [Individual record](https://www.ltsv.com/rd/number_detail.php?id=WA-460165) · [Conversion history](https://www.ltsv.com/rd/profile_detail.php?id=31) · [Seahare gallery](https://ukrailwaypics.smugmug.com/UKRailRollingstock/Z-Tops-codes/ZCA/ZCA-Sea-Hare) · [Bartlett comparator](https://paulbartlett.zenfolio.com/spaconvertdept)
+
+Both 460165 and the retained Pike DC460315 fall within Shildon lot 3839, numbered 460002–460601. The Pike R02 master supplies the original-format underframe, end layout and door stations in OO at 1:76.2. The published SPA family datums are 11,490 mm over buffers and 6,320 mm wheelbase. The plain deck, fixed door seams and restrained reinforcement are candidate geometry. The photograph obscures much of the floor under aggregate. Cross-sections, weld details and fittings require further prototype or measurement evidence. [Shildon batch](https://www.ltsv.com/rd/batch_detail.php?id=BWA-460002) · [Pike R02 prototype evidence](../../ZAA_PIKE/research/prototype-evidence.md)
+
+The Wagon Family Reference records the conversion under `pike-to-seahare` and identifies 460165 as a Loadhaul example. The cached catalogue lists the subject without a native model. [Wagon Family Reference](https://br-wagon-family-reference.smokyburr8.chatgpt.site/)

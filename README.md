@@ -7,8 +7,8 @@ CAD, manufacturing evidence and release status. Shared components use exact, sep
 
 ## Models created
 
-The 30 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
-Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 30.
+The 31 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 31.
 
 | Preview | Model | Revision | Digital verification |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | [![CAD render of VEA Vanwide](docs/thumbnails/vea.webp)](wagons/VEA/sources/R02/Views/VEA_Vanwide_R02_overview.png) | [VEA Vanwide](wagons/VEA/) | R02 | Native readback passed |
 | [![CAD render of VGA sliding-wall van](docs/thumbnails/vga.webp)](wagons/VGA/sources/R03/Views/assembled_overview.png) | [VGA sliding-wall van](wagons/VGA/) | R03 | Native readback passed |
 | [![CAD render of ZAA Pike DC460315 empty](docs/thumbnails/zaa-pike.webp)](wagons/ZAA_PIKE/sources/R02/Views/empty-assembled.png) | [ZAA Pike DC460315 — closed dropside ballast wagon](wagons/ZAA_PIKE/) | R02 | Native CAD and export geometry passed |
+| [![CAD render of ZCA Seahare 460165](docs/thumbnails/zca-seahare.webp)](wagons/ZCA_SEAHARE/sources/R01/Views/assembled.png) | [ZCA Seahare 460165 — fixed-side ballast wagon](wagons/ZCA_SEAHARE/) | R01 | Native CAD and export geometry passed |
 
 ## Models remaining
 
