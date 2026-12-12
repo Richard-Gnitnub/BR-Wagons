@@ -79,6 +79,11 @@ def main():
     doc = App.openDocument(str(args.master.resolve(strict=True)))
     try:
         doc.recompute()
+        expected_view = {"FittedView", *(link.Name for link in doc.FittedView.Group)}
+        shown = {obj.Name for obj in doc.Objects if "Visibility" in obj.PropertiesList and obj.Visibility}
+        opening = {"status": "PASS" if shown == expected_view else "FAIL",
+                   "visible_fitted_instances": len(shown - {"FittedView"}),
+                   "unexpected": sorted(shown - expected_view), "missing": sorted(expected_view - shown)}
         items = {link.LinkedObject.Name: link.Shape for link in doc.FittedView.Group}
         nominal = check_pairs((a, first, b, second) for (a, first), (b, second) in combinations(items.items(), 2))
         sweep = rocker_screen(doc, items)
@@ -91,11 +96,12 @@ def main():
         App.closeDocument(doc.Name)
     if hashlib.sha256(args.master.read_bytes()).hexdigest() != signature:
         raise ValueError("Fit check modified the saved model")
-    passed = (not nominal["conflicts"] and all(not item["conflicts"] for item in sweep.values())
+    passed = (opening["status"] == "PASS" and not nominal["conflicts"] and all(not item["conflicts"] for item in sweep.values())
               and all(item["pass"] for item in datums.values()) and detected)
     report = {
         "status": "PASS" if passed else "FAIL", "master_sha256": signature, "nominal": nominal,
         "rocker": sweep, "diagram_dimensions": datums, "physical_trials": "NOT RUN",
+        "opening_visibility": opening,
         "fixture": {"displaced_stake_mm": 0.25, "overlap_mm3": fixture, "detected": detected},
     }
     args.report.write_text(json.dumps(report, indent=2) + "\n")

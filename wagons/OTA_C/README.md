@@ -11,4 +11,6 @@ T02 depicts the empty OO service configuration of 112380. The British Rail OT001
 | Exchange and print geometry | [Fitted STEP](sources/T02/Manufacture/STEP/) · [Individual STLs](sources/T02/Manufacture/FDM/) · [Geometry-only 3MFs](sources/T02/Manufacture/3MF/) |
 | Engineering record | [Project state and rebuild](PROJECT_STATE.md) · [Requirements](requirements/requirements.json) · [Original T01 inventory](baselines/T01/manifest.json) |
 
+The FreeCAD master opens in the fitted view. Hide Fitted and show Exploded to inspect the part divisions.
+
 The model uses measured drawing datums and estimated fine sections. The period lettering and number plate legend appear in the colour renders. Slicing, actual hardware fit, printing and running trials remain outstanding.

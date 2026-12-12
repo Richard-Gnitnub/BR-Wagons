@@ -72,14 +72,12 @@ def views(doc, parts, references):
                 link.LinkTransform = True
                 link.LinkPlacement = App.Placement(App.Vector(*offset), App.Rotation())
                 group.addObject(link)
-                if App.GuiUp:
-                    link.Visibility = group == fitted
 
-    if App.GuiUp:
-        for obj in doc.Objects:
-            if obj not in fitted.Group and hasattr(obj, "Visibility"):
-                obj.Visibility = obj == fitted
-        fitted.Visibility = True
+    # Persist document-level visibility even when FreeCAD runs without a GUI.
+    shown = {fitted.Name, *(link.Name for link in fitted.Group)}
+    for obj in doc.Objects:
+        if "Visibility" in obj.PropertiesList:
+            obj.Visibility = obj.Name in shown
 
 
 def verify(doc, parts, references):
