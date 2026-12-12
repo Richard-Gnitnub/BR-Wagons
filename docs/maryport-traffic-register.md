@@ -12,7 +12,7 @@ The photograph shows the train leaving Workington. The through route places it a
 
 | Position | Qty | Photographed configuration | Wagon numbers and load state | BR-Wagons model and gap |
 | --- | ---: | --- | --- | --- |
-| 1 | 1 | Blue Thames Board timber carrier | Number unresolved. Shown empty. | [OTA 112380 T01](../wagons/OTA_C/) is an OT001C comparison model. Match the photographed variant and resolve its Python proxy readback blocker. |
+| 1 | 1 | Blue Thames Board timber carrier | Number unresolved. Shown empty. | [OTA-C 112380 T02](../wagons/OTA_C/) is a native empty OT001C representative. The exact wagon and build variant in the photograph remain open. |
 | 2–5 | 4 | Four-wheel caustic-soda liquor tanks, captioned TTA | Numbers, TOPS codes, diagrams and fill states unresolved. | [CAIB 55503 R01](../wagons/TTA/) is a TT077A comparison model. Verify the Wigton variant before assigning a model revision. |
 | 6 | 1 | Blue Hays bogie sulphuric-acid tanker | Number, design variant and fill state unresolved. | [Hays STL 85706 R02](https://github.com/Richard-Gnitnub/BR-Wagons/tree/3fb5dc4d606bb94a340805e0c01ad5fd38e8ce79/wagons/TEA_HAYS) is a dated TE004A representative. Match the photographed wagon and its build variant before assigning an exact model. |
 

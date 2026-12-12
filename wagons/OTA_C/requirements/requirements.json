@@ -1,5 +1,407 @@
 {
   "model": "OTA_C",
-  "requirements": [],
+  "requirements": [
+    {
+      "acceptance_criteria": "Preserve the published buffer, headstock, wheelbase, floor, height and width datums at 1:76.2.",
+      "approval": "candidate",
+      "change_history": [
+        "T02 candidate derived from OT001C and dated photographs. Owner approval pending."
+      ],
+      "components": [
+        "Manufacture/FDM/HydraulicBufferA1.stl",
+        "Manufacture/FDM/HydraulicBufferA2.stl",
+        "Manufacture/FDM/HydraulicBufferB1.stl",
+        "Manufacture/FDM/HydraulicBufferB2.stl",
+        "Manufacture/FDM/OTAEndA.stl",
+        "Manufacture/FDM/OTAEndB.stl",
+        "Manufacture/FDM/TimberFloorInsertBody.stl",
+        "Manufacture/STEP/OTA_112380_T02_Empty.step",
+        "Native/OTA_112380_T02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Represent the empty OT001C wagon 112380.",
+      "evidence": {
+        "research/prototype-evidence.md": "a2764a1377f2326bacf6e0988c0f0ab01d681cc07dcdf48bfac75ff396296168",
+        "research/underframe-evidence.md": "f4f270e17b317e89ad8d7c289febab7a9a796a799539c2bd771a24f867fc3005",
+        "sources/T02/Verification/fit.json": "2a98ec5c62389905f7a90b677dc924f2ff28790f7beb5553e5f20f19cf2713a8",
+        "sources/T02/Verification/manufacturing-verification.json": "2b170874926e4195c98d56ab460918c9a3f6a5a4963fa6739371e2e48f6f500d",
+        "sources/T02/Verification/native-verification.json": "47e452ea9d6e64a9f6d4a6d721015e3f2dfa553d2ecf5b9ae8a56fadae63ae7e",
+        "sources/T02/Views/views.json": "3f80b7d09064eb005c5bccf832a2d38ed015af2a72dd926b667b48eee9ceae92"
+      },
+      "id": "OTAC-T02-001",
+      "manufacturing_routes": [
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Measure the assembled wagon and compare the visible profile and finish with the cited prototype images."
+      ],
+      "revision_introduced": "T02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/FDM/HydraulicBufferA1.stl",
+            "Manufacture/FDM/HydraulicBufferA2.stl",
+            "Manufacture/FDM/HydraulicBufferB1.stl",
+            "Manufacture/FDM/HydraulicBufferB2.stl",
+            "Manufacture/FDM/OTAEndA.stl",
+            "Manufacture/FDM/OTAEndB.stl",
+            "Manufacture/FDM/TimberFloorInsertBody.stl",
+            "Manufacture/STEP/OTA_112380_T02_Empty.step"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS",
+            "CAD-PARAMETERS"
+          ],
+          "files": [
+            "Native/OTA_112380_T02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the assembled wagon and compare the visible profile and finish with the cited prototype images."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/OTA_112380_T02_Detail_01_geometry_only.3mf",
+            "Manufacture/3MF/OTA_112380_T02_Structure_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slice at the chosen machine, material and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Read the persisted native geometry and verify the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Place nine working socket openings per side at the drawn stations. Retain sixteen guide openings, toothed collars and a removable notched deck.",
+      "approval": "candidate",
+      "change_history": [
+        "T02 candidate derived from OT001C and dated photographs. Owner approval pending."
+      ],
+      "components": [
+        "Manufacture/FDM/OTASideFurnitureLeft.stl",
+        "Manufacture/FDM/OTASideFurnitureRight.stl",
+        "Manufacture/FDM/OTAStakeLeft01.stl",
+        "Manufacture/FDM/OTAStakeLeft02.stl",
+        "Manufacture/FDM/OTAStakeLeft03.stl",
+        "Manufacture/FDM/OTAStakeLeft04.stl",
+        "Manufacture/FDM/OTAStakeLeft05.stl",
+        "Manufacture/FDM/OTAStakeLeft06.stl",
+        "Manufacture/FDM/OTAStakeLeft07.stl",
+        "Manufacture/FDM/OTAStakeLeft08.stl",
+        "Manufacture/FDM/OTAStakeLeft09.stl",
+        "Manufacture/FDM/OTAStakeRight01.stl",
+        "Manufacture/FDM/OTAStakeRight02.stl",
+        "Manufacture/FDM/OTAStakeRight03.stl",
+        "Manufacture/FDM/OTAStakeRight04.stl",
+        "Manufacture/FDM/OTAStakeRight05.stl",
+        "Manufacture/FDM/OTAStakeRight06.stl",
+        "Manufacture/FDM/OTAStakeRight07.stl",
+        "Manufacture/FDM/OTAStakeRight08.stl",
+        "Manufacture/FDM/OTAStakeRight09.stl",
+        "Manufacture/FDM/TimberFloorInsertBody.stl",
+        "Manufacture/STEP/OTA_112380_T02_Empty.step",
+        "Native/OTA_112380_T02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Provide the nine-position stake and strap-gear arrangement.",
+      "evidence": {
+        "research/prototype-evidence.md": "a2764a1377f2326bacf6e0988c0f0ab01d681cc07dcdf48bfac75ff396296168",
+        "research/underframe-evidence.md": "f4f270e17b317e89ad8d7c289febab7a9a796a799539c2bd771a24f867fc3005",
+        "sources/T02/Verification/native-verification.json": "47e452ea9d6e64a9f6d4a6d721015e3f2dfa553d2ecf5b9ae8a56fadae63ae7e",
+        "sources/T02/Verification/printed-features.json": "6aa5aacf5abcac3fac5df9a97fbeaf631e9aff7aab9f3b42e8a887ec731a38cf",
+        "sources/T02/Verification/through-guide-and-link.json": "753906e2b8edd3bacca9d1ebfa18a3891fbb2b26d45b21a9d476a005edf2db5c"
+      },
+      "id": "OTAC-T02-002",
+      "manufacturing_routes": [
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Verify stake insertion, guide and rack survival, deck seating and repeated handling after printing."
+      ],
+      "revision_introduced": "T02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/FDM/OTASideFurnitureLeft.stl",
+            "Manufacture/FDM/OTASideFurnitureRight.stl",
+            "Manufacture/FDM/OTAStakeLeft01.stl",
+            "Manufacture/FDM/OTAStakeLeft02.stl",
+            "Manufacture/FDM/OTAStakeLeft03.stl",
+            "Manufacture/FDM/OTAStakeLeft04.stl",
+            "Manufacture/FDM/OTAStakeLeft05.stl",
+            "Manufacture/FDM/OTAStakeLeft06.stl",
+            "Manufacture/FDM/OTAStakeLeft07.stl",
+            "Manufacture/FDM/OTAStakeLeft08.stl",
+            "Manufacture/FDM/OTAStakeLeft09.stl",
+            "Manufacture/FDM/OTAStakeRight01.stl",
+            "Manufacture/FDM/OTAStakeRight02.stl",
+            "Manufacture/FDM/OTAStakeRight03.stl",
+            "Manufacture/FDM/OTAStakeRight04.stl",
+            "Manufacture/FDM/OTAStakeRight05.stl",
+            "Manufacture/FDM/OTAStakeRight06.stl",
+            "Manufacture/FDM/OTAStakeRight07.stl",
+            "Manufacture/FDM/OTAStakeRight08.stl",
+            "Manufacture/FDM/OTAStakeRight09.stl",
+            "Manufacture/FDM/TimberFloorInsertBody.stl",
+            "Manufacture/STEP/OTA_112380_T02_Empty.step"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES",
+            "CAD-INTERFACES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/OTA_112380_T02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Verify stake insertion, guide and rack survival, deck seating and repeated handling after printing."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/OTA_112380_T02_Detail_01_geometry_only.3mf",
+            "Manufacture/3MF/OTA_112380_T02_Structure_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slice at the chosen machine, material and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Read the persisted native geometry and verify the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Retain the recessed axle reliefs, spring relief, fixed carrier seats and longitudinal rocker bore. Preserve digital running clearance.",
+      "approval": "candidate",
+      "change_history": [
+        "T02 candidate derived from OT001C and dated photographs. Owner approval pending."
+      ],
+      "components": [
+        "Manufacture/FDM/FixedCarrier.stl",
+        "Manufacture/FDM/FrameMain.stl",
+        "Manufacture/FDM/RockingCarrier.stl",
+        "Manufacture/FDM/SolebarLeft.stl",
+        "Manufacture/FDM/SolebarRight.stl",
+        "Manufacture/STEP/OTA_112380_T02_Empty.step",
+        "Native/OTA_112380_T02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Provide an original underframe and independent fixed and rocking axle carriers.",
+      "evidence": {
+        "research/prototype-evidence.md": "a2764a1377f2326bacf6e0988c0f0ab01d681cc07dcdf48bfac75ff396296168",
+        "research/underframe-evidence.md": "f4f270e17b317e89ad8d7c289febab7a9a796a799539c2bd771a24f867fc3005",
+        "sources/T02/Verification/fit.json": "2a98ec5c62389905f7a90b677dc924f2ff28790f7beb5553e5f20f19cf2713a8",
+        "sources/T02/Verification/native-verification.json": "47e452ea9d6e64a9f6d4a6d721015e3f2dfa553d2ecf5b9ae8a56fadae63ae7e",
+        "sources/T02/Verification/printed-features.json": "6aa5aacf5abcac3fac5df9a97fbeaf631e9aff7aab9f3b42e8a887ec731a38cf"
+      },
+      "id": "OTAC-T02-003",
+      "manufacturing_routes": [
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Check bearing selection, end float, centre-pin retention and running through the intended trackwork."
+      ],
+      "revision_introduced": "T02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/FDM/FixedCarrier.stl",
+            "Manufacture/FDM/FrameMain.stl",
+            "Manufacture/FDM/RockingCarrier.stl",
+            "Manufacture/FDM/SolebarLeft.stl",
+            "Manufacture/FDM/SolebarRight.stl",
+            "Manufacture/STEP/OTA_112380_T02_Empty.step"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES",
+            "CAD-INTERFACES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/OTA_112380_T02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check bearing selection, end float, centre-pin retention and running through the intended trackwork."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/OTA_112380_T02_Structure_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slice at the chosen machine, material and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Read the persisted native geometry and verify the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Provide round stepped buffers, screw-coupling display parts, the photographed plate silhouette and the observed handbrake with open loop.",
+      "approval": "candidate",
+      "change_history": [
+        "T02 candidate derived from OT001C and dated photographs. Owner approval pending."
+      ],
+      "components": [
+        "Manufacture/FDM/HydraulicBufferA1.stl",
+        "Manufacture/FDM/HydraulicBufferA2.stl",
+        "Manufacture/FDM/HydraulicBufferB1.stl",
+        "Manufacture/FDM/HydraulicBufferB2.stl",
+        "Manufacture/FDM/OTAHandbrakeObservedLeft.stl",
+        "Manufacture/FDM/ScrewCouplingA.stl",
+        "Manufacture/FDM/ScrewCouplingB.stl",
+        "Manufacture/FDM/SolebarLeft.stl",
+        "Manufacture/STEP/OTA_112380_T02_Empty.step",
+        "Native/OTA_112380_T02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Retain the photographed visible fittings.",
+      "evidence": {
+        "research/prototype-evidence.md": "a2764a1377f2326bacf6e0988c0f0ab01d681cc07dcdf48bfac75ff396296168",
+        "research/underframe-evidence.md": "f4f270e17b317e89ad8d7c289febab7a9a796a799539c2bd771a24f867fc3005",
+        "sources/T02/Verification/manufacturing-verification.json": "2b170874926e4195c98d56ab460918c9a3f6a5a4963fa6739371e2e48f6f500d",
+        "sources/T02/Verification/native-verification.json": "47e452ea9d6e64a9f6d4a6d721015e3f2dfa553d2ecf5b9ae8a56fadae63ae7e",
+        "sources/T02/Verification/printed-features.json": "6aa5aacf5abcac3fac5df9a97fbeaf631e9aff7aab9f3b42e8a887ec731a38cf",
+        "sources/T02/Views/views.json": "3f80b7d09064eb005c5bccf832a2d38ed015af2a72dd926b667b48eee9ceae92"
+      },
+      "id": "OTAC-T02-004",
+      "manufacturing_routes": [
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Check buffer pilot fit, root strength and coupling clearance after assembly."
+      ],
+      "revision_introduced": "T02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/FDM/HydraulicBufferA1.stl",
+            "Manufacture/FDM/HydraulicBufferA2.stl",
+            "Manufacture/FDM/HydraulicBufferB1.stl",
+            "Manufacture/FDM/HydraulicBufferB2.stl",
+            "Manufacture/FDM/OTAHandbrakeObservedLeft.stl",
+            "Manufacture/FDM/ScrewCouplingA.stl",
+            "Manufacture/FDM/ScrewCouplingB.stl",
+            "Manufacture/FDM/SolebarLeft.stl",
+            "Manufacture/STEP/OTA_112380_T02_Empty.step"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-FEATURES"
+          ],
+          "files": [
+            "Native/OTA_112380_T02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check buffer pilot fit, root strength and coupling clearance after assembly."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/OTA_112380_T02_Detail_01_geometry_only.3mf",
+            "Manufacture/3MF/OTA_112380_T02_Structure_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slice at the chosen machine, material and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Read the persisted native geometry and verify the actual STEP, STL and 3MF outputs."
+    }
+  ],
   "schema": 1
 }

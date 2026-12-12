@@ -1,0 +1,1836 @@
+{
+  "allow_headless_native": true,
+  "archived_slice_not_applicable": "Original T02 geometry-only layouts. Fresh slicing is outstanding.",
+  "basis": "Original OTA-C 112380 T02 empty configuration, BR OT001C and dated prototype photographs.",
+  "census": {
+    "path": "Verification/native_census.json",
+    "sha256": "b4a0201bbf2de1576e1f606e926ff6260cbb8680f620c3d81dcc7631d9aafe9c"
+  },
+  "clearances": [
+    {
+      "against": "OTASideFurnitureLeft",
+      "id": "central-stake-in-left-socket",
+      "maximum_mm": 0.08,
+      "minimum_mm": 0.04,
+      "part": "OTAStakeLeft05"
+    },
+    {
+      "against": "OTASideFurnitureRight",
+      "id": "central-stake-in-right-socket",
+      "maximum_mm": 0.08,
+      "minimum_mm": 0.04,
+      "part": "OTAStakeRight05"
+    },
+    {
+      "against": "FrameMain",
+      "id": "fixed-carrier-receiver",
+      "minimum_mm": 0.0,
+      "part": "FixedCarrier"
+    },
+    {
+      "against": "RockingCarrier",
+      "id": "centre-pin-in-rocker",
+      "maximum_mm": 0.13,
+      "minimum_mm": 0.1,
+      "part": "RockerPinReference"
+    }
+  ],
+  "component_count": 38,
+  "contract_revision": "T02",
+  "dimensions": [
+    {
+      "expected_mm": 150.78740157480314,
+      "id": "length-over-buffer-faces",
+      "terms": [
+        [
+          "HydraulicBufferB1",
+          "XMax"
+        ],
+        [
+          "HydraulicBufferA1",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 137.13910761154855,
+      "id": "length-over-headstocks",
+      "terms": [
+        [
+          "HeadstockBeamB",
+          "XMax"
+        ],
+        [
+          "HeadstockBeamA",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 82.93963254593176,
+      "id": "wheelbase",
+      "terms": [
+        [
+          "WheelsetReferenceB",
+          "Center.x"
+        ],
+        [
+          "WheelsetReferenceA",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 16.902887139107612,
+      "id": "floor-height",
+      "terms": [
+        [
+          "TimberFloorInsertBody",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 48.00524934383202,
+      "id": "end-height",
+      "terms": [
+        [
+          "OTAEndA",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 34.39632545931759,
+      "id": "overall-width-at-sockets",
+      "terms": [
+        [
+          "OTASideFurnitureRight",
+          "YMax"
+        ],
+        [
+          "OTASideFurnitureLeft",
+          "YMin"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -59.71128608923884,
+      "id": "left-stake-01",
+      "terms": [
+        [
+          "OTAStakeLeft01",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -46.58792650918635,
+      "id": "left-stake-02",
+      "terms": [
+        [
+          "OTAStakeLeft02",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -24.278215223097114,
+      "id": "left-stake-03",
+      "terms": [
+        [
+          "OTAStakeLeft03",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -11.15485564304462,
+      "id": "left-stake-04",
+      "terms": [
+        [
+          "OTAStakeLeft04",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 0.0,
+      "id": "left-stake-05",
+      "terms": [
+        [
+          "OTAStakeLeft05",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 11.15485564304462,
+      "id": "left-stake-06",
+      "terms": [
+        [
+          "OTAStakeLeft06",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 24.278215223097114,
+      "id": "left-stake-07",
+      "terms": [
+        [
+          "OTAStakeLeft07",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 46.58792650918635,
+      "id": "left-stake-08",
+      "terms": [
+        [
+          "OTAStakeLeft08",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 59.71128608923884,
+      "id": "left-stake-09",
+      "terms": [
+        [
+          "OTAStakeLeft09",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -59.71128608923884,
+      "id": "right-stake-01",
+      "terms": [
+        [
+          "OTAStakeRight01",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -46.58792650918635,
+      "id": "right-stake-02",
+      "terms": [
+        [
+          "OTAStakeRight02",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -24.278215223097114,
+      "id": "right-stake-03",
+      "terms": [
+        [
+          "OTAStakeRight03",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": -11.15485564304462,
+      "id": "right-stake-04",
+      "terms": [
+        [
+          "OTAStakeRight04",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 0.0,
+      "id": "right-stake-05",
+      "terms": [
+        [
+          "OTAStakeRight05",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 11.15485564304462,
+      "id": "right-stake-06",
+      "terms": [
+        [
+          "OTAStakeRight06",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 24.278215223097114,
+      "id": "right-stake-07",
+      "terms": [
+        [
+          "OTAStakeRight07",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 46.58792650918635,
+      "id": "right-stake-08",
+      "terms": [
+        [
+          "OTAStakeRight08",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    },
+    {
+      "expected_mm": 59.71128608923884,
+      "id": "right-stake-09",
+      "terms": [
+        [
+          "OTAStakeRight09",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.02
+    }
+  ],
+  "document_label": "OTA_112380_T02",
+  "document_uuid": "ea3cdb06-9f0c-5774-b23e-a62dce565881",
+  "export_paths": {
+    "Manufacture/": "Manufacture/"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "54479437c08082314d070bdc4732640f59cbb3e32339d0c70df121f623ea3f5a"
+  },
+  "expressions": {
+    "OTAStakeLeft05": {
+      "Length": "Parameters.StakeWidth"
+    }
+  },
+  "features": [
+    {
+      "id": "right-nine-open-stake-sockets",
+      "material_points_mm": [
+        [
+          -58.9312861,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -45.8079265,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -23.4982152,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -10.3748556,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          0.78,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          11.9348556,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          25.0582152,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          47.3679265,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          60.4912861,
+          16.3981627,
+          18.6028871
+        ]
+      ],
+      "part": "OTASideFurnitureRight",
+      "void_points_mm": [
+        [
+          -59.7112861,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -46.5879265,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -24.2782152,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          -11.1548556,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          0.0,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          11.1548556,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          24.2782152,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          46.5879265,
+          16.3981627,
+          18.6028871
+        ],
+        [
+          59.7112861,
+          16.3981627,
+          18.6028871
+        ]
+      ]
+    },
+    {
+      "id": "right-eight-open-strap-guides",
+      "material_points_mm": [
+        [
+          -63.4762861,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -42.3529265,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -28.0432152,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -6.9198556,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          7.3898556,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          28.5132152,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          42.8229265,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          63.9462861,
+          17.1131627,
+          17.2678871
+        ]
+      ],
+      "part": "OTASideFurnitureRight",
+      "void_points_mm": [
+        [
+          -63.7112861,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -42.5879265,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -28.2782152,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -7.1548556,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          7.1548556,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          28.2782152,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          42.5879265,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          63.7112861,
+          17.1131627,
+          17.2678871
+        ],
+        [
+          -63.7112861,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          -42.5879265,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          -28.2782152,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          -7.1548556,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          7.1548556,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          28.2782152,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          42.5879265,
+          16.9131627,
+          17.2678871
+        ],
+        [
+          63.7112861,
+          16.9131627,
+          17.2678871
+        ]
+      ]
+    },
+    {
+      "id": "right-recessed-solebar-and-axle-bay",
+      "material_points_mm": [
+        [
+          0.0,
+          15.05,
+          15.94
+        ],
+        [
+          0.0,
+          15.05,
+          11.98
+        ],
+        [
+          0.0,
+          13.86,
+          14.2
+        ],
+        [
+          -51.0698163,
+          13.8,
+          13.6
+        ]
+      ],
+      "part": "SolebarRight",
+      "void_points_mm": [
+        [
+          0.0,
+          15.05,
+          14.2
+        ],
+        [
+          -51.0698163,
+          13.8,
+          12.48
+        ]
+      ]
+    },
+    {
+      "id": "right-leaf-spring-gaps",
+      "material_points_mm": [
+        [
+          -38.2698163,
+          15.15,
+          9.87
+        ],
+        [
+          -38.2698163,
+          15.15,
+          9.45
+        ]
+      ],
+      "part": "SolebarRight",
+      "void_points_mm": [
+        [
+          -38.2698163,
+          15.15,
+          9.67
+        ]
+      ]
+    },
+    {
+      "id": "left-nine-open-stake-sockets",
+      "material_points_mm": [
+        [
+          -58.9312861,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -45.8079265,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -23.4982152,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -10.3748556,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          0.78,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          11.9348556,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          25.0582152,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          47.3679265,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          60.4912861,
+          -16.3981627,
+          18.6028871
+        ]
+      ],
+      "part": "OTASideFurnitureLeft",
+      "void_points_mm": [
+        [
+          -59.7112861,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -46.5879265,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -24.2782152,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          -11.1548556,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          0.0,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          11.1548556,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          24.2782152,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          46.5879265,
+          -16.3981627,
+          18.6028871
+        ],
+        [
+          59.7112861,
+          -16.3981627,
+          18.6028871
+        ]
+      ]
+    },
+    {
+      "id": "left-eight-open-strap-guides",
+      "material_points_mm": [
+        [
+          -63.4762861,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -42.3529265,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -28.0432152,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -6.9198556,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          7.3898556,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          28.5132152,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          42.8229265,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          63.9462861,
+          -17.1131627,
+          17.2678871
+        ]
+      ],
+      "part": "OTASideFurnitureLeft",
+      "void_points_mm": [
+        [
+          -63.7112861,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -42.5879265,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -28.2782152,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -7.1548556,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          7.1548556,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          28.2782152,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          42.5879265,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          63.7112861,
+          -17.1131627,
+          17.2678871
+        ],
+        [
+          -63.7112861,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          -42.5879265,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          -28.2782152,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          -7.1548556,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          7.1548556,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          28.2782152,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          42.5879265,
+          -16.9131627,
+          17.2678871
+        ],
+        [
+          63.7112861,
+          -16.9131627,
+          17.2678871
+        ]
+      ]
+    },
+    {
+      "id": "left-recessed-solebar-and-axle-bay",
+      "material_points_mm": [
+        [
+          0.0,
+          -15.05,
+          15.94
+        ],
+        [
+          0.0,
+          -15.05,
+          11.98
+        ],
+        [
+          0.0,
+          -13.86,
+          14.2
+        ],
+        [
+          -51.0698163,
+          -13.8,
+          13.6
+        ]
+      ],
+      "part": "SolebarLeft",
+      "void_points_mm": [
+        [
+          0.0,
+          -15.05,
+          14.2
+        ],
+        [
+          -51.0698163,
+          -13.8,
+          12.48
+        ]
+      ]
+    },
+    {
+      "id": "left-leaf-spring-gaps",
+      "material_points_mm": [
+        [
+          -38.2698163,
+          -15.15,
+          9.87
+        ],
+        [
+          -38.2698163,
+          -15.15,
+          9.45
+        ]
+      ],
+      "part": "SolebarLeft",
+      "void_points_mm": [
+        [
+          -38.2698163,
+          -15.15,
+          9.67
+        ]
+      ]
+    },
+    {
+      "id": "new-deck-seams-and-socket-reliefs",
+      "material_points_mm": [
+        [
+          0.0,
+          0.0,
+          16.6328871
+        ],
+        [
+          0.4,
+          0.0,
+          16.8428871
+        ],
+        [
+          12.8,
+          6.0,
+          16.8428871
+        ],
+        [
+          1.5,
+          -15.65,
+          16.5828871
+        ],
+        [
+          1.5,
+          15.65,
+          16.5828871
+        ]
+      ],
+      "part": "TimberFloorInsertBody",
+      "void_points_mm": [
+        [
+          0.0,
+          0.0,
+          16.8428871
+        ],
+        [
+          12.4,
+          6.0,
+          16.8428871
+        ],
+        [
+          0.0,
+          -15.65,
+          16.5828871
+        ],
+        [
+          0.0,
+          15.65,
+          16.5828871
+        ]
+      ]
+    },
+    {
+      "id": "fixed-carrier-seats-and-rocker-clevis-bore",
+      "material_points_mm": [
+        [
+          -40.0698163,
+          -3.55,
+          15.3
+        ],
+        [
+          -40.0698163,
+          3.55,
+          15.3
+        ],
+        [
+          36.3698163,
+          1.2,
+          14.07
+        ],
+        [
+          46.5698163,
+          1.2,
+          14.07
+        ]
+      ],
+      "part": "FrameMain",
+      "void_points_mm": [
+        [
+          -41.4698163,
+          -3.55,
+          15.3
+        ],
+        [
+          -41.4698163,
+          3.55,
+          15.3
+        ],
+        [
+          36.3698163,
+          0.0,
+          14.07
+        ],
+        [
+          46.5698163,
+          0.0,
+          14.07
+        ]
+      ]
+    },
+    {
+      "id": "open-visible-handbrake-link",
+      "material_points_mm": [
+        [
+          5.14,
+          -16.05,
+          11.51
+        ]
+      ],
+      "part": "OTAHandbrakeObservedLeft",
+      "void_points_mm": [
+        [
+          5.14,
+          -16.05,
+          12.03
+        ]
+      ]
+    }
+  ],
+  "link_configurations": {
+    "ExplodedView": {
+      "Exploded_FixedCarrier": {
+        "link_transform": true,
+        "part": "FixedCarrier",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -12.0
+        ]
+      },
+      "Exploded_FrameMain": {
+        "link_transform": true,
+        "part": "FrameMain",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_HydraulicBufferA1": {
+        "link_transform": true,
+        "part": "HydraulicBufferA1",
+        "translate_mm": [
+          -22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_HydraulicBufferA2": {
+        "link_transform": true,
+        "part": "HydraulicBufferA2",
+        "translate_mm": [
+          -22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_HydraulicBufferB1": {
+        "link_transform": true,
+        "part": "HydraulicBufferB1",
+        "translate_mm": [
+          22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_HydraulicBufferB2": {
+        "link_transform": true,
+        "part": "HydraulicBufferB2",
+        "translate_mm": [
+          22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_OTAEndA": {
+        "link_transform": true,
+        "part": "OTAEndA",
+        "translate_mm": [
+          -22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_OTAEndB": {
+        "link_transform": true,
+        "part": "OTAEndB",
+        "translate_mm": [
+          22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_OTAHandbrakeObservedLeft": {
+        "link_transform": true,
+        "part": "OTAHandbrakeObservedLeft",
+        "translate_mm": [
+          0.0,
+          -31.0,
+          -6.0
+        ]
+      },
+      "Exploded_OTASideFurnitureLeft": {
+        "link_transform": true,
+        "part": "OTASideFurnitureLeft",
+        "translate_mm": [
+          0.0,
+          -25.0,
+          10.0
+        ]
+      },
+      "Exploded_OTASideFurnitureRight": {
+        "link_transform": true,
+        "part": "OTASideFurnitureRight",
+        "translate_mm": [
+          0.0,
+          25.0,
+          10.0
+        ]
+      },
+      "Exploded_OTAStakeLeft01": {
+        "link_transform": true,
+        "part": "OTAStakeLeft01",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft02": {
+        "link_transform": true,
+        "part": "OTAStakeLeft02",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft03": {
+        "link_transform": true,
+        "part": "OTAStakeLeft03",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft04": {
+        "link_transform": true,
+        "part": "OTAStakeLeft04",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft05": {
+        "link_transform": true,
+        "part": "OTAStakeLeft05",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft06": {
+        "link_transform": true,
+        "part": "OTAStakeLeft06",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft07": {
+        "link_transform": true,
+        "part": "OTAStakeLeft07",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft08": {
+        "link_transform": true,
+        "part": "OTAStakeLeft08",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeLeft09": {
+        "link_transform": true,
+        "part": "OTAStakeLeft09",
+        "translate_mm": [
+          0.0,
+          -14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight01": {
+        "link_transform": true,
+        "part": "OTAStakeRight01",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight02": {
+        "link_transform": true,
+        "part": "OTAStakeRight02",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight03": {
+        "link_transform": true,
+        "part": "OTAStakeRight03",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight04": {
+        "link_transform": true,
+        "part": "OTAStakeRight04",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight05": {
+        "link_transform": true,
+        "part": "OTAStakeRight05",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight06": {
+        "link_transform": true,
+        "part": "OTAStakeRight06",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight07": {
+        "link_transform": true,
+        "part": "OTAStakeRight07",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight08": {
+        "link_transform": true,
+        "part": "OTAStakeRight08",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_OTAStakeRight09": {
+        "link_transform": true,
+        "part": "OTAStakeRight09",
+        "translate_mm": [
+          0.0,
+          14.0,
+          27.0
+        ]
+      },
+      "Exploded_RockerPinReference": {
+        "link_transform": true,
+        "part": "RockerPinReference",
+        "translate_mm": [
+          14.0,
+          0.0,
+          -15.0
+        ]
+      },
+      "Exploded_RockingCarrier": {
+        "link_transform": true,
+        "part": "RockingCarrier",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -12.0
+        ]
+      },
+      "Exploded_ScrewCouplingA": {
+        "link_transform": true,
+        "part": "ScrewCouplingA",
+        "translate_mm": [
+          -22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_ScrewCouplingB": {
+        "link_transform": true,
+        "part": "ScrewCouplingB",
+        "translate_mm": [
+          22.0,
+          0.0,
+          11.0
+        ]
+      },
+      "Exploded_SolebarLeft": {
+        "link_transform": true,
+        "part": "SolebarLeft",
+        "translate_mm": [
+          0.0,
+          -25.0,
+          -2.0
+        ]
+      },
+      "Exploded_SolebarRight": {
+        "link_transform": true,
+        "part": "SolebarRight",
+        "translate_mm": [
+          0.0,
+          25.0,
+          -2.0
+        ]
+      },
+      "Exploded_TimberFloorInsertBody": {
+        "link_transform": true,
+        "part": "TimberFloorInsertBody",
+        "translate_mm": [
+          0.0,
+          0.0,
+          58.0
+        ]
+      },
+      "Exploded_WheelsetReferenceA": {
+        "link_transform": true,
+        "part": "WheelsetReferenceA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -25.0
+        ]
+      },
+      "Exploded_WheelsetReferenceB": {
+        "link_transform": true,
+        "part": "WheelsetReferenceB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -25.0
+        ]
+      }
+    },
+    "FittedView": {
+      "Fitted_FixedCarrier": {
+        "link_transform": true,
+        "part": "FixedCarrier",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_FrameMain": {
+        "link_transform": true,
+        "part": "FrameMain",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HydraulicBufferA1": {
+        "link_transform": true,
+        "part": "HydraulicBufferA1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HydraulicBufferA2": {
+        "link_transform": true,
+        "part": "HydraulicBufferA2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HydraulicBufferB1": {
+        "link_transform": true,
+        "part": "HydraulicBufferB1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_HydraulicBufferB2": {
+        "link_transform": true,
+        "part": "HydraulicBufferB2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAEndA": {
+        "link_transform": true,
+        "part": "OTAEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAEndB": {
+        "link_transform": true,
+        "part": "OTAEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAHandbrakeObservedLeft": {
+        "link_transform": true,
+        "part": "OTAHandbrakeObservedLeft",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTASideFurnitureLeft": {
+        "link_transform": true,
+        "part": "OTASideFurnitureLeft",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTASideFurnitureRight": {
+        "link_transform": true,
+        "part": "OTASideFurnitureRight",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft01": {
+        "link_transform": true,
+        "part": "OTAStakeLeft01",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft02": {
+        "link_transform": true,
+        "part": "OTAStakeLeft02",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft03": {
+        "link_transform": true,
+        "part": "OTAStakeLeft03",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft04": {
+        "link_transform": true,
+        "part": "OTAStakeLeft04",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft05": {
+        "link_transform": true,
+        "part": "OTAStakeLeft05",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft06": {
+        "link_transform": true,
+        "part": "OTAStakeLeft06",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft07": {
+        "link_transform": true,
+        "part": "OTAStakeLeft07",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft08": {
+        "link_transform": true,
+        "part": "OTAStakeLeft08",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeLeft09": {
+        "link_transform": true,
+        "part": "OTAStakeLeft09",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight01": {
+        "link_transform": true,
+        "part": "OTAStakeRight01",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight02": {
+        "link_transform": true,
+        "part": "OTAStakeRight02",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight03": {
+        "link_transform": true,
+        "part": "OTAStakeRight03",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight04": {
+        "link_transform": true,
+        "part": "OTAStakeRight04",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight05": {
+        "link_transform": true,
+        "part": "OTAStakeRight05",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight06": {
+        "link_transform": true,
+        "part": "OTAStakeRight06",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight07": {
+        "link_transform": true,
+        "part": "OTAStakeRight07",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight08": {
+        "link_transform": true,
+        "part": "OTAStakeRight08",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_OTAStakeRight09": {
+        "link_transform": true,
+        "part": "OTAStakeRight09",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_RockerPinReference": {
+        "link_transform": true,
+        "part": "RockerPinReference",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_RockingCarrier": {
+        "link_transform": true,
+        "part": "RockingCarrier",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_ScrewCouplingA": {
+        "link_transform": true,
+        "part": "ScrewCouplingA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_ScrewCouplingB": {
+        "link_transform": true,
+        "part": "ScrewCouplingB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SolebarLeft": {
+        "link_transform": true,
+        "part": "SolebarLeft",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SolebarRight": {
+        "link_transform": true,
+        "part": "SolebarRight",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_TimberFloorInsertBody": {
+        "link_transform": true,
+        "part": "TimberFloorInsertBody",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetReferenceA": {
+        "link_transform": true,
+        "part": "WheelsetReferenceA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetReferenceB": {
+        "link_transform": true,
+        "part": "WheelsetReferenceB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "master": "Native/OTA_112380_T02.FCStd",
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "native_mutations": [
+    {
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "FittedView: native configuration membership differs",
+      "id": "missing-central-fitted-stake",
+      "inject": "Fitted_OTAStakeLeft05",
+      "kind": "remove-instance",
+      "object": "FittedView"
+    },
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "right-eight-open-strap-guides: obstructed void",
+      "id": "blocked-strap-guide",
+      "inject": "0.08 mm",
+      "kind": "expression",
+      "object": "WinchGuideSlot",
+      "property": "Height"
+    },
+    {
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "fixed-carrier-receiver: clearance",
+      "id": "undersized-fixed-receiver",
+      "inject": "0.8 mm",
+      "kind": "expression",
+      "object": "FixedSeatLeft",
+      "property": "Radius"
+    }
+  ],
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyColor",
+    "App::PropertyDirection",
+    "App::PropertyDistance",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyIntegerList",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkListHidden",
+    "App::PropertyLinkSub",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyPosition",
+    "App::PropertyPrecision",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyGeometryList",
+    "Part::PropertyPartShape",
+    "Sketcher::PropertyConstraintList",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "object_count": 472,
+  "object_inventory_sha256": "d99459008798cc6946705cabf9c73c67b3a4b2ab98e79a74a8b50f5247fe072a",
+  "overlap_mm3": 1e-05,
+  "parameter_edits": [
+    {
+      "alias": "EndTop",
+      "change_volume": true,
+      "component": "OTAEndA",
+      "edited": "=3734.2 mm/Scale",
+      "expected_delta": 1.0,
+      "measure": [
+        "OTAEndA",
+        "ZMax"
+      ],
+      "original": "=3658 mm / Scale"
+    },
+    {
+      "alias": "StakeWidth",
+      "change_volume": true,
+      "component": "OTAStakeLeft05",
+      "edited": "1.20 mm",
+      "expected_delta": 0.07,
+      "measure": [
+        "OTAStakeLeft05",
+        "XLength"
+      ],
+      "original": "=1.13 mm"
+    }
+  ],
+  "print_envelope_mm": [
+    250,
+    250,
+    250
+  ],
+  "spreadsheet": "Parameters",
+  "step_bounds_tolerance_mm": 0.01,
+  "step_configurations": [
+    {
+      "exclude_groups": [],
+      "file": "Manufacture/STEP/OTA_112380_T02_Empty.step"
+    }
+  ],
+  "step_relative_volume_tolerance": 0.001,
+  "sweeps": [],
+  "sweeps_not_applicable": "Rigid longitudinal rocker sweep is measured separately in the retained native fit report."
+}
