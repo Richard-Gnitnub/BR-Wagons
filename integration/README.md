@@ -19,6 +19,6 @@ a replacing adapter. Check report identity and state semantics, toolchain pins, 
 wagon results. Obtain owner review before changing any mandatory gate or removing the corresponding implementation.
 
 The [historical candidate archives](historical-candidates) retain FPA, SHA and ZAA Pike R01. The
-[FPA R02 native candidate](../wagons/FPA/) is in the active registry. SHA and ZAA Pike retain construction sources
-and a historical SPA donor. SEA has a checksum and source chat reference. SHA, ZAA Pike and SEA need their own native
-masters to enter the active registry. Existing Site records use their own access and publishing workflow.
+[FPA R02](../wagons/FPA/) and [SHA R02](../wagons/SHA/) native candidates are in the active registry. ZAA Pike retains
+construction sources and a historical SPA donor. SEA has a checksum and source chat reference. ZAA Pike and SEA
+need their own native masters to enter the active registry. Existing Site records use their own access and publishing workflow.

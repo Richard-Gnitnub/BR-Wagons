@@ -1,0 +1,359 @@
+{
+  "model": "SHA",
+  "requirements": [
+    {
+      "acceptance_criteria": "Match 150.7874 mm over buffers and 82.9396 mm wheelbase, with 35.3806 mm body width and 16.8373 mm floor height. Preserve fitted, loaded and exploded presentation.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and the R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/BufferAL.stl",
+        "Manufacture/Resin/BufferBR.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/DropsideL2.stl",
+        "Manufacture/Resin/DropsideR2.stl",
+        "Manufacture/STEP/BR_SHA_R02_Empty.step",
+        "Manufacture/STEP/BR_SHA_R02_Loaded.step",
+        "Native/BR_SHA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the OO body and wheelbase datums of SHA 460726.",
+      "evidence": {
+        "research/prototype-evidence.md": "61e156efc47c9e94d1c5735c79f2e5955c262980c09abf4c4deb4d9dc1ee083a",
+        "sources/R02/Verification/manufacturing-verification.json": "da8a415faf5031110d1cfc80771562329df42df5951e5717fa308597c0353ee3",
+        "sources/R02/Verification/native-verification.json": "204b8279cb502213adf1aca86753273feb11a0f89bc1a775a6ffd4c8faab4d3e",
+        "sources/R02/Verification/native_census.json": "6773bae4dee4cc420331143f1934fe02e28a4ea3eb072310d82e88c7ca3fff56",
+        "sources/R02/Views/views.json": "1d5a9b108a06c188c306179ef5421c93c72069c1eb356900f3f09b19ab54246f"
+      },
+      "id": "SHA-R02-001",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure the assembled wagon against the verified prototype datums and record actual fit."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SHA_R02_Empty.step",
+            "Manufacture/STEP/BR_SHA_R02_Loaded.step",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/DropsideL2.stl",
+            "Manufacture/Resin/DropsideR2.stl",
+            "Manufacture/Resin/BufferAL.stl",
+            "Manufacture/Resin/BufferBR.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_SHA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the assembled wagon against the verified prototype datums and record actual fit."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SHA_R02_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SHA_R02_Resin_02_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD interrogation and actual export geometry, followed by physical verification."
+    },
+    {
+      "acceptance_criteria": "Use two registered outer pegs and a centre glue-on locator. Preserve the nominal 0.25 mm radial gap at each coil. Check installed and sampled vertical lift positions for overlap.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and the R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/Coil1.stl",
+        "Manufacture/Resin/Coil2.stl",
+        "Manufacture/Resin/Coil3.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/EndLocker.stl",
+        "Manufacture/Resin/Spigot1.stl",
+        "Manufacture/Resin/Spigot2.stl",
+        "Manufacture/Resin/Spigot3.stl",
+        "Manufacture/STEP/BR_SHA_R02_Loaded.step",
+        "Native/BR_SHA_R02.FCStd",
+        "Verification/coil-lift.json"
+      ],
+      "dependencies": [],
+      "description": "Retain three removable coils, three locators and the separate locker.",
+      "evidence": {
+        "sources/R02/Verification/coil-lift.json": "d2286ec047168e2999c700257513974fd417726f52e68df5eb36c41105ff1be9",
+        "sources/R02/Verification/export_manifest.json": "1b03d360a6a55d85b80d2811b4e153d634376d012d87dd230cd3cc9399913ee6",
+        "sources/R02/Verification/manufacturing-verification.json": "da8a415faf5031110d1cfc80771562329df42df5951e5717fa308597c0353ee3",
+        "sources/R02/Verification/native-verification.json": "204b8279cb502213adf1aca86753273feb11a0f89bc1a775a6ffd4c8faab4d3e"
+      },
+      "id": "SHA-R02-002",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Confirm seating, removal, refitting and positive retention using trial prints of the locators, locker and coil loads."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SHA_R02_Loaded.step",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/EndLocker.stl",
+            "Manufacture/Resin/Spigot1.stl",
+            "Manufacture/Resin/Spigot2.stl",
+            "Manufacture/Resin/Spigot3.stl",
+            "Manufacture/Resin/Coil1.stl",
+            "Manufacture/Resin/Coil2.stl",
+            "Manufacture/Resin/Coil3.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-PARAMETERS",
+            "CAD-INTERFACES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_SHA_R02.FCStd",
+            "Verification/coil-lift.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Confirm seating, removal, refitting and positive retention using trial prints of the locators, locker and coil loads."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SHA_R02_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_SHA_R02_Resin_02_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "CAD-PARAMETERS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD interrogation and actual export geometry, followed by physical verification."
+    },
+    {
+      "acceptance_criteria": "Use a 7.5 mm pin with three nominal diametral clearances of 0.25, 0.50 and 0.75 mm. Preserve open bores and distinct printable instances.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and the R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Fit_Trials/Resin/LocatorCouponPin.stl",
+        "Manufacture/Fit_Trials/Resin/LocatorCouponRing1.stl",
+        "Manufacture/Fit_Trials/Resin/LocatorCouponRing2.stl",
+        "Manufacture/Fit_Trials/Resin/LocatorCouponRing3.stl",
+        "Native/BR_SHA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Provide locator fit coupons that preserve their nominal clearance steps through export.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "1b03d360a6a55d85b80d2811b4e153d634376d012d87dd230cd3cc9399913ee6",
+        "sources/R02/Verification/manufacturing-verification.json": "da8a415faf5031110d1cfc80771562329df42df5951e5717fa308597c0353ee3",
+        "sources/R02/Verification/native-verification.json": "204b8279cb502213adf1aca86753273feb11a0f89bc1a775a6ffd4c8faab4d3e"
+      },
+      "id": "SHA-R02-003",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Print and measure the locator coupons. Select clearance after checking the intended material and process."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES",
+            "MFG-DEFECTS"
+          ],
+          "files": [
+            "Manufacture/Fit_Trials/Resin/LocatorCouponPin.stl",
+            "Manufacture/Fit_Trials/Resin/LocatorCouponRing1.stl",
+            "Manufacture/Fit_Trials/Resin/LocatorCouponRing2.stl",
+            "Manufacture/Fit_Trials/Resin/LocatorCouponRing3.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_SHA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Print and measure the locator coupons. Select clearance after checking the intended material and process."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SHA_R02_Coupons_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "MFG-3MF",
+        "MFG-DEFECTS",
+        "MFG-FEATURES",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD interrogation and actual export geometry, followed by physical verification."
+    },
+    {
+      "acceptance_criteria": "Retain the donor bearing carriers and coupling pocket geometry. Verify intended wheelsets, bearings, couplings and routes on a complete loaded wagon.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and the R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CarrierAL.stl",
+        "Manufacture/FDM/CarrierAR.stl",
+        "Manufacture/FDM/CarrierBL.stl",
+        "Manufacture/FDM/CarrierBR.stl",
+        "Manufacture/FDM/PocketCarrierA.stl",
+        "Manufacture/FDM/PocketCarrierB.stl",
+        "Manufacture/STEP/BR_SHA_R02_Empty.step",
+        "Native/BR_SHA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the model's inherited running interfaces and establish SHA running acceptance.",
+      "evidence": {
+        "sources/R02/Verification/manufacturing-verification.json": "da8a415faf5031110d1cfc80771562329df42df5951e5717fa308597c0353ee3",
+        "sources/R02/Verification/native-verification.json": "204b8279cb502213adf1aca86753273feb11a0f89bc1a775a6ffd4c8faab4d3e",
+        "sources/R02/Verification/native_census.json": "6773bae4dee4cc420331143f1934fe02e28a4ea3eb072310d82e88c7ca3fff56"
+      },
+      "id": "SHA-R02-004",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Check bearing fit, brake clearance, coupling swing and loaded running on agreed curves, reverse curves and turnouts."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_SHA_R02_Empty.step",
+            "Manufacture/FDM/CarrierAL.stl",
+            "Manufacture/FDM/CarrierAR.stl",
+            "Manufacture/FDM/CarrierBL.stl",
+            "Manufacture/FDM/CarrierBR.stl",
+            "Manufacture/FDM/PocketCarrierA.stl",
+            "Manufacture/FDM/PocketCarrierB.stl"
+          ]
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_SHA_R02.FCStd"
+          ],
+          "reason": "Donor geometry retained. SHA-specific articulation and running remain open."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check bearing fit, brake clearance, coupling swing and loaded running on agreed curves, reverse curves and turnouts."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SHA_R02_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD interrogation and actual export geometry, followed by physical verification."
+    }
+  ],
+  "schema": 1
+}

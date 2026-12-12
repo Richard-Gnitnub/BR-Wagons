@@ -142,14 +142,30 @@ def link_configurations(doc: Any, rows: list[Record], configurations: Record) ->
             presented.add(definition)
             offset = spec["translate_mm"]
             require(len(offset) == 3, f"{link_name}: malformed presentation offset")
+            quaternion = spec.get("rotation_quaternion", [0, 0, 0, 1])
+            link_transform = spec.get("link_transform", False)
+            require(isinstance(link_transform, bool) and len(quaternion) == 4
+                    and math.isclose(sum(value * value for value in quaternion), 1, abs_tol=1e-9),
+                    f"{link_name}: malformed presentation transform")
+            rotation = App.Rotation(*quaternion)
             placement = link.LinkPlacement
             require(maximum_delta(tuple(placement.Base), offset) <= 0.001
-                    and placement.Rotation.isSame(App.Rotation(), 1e-9)
-                    and not link.LinkTransform and link.Scale == 1 and tuple(link.ScaleVector) == (1, 1, 1),
+                    and placement.Rotation.isSame(rotation, 1e-9)
+                    and link.LinkTransform == link_transform and link.Scale == 1
+                    and tuple(link.ScaleVector) == (1, 1, 1),
                     f"{link_name}: unexpected native link transform")
             original = shape(doc, definition)
             instance = shape(doc, link_name)
-            expected = [value + offset[index % 3] for index, value in enumerate(bounds(original.BoundBox))]
+            if "rotation_quaternion" in spec or "link_transform" in spec:
+                # LinkTransform=False replaces the target's object placement instead of composing it.
+                transform = App.Placement(App.Vector(*offset), rotation)
+                if not link_transform:
+                    transform = transform.multiply(component(doc, definition).Placement.inverse())
+                moved = original.copy()
+                moved.Placement = transform.multiply(original.Placement)
+                expected = bounds(moved.BoundBox)
+            else:
+                expected = [value + offset[index % 3] for index, value in enumerate(bounds(original.BoundBox))]
             require(instance.isValid() and len(instance.Solids) == len(original.Solids)
                     and maximum_delta(bounds(instance.BoundBox), expected) <= 0.001,
                     f"{link_name}: invalid native configuration shape or placement")

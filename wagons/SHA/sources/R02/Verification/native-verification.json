@@ -1,0 +1,203 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "coil-eye-interferes-with-locator": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "coil-1-to-locator-1: clearance 0 mm, overlap 12.527101 mm\u00b3",
+          "observed_check_status": "FAIL"
+        },
+        "missing-loaded-coil": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Loaded: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        },
+        "obstructed-locator-coupon": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "locator-coupon-ring-1-open-bore: obstructed void samples [[3.755, 0.0, 1.5]], missing walls []",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "buffer-centre-height": 13.9107611548556,
+        "coil-1-diameter": 23.0,
+        "coil-1-eye": 8.0,
+        "coil-1-height": 13.5,
+        "coil-2-diameter": 23.0,
+        "coil-2-eye": 8.0,
+        "coil-2-height": 13.5,
+        "coil-3-diameter": 23.0,
+        "coil-3-eye": 8.0,
+        "coil-3-height": 13.5,
+        "floor-height": 16.8372703412073,
+        "length-over-buffers": 150.78740157480314,
+        "locator-coupon-ring-1-bore": 7.75,
+        "locator-coupon-ring-2-bore": 8.0,
+        "locator-coupon-ring-3-bore": 8.25,
+        "locker-height": 6.5,
+        "overall-body-width": 35.38,
+        "wheelbase": 82.93963254593176
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "coil-1-open-eye": {
+          "material_samples": 2,
+          "native_object": "Coil1",
+          "void_samples": 2
+        },
+        "coil-2-open-eye": {
+          "material_samples": 2,
+          "native_object": "Coil2",
+          "void_samples": 2
+        },
+        "coil-3-open-eye": {
+          "material_samples": 2,
+          "native_object": "Coil3",
+          "void_samples": 2
+        },
+        "locator-1-peg": {
+          "material_samples": 2,
+          "native_object": "Spigot1",
+          "void_samples": 1
+        },
+        "locator-2-glue-on-base": {
+          "material_samples": 2,
+          "native_object": "Spigot2",
+          "void_samples": 1
+        },
+        "locator-3-peg": {
+          "material_samples": 2,
+          "native_object": "Spigot3",
+          "void_samples": 1
+        },
+        "locator-coupon-ring-1-open-bore": {
+          "material_samples": 2,
+          "native_object": "LocatorCouponRing1",
+          "void_samples": 2
+        },
+        "locator-coupon-ring-2-open-bore": {
+          "material_samples": 2,
+          "native_object": "LocatorCouponRing2",
+          "void_samples": 2
+        },
+        "locator-coupon-ring-3-open-bore": {
+          "material_samples": 2,
+          "native_object": "LocatorCouponRing3",
+          "void_samples": 2
+        },
+        "outer-peg-seats-and-centre-floor": {
+          "material_samples": 3,
+          "native_object": "DeckSolebarAssembly",
+          "void_samples": 2
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "coil-1-to-deck": {
+          "clearance_mm": 0.6000000000000014,
+          "overlap_mm3": 0.0
+        },
+        "coil-1-to-locator-1": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "coil-2-to-deck": {
+          "clearance_mm": 0.6000000000000014,
+          "overlap_mm3": 0.0
+        },
+        "coil-2-to-locator-2": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "coil-3-to-deck": {
+          "clearance_mm": 0.6000000000000014,
+          "overlap_mm3": 0.0
+        },
+        "coil-3-to-locator-3": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "locator-1-to-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "locator-2-to-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "locator-3-to-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "locker-to-deck": {
+          "clearance_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 94,
+      "objects": 663,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "CoilID": {
+          "measured_delta_mm": 0.40000000000000213,
+          "native_volume_delta_mm3": -69.55486135047886
+        },
+        "LockerW": {
+          "measured_delta_mm": 1.0,
+          "native_volume_delta_mm3": 78.23500000000058
+        },
+        "SpigotDia": {
+          "measured_delta_mm": 0.29999999999999716,
+          "native_volume_delta_mm3": 7.93095065398748
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "This conversion checks coil lift separately. SHA-specific coupler articulation remains outstanding.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Empty": 78,
+        "Exploded": 81,
+        "Fit_Coupons": 13,
+        "Loaded": 81
+      },
+      "linked_instances": 253,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "29a6dd1b2258149831147e3f73c86727a1e1794988e1bc78527a48a507f98bea",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}

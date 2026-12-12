@@ -1,0 +1,3032 @@
+{
+  "allow_headless_native": true,
+  "archived_slice_not_applicable": "These R02 printable layouts are new native exports. R01 retained geometry without slicer readback.",
+  "basis": "SHA 460726 R02 provisional native conversion. SH003A Issue 1 primary datums and preserved nominal R01 geometry.",
+  "census": {
+    "path": "Verification/native_census.json",
+    "sha256": "6773bae4dee4cc420331143f1934fe02e28a4ea3eb072310d82e88c7ca3fff56"
+  },
+  "clearances": [
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "locker-to-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "EndLocker"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "locator-1-to-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Spigot1"
+    },
+    {
+      "against": "Spigot1",
+      "id": "coil-1-to-locator-1",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Coil1"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "coil-1-to-deck",
+      "maximum_mm": 0.601,
+      "minimum_mm": 0.599,
+      "part": "Coil1"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "locator-2-to-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Spigot2"
+    },
+    {
+      "against": "Spigot2",
+      "id": "coil-2-to-locator-2",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Coil2"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "coil-2-to-deck",
+      "maximum_mm": 0.601,
+      "minimum_mm": 0.599,
+      "part": "Coil2"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "locator-3-to-deck",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Spigot3"
+    },
+    {
+      "against": "Spigot3",
+      "id": "coil-3-to-locator-3",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Coil3"
+    },
+    {
+      "against": "DeckSolebarAssembly",
+      "id": "coil-3-to-deck",
+      "maximum_mm": 0.601,
+      "minimum_mm": 0.599,
+      "part": "Coil3"
+    }
+  ],
+  "component_count": 94,
+  "contract_revision": "R02",
+  "dimensions": [
+    {
+      "expected_mm": 150.78740157480314,
+      "id": "length-over-buffers",
+      "terms": [
+        [
+          "BufferBR",
+          "XMax"
+        ],
+        [
+          "BufferAL",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 82.93963254593176,
+      "id": "wheelbase",
+      "terms": [
+        [
+          "WheelsetB",
+          "Center.x"
+        ],
+        [
+          "WheelsetA",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 35.38057742782152,
+      "id": "overall-body-width",
+      "terms": [
+        [
+          "DropsideR2",
+          "YMax"
+        ],
+        [
+          "DropsideL2",
+          "YMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 16.837270341207347,
+      "id": "floor-height",
+      "terms": [
+        [
+          "DeckSolebarAssembly",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.910761154855642,
+      "id": "buffer-centre-height",
+      "terms": [
+        [
+          "BufferAL",
+          "Center.z"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 6.5,
+      "id": "locker-height",
+      "terms": [
+        [
+          "EndLocker",
+          "ZLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 23.0,
+      "id": "coil-1-diameter",
+      "terms": [
+        [
+          "Coil1",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.5,
+      "id": "coil-1-height",
+      "terms": [
+        [
+          "Coil1",
+          "ZLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 8.0,
+      "id": "coil-1-eye",
+      "terms": [
+        [
+          "SHA_CoilEye1",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 7.75,
+      "id": "locator-coupon-ring-1-bore",
+      "terms": [
+        [
+          "SHA_CouponRingTool1",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 23.0,
+      "id": "coil-2-diameter",
+      "terms": [
+        [
+          "Coil2",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.5,
+      "id": "coil-2-height",
+      "terms": [
+        [
+          "Coil2",
+          "ZLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 8.0,
+      "id": "coil-2-eye",
+      "terms": [
+        [
+          "SHA_CoilEye2",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 8.0,
+      "id": "locator-coupon-ring-2-bore",
+      "terms": [
+        [
+          "SHA_CouponRingTool2",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 23.0,
+      "id": "coil-3-diameter",
+      "terms": [
+        [
+          "Coil3",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.5,
+      "id": "coil-3-height",
+      "terms": [
+        [
+          "Coil3",
+          "ZLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 8.0,
+      "id": "coil-3-eye",
+      "terms": [
+        [
+          "SHA_CoilEye3",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 8.25,
+      "id": "locator-coupon-ring-3-bore",
+      "terms": [
+        [
+          "SHA_CouponRingTool3",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    }
+  ],
+  "document_label": "BR_SHA_R02",
+  "document_uuid": "d059c7c5-0d26-5295-8e8a-7b57ce894d92",
+  "export_paths": {
+    "Manufacture/3MF/": "Manufacture/3MF/",
+    "Manufacture/FDM/": "Manufacture/FDM/",
+    "Manufacture/Fit_Trials/FDM/": "Manufacture/Fit_Trials/FDM/",
+    "Manufacture/Fit_Trials/Resin/": "Manufacture/Fit_Trials/Resin/",
+    "Manufacture/Resin/": "Manufacture/Resin/",
+    "Manufacture/STEP/": "Manufacture/STEP/"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "1b03d360a6a55d85b80d2811b4e153d634376d012d87dd230cd3cc9399913ee6"
+  },
+  "expressions": {
+    "SHA_Boss1": {
+      "Radius": "SHADims.SpigotDia / 2"
+    },
+    "SHA_CoilEye1": {
+      "Radius": "SHADims.CoilID / 2"
+    },
+    "SHA_CouponRingTool1": {
+      "Radius": "(SHADims.SpigotDia + 0.25) / 2"
+    },
+    "SHA_CouponRingTool2": {
+      "Radius": "(SHADims.SpigotDia + 0.5) / 2"
+    },
+    "SHA_CouponRingTool3": {
+      "Radius": "(SHADims.SpigotDia + 0.75) / 2"
+    },
+    "SHA_LockerLid": {
+      "Width": "SHADims.LockerW + 2 * SHADims.LidOverhang"
+    }
+  },
+  "features": [
+    {
+      "id": "outer-peg-seats-and-centre-floor",
+      "material_points_mm": [
+        [
+          -31,
+          0,
+          16.43727034120735
+        ],
+        [
+          0,
+          0,
+          16.43727034120735
+        ],
+        [
+          31,
+          0,
+          16.43727034120735
+        ]
+      ],
+      "part": "DeckSolebarAssembly",
+      "void_points_mm": [
+        [
+          -32,
+          0,
+          16.43727034120735
+        ],
+        [
+          32,
+          0,
+          16.43727034120735
+        ]
+      ]
+    },
+    {
+      "id": "coil-1-open-eye",
+      "material_points_mm": [
+        [
+          -27.9,
+          0,
+          19.337270341207347
+        ],
+        [
+          -23,
+          0,
+          19.337270341207347
+        ]
+      ],
+      "part": "Coil1",
+      "void_points_mm": [
+        [
+          -32,
+          0,
+          19.337270341207347
+        ],
+        [
+          -28.15,
+          0,
+          19.337270341207347
+        ]
+      ]
+    },
+    {
+      "id": "locator-coupon-ring-1-open-bore",
+      "material_points_mm": [
+        [
+          3.995,
+          0,
+          1.5
+        ],
+        [
+          6,
+          0,
+          1.5
+        ]
+      ],
+      "part": "LocatorCouponRing1",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          3.755,
+          0,
+          1.5
+        ]
+      ]
+    },
+    {
+      "id": "locator-1-peg",
+      "material_points_mm": [
+        [
+          -32,
+          0,
+          16.43727034120735
+        ],
+        [
+          -32,
+          0,
+          17.837270341207347
+        ]
+      ],
+      "part": "Spigot1",
+      "void_points_mm": [
+        [
+          -31,
+          0,
+          16.43727034120735
+        ]
+      ]
+    },
+    {
+      "id": "coil-2-open-eye",
+      "material_points_mm": [
+        [
+          4.1,
+          0,
+          19.337270341207347
+        ],
+        [
+          9,
+          0,
+          19.337270341207347
+        ]
+      ],
+      "part": "Coil2",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          19.337270341207347
+        ],
+        [
+          3.85,
+          0,
+          19.337270341207347
+        ]
+      ]
+    },
+    {
+      "id": "locator-coupon-ring-2-open-bore",
+      "material_points_mm": [
+        [
+          4.12,
+          0,
+          1.5
+        ],
+        [
+          6,
+          0,
+          1.5
+        ]
+      ],
+      "part": "LocatorCouponRing2",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          3.88,
+          0,
+          1.5
+        ]
+      ]
+    },
+    {
+      "id": "locator-2-glue-on-base",
+      "material_points_mm": [
+        [
+          0,
+          0,
+          17.137270341207348
+        ],
+        [
+          0,
+          0,
+          17.837270341207347
+        ]
+      ],
+      "part": "Spigot2",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          16.43727034120735
+        ]
+      ]
+    },
+    {
+      "id": "coil-3-open-eye",
+      "material_points_mm": [
+        [
+          36.1,
+          0,
+          19.337270341207347
+        ],
+        [
+          41,
+          0,
+          19.337270341207347
+        ]
+      ],
+      "part": "Coil3",
+      "void_points_mm": [
+        [
+          32,
+          0,
+          19.337270341207347
+        ],
+        [
+          35.85,
+          0,
+          19.337270341207347
+        ]
+      ]
+    },
+    {
+      "id": "locator-coupon-ring-3-open-bore",
+      "material_points_mm": [
+        [
+          4.245,
+          0,
+          1.5
+        ],
+        [
+          6,
+          0,
+          1.5
+        ]
+      ],
+      "part": "LocatorCouponRing3",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          4.005,
+          0,
+          1.5
+        ]
+      ]
+    },
+    {
+      "id": "locator-3-peg",
+      "material_points_mm": [
+        [
+          32,
+          0,
+          16.43727034120735
+        ],
+        [
+          32,
+          0,
+          17.837270341207347
+        ]
+      ],
+      "part": "Spigot3",
+      "void_points_mm": [
+        [
+          33,
+          0,
+          16.43727034120735
+        ]
+      ]
+    }
+  ],
+  "link_configurations": {
+    "Empty": {
+      "Empty_AirEquipment0": {
+        "link_transform": true,
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_AirEquipment1": {
+        "link_transform": true,
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_AxleBrakeDiscA": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_AxleBrakeDiscB": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrakeCarrierA": {
+        "link_transform": true,
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrakeCarrierB": {
+        "link_transform": true,
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrassCupAL": {
+        "link_transform": true,
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrassCupAR": {
+        "link_transform": true,
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrassCupBL": {
+        "link_transform": true,
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BrassCupBR": {
+        "link_transform": true,
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BufferAL": {
+        "link_transform": true,
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BufferAR": {
+        "link_transform": true,
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BufferBL": {
+        "link_transform": true,
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_BufferBR": {
+        "link_transform": true,
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CarrierAL": {
+        "link_transform": true,
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CarrierAR": {
+        "link_transform": true,
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CarrierBL": {
+        "link_transform": true,
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CarrierBR": {
+        "link_transform": true,
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CouplerGaugeA": {
+        "link_transform": true,
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CouplerGaugeB": {
+        "link_transform": true,
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CouplerMountA": {
+        "link_transform": true,
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_CouplerMountB": {
+        "link_transform": true,
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DeckSolebarAssembly": {
+        "link_transform": true,
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DividingPostL1": {
+        "link_transform": true,
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DividingPostL2": {
+        "link_transform": true,
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DividingPostR1": {
+        "link_transform": true,
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DividingPostR2": {
+        "link_transform": true,
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashL1": {
+        "link_transform": true,
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashL2": {
+        "link_transform": true,
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashL3": {
+        "link_transform": true,
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashR1": {
+        "link_transform": true,
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashR2": {
+        "link_transform": true,
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorLashR3": {
+        "link_transform": true,
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL1": {
+        "link_transform": true,
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL2": {
+        "link_transform": true,
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL3": {
+        "link_transform": true,
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL4": {
+        "link_transform": true,
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL5": {
+        "link_transform": true,
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL6": {
+        "link_transform": true,
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL7": {
+        "link_transform": true,
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringL8": {
+        "link_transform": true,
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR1": {
+        "link_transform": true,
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR2": {
+        "link_transform": true,
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR3": {
+        "link_transform": true,
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR4": {
+        "link_transform": true,
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR5": {
+        "link_transform": true,
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR6": {
+        "link_transform": true,
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR7": {
+        "link_transform": true,
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DoorSpringR8": {
+        "link_transform": true,
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideL1": {
+        "link_transform": true,
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideL2": {
+        "link_transform": true,
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideL3": {
+        "link_transform": true,
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideR1": {
+        "link_transform": true,
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideR2": {
+        "link_transform": true,
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_DropsideR3": {
+        "link_transform": true,
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_EndLocker": {
+        "link_transform": true,
+        "part": "EndLocker",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_FixedEndA": {
+        "link_transform": true,
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_FixedEndB": {
+        "link_transform": true,
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_HandLeverL": {
+        "link_transform": true,
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_HandLeverR": {
+        "link_transform": true,
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_LongBrakeLinkage": {
+        "link_transform": true,
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_PaintedHandleL": {
+        "link_transform": true,
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_PaintedHandleR": {
+        "link_transform": true,
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_PocketCarrierA": {
+        "link_transform": true,
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_PocketCarrierB": {
+        "link_transform": true,
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_Spigot1": {
+        "link_transform": true,
+        "part": "Spigot1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_Spigot2": {
+        "link_transform": true,
+        "part": "Spigot2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_Spigot3": {
+        "link_transform": true,
+        "part": "Spigot3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_SuspensionAL": {
+        "link_transform": true,
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_SuspensionAR": {
+        "link_transform": true,
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_SuspensionBL": {
+        "link_transform": true,
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_SuspensionBR": {
+        "link_transform": true,
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_WheelsetA": {
+        "link_transform": true,
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_WheelsetB": {
+        "link_transform": true,
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_badgeL": {
+        "link_transform": true,
+        "part": "badgeL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_badgeR": {
+        "link_transform": true,
+        "part": "badgeR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_markingsL": {
+        "link_transform": true,
+        "part": "markingsL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Empty_markingsR": {
+        "link_transform": true,
+        "part": "markingsR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Exploded": {
+      "Exploded_AirEquipment0": {
+        "link_transform": false,
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ]
+      },
+      "Exploded_AirEquipment1": {
+        "link_transform": false,
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          9.0,
+          -15.0
+        ]
+      },
+      "Exploded_AxleBrakeDiscA": {
+        "link_transform": false,
+        "part": "AxleBrakeDiscA",
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "translate_mm": [
+          -41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ]
+      },
+      "Exploded_AxleBrakeDiscB": {
+        "link_transform": false,
+        "part": "AxleBrakeDiscB",
+        "rotation_quaternion": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "translate_mm": [
+          41.46981627296588,
+          -3.15,
+          -20.753280839894998
+        ]
+      },
+      "Exploded_BrakeCarrierA": {
+        "link_transform": false,
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ]
+      },
+      "Exploded_BrakeCarrierB": {
+        "link_transform": false,
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          -6.0,
+          -16.0
+        ]
+      },
+      "Exploded_BrassCupAL": {
+        "link_transform": false,
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupAR": {
+        "link_transform": false,
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupBL": {
+        "link_transform": false,
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          -17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BrassCupBR": {
+        "link_transform": false,
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          17.0,
+          -12.0
+        ]
+      },
+      "Exploded_BufferAL": {
+        "link_transform": false,
+        "part": "BufferAL",
+        "translate_mm": [
+          -27.0,
+          -3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferAR": {
+        "link_transform": false,
+        "part": "BufferAR",
+        "translate_mm": [
+          -27.0,
+          3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferBL": {
+        "link_transform": false,
+        "part": "BufferBL",
+        "translate_mm": [
+          27.0,
+          -3.0,
+          0.0
+        ]
+      },
+      "Exploded_BufferBR": {
+        "link_transform": false,
+        "part": "BufferBR",
+        "translate_mm": [
+          27.0,
+          3.0,
+          0.0
+        ]
+      },
+      "Exploded_CarrierAL": {
+        "link_transform": false,
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierAR": {
+        "link_transform": false,
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierBL": {
+        "link_transform": false,
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          -13.0,
+          -7.0
+        ]
+      },
+      "Exploded_CarrierBR": {
+        "link_transform": false,
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          13.0,
+          -7.0
+        ]
+      },
+      "Exploded_Coil1": {
+        "link_transform": true,
+        "part": "Coil1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          35.0
+        ]
+      },
+      "Exploded_Coil2": {
+        "link_transform": true,
+        "part": "Coil2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          35.0
+        ]
+      },
+      "Exploded_Coil3": {
+        "link_transform": true,
+        "part": "Coil3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          35.0
+        ]
+      },
+      "Exploded_CouplerGaugeA": {
+        "link_transform": false,
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          -83.0,
+          0.0,
+          -18.0
+        ]
+      },
+      "Exploded_CouplerGaugeB": {
+        "link_transform": false,
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          83.0,
+          0.0,
+          -18.0
+        ]
+      },
+      "Exploded_CouplerMountA": {
+        "link_transform": false,
+        "part": "CouplerMountA",
+        "translate_mm": [
+          -15.0,
+          0.0,
+          -13.0
+        ]
+      },
+      "Exploded_CouplerMountB": {
+        "link_transform": false,
+        "part": "CouplerMountB",
+        "translate_mm": [
+          15.0,
+          0.0,
+          -13.0
+        ]
+      },
+      "Exploded_DeckSolebarAssembly": {
+        "link_transform": false,
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      "Exploded_DividingPostL1": {
+        "link_transform": false,
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          -11.0,
+          23.0
+        ]
+      },
+      "Exploded_DividingPostL2": {
+        "link_transform": false,
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          -11.0,
+          23.0
+        ]
+      },
+      "Exploded_DividingPostR1": {
+        "link_transform": false,
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          11.0,
+          23.0
+        ]
+      },
+      "Exploded_DividingPostR2": {
+        "link_transform": false,
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          11.0,
+          23.0
+        ]
+      },
+      "Exploded_DoorLashL1": {
+        "link_transform": false,
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashL2": {
+        "link_transform": false,
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashL3": {
+        "link_transform": false,
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR1": {
+        "link_transform": false,
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR2": {
+        "link_transform": false,
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorLashR3": {
+        "link_transform": false,
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL1": {
+        "link_transform": false,
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL2": {
+        "link_transform": false,
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL3": {
+        "link_transform": false,
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL4": {
+        "link_transform": false,
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL5": {
+        "link_transform": false,
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL6": {
+        "link_transform": false,
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL7": {
+        "link_transform": false,
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringL8": {
+        "link_transform": false,
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          -22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR1": {
+        "link_transform": false,
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR2": {
+        "link_transform": false,
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR3": {
+        "link_transform": false,
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR4": {
+        "link_transform": false,
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR5": {
+        "link_transform": false,
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR6": {
+        "link_transform": false,
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR7": {
+        "link_transform": false,
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DoorSpringR8": {
+        "link_transform": false,
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          22.0,
+          0.0
+        ]
+      },
+      "Exploded_DropsideL1": {
+        "link_transform": false,
+        "part": "DropsideL1",
+        "translate_mm": [
+          -4.0,
+          -18.0,
+          14.0
+        ]
+      },
+      "Exploded_DropsideL2": {
+        "link_transform": false,
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          -18.0,
+          14.0
+        ]
+      },
+      "Exploded_DropsideL3": {
+        "link_transform": false,
+        "part": "DropsideL3",
+        "translate_mm": [
+          4.0,
+          -18.0,
+          14.0
+        ]
+      },
+      "Exploded_DropsideR1": {
+        "link_transform": false,
+        "part": "DropsideR1",
+        "translate_mm": [
+          -4.0,
+          18.0,
+          14.0
+        ]
+      },
+      "Exploded_DropsideR2": {
+        "link_transform": false,
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          18.0,
+          14.0
+        ]
+      },
+      "Exploded_DropsideR3": {
+        "link_transform": false,
+        "part": "DropsideR3",
+        "translate_mm": [
+          4.0,
+          18.0,
+          14.0
+        ]
+      },
+      "Exploded_EndLocker": {
+        "link_transform": true,
+        "part": "EndLocker",
+        "translate_mm": [
+          0.0,
+          0.0,
+          20.0
+        ]
+      },
+      "Exploded_FixedEndA": {
+        "link_transform": false,
+        "part": "FixedEndA",
+        "translate_mm": [
+          -21.0,
+          0.0,
+          13.0
+        ]
+      },
+      "Exploded_FixedEndB": {
+        "link_transform": false,
+        "part": "FixedEndB",
+        "translate_mm": [
+          21.0,
+          0.0,
+          13.0
+        ]
+      },
+      "Exploded_HandLeverL": {
+        "link_transform": false,
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          -12.0,
+          -13.0
+        ]
+      },
+      "Exploded_HandLeverR": {
+        "link_transform": false,
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          12.0,
+          -13.0
+        ]
+      },
+      "Exploded_LongBrakeLinkage": {
+        "link_transform": false,
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          -10.0,
+          -14.0
+        ]
+      },
+      "Exploded_PaintedHandleL": {
+        "link_transform": false,
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_PaintedHandleR": {
+        "link_transform": false,
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_PocketCarrierA": {
+        "link_transform": false,
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          -78.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_PocketCarrierB": {
+        "link_transform": false,
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          78.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_Spigot1": {
+        "link_transform": true,
+        "part": "Spigot1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          12.0
+        ]
+      },
+      "Exploded_Spigot2": {
+        "link_transform": true,
+        "part": "Spigot2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          12.0
+        ]
+      },
+      "Exploded_Spigot3": {
+        "link_transform": true,
+        "part": "Spigot3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          12.0
+        ]
+      },
+      "Exploded_SuspensionAL": {
+        "link_transform": false,
+        "part": "SuspensionAL",
+        "translate_mm": [
+          3.41203e-11,
+          -15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionAR": {
+        "link_transform": false,
+        "part": "SuspensionAR",
+        "translate_mm": [
+          3.41203e-11,
+          15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionBL": {
+        "link_transform": false,
+        "part": "SuspensionBL",
+        "translate_mm": [
+          -3.41203e-11,
+          -15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_SuspensionBR": {
+        "link_transform": false,
+        "part": "SuspensionBR",
+        "translate_mm": [
+          -3.41203e-11,
+          15.0,
+          -8.999999999995
+        ]
+      },
+      "Exploded_WheelsetA": {
+        "link_transform": false,
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ]
+      },
+      "Exploded_WheelsetB": {
+        "link_transform": false,
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -22.0
+        ]
+      },
+      "Exploded_badgeL": {
+        "link_transform": true,
+        "part": "badgeL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_badgeR": {
+        "link_transform": true,
+        "part": "badgeR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_markingsL": {
+        "link_transform": true,
+        "part": "markingsL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Exploded_markingsR": {
+        "link_transform": true,
+        "part": "markingsR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Fit_Coupons": {
+      "Coupon_CouponBearing0": {
+        "link_transform": true,
+        "part": "CouponBearing0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Coupon_CouponBearing1": {
+        "link_transform": true,
+        "part": "CouponBearing1",
+        "translate_mm": [
+          11.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Coupon_CouponBearing2": {
+        "link_transform": true,
+        "part": "CouponBearing2",
+        "translate_mm": [
+          22.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "Coupon_CouponBufferSeat": {
+        "link_transform": true,
+        "part": "CouponBufferSeat",
+        "translate_mm": [
+          36.0,
+          20.75,
+          2.75
+        ]
+      },
+      "Coupon_CouponDoorFoot": {
+        "link_transform": true,
+        "part": "CouponDoorFoot",
+        "translate_mm": [
+          54.15,
+          0.5,
+          -0.0
+        ]
+      },
+      "Coupon_CouponDoorSeat": {
+        "link_transform": true,
+        "part": "CouponDoorSeat",
+        "translate_mm": [
+          72.85,
+          0.0,
+          -0.0
+        ]
+      },
+      "Coupon_CouponEndSocket": {
+        "link_transform": true,
+        "part": "CouponEndSocket",
+        "translate_mm": [
+          18.0,
+          18.9,
+          -0.0
+        ]
+      },
+      "Coupon_CouponEndTab": {
+        "link_transform": true,
+        "part": "CouponEndTab",
+        "translate_mm": [
+          0.0,
+          18.9,
+          -0.0
+        ]
+      },
+      "Coupon_CouponPocket": {
+        "link_transform": true,
+        "part": "CouponPocket",
+        "translate_mm": [
+          54.0,
+          20.4,
+          -0.0
+        ]
+      },
+      "Coupon_LocatorCouponPin": {
+        "link_transform": true,
+        "part": "LocatorCouponPin",
+        "translate_mm": [
+          78.0,
+          24.0,
+          -0.0
+        ]
+      },
+      "Coupon_LocatorCouponRing1": {
+        "link_transform": true,
+        "part": "LocatorCouponRing1",
+        "translate_mm": [
+          6.5,
+          42.5,
+          -0.0
+        ]
+      },
+      "Coupon_LocatorCouponRing2": {
+        "link_transform": true,
+        "part": "LocatorCouponRing2",
+        "translate_mm": [
+          24.5,
+          42.5,
+          -0.0
+        ]
+      },
+      "Coupon_LocatorCouponRing3": {
+        "link_transform": true,
+        "part": "LocatorCouponRing3",
+        "translate_mm": [
+          42.5,
+          42.5,
+          -0.0
+        ]
+      }
+    },
+    "Loaded": {
+      "Loaded_AirEquipment0": {
+        "link_transform": true,
+        "part": "AirEquipment0",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_AirEquipment1": {
+        "link_transform": true,
+        "part": "AirEquipment1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_AxleBrakeDiscA": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_AxleBrakeDiscB": {
+        "link_transform": true,
+        "part": "AxleBrakeDiscB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrakeCarrierA": {
+        "link_transform": true,
+        "part": "BrakeCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrakeCarrierB": {
+        "link_transform": true,
+        "part": "BrakeCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrassCupAL": {
+        "link_transform": true,
+        "part": "BrassCupAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrassCupAR": {
+        "link_transform": true,
+        "part": "BrassCupAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrassCupBL": {
+        "link_transform": true,
+        "part": "BrassCupBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BrassCupBR": {
+        "link_transform": true,
+        "part": "BrassCupBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BufferAL": {
+        "link_transform": true,
+        "part": "BufferAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BufferAR": {
+        "link_transform": true,
+        "part": "BufferAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BufferBL": {
+        "link_transform": true,
+        "part": "BufferBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_BufferBR": {
+        "link_transform": true,
+        "part": "BufferBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CarrierAL": {
+        "link_transform": true,
+        "part": "CarrierAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CarrierAR": {
+        "link_transform": true,
+        "part": "CarrierAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CarrierBL": {
+        "link_transform": true,
+        "part": "CarrierBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CarrierBR": {
+        "link_transform": true,
+        "part": "CarrierBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Coil1": {
+        "link_transform": true,
+        "part": "Coil1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Coil2": {
+        "link_transform": true,
+        "part": "Coil2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Coil3": {
+        "link_transform": true,
+        "part": "Coil3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CouplerGaugeA": {
+        "link_transform": true,
+        "part": "CouplerGaugeA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CouplerGaugeB": {
+        "link_transform": true,
+        "part": "CouplerGaugeB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CouplerMountA": {
+        "link_transform": true,
+        "part": "CouplerMountA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_CouplerMountB": {
+        "link_transform": true,
+        "part": "CouplerMountB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DeckSolebarAssembly": {
+        "link_transform": true,
+        "part": "DeckSolebarAssembly",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DividingPostL1": {
+        "link_transform": true,
+        "part": "DividingPostL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DividingPostL2": {
+        "link_transform": true,
+        "part": "DividingPostL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DividingPostR1": {
+        "link_transform": true,
+        "part": "DividingPostR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DividingPostR2": {
+        "link_transform": true,
+        "part": "DividingPostR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashL1": {
+        "link_transform": true,
+        "part": "DoorLashL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashL2": {
+        "link_transform": true,
+        "part": "DoorLashL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashL3": {
+        "link_transform": true,
+        "part": "DoorLashL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashR1": {
+        "link_transform": true,
+        "part": "DoorLashR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashR2": {
+        "link_transform": true,
+        "part": "DoorLashR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorLashR3": {
+        "link_transform": true,
+        "part": "DoorLashR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL1": {
+        "link_transform": true,
+        "part": "DoorSpringL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL2": {
+        "link_transform": true,
+        "part": "DoorSpringL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL3": {
+        "link_transform": true,
+        "part": "DoorSpringL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL4": {
+        "link_transform": true,
+        "part": "DoorSpringL4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL5": {
+        "link_transform": true,
+        "part": "DoorSpringL5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL6": {
+        "link_transform": true,
+        "part": "DoorSpringL6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL7": {
+        "link_transform": true,
+        "part": "DoorSpringL7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringL8": {
+        "link_transform": true,
+        "part": "DoorSpringL8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR1": {
+        "link_transform": true,
+        "part": "DoorSpringR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR2": {
+        "link_transform": true,
+        "part": "DoorSpringR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR3": {
+        "link_transform": true,
+        "part": "DoorSpringR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR4": {
+        "link_transform": true,
+        "part": "DoorSpringR4",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR5": {
+        "link_transform": true,
+        "part": "DoorSpringR5",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR6": {
+        "link_transform": true,
+        "part": "DoorSpringR6",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR7": {
+        "link_transform": true,
+        "part": "DoorSpringR7",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DoorSpringR8": {
+        "link_transform": true,
+        "part": "DoorSpringR8",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideL1": {
+        "link_transform": true,
+        "part": "DropsideL1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideL2": {
+        "link_transform": true,
+        "part": "DropsideL2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideL3": {
+        "link_transform": true,
+        "part": "DropsideL3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideR1": {
+        "link_transform": true,
+        "part": "DropsideR1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideR2": {
+        "link_transform": true,
+        "part": "DropsideR2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_DropsideR3": {
+        "link_transform": true,
+        "part": "DropsideR3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_EndLocker": {
+        "link_transform": true,
+        "part": "EndLocker",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_FixedEndA": {
+        "link_transform": true,
+        "part": "FixedEndA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_FixedEndB": {
+        "link_transform": true,
+        "part": "FixedEndB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_HandLeverL": {
+        "link_transform": true,
+        "part": "HandLeverL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_HandLeverR": {
+        "link_transform": true,
+        "part": "HandLeverR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_LongBrakeLinkage": {
+        "link_transform": true,
+        "part": "LongBrakeLinkage",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_PaintedHandleL": {
+        "link_transform": true,
+        "part": "PaintedHandleL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_PaintedHandleR": {
+        "link_transform": true,
+        "part": "PaintedHandleR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_PocketCarrierA": {
+        "link_transform": true,
+        "part": "PocketCarrierA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_PocketCarrierB": {
+        "link_transform": true,
+        "part": "PocketCarrierB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Spigot1": {
+        "link_transform": true,
+        "part": "Spigot1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Spigot2": {
+        "link_transform": true,
+        "part": "Spigot2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_Spigot3": {
+        "link_transform": true,
+        "part": "Spigot3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_SuspensionAL": {
+        "link_transform": true,
+        "part": "SuspensionAL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_SuspensionAR": {
+        "link_transform": true,
+        "part": "SuspensionAR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_SuspensionBL": {
+        "link_transform": true,
+        "part": "SuspensionBL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_SuspensionBR": {
+        "link_transform": true,
+        "part": "SuspensionBR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_WheelsetA": {
+        "link_transform": true,
+        "part": "WheelsetA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_WheelsetB": {
+        "link_transform": true,
+        "part": "WheelsetB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_badgeL": {
+        "link_transform": true,
+        "part": "badgeL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_badgeR": {
+        "link_transform": true,
+        "part": "badgeR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_markingsL": {
+        "link_transform": true,
+        "part": "markingsL",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Loaded_markingsR": {
+        "link_transform": true,
+        "part": "markingsR",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "manufacturing_mutations": {
+    "part": "CouponBearing1"
+  },
+  "master": "Native/BR_SHA_R02.FCStd",
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "native_mutations": [
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "locator-coupon-ring-1-open-bore: obstructed void",
+      "id": "obstructed-locator-coupon",
+      "inject": "0.001 mm",
+      "kind": "expression",
+      "object": "SHA_CouponRingTool1",
+      "property": "Radius"
+    },
+    {
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "coil-1-to-locator-1:",
+      "id": "coil-eye-interferes-with-locator",
+      "inject": "3.5 mm",
+      "kind": "expression",
+      "object": "SHA_CoilEye1",
+      "property": "Radius"
+    },
+    {
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "Loaded: native configuration membership differs",
+      "id": "missing-loaded-coil",
+      "inject": "Loaded_Coil1",
+      "kind": "remove-instance",
+      "object": "Loaded"
+    }
+  ],
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyColor",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyPartShape",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "object_count": 663,
+  "object_inventory_sha256": "65fd99fa0d03710824027e6f24643a8dfc0896024d99beb68042b84459387fbf",
+  "overlap_mm3": 1e-05,
+  "parameter_edits": [
+    {
+      "alias": "SpigotDia",
+      "change_volume": true,
+      "component": "Spigot1",
+      "edited": "7.8",
+      "expected_delta": 0.3,
+      "measure": [
+        "SHA_Boss1",
+        "XLength"
+      ],
+      "original": "7.5"
+    },
+    {
+      "alias": "CoilID",
+      "change_volume": true,
+      "component": "Coil1",
+      "edited": "8.4",
+      "expected_delta": 0.4,
+      "measure": [
+        "SHA_CoilEye1",
+        "XLength"
+      ],
+      "original": "8"
+    },
+    {
+      "alias": "LockerW",
+      "change_volume": true,
+      "component": "EndLocker",
+      "edited": "22",
+      "expected_delta": 1.0,
+      "measure": [
+        "EndLocker",
+        "YLength"
+      ],
+      "original": "21"
+    }
+  ],
+  "print_envelope_mm": [
+    165,
+    105,
+    100
+  ],
+  "spreadsheet": "SHADims",
+  "step_bounds_tolerance_mm": 0.01,
+  "step_configurations": [
+    {
+      "exclude_groups": [
+        "coupon",
+        "load",
+        "markings"
+      ],
+      "file": "Manufacture/STEP/BR_SHA_R02_Empty.step"
+    },
+    {
+      "exclude_groups": [
+        "coupon",
+        "markings"
+      ],
+      "file": "Manufacture/STEP/BR_SHA_R02_Loaded.step"
+    }
+  ],
+  "step_relative_volume_tolerance": 0.001,
+  "sweeps": [],
+  "sweeps_not_applicable": "This conversion checks coil lift separately. SHA-specific coupler articulation remains outstanding."
+}

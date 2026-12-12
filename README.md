@@ -7,8 +7,8 @@ CAD, manufacturing evidence and release status. Shared components use exact, sep
 
 ## Models created
 
-The 26 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
-Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 26.
+The 27 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 27.
 
 | Preview | Model | Revision | Digital verification |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | [![CAD render of Plasmor OBA 110535](docs/thumbnails/plasmor-oba.webp)](wagons/PLASMOR_OBA/sources/R01/Views/assembled.png) | [Plasmor OBA 110535](wagons/PLASMOR_OBA/) | R01 | Native readback passed |
 | [![CAD render of SDA 460920 — Shildon slab carrier](docs/thumbnails/sda.webp)](wagons/SDA/sources/R01/Views/BR_SDA_R01_Empty.png) | [SDA 460920 — Shildon slab carrier](wagons/SDA/) | R01 | Native readback passed |
 | [![CAD render of ZCA Seahorse DC112040](docs/thumbnails/seahorse.webp)](wagons/SEAHORSE/sources/R01/Views/render_isometric.png) | [ZCA Seahorse DC112040](wagons/SEAHORSE/) | R01 | Native readback passed |
+| [![CAD render of SHA 460726 with three removable coils](docs/thumbnails/sha.webp)](wagons/SHA/sources/R02/Views/loaded-assembled.png) | [SHA 460726 — tinplate coil carrier](wagons/SHA/) | R02 | Native CAD and export geometry passed |
 | [![CAD render of SKA 460659 — Coil O rod-coil carrier](docs/thumbnails/ska.webp)](wagons/SKA/sources/R01/Views/BR_SKA_R01_Empty.png) | [SKA 460659 — Coil O rod-coil carrier](wagons/SKA/) | R01 | Native readback passed |
 | [![CAD render of SPA 460770 — Shildon steel plate wagon](docs/thumbnails/spa.webp)](wagons/SPA/sources/R01/Views/BR_SPA_R01_Empty.png) | [SPA 460770 — Shildon steel plate wagon](wagons/SPA/) | R01 | Native CAD and export geometry passed |
 | [![CAD render of TTA tanker — CAIB 55503](docs/thumbnails/tta.webp)](wagons/TTA/sources/R01/Source/historical/images/TTA_R01_Hero.png) | [TTA tanker — CAIB 55503](wagons/TTA/) | R01 | Native readback passed |
@@ -44,7 +45,6 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | Model | What remains |
 | --- | --- |
 | [SEA R01](integration/historical-candidates/SEA/R01/) | Recover the candidate ZIP and build the native FreeCAD master. |
-| [SHA R01](integration/historical-candidates/SHA/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
 | [ZAA Pike R01](integration/historical-candidates/ZAA_PIKE/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
 | Further HAA and TTA variants | Confirm which variants are in scope and whether source packages exist. |
 
