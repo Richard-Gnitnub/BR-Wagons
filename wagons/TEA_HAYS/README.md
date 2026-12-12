@@ -13,4 +13,4 @@ The R02 colour study approximates the photographed finish and markings. View the
 | Exchange and print geometry | [Assembly STEP](sources/R02/Manufacture/STEP/) · [Resin STLs](sources/R02/Manufacture/Resin/) · [FDM STLs](sources/R02/Manufacture/FDM/) · [Fit coupon STLs](sources/R02/Manufacture/Fit_Trials/) · [Geometry-only 3MF layouts](sources/R02/Manufacture/3MF/) |
 | Engineering record | [Project state and rebuild](PROJECT_STATE.md) · [Requirements](requirements/requirements.json) |
 
-Fine fittings and print interfaces are provisional. Fresh slicing, cure and fit trials, and running trials remain open.
+Further fine-scale work is required and deferred until the owner returns to this wagon. Fresh slicing, cure and fit trials, and running trials remain open. [Project state](PROJECT_STATE.md)

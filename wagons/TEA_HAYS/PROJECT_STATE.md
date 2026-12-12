@@ -18,6 +18,8 @@ R02 replaces the domed heads with an inferred tangent knuckle and broader crown.
 
 The colour study uses the Warrington flank and end. The lettering and hazard panel are approximate render markings. The separate flank pipe uses a fine model section to fit within the drawing width. Thin railings, treads and pipework need support, cure and handling trials. [R02 colour study](sources/R02/Views/hays-colour-study.png) · [R01 source manifest](baselines/R01/manifest.json)
 
+**Fine-scale work required.** Richard has deferred further detailing until he returns to this wagon. R02 remains the current development candidate.
+
 | Area | Status | Evidence |
 | --- | --- | --- |
 | Native CAD | PASS | The rebuilt master and its independent replay match all 29 definitions and 56 links. The checked datums include the original buffer, wheel and tank dimensions. [Native verification](sources/R02/Verification/native-verification.json) · [Native rebuild comparison](sources/R02/Verification/native-reproducibility.json) |
