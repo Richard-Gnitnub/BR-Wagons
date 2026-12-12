@@ -1,0 +1,408 @@
+{
+  "model": "TEA_HAYS",
+  "requirements": [
+    {
+      "acceptance_criteria": "Use the Warrington 1989 photograph for subject identity. Preserve 195.932 mm over buffers, 179.659 mm over headstocks, 130 mm between bogie centres and 164.042 mm over tank heads.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the dated STL 85706 photo, TE004A drawing and R01 digital checks. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/ChassisJoiner.stl",
+        "Manufacture/Fit_Trials/Resin/TankFitCoupon.stl",
+        "Manufacture/Resin/BufferA1.stl",
+        "Manufacture/Resin/BufferA2.stl",
+        "Manufacture/Resin/BufferB1.stl",
+        "Manufacture/Resin/BufferB2.stl",
+        "Manufacture/Resin/ChassisA.stl",
+        "Manufacture/Resin/ChassisB.stl",
+        "Manufacture/Resin/DishedHeadA.stl",
+        "Manufacture/Resin/DishedHeadB.stl",
+        "Manufacture/Resin/TankJoinSleeve.stl",
+        "Manufacture/Resin/TankShellA.stl",
+        "Manufacture/Resin/TankShellB.stl",
+        "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+        "Native/BR_TEA_Hays_85706_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Represent STL 85706 and the published TE004A datums.",
+      "evidence": {
+        "research/prototype-evidence.md": "a34aa8e4212ce235802cf25d04f9766ffdde79e8dc0dda83da4de0383d149b12",
+        "sources/R01/Verification/manufacturing-verification.json": "fc4e317d7339528dbeb379600d103c6361ad22a54f0a2cdfa3fc6ca97d71da48",
+        "sources/R01/Verification/native-verification.json": "29cf335f3f14527f501cf367c48c03a4e049d32c20906fe717927a2f5e623062",
+        "sources/R01/Views/views.json": "ad33c63d2d2f89770041720113d0ae5aaec43a4bdcf72ed68d6ae5fea762be07"
+      },
+      "id": "TEA-HAYS-R01-001",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Measure the finished model and compare the tank, access furniture and buffer silhouette with the cited prototype sources."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+            "Manufacture/Resin/ChassisA.stl",
+            "Manufacture/Resin/ChassisB.stl",
+            "Manufacture/FDM/ChassisJoiner.stl",
+            "Manufacture/Resin/BufferA1.stl",
+            "Manufacture/Resin/BufferA2.stl",
+            "Manufacture/Resin/BufferB1.stl",
+            "Manufacture/Resin/BufferB2.stl",
+            "Manufacture/Resin/TankShellA.stl",
+            "Manufacture/Resin/TankShellB.stl",
+            "Manufacture/Resin/DishedHeadA.stl",
+            "Manufacture/Resin/DishedHeadB.stl",
+            "Manufacture/Resin/TankJoinSleeve.stl",
+            "Manufacture/Fit_Trials/Resin/TankFitCoupon.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS"
+          ],
+          "files": [
+            "Native/BR_TEA_Hays_85706_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the finished model and compare the tank, access furniture and buffer silhouette with the cited prototype sources."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_02_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Coupons_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slicing with the selected machines, materials and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Check persisted native geometry, model interfaces and the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Retain the shell cavity, open sleeve and keyways. Verify the clearances at both joins and detect a disposable obstruction to the barrel passage.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the dated STL 85706 photo, TE004A drawing and R01 digital checks. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Fit_Trials/Resin/TankFitCoupon.stl",
+        "Manufacture/Resin/DishedHeadA.stl",
+        "Manufacture/Resin/DishedHeadB.stl",
+        "Manufacture/Resin/TankJoinSleeve.stl",
+        "Manufacture/Resin/TankShellA.stl",
+        "Manufacture/Resin/TankShellB.stl",
+        "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+        "Native/BR_TEA_Hays_85706_R01.FCStd",
+        "Verification/fitted-clearance.json"
+      ],
+      "dependencies": [],
+      "description": "Provide two hollow shell parts, dished heads and a keyed assembly sleeve.",
+      "evidence": {
+        "sources/R01/Verification/fitted-clearance.json": "85d06ee42c5b6d97905dde7e0d8f40e621c8d4b69d966228b6add7d890c66e72",
+        "sources/R01/Verification/manufacturing-verification.json": "fc4e317d7339528dbeb379600d103c6361ad22a54f0a2cdfa3fc6ca97d71da48",
+        "sources/R01/Verification/native-verification.json": "29cf335f3f14527f501cf367c48c03a4e049d32c20906fe717927a2f5e623062",
+        "sources/R01/Verification/printed-features.json": "3099ce1a42c460d6ad2382f05e2ce6117f7e5ce3273001d789e64a8fbf5386c3"
+      },
+      "id": "TEA-HAYS-R01-002",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Wash and cure the printed shell halves and heads separately. Measure each spigot and the key and test dry fit and alignment."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+            "Manufacture/Resin/TankShellA.stl",
+            "Manufacture/Resin/TankShellB.stl",
+            "Manufacture/Resin/DishedHeadA.stl",
+            "Manufacture/Resin/DishedHeadB.stl",
+            "Manufacture/Resin/TankJoinSleeve.stl",
+            "Manufacture/Fit_Trials/Resin/TankFitCoupon.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-INTERFACES",
+            "CAD-PARAMETERS",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_TEA_Hays_85706_R01.FCStd",
+            "Verification/fitted-clearance.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Wash and cure the printed shell halves and heads separately. Measure each spigot and the key and test dry fit and alignment."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Coupons_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slicing with the selected machines, materials and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "CAD-PARAMETERS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Check persisted native geometry, model interfaces and the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Retain the joiner pockets and one pivot seat per chassis half. Preserve each 26.247 mm bogie wheelbase and clear the proposed pin, seat and selected wheel reference envelopes.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the dated STL 85706 photo, TE004A drawing and R01 digital checks. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/ChassisJoiner.stl",
+        "Manufacture/FDM/PivotPinA.stl",
+        "Manufacture/FDM/PivotPinB.stl",
+        "Manufacture/Fit_Trials/FDM/PivotFitCoupon.stl",
+        "Manufacture/Resin/BogieA.stl",
+        "Manufacture/Resin/BogieB.stl",
+        "Manufacture/Resin/BufferA1.stl",
+        "Manufacture/Resin/BufferA2.stl",
+        "Manufacture/Resin/BufferB1.stl",
+        "Manufacture/Resin/BufferB2.stl",
+        "Manufacture/Resin/ChassisA.stl",
+        "Manufacture/Resin/ChassisB.stl",
+        "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+        "Native/BR_TEA_Hays_85706_R01.FCStd",
+        "Verification/fitted-clearance.json",
+        "Verification/native-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Assemble the split chassis and running gear.",
+      "evidence": {
+        "sources/R01/Verification/fitted-clearance.json": "85d06ee42c5b6d97905dde7e0d8f40e621c8d4b69d966228b6add7d890c66e72",
+        "sources/R01/Verification/manufacturing-verification.json": "fc4e317d7339528dbeb379600d103c6361ad22a54f0a2cdfa3fc6ca97d71da48",
+        "sources/R01/Verification/native-fit.json": "20f8592197a58ef022b94f1c57e9ac4aa514dc1fc83d62bedf533c4f13a915b8",
+        "sources/R01/Verification/native-verification.json": "29cf335f3f14527f501cf367c48c03a4e049d32c20906fe717927a2f5e623062",
+        "sources/R01/Verification/printed-features.json": "3099ce1a42c460d6ad2382f05e2ce6117f7e5ce3273001d789e64a8fbf5386c3"
+      },
+      "id": "TEA-HAYS-R01-003",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Trial the frame joint, pins, actual axle ends, couplings and loaded rolling through the intended curves and trackwork."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+            "Manufacture/Resin/ChassisA.stl",
+            "Manufacture/Resin/ChassisB.stl",
+            "Manufacture/FDM/ChassisJoiner.stl",
+            "Manufacture/Resin/BufferA1.stl",
+            "Manufacture/Resin/BufferA2.stl",
+            "Manufacture/Resin/BufferB1.stl",
+            "Manufacture/Resin/BufferB2.stl",
+            "Manufacture/Resin/BogieA.stl",
+            "Manufacture/Resin/BogieB.stl",
+            "Manufacture/FDM/PivotPinA.stl",
+            "Manufacture/FDM/PivotPinB.stl",
+            "Manufacture/Fit_Trials/FDM/PivotFitCoupon.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-DIMENSIONS",
+            "CAD-INTERFACES",
+            "CAD-FEATURES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_TEA_Hays_85706_R01.FCStd",
+            "Verification/fitted-clearance.json",
+            "Verification/native-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Trial the frame joint, pins, actual axle ends, couplings and loaded rolling through the intended curves and trackwork."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_02_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf",
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Coupons_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slicing with the selected machines, materials and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Check persisted native geometry, model interfaces and the actual STEP, STL and 3MF outputs."
+    },
+    {
+      "acceptance_criteria": "Provide separate printable roof and access parts with the drawn total height and a clear nominal fit to the tank and frame.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the dated STL 85706 photo, TE004A drawing and R01 digital checks. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/EndAccess.stl",
+        "Manufacture/Resin/Handwheel.stl",
+        "Manufacture/Resin/RoofGear.stl",
+        "Manufacture/Resin/TopWalkway.stl",
+        "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+        "Native/BR_TEA_Hays_85706_R01.FCStd",
+        "Verification/fitted-clearance.json"
+      ],
+      "dependencies": [],
+      "description": "Retain the one-ended ladder, guarded walkway and characteristic controls.",
+      "evidence": {
+        "sources/R01/Verification/fitted-clearance.json": "85d06ee42c5b6d97905dde7e0d8f40e621c8d4b69d966228b6add7d890c66e72",
+        "sources/R01/Verification/manufacturing-verification.json": "fc4e317d7339528dbeb379600d103c6361ad22a54f0a2cdfa3fc6ca97d71da48",
+        "sources/R01/Verification/native-verification.json": "29cf335f3f14527f501cf367c48c03a4e049d32c20906fe717927a2f5e623062",
+        "sources/R01/Views/views.json": "ad33c63d2d2f89770041720113d0ae5aaec43a4bdcf72ed68d6ae5fea762be07"
+      },
+      "id": "TEA-HAYS-R01-004",
+      "manufacturing_routes": [
+        "Resin",
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Check ladder location and railing strength after printing and handling. Verify the fittings and appearance against the dated photo."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_TEA_Hays_85706_R01_Fitted.step",
+            "Manufacture/Resin/TopWalkway.stl",
+            "Manufacture/Resin/EndAccess.stl",
+            "Manufacture/Resin/RoofGear.stl",
+            "Manufacture/Resin/Handwheel.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS",
+            "CAD-INVENTORY"
+          ],
+          "files": [
+            "Native/BR_TEA_Hays_85706_R01.FCStd",
+            "Verification/fitted-clearance.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check ladder location and railing strength after printing and handling. Verify the fittings and appearance against the dated photo."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh slicing with the selected machines, materials and supports remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Check persisted native geometry, model interfaces and the actual STEP, STL and 3MF outputs."
+    }
+  ],
+  "schema": 1
+}
