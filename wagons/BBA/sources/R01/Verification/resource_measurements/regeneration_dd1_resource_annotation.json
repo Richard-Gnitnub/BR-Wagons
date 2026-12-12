@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "record_sha256": "965c9686973df01fa3c1478fe303e9a164a5e9429681b8c08673214ab09efbdf",
+  "record": "/workspace/library-files/br_bba_r01_work/private/regeneration_dd1_resource.json",
+  "correction_scope": "Resource reporting only; native regeneration and geometry checks unchanged",
+  "accepted_measurement": "kernel_children_max_rss_kib = 747756; elapsed 148.8716549873352 seconds",
+  "sampled_tree_limitation": "This container exposes /proc/PID/stat and statm but omits /proc/PID/task/PID/children. The original wrapper sampled only the orchestration process, so its 30408 KiB tree figure is not a CAD-process peak. It must not be used as the regeneration memory requirement.",
+  "resolution": "The optional wrapper now derives the descendant tree from process-table PPid values. Subsequent export/readback runs record both sampled and kernel peaks. The original resource record remains unchanged."
+}

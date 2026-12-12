@@ -1,0 +1,3161 @@
+{
+  "status": "PASS",
+  "schema": "BBA-R01-assembled-STEP-occurrence-metrics-1",
+  "scope": "Complete one-to-one assignment of every actual assembled STEP readback solid to an already native-validated occurrence, using volume and all six world bounds. This does not claim an independent exact surface-identity proof or re-execute native/STEP validity.",
+  "native_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "export_manifest_sha256": "bbf458964bd6dbb80c12916bb8e087568fa57b68b2f255e9a8515b3f9b9e0a8e",
+  "assembled_step": "exports/BR_BBA_R01_Assembly.step",
+  "assembled_step_sha256": "f4d5932466d488461a33f9216823648b43e118a3ccc18e5724247b274bcae5ee",
+  "input_sha256": {
+    "records/export_manifest.json": "bbf458964bd6dbb80c12916bb8e087568fa57b68b2f255e9a8515b3f9b9e0a8e",
+    "records/export_checkpoints/assembly_solids/extraction.json": "be91d7246a79572412ae6b724aa42f392851e7a8e8400af5ee98511a931dbe0e",
+    "records/export_checkpoints/parts.json": "3794651d5a4b7565ad1584bb2d8ce091a0ad717713293fa55f2d46284ea6b04e",
+    "records/export_verification.json": "40a8d121258e7d8dc34f499a69d04ad1069ca39175ac0adccae4ac2fee83156d"
+  },
+  "source_sha256": "55fb8cf59eb561076e26931ce4701fc389b309dab7c8a8a794f515f572977d1e",
+  "source_file": "source/verify_assembly_occurrences.py",
+  "checked_at_utc": "2026-11-27T19:56:06.689623+00:00",
+  "actual_solids": 125,
+  "expected_occurrences": 125,
+  "matched_occurrences": 125,
+  "unmatched_actual_indices": [],
+  "unmatched_expected_names": [],
+  "multiple_metric_candidate_solids": [],
+  "tolerances": {
+    "world_bounds_mm": 0.001,
+    "volume_absolute_mm3": 0.0001,
+    "volume_relative": 1e-06,
+    "volume_rule": "greater of absolute or relative allowance"
+  },
+  "maximum_volume_difference_mm3": 2.598115220564523e-05,
+  "maximum_world_bound_difference_mm": 6.576783562195487e-11,
+  "input_files_preserved": true,
+  "geometry_modified_or_repaired": false,
+  "matches": [
+    {
+      "actual_solid_index": 1,
+      "native_occurrence": "Inst_Asm_UF01_Open_Structural_Core",
+      "source_definition": "UF01_Open_Structural_Core",
+      "status": "PASS",
+      "volume_difference_mm3": 1.9736035028472543e-10,
+      "volume_tolerance_mm3": 0.004834213056029657,
+      "world_bound_differences_mm": [
+        0.0,
+        4.04121180963557e-12,
+        8.01847477305273e-12,
+        0.0,
+        4.085620730620576e-14,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 8.01847477305273e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 1,
+        "brep_sha256": "4d368cab39bebb26c82ebefe06f8c63cf2b3db0ecaec6d124a423a79f06d144d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0001_check.json",
+        "validity_record_sha256": "672dfda04d7fc09821a49a91f4c9bd2b0b312963ea3fa6d04d5292b6d136103d"
+      }
+    },
+    {
+      "actual_solid_index": 2,
+      "native_occurrence": "Inst_Asm_UF02_Solebar_LA",
+      "source_definition": "UF02_Solebar_LA",
+      "status": "PASS",
+      "volume_difference_mm3": 1.5290879673557356e-11,
+      "volume_tolerance_mm3": 0.0004462125249187332,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        8.007816632016329e-12,
+        3.552713678800501e-15,
+        4.0394354527961696e-12,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 8.007816632016329e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 2,
+        "brep_sha256": "6aab977def736587e08e12ab69afd654dbe951eacb948cae816e07264cc228ee",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0002_check.json",
+        "validity_record_sha256": "0c4f9304e823c6f517476f087cf9b9e782274e5d2780d7fc867af1c2be448424"
+      }
+    },
+    {
+      "actual_solid_index": 3,
+      "native_occurrence": "Inst_Asm_UF02_Solebar_LB",
+      "source_definition": "UF02_Solebar_LB",
+      "status": "PASS",
+      "volume_difference_mm3": 1.7121237760875374e-10,
+      "volume_tolerance_mm3": 0.0004462125249187304,
+      "world_bound_differences_mm": [
+        7.077671781985373e-16,
+        4.0607517348689726e-12,
+        4.227729277772596e-13,
+        0.0,
+        4.0394354527961696e-12,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.0607517348689726e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 3,
+        "brep_sha256": "22817b1720cd8b59f127bb53a58011191a30a4d5731c5b494a7c37cad043797f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0003_check.json",
+        "validity_record_sha256": "ee3fd01eb19afe207480e98120c4be305a981b7127f4cb2376cd17650efc185f"
+      }
+    },
+    {
+      "actual_solid_index": 4,
+      "native_occurrence": "Inst_Asm_UF02_Solebar_RA",
+      "source_definition": "UF02_Solebar_RA",
+      "status": "PASS",
+      "volume_difference_mm3": 1.8417267710901797e-11,
+      "volume_tolerance_mm3": 0.0004462125249187358,
+      "world_bound_differences_mm": [
+        0.0,
+        2.3092638912203256e-14,
+        8.007816632016329e-12,
+        3.552713678800501e-15,
+        4.618527782440651e-14,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 8.007816632016329e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 4,
+        "brep_sha256": "375d8cefb30b3c51971bbc56dd6ebbdd56c37a961195d1f03df01ebb5b26ddc7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0004_check.json",
+        "validity_record_sha256": "8957394e7ebd42c31f0d20a1bed0a1ee5fbec6857bc6a34cfff3f7859c54e266"
+      }
+    },
+    {
+      "actual_solid_index": 5,
+      "native_occurrence": "Inst_Asm_UF02_Solebar_RB",
+      "source_definition": "UF02_Solebar_RB",
+      "status": "PASS",
+      "volume_difference_mm3": 1.737703314574901e-10,
+      "volume_tolerance_mm3": 0.00044621252491873877,
+      "world_bound_differences_mm": [
+        7.077671781985373e-16,
+        2.3092638912203256e-14,
+        4.227729277772596e-13,
+        0.0,
+        4.973799150320701e-14,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 5,
+        "brep_sha256": "60b6d133daf7c794472f0006b8d0752f11ab17ec145375a16ee49ed55ceb7d6a",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0005_check.json",
+        "validity_record_sha256": "3f447d188e82d976288a3d05829c9d596702c59fe63dcb4e1056f41c4342cbb9"
+      }
+    },
+    {
+      "actual_solid_index": 6,
+      "native_occurrence": "Inst_Asm_UF03_Headstock_A",
+      "source_definition": "UF03_Headstock_A",
+      "status": "PASS",
+      "volume_difference_mm3": 3.4788172342814505e-11,
+      "volume_tolerance_mm3": 0.00021271042873708226,
+      "world_bound_differences_mm": [
+        0.0,
+        4.04298816647497e-12,
+        2.9309887850104133e-13,
+        0.0,
+        4.263256414560601e-14,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 6,
+        "brep_sha256": "5d365343a3deb95c164744843c117aaad07630dd442bae3e082f4726595e0d72",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0006_check.json",
+        "validity_record_sha256": "2592a33078dd8e57596304c3b4f728b994c3d06e89e4b6bec72ab114f7cf3ca5"
+      }
+    },
+    {
+      "actual_solid_index": 7,
+      "native_occurrence": "Inst_Asm_UF03_Headstock_B",
+      "source_definition": "UF03_Headstock_B",
+      "status": "PASS",
+      "volume_difference_mm3": 3.501554601825774e-11,
+      "volume_tolerance_mm3": 0.00021271042873708185,
+      "world_bound_differences_mm": [
+        0.0,
+        4.04298816647497e-12,
+        2.9309887850104133e-13,
+        0.0,
+        4.263256414560601e-14,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 7,
+        "brep_sha256": "5db8634628a564b989b5293e30e8c1828d58deb3b397d95551244407ca09c24b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0007_check.json",
+        "validity_record_sha256": "fb4b9be09093c97bbd5af6a0f99a44db92409fd6fe8f293b888b5e21a0df63eb"
+      }
+    },
+    {
+      "actual_solid_index": 8,
+      "native_occurrence": "Inst_Asm_UF04_Pivot_Bush_A",
+      "source_definition": "UF04_Pivot_Bush_A",
+      "status": "PASS",
+      "volume_difference_mm3": 1.7763568394002505e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 8,
+        "brep_sha256": "6479ce83bea193ab3b5f049709f4f57c02316a1a0aa858f77728eaf8fb13f421",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0008_check.json",
+        "validity_record_sha256": "a5dcdff050e2a8ab2fe8db96c96c8caabee9d376bba29fe553b9462cc29612ec"
+      }
+    },
+    {
+      "actual_solid_index": 9,
+      "native_occurrence": "Inst_Asm_UF04_Pivot_Bush_B",
+      "source_definition": "UF04_Pivot_Bush_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.4210854715202004e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 9,
+        "brep_sha256": "7dede7604d0dc36b727a943e6779cbad2c17feaa75afd36598225506ec9da883",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0009_check.json",
+        "validity_record_sha256": "c9db0b23743e872d30a57a5b0ac83107b49a3e1788b10a7c3b29221335ca8369"
+      }
+    },
+    {
+      "actual_solid_index": 10,
+      "native_occurrence": "Inst_Asm_Deck_Comb_01",
+      "source_definition": "Deck_Comb_01",
+      "status": "PASS",
+      "volume_difference_mm3": 5.4569682106375694e-11,
+      "volume_tolerance_mm3": 0.0003717318959587127,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        4.405364961712621e-13,
+        0.0,
+        4.618527782440651e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 10,
+        "brep_sha256": "a96e8e5c6e62e2125281fdb3b37495b74d5c4404fb0beb47c64c22058580b325",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0010_check.json",
+        "validity_record_sha256": "faca5e5b37623ea577acff1df51b230d742041028f8f89f67314b5c65e97bff0"
+      }
+    },
+    {
+      "actual_solid_index": 11,
+      "native_occurrence": "Inst_Asm_Deck_Comb_02",
+      "source_definition": "Deck_Comb_02",
+      "status": "PASS",
+      "volume_difference_mm3": 4.814637577510439e-11,
+      "volume_tolerance_mm3": 0.0003716880209587089,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        4.405364961712621e-13,
+        2.886579864025407e-15,
+        4.618527782440651e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 11,
+        "brep_sha256": "54c8206061a8d41b1adced831c8c94de5c17b8492102be87900e52136f9a28e7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0011_check.json",
+        "validity_record_sha256": "ef29847396a6dbe544d53a399d69fed38f3b054963810ae2dc36131330e6d973"
+      }
+    },
+    {
+      "actual_solid_index": 12,
+      "native_occurrence": "Inst_Asm_Deck_Comb_03",
+      "source_definition": "Deck_Comb_03",
+      "status": "PASS",
+      "volume_difference_mm3": 4.990852175978944e-11,
+      "volume_tolerance_mm3": 0.0003716880209587099,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        4.405364961712621e-13,
+        0.0,
+        4.618527782440651e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 12,
+        "brep_sha256": "333b5dc2a1d1cead46e6fbbcd64c9082153d262dc6162dc6bcb708d562c301b1",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0012_check.json",
+        "validity_record_sha256": "b5c12dc7c0f3443a15cfceddbd3b84a984f1c8335ba317f3655ddd75ca5a8972"
+      }
+    },
+    {
+      "actual_solid_index": 13,
+      "native_occurrence": "Inst_Asm_Deck_Comb_04",
+      "source_definition": "Deck_Comb_04",
+      "status": "PASS",
+      "volume_difference_mm3": 4.729372449219227e-11,
+      "volume_tolerance_mm3": 0.0003407505817121514,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        4.405364961712621e-13,
+        0.0,
+        4.618527782440651e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 13,
+        "brep_sha256": "a65eebaf95209a77bea96dfecb6ec51498c93dc0ac13612e7f3101f76a251543",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0013_check.json",
+        "validity_record_sha256": "0255bd4b26ec3f42f13f9c48c4091213dc4d9dcc3225992adff97d2f5bd26b4f"
+      }
+    },
+    {
+      "actual_solid_index": 14,
+      "native_occurrence": "Inst_Asm_REF_Deck_Mesh_01",
+      "source_definition": "REF_Deck_Mesh_01",
+      "status": "PASS",
+      "volume_difference_mm3": 7.112532784958603e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        4.04298816647497e-12,
+        2.7000623958883807e-13,
+        7.105427357601002e-15,
+        4.263256414560601e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 14,
+        "brep_sha256": "9db4bfe4ed4ca4f67eb8144fc293376efff612e431e9516b47e3a10e08c827f4",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0014_check.json",
+        "validity_record_sha256": "67aaf42c3ca0c9cf978676a52da69ecc7fdfb373963a2dc9bb22d00e384b7a19"
+      }
+    },
+    {
+      "actual_solid_index": 15,
+      "native_occurrence": "Inst_Asm_REF_Deck_Mesh_02",
+      "source_definition": "REF_Deck_Mesh_02",
+      "status": "PASS",
+      "volume_difference_mm3": 6.629363724641735e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        7.105427357601002e-15,
+        4.04298816647497e-12,
+        2.7000623958883807e-13,
+        0.0,
+        4.263256414560601e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 15,
+        "brep_sha256": "60bd2c53068d7698ed7abebdcd79f190b0fed3bd3731194251655cd8fefd972d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0015_check.json",
+        "validity_record_sha256": "662ed19f07cc7dd427d79c2dfdfb8e19a0d6232984ae6570804ac8296c43da53"
+      }
+    },
+    {
+      "actual_solid_index": 16,
+      "native_occurrence": "Inst_Asm_REF_Deck_Mesh_03",
+      "source_definition": "REF_Deck_Mesh_03",
+      "status": "PASS",
+      "volume_difference_mm3": 6.458833468059311e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        5.412337245047638e-15,
+        4.04298816647497e-12,
+        2.7000623958883807e-13,
+        0.0,
+        4.263256414560601e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 16,
+        "brep_sha256": "c72bc02dc8754792e27af25c8f10963b57a233db14ecd7001b3563eccb0889e0",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0016_check.json",
+        "validity_record_sha256": "de1a33d36c662f769f01ced9598c341647750fa0982cd0da7dc230f34e2f1360"
+      }
+    },
+    {
+      "actual_solid_index": 17,
+      "native_occurrence": "Inst_Asm_REF_Deck_Mesh_04",
+      "source_definition": "REF_Deck_Mesh_04",
+      "status": "PASS",
+      "volume_difference_mm3": 7.169376203819411e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        7.105427357601002e-15,
+        4.04298816647497e-12,
+        2.7000623958883807e-13,
+        0.0,
+        4.263256414560601e-14,
+        2.7000623958883807e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.04298816647497e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 17,
+        "brep_sha256": "d968c091fae70eff10be0d02c378ec4eae4ece51f74db5c39263ba0dbc154e55",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0017_check.json",
+        "validity_record_sha256": "790c382a7758c5c82b57fb2c6216df9d7ef39e8f9ee20c682b7490b6d356c6d6"
+      }
+    },
+    {
+      "actual_solid_index": 18,
+      "native_occurrence": "Inst_Asm_EN01_End_Frame_A",
+      "source_definition": "EN01_End_Frame_A",
+      "status": "PASS",
+      "volume_difference_mm3": 4.538378561846912e-10,
+      "volume_tolerance_mm3": 0.0005890640456971296,
+      "world_bound_differences_mm": [
+        0.0,
+        4.0536463075113716e-12,
+        4.405364961712621e-13,
+        4.035882739117369e-12,
+        3.907985046680551e-14,
+        2.913225216616411e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.0536463075113716e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 18,
+        "brep_sha256": "f46204ae108f435cbd20e72ca8a865fb2262eb3daeb72cc0f31e3ca4a2342879",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0018_check.json",
+        "validity_record_sha256": "d9417dfa72533d9da4417157befb8e85f85ade012e89946edcf741135feb6dae"
+      }
+    },
+    {
+      "actual_solid_index": 19,
+      "native_occurrence": "Inst_Asm_EN02_Handrail_A",
+      "source_definition": "EN02_Handrail_A",
+      "status": "PASS",
+      "volume_difference_mm3": 1.021907836129543e-09,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        6.576783562195487e-11,
+        0.0,
+        4.405364961712621e-13,
+        1.1652900866465643e-12,
+        0.0,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 6.576783562195487e-11,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 19,
+        "brep_sha256": "cb809a056ec098244d030e79f1c6cd79f21340873fb46a97396e3ac4f31e2e1b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0019_check.json",
+        "validity_record_sha256": "0119c5a9c542aeef6268ab16eb7cfe1dcd6cbdf6ba38154fc9a6e5eb730f8738"
+      }
+    },
+    {
+      "actual_solid_index": 20,
+      "native_occurrence": "Inst_Asm_EN03_Access_Step_A",
+      "source_definition": "EN03_Access_Step_A",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3322676295501878e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        2.9309887850104133e-13,
+        0.0,
+        0.0,
+        2.9309887850104133e-13
+      ],
+      "maximum_world_bound_difference_mm": 2.9309887850104133e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 20,
+        "brep_sha256": "1d2df3bcb831062cfce2c89e1a66f9c5ab31c2cdc536bd5f94a7ab5c86cf59e3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0020_check.json",
+        "validity_record_sha256": "824a11c9878a84f3009e568cebee7e63418b84e48c8abbd19fbe7965f2b4de1c"
+      }
+    },
+    {
+      "actual_solid_index": 21,
+      "native_occurrence": "Inst_Asm_EN04_Lamp_Bracket_A",
+      "source_definition": "EN04_Lamp_Bracket_A",
+      "status": "PASS",
+      "volume_difference_mm3": 2.831068712794149e-15,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        3.268496584496461e-13,
+        0.0,
+        8.881784197001252e-16,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.268496584496461e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 21,
+        "brep_sha256": "859234eb539e095d17681ae10f71d01a80955530fd7209b714b6debe708933b7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0021_check.json",
+        "validity_record_sha256": "d117c773edf5dc6bba52a928552a421dbe9e9c07ac625798e83826a9e16162a2"
+      }
+    },
+    {
+      "actual_solid_index": 22,
+      "native_occurrence": "Inst_Asm_BC01_Buffer_AL",
+      "source_definition": "BC01_Buffer_AL",
+      "status": "PASS",
+      "volume_difference_mm3": 2.190603254348389e-10,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        3.254285729781259e-11,
+        5.329070518200751e-12,
+        3.268496584496461e-13,
+        0.0,
+        5.325517804521951e-12,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.254285729781259e-11,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 22,
+        "brep_sha256": "a117a9a4329012b29ab99d243f6ddcd218bc07fc098641828c2a8e5012620022",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0022_check.json",
+        "validity_record_sha256": "729eb1fb0b69228f86701249a9898096628f04b6108ada1735f4b27be805a8ec"
+      }
+    },
+    {
+      "actual_solid_index": 23,
+      "native_occurrence": "Inst_Asm_BC01_Buffer_AR",
+      "source_definition": "BC01_Buffer_AR",
+      "status": "PASS",
+      "volume_difference_mm3": 2.0946799850207753e-10,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        3.254285729781259e-11,
+        3.268496584496461e-13,
+        3.268496584496461e-13,
+        0.0,
+        3.268496584496461e-13,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.254285729781259e-11,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 23,
+        "brep_sha256": "feb55b89c96ba5ddc2d69fd07da1f68ec4bf2b04a2c18a8356c7385cb87e265d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0023_check.json",
+        "validity_record_sha256": "22199fb037728202457f5482daab3c35d01ededec92444581befdb8f955a521d"
+      }
+    },
+    {
+      "actual_solid_index": 24,
+      "native_occurrence": "Inst_Asm_EN01_End_Frame_B",
+      "source_definition": "EN01_End_Frame_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.836042429204099e-10,
+      "volume_tolerance_mm3": 0.0005890640456971382,
+      "world_bound_differences_mm": [
+        2.842170943040401e-14,
+        4.0536463075113716e-12,
+        4.405364961712621e-13,
+        0.0,
+        3.907985046680551e-14,
+        2.913225216616411e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.0536463075113716e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 24,
+        "brep_sha256": "38b6bc0cc6d65d780a8af0bd2ab2e9912fd2f5bbde5519a01a366ce420b8c7b1",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0024_check.json",
+        "validity_record_sha256": "71e584801eca88e69cde14a0ab4a2f4abb4f6bf845086f0b29bc6ad59ee5bdf1"
+      }
+    },
+    {
+      "actual_solid_index": 25,
+      "native_occurrence": "Inst_Asm_EN02_Handrail_B",
+      "source_definition": "EN02_Handrail_B",
+      "status": "PASS",
+      "volume_difference_mm3": 2.050409153575572e-08,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.7053025658242404e-13,
+        0.0,
+        4.405364961712621e-13,
+        5.7696070143720135e-12,
+        0.0,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 5.7696070143720135e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 25,
+        "brep_sha256": "4b044bd72f901538b883bd770e0827b5f43ef91343d76e89d333a49005f27345",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0025_check.json",
+        "validity_record_sha256": "9fa800050f761f392a86308303307a57ba528ecbc2db08a4198eda60d4d0a9ce"
+      }
+    },
+    {
+      "actual_solid_index": 26,
+      "native_occurrence": "Inst_Asm_EN03_Access_Step_B",
+      "source_definition": "EN03_Access_Step_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3766765505351941e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        2.9309887850104133e-13,
+        0.0,
+        0.0,
+        2.9309887850104133e-13
+      ],
+      "maximum_world_bound_difference_mm": 2.9309887850104133e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 26,
+        "brep_sha256": "9bf392c09a1f256bed5a0b601dfbde93f28cd96c167aa1743a272df65316f7a3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0026_check.json",
+        "validity_record_sha256": "bb735cb787d7ba545270806eb1b6cf7a70a2da2442b966b108852cf33dd1b5e0"
+      }
+    },
+    {
+      "actual_solid_index": 27,
+      "native_occurrence": "Inst_Asm_EN04_Lamp_Bracket_B",
+      "source_definition": "EN04_Lamp_Bracket_B",
+      "status": "PASS",
+      "volume_difference_mm3": 2.7755575615628914e-15,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        3.268496584496461e-13,
+        0.0,
+        8.881784197001252e-16,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.268496584496461e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 27,
+        "brep_sha256": "5749a4be68724c62dcbca6a5d578e834955ba5b5a9f85e88371c4ff8e2734311",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0027_check.json",
+        "validity_record_sha256": "9296365b8950345c90daf3389006177651d88760996f10012d8fe5200c2b9af0"
+      }
+    },
+    {
+      "actual_solid_index": 28,
+      "native_occurrence": "Inst_Asm_BC01_Buffer_BL",
+      "source_definition": "BC01_Buffer_BL",
+      "status": "PASS",
+      "volume_difference_mm3": 3.433342499192804e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        5.329070518200751e-12,
+        3.268496584496461e-13,
+        2.5437429940211587e-12,
+        5.325517804521951e-12,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 5.329070518200751e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 28,
+        "brep_sha256": "312a6c4d473757aef3c830b0c2721249402f04a5bf53f03744a8317fb18ed713",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0028_check.json",
+        "validity_record_sha256": "1dc5892941ae01c769b31351fbce426c26aa88905f2d90c65140e36fd2b07f0e"
+      }
+    },
+    {
+      "actual_solid_index": 29,
+      "native_occurrence": "Inst_Asm_BC01_Buffer_BR",
+      "source_definition": "BC01_Buffer_BR",
+      "status": "PASS",
+      "volume_difference_mm3": 2.4733992631809087e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        3.268496584496461e-13,
+        3.268496584496461e-13,
+        2.5437429940211587e-12,
+        3.268496584496461e-13,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 2.5437429940211587e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 29,
+        "brep_sha256": "6ddbaec2f7945a0ab2636e8f87c190ac8a92de57c525a9fe680fd525576d236d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0029_check.json",
+        "validity_record_sha256": "0752b5e71bed2f7bc6a75ced2063a72df363944f3081a7ad9abbfbdc78cf49b7"
+      }
+    },
+    {
+      "actual_solid_index": 30,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L01",
+      "source_definition": "SF01_Stake_Socket_L01",
+      "status": "PASS",
+      "volume_difference_mm3": 2.0977886094897258e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        8.242295734817162e-12,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        8.256506589532364e-12,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 30,
+        "brep_sha256": "b112dd68590e1bb1f732e3cd100ed1e33a4ef470bfeb0bd1ae7c9d1165bd910b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0030_check.json",
+        "validity_record_sha256": "ac78158049ef58fa42d11cc1cfc74e489bf3a6ca3ead09f7da5b1a15b6eaa4fa"
+      }
+    },
+    {
+      "actual_solid_index": 31,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L02",
+      "source_definition": "SF01_Stake_Socket_L02",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1026735907980765e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.206412995699793e-12,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        4.206412995699793e-12,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 31,
+        "brep_sha256": "c031a3818f4b0808207f616887f2e3536c02ce9be52758a8795e37701c4508f9",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0031_check.json",
+        "validity_record_sha256": "8862901322b2f211514b72c6078f5c3686662a918755660693231ffc4446014a"
+      }
+    },
+    {
+      "actual_solid_index": 32,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L03",
+      "source_definition": "SF01_Stake_Socket_L03",
+      "status": "PASS",
+      "volume_difference_mm3": 2.100364326906856e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.142464149481384e-12,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        4.149569576838985e-12,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 32,
+        "brep_sha256": "e9aabf7bdfd51b7ac8261b9578e9011872a58a7d4d393309708f6f7805cea962",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0032_check.json",
+        "validity_record_sha256": "d6a01b47342a149769808aa56c931506b7f29f7eda37c941910b80e1a37ab51c"
+      }
+    },
+    {
+      "actual_solid_index": 33,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L04",
+      "source_definition": "SF01_Stake_Socket_L04",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1012525053265563e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.0302869668521453e-13,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        1.0302869668521453e-13,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 33,
+        "brep_sha256": "aeb10d4cc035bf31e780315c4246a7693dc2c3b656ad0303c1657544579481a0",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0033_check.json",
+        "validity_record_sha256": "6a290177ec918cbb7ed45d6ad8e470cd8779fa08148e10a7b95210bc4d0343a0"
+      }
+    },
+    {
+      "actual_solid_index": 34,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L05",
+      "source_definition": "SF01_Stake_Socket_L05",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1013413231685263e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        5.1514348342607263e-14,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        5.1514348342607263e-14,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 34,
+        "brep_sha256": "2b7b608f3044a92e7d2210d6a0dd1338811c40a12c65d2b56e854bd2a891a586",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0034_check.json",
+        "validity_record_sha256": "f24555009606ce2c80fb8957371d76d57f4fb91006e26b2999591ab8d0be6f02"
+      }
+    },
+    {
+      "actual_solid_index": 35,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L06",
+      "source_definition": "SF01_Stake_Socket_L06",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1012525053265563e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        0.0,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 35,
+        "brep_sha256": "3e0a2b7570d0f29a9e65386d98f4678d3867009d1919597f4b62d578f18a6841",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0035_check.json",
+        "validity_record_sha256": "35d67b15182841f21c664083122042df5e6b2f286e2ce1f53a72b8c2e8ea3404"
+      }
+    },
+    {
+      "actual_solid_index": 36,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L07",
+      "source_definition": "SF01_Stake_Socket_L07",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1024959551141364e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        5.3290705182007514e-14,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        5.684341886080802e-14,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 36,
+        "brep_sha256": "ab26d2ea5df5af4e6c88911700c57d57393f641e57483da0cdae9dc261e6952e",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0036_check.json",
+        "validity_record_sha256": "f6b09af27a21e61fc9193347f8d1dc7d83db84020ac422a60b4a8f4cf2881c23"
+      }
+    },
+    {
+      "actual_solid_index": 37,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L08",
+      "source_definition": "SF01_Stake_Socket_L08",
+      "status": "PASS",
+      "volume_difference_mm3": 2.100364326906856e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        9.947598300641403e-14,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        9.237055564881302e-14,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 37,
+        "brep_sha256": "8ad96e68b3fbdb74ae582a32c44aaab208aebb3bb4646a7427d0d6035d653739",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0037_check.json",
+        "validity_record_sha256": "fffdc4b495404efeb67d30e403496e59745fc44d2731d20fc77962451b0a080d"
+      }
+    },
+    {
+      "actual_solid_index": 38,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L09",
+      "source_definition": "SF01_Stake_Socket_L09",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1027624086400465e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-13,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        1.4210854715202004e-13,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 38,
+        "brep_sha256": "40bc7b3f00b1947b5b36abbfa05a8be56b1153faa82a45c03a10fec0ce416d76",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0038_check.json",
+        "validity_record_sha256": "7a0da72b727124c71ad1c04f33d1957a0c074510aabeee01522bfab0849c9a5c"
+      }
+    },
+    {
+      "actual_solid_index": 39,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_L10",
+      "source_definition": "SF01_Stake_Socket_L10",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1026735907980765e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.8474111129762605e-13,
+        9.158895863947691e-12,
+        4.405364961712621e-13,
+        1.8474111129762605e-13,
+        4.04298816647497e-12,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 9.158895863947691e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 39,
+        "brep_sha256": "2587e96c13310ffc00e0f7046953881493ff5f6785292ad60e6d225c2ce20891",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0039_check.json",
+        "validity_record_sha256": "ece5ee13f00e5fccdd0468214f60ce47345c56bd6d894c86aa801cbedb8d3400"
+      }
+    },
+    {
+      "actual_solid_index": 40,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R01",
+      "source_definition": "SF01_Stake_Socket_R01",
+      "status": "PASS",
+      "volume_difference_mm3": 4.476419235288631e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        8.242295734817162e-12,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        8.256506589532364e-12,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 8.256506589532364e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 40,
+        "brep_sha256": "be3a22254878bf3e561649bb9816e74f3b758f9b9a53986598535b8d00ea3c55",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0040_check.json",
+        "validity_record_sha256": "6d049366aedd9361fd3c40c8f7e96fef717c1626f5e51dc5578566c38793a2e4"
+      }
+    },
+    {
+      "actual_solid_index": 41,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R02",
+      "source_definition": "SF01_Stake_Socket_R02",
+      "status": "PASS",
+      "volume_difference_mm3": 4.956035581926699e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.206412995699793e-12,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        4.206412995699793e-12,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.206412995699793e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 41,
+        "brep_sha256": "a0050a2c68a64502482609b412b1f0fd3e7f6f67937bcc4a56884df3c399e4ea",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0041_check.json",
+        "validity_record_sha256": "ef60a225e3007ecd8c451a21d5920ab87ff0694ee2a7865a40d877a9744a3cae"
+      }
+    },
+    {
+      "actual_solid_index": 42,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R03",
+      "source_definition": "SF01_Stake_Socket_R03",
+      "status": "PASS",
+      "volume_difference_mm3": 4.725109192804666e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.142464149481384e-12,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        4.149569576838985e-12,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.149569576838985e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 42,
+        "brep_sha256": "6994b1746d8ab068a9398aa7863e3ee4c0c299e1ed3845f195f21faca652e1e3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0042_check.json",
+        "validity_record_sha256": "61b8a42a8887089ee472080649ee3676e71981bdfbf94889d4a81e032eb5778f"
+      }
+    },
+    {
+      "actual_solid_index": 43,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R04",
+      "source_definition": "SF01_Stake_Socket_R04",
+      "status": "PASS",
+      "volume_difference_mm3": 4.813927034774679e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.0302869668521453e-13,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        1.0302869668521453e-13,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 43,
+        "brep_sha256": "c317bb04d9642cc5e210d09e25bdb487d21295395024a190fbad6d68d3c9a8e8",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0043_check.json",
+        "validity_record_sha256": "364726da2e174eb7449a5ad149779a0a6889358d8ed058cd50d191d1f0a74e36"
+      }
+    },
+    {
+      "actual_solid_index": 44,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R05",
+      "source_definition": "SF01_Stake_Socket_R05",
+      "status": "PASS",
+      "volume_difference_mm3": 4.805045250577678e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        5.1514348342607263e-14,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        5.1514348342607263e-14,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 44,
+        "brep_sha256": "5b9720799667c20aaa013605e01ba26815e6660e3c61649b0d276e72967a4e0d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0044_check.json",
+        "validity_record_sha256": "60970543ef892296897416add4709fd915b8950e90e3df5952f7c1ec0cd7389f"
+      }
+    },
+    {
+      "actual_solid_index": 45,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R06",
+      "source_definition": "SF01_Stake_Socket_R06",
+      "status": "PASS",
+      "volume_difference_mm3": 4.813927034774679e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        0.0,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 45,
+        "brep_sha256": "abea865ae548a186ac68819623fa5f8aa5f527317ec7c7a3a9eb57774eb4d55a",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0045_check.json",
+        "validity_record_sha256": "41f6204136ad7cb9af57e6a8ef611d008d4a959336107d185235f52454506c92"
+      }
+    },
+    {
+      "actual_solid_index": 46,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R07",
+      "source_definition": "SF01_Stake_Socket_R07",
+      "status": "PASS",
+      "volume_difference_mm3": 4.938272013532696e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        5.3290705182007514e-14,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        5.684341886080802e-14,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 46,
+        "brep_sha256": "6048b8e5aeee6014b5544a98ffd42530e858f152f0b90f1d572d809914a9bfd4",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0046_check.json",
+        "validity_record_sha256": "7ab279700444c51900f80f445b6b033ae1e7740e8b3567771011f3d77c8a8c13"
+      }
+    },
+    {
+      "actual_solid_index": 47,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R08",
+      "source_definition": "SF01_Stake_Socket_R08",
+      "status": "PASS",
+      "volume_difference_mm3": 4.725109192804666e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        9.947598300641403e-14,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        9.237055564881302e-14,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 47,
+        "brep_sha256": "091c8f6d55583a6b92c3bed279ba845e2de649ca3acd64bb9831c81aa328b232",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0047_check.json",
+        "validity_record_sha256": "cb5e5210794dd6544a5f7733056be0f547e305415ef557c1a44fc5aef606b855"
+      }
+    },
+    {
+      "actual_solid_index": 48,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R09",
+      "source_definition": "SF01_Stake_Socket_R09",
+      "status": "PASS",
+      "volume_difference_mm3": 4.947153797729698e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-13,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        1.4210854715202004e-13,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 48,
+        "brep_sha256": "447fa76bfc4f8d1abb5150dda428fbff2da346e2cf7ad1960edfcfd5a05a6eb3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0048_check.json",
+        "validity_record_sha256": "51e51fb55ebffc26d43c2958f53f52705d34b256b2aeb22c781fe8803d0c53b9"
+      }
+    },
+    {
+      "actual_solid_index": 49,
+      "native_occurrence": "Inst_Asm_SF01_Stake_Socket_R10",
+      "source_definition": "SF01_Stake_Socket_R10",
+      "status": "PASS",
+      "volume_difference_mm3": 4.947153797729698e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.8474111129762605e-13,
+        4.263256414560601e-14,
+        4.405364961712621e-13,
+        1.8474111129762605e-13,
+        1.5987211554602254e-13,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.405364961712621e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 49,
+        "brep_sha256": "16ee14f390e24e274aa64557b62c7fd7942994b2410c584998f46c4c4197a486",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0049_check.json",
+        "validity_record_sha256": "0f15df9e8ed6f875451af0ff6300331a92b03a3748f7729fcf8d0c3d5438183c"
+      }
+    },
+    {
+      "actual_solid_index": 50,
+      "native_occurrence": "Inst_Asm_SF02_Lifting_Lug__1__55",
+      "source_definition": "SF02_Lifting_Lug_-1_-55",
+      "status": "PASS",
+      "volume_difference_mm3": 1.1102230246251565e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        4.064304448547773e-12,
+        4.440892098500626e-13,
+        0.0,
+        4.0394354527961696e-12,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 50,
+        "brep_sha256": "7dde56e4d71f4f9972f7b9ecd2788328d93debe8696bc0598b17a6b46ce3f97b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0050_check.json",
+        "validity_record_sha256": "27353501592f19c5b6666cdba0f19ef222b09dff6863ebd8a97902bc5c1380df"
+      }
+    },
+    {
+      "actual_solid_index": 51,
+      "native_occurrence": "Inst_Asm_SF02_Lifting_Lug__1_55",
+      "source_definition": "SF02_Lifting_Lug_-1_55",
+      "status": "PASS",
+      "volume_difference_mm3": 3.9968028886505635e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        4.064304448547773e-12,
+        4.440892098500626e-13,
+        1.4210854715202004e-14,
+        4.0394354527961696e-12,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.064304448547773e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 51,
+        "brep_sha256": "c62c1d958a5cb0b01831ff6163adf6737ff178c07951ad2f5872a99ffbbcd703",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0051_check.json",
+        "validity_record_sha256": "11b65ddf9677b9cdb476952af0cbc1f09adfbeb08b3a83193bf3841a51d5f7bc"
+      }
+    },
+    {
+      "actual_solid_index": 52,
+      "native_occurrence": "Inst_Asm_SF02_Lifting_Lug_1__55",
+      "source_definition": "SF02_Lifting_Lug_1_-55",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0658141036401503e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        2.1316282072803006e-14,
+        4.440892098500626e-13,
+        0.0,
+        5.3290705182007514e-14,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 52,
+        "brep_sha256": "090c3fb462cdd78891d6cbbc200465e01537d482b5f34a979f7516aff444f8d5",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0052_check.json",
+        "validity_record_sha256": "853675b21a58ed2cfe9ea3edf1c4ac83a9c4154b21a5de6a22127a9eddc6fac1"
+      }
+    },
+    {
+      "actual_solid_index": 53,
+      "native_occurrence": "Inst_Asm_SF02_Lifting_Lug_1_55",
+      "source_definition": "SF02_Lifting_Lug_1_55",
+      "status": "PASS",
+      "volume_difference_mm3": 1.8207657603852567e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        2.1316282072803006e-14,
+        4.440892098500626e-13,
+        1.4210854715202004e-14,
+        4.973799150320701e-14,
+        4.369837824924616e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 53,
+        "brep_sha256": "d12fde5059ae4d31ddc98d8dedb14959829914148e3c2b55d7ea6e9019f92ae2",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0053_check.json",
+        "validity_record_sha256": "00829fecde9092905c58adb0a7e6374a4c12b8cfef0e4862c13df395acf352fc"
+      }
+    },
+    {
+      "actual_solid_index": 54,
+      "native_occurrence": "Inst_Asm_BK01_Air_Reservoir",
+      "source_definition": "BK01_Air_Reservoir",
+      "status": "PASS",
+      "volume_difference_mm3": 2.598115220564523e-05,
+      "volume_tolerance_mm3": 0.00012566568796814823,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 0.0,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 54,
+        "brep_sha256": "be36e948d9f49c3d6d9330e77816fe5c5283e7134d20d84bf82e2b0e5526b645",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0054_check.json",
+        "validity_record_sha256": "3e22f282e5ecfceb0f1e5c9ec4f6dc6dd4ffc3c971ee1beb3f0aeba744db5b0a"
+      }
+    },
+    {
+      "actual_solid_index": 55,
+      "native_occurrence": "Inst_Asm_BK02_Distributor",
+      "source_definition": "BK02_Distributor",
+      "status": "PASS",
+      "volume_difference_mm3": 2.1316282072803006e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 0.0,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 55,
+        "brep_sha256": "c9ecca934b6b5cc74e955ccf1c033453ce710349e9ee479f11895bdc408d29b1",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0055_check.json",
+        "validity_record_sha256": "5f0f708a909b86276167780ca47f721ab8888aab0f0ce8244c4a90c83a2d9591"
+      }
+    },
+    {
+      "actual_solid_index": 56,
+      "native_occurrence": "Inst_Asm_BK03_Main_Air_Pipe",
+      "source_definition": "BK03_Main_Air_Pipe",
+      "status": "PASS",
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        4.440892098500626e-13,
+        0.0,
+        0.0,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 56,
+        "brep_sha256": "8e541ae392187de00a7687cd0efa8586c77c75ef770990a1a1c9c2b242356376",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0056_check.json",
+        "validity_record_sha256": "76c92e76c2a050dac47165bc82164f55ec29d205159204b2db66d57a31f4b523"
+      }
+    },
+    {
+      "actual_solid_index": 57,
+      "native_occurrence": "Inst_Asm_BK04_Reservoir_Pipe",
+      "source_definition": "BK04_Reservoir_Pipe",
+      "status": "PASS",
+      "volume_difference_mm3": 3.517719671108921e-09,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 0.0,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 57,
+        "brep_sha256": "19d806df651a08bd0ecb8dbbba642d948264abe7d303ab08d97bb85e9c0ed374",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0057_check.json",
+        "validity_record_sha256": "69d740442a6ab51f175eae5e7eb4c62af642de171bc967ad4147b9eaa80a2408"
+      }
+    },
+    {
+      "actual_solid_index": 58,
+      "native_occurrence": "Inst_Asm_BK05_End_Cock_A",
+      "source_definition": "BK05_End_Cock_A",
+      "status": "PASS",
+      "volume_difference_mm3": 2.015286790113535e-06,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        4.440892098500626e-13,
+        0.0,
+        0.0,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 58,
+        "brep_sha256": "47fbec2d5a590b8d5281865e4c03b1ff81ddd4f9a3881ca4ab95ae16a868b158",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0058_check.json",
+        "validity_record_sha256": "4b1894cbd3a3b50d253bc77a56967f583bdd5f5677ff762b30a7bba47d060f13"
+      }
+    },
+    {
+      "actual_solid_index": 59,
+      "native_occurrence": "Inst_Asm_BK06_Hung_Air_Hose_A",
+      "source_definition": "BK06_Hung_Air_Hose_A",
+      "status": "PASS",
+      "volume_difference_mm3": 4.4036791102541883e-08,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        4.4231285301066237e-13,
+        0.0,
+        0.0,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 59,
+        "brep_sha256": "91cc3078c7b4709cc9016feeba91f1de277d09c99ffffe6fbe0552cbf0dbfe39",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0059_check.json",
+        "validity_record_sha256": "d9bc4b6a1887c7dbd6dd30621dbc202e3572851a34443239fa3fbbb6a0fdc293"
+      }
+    },
+    {
+      "actual_solid_index": 60,
+      "native_occurrence": "Inst_Asm_BK05_End_Cock_B",
+      "source_definition": "BK05_End_Cock_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.414288940848607e-06,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        4.440892098500626e-13,
+        0.0,
+        0.0,
+        4.405364961712621e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 60,
+        "brep_sha256": "d5a0687b6bfce155fa2b2a04c30f9465428a81df9a52ad8da5144b67d5be06e9",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0060_check.json",
+        "validity_record_sha256": "1b68123fd9f741514a71e3c91e88d0941cadac81602a79f5dd428734a2a43a65"
+      }
+    },
+    {
+      "actual_solid_index": 61,
+      "native_occurrence": "Inst_Asm_BK06_Hung_Air_Hose_B",
+      "source_definition": "BK06_Hung_Air_Hose_B",
+      "status": "PASS",
+      "volume_difference_mm3": 4.4036791102541883e-08,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        4.4231285301066237e-13,
+        0.0,
+        0.0,
+        4.440892098500626e-13
+      ],
+      "maximum_world_bound_difference_mm": 4.440892098500626e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 61,
+        "brep_sha256": "09195fdfb18b28b1c18880879a3f8e3ce48053bac29aa0ea303beeba1f2d0c67",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0061_check.json",
+        "validity_record_sha256": "8d36ec9f853436f165b7ddacff94cbd7eca6c20c8a30f0ed56b63d1d445ec33c"
+      }
+    },
+    {
+      "actual_solid_index": 62,
+      "native_occurrence": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+      "source_definition": "CP01_NEM_Swing_Arm_A",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0976464182022028e-10,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        3.254285729781259e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 3.254285729781259e-11,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 62,
+        "brep_sha256": "4e896587562fe214ac67023a0d4497a5612cdeca3eeec66d1af7862408a29a24",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0062_check.json",
+        "validity_record_sha256": "5525f5859a20d46634d7730620049aad5ec6c89481947605c824853d6842ec80"
+      }
+    },
+    {
+      "actual_solid_index": 63,
+      "native_occurrence": "Inst_Asm_CP02_Coupling_Hanger_A",
+      "source_definition": "CP02_Coupling_Hanger_A",
+      "status": "PASS",
+      "volume_difference_mm3": 6.23856521997368e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.9309887850104133e-13
+      ],
+      "maximum_world_bound_difference_mm": 2.9309887850104133e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 63,
+        "brep_sha256": "82803305793204ecbd324e233391aff45da7ba414b31735140536a3d20e5573b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0063_check.json",
+        "validity_record_sha256": "447cb3bde09c9b6aafc9a032193ba353d0e394d3f9a81f5e6c1ba93523e26dfa"
+      }
+    },
+    {
+      "actual_solid_index": 64,
+      "native_occurrence": "Inst_Asm_CP03_Cosmetic_Drawhook_A",
+      "source_definition": "CP03_Cosmetic_Drawhook_A",
+      "status": "PASS",
+      "volume_difference_mm3": 1.1306802583099795e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        3.268496584496461e-13,
+        0.0,
+        0.0,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.268496584496461e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 64,
+        "brep_sha256": "8e61a210c583f9c9d39ac26e1149ad5145bfc6de2bec31827bcfb3af2afe21f3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0064_check.json",
+        "validity_record_sha256": "8091a1a321098a2145c36ce6161a03a941a517922ba0033760942871dd97c20f"
+      }
+    },
+    {
+      "actual_solid_index": 65,
+      "native_occurrence": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+      "source_definition": "CP01_NEM_Swing_Arm_B",
+      "status": "PASS",
+      "volume_difference_mm3": 9.478640095039736e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        2.5437429940211587e-12,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 2.5437429940211587e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 65,
+        "brep_sha256": "935d3f9175c5416d72a15fc41590be5c86ea9b204eee7343c25d45e82e3b0129",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0065_check.json",
+        "validity_record_sha256": "93c91c89df55b580f134cac77771f609d17506639abadbd96baad407cc46c256"
+      }
+    },
+    {
+      "actual_solid_index": 66,
+      "native_occurrence": "Inst_Asm_CP02_Coupling_Hanger_B",
+      "source_definition": "CP02_Coupling_Hanger_B",
+      "status": "PASS",
+      "volume_difference_mm3": 6.23856521997368e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.9309887850104133e-13
+      ],
+      "maximum_world_bound_difference_mm": 2.9309887850104133e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 66,
+        "brep_sha256": "e2c34506d0f9ec879396727be2117caba3adc911fb8e715355fb26a33c270ae3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0066_check.json",
+        "validity_record_sha256": "9233413a3bf684d7284c16855574f51dec516c14fd7949fb7bb4fe7c07ab768c"
+      }
+    },
+    {
+      "actual_solid_index": 67,
+      "native_occurrence": "Inst_Asm_CP03_Cosmetic_Drawhook_B",
+      "source_definition": "CP03_Cosmetic_Drawhook_B",
+      "status": "PASS",
+      "volume_difference_mm3": 3.679026960856646e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        0.0,
+        0.0,
+        3.268496584496461e-13,
+        0.0,
+        0.0,
+        3.268496584496461e-13
+      ],
+      "maximum_world_bound_difference_mm": 3.268496584496461e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 67,
+        "brep_sha256": "5c045e84639a1f65c9586d37e8512e2997ed2d7a10ca76813db70fc80e70edff",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0067_check.json",
+        "validity_record_sha256": "419d63810f29bae0db9f8fe44534853cd1d60e51d58e608d63a880d1f1555274"
+      }
+    },
+    {
+      "actual_solid_index": 68,
+      "native_occurrence": "Inst_Asm_HW01_Pivot_Washer_A",
+      "source_definition": "HW01_Pivot_Washer_A",
+      "status": "PASS",
+      "volume_difference_mm3": 2.6645352591003757e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 68,
+        "brep_sha256": "7dd8b6203425a2a2c701b668d0fcaabb15afb56cd2b44b13dfb4b113a1577f92",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0068_check.json",
+        "validity_record_sha256": "367e04518ca64ebc72a6f6a33741a65d201a00929c21bcee5499365ff032c118"
+      }
+    },
+    {
+      "actual_solid_index": 69,
+      "native_occurrence": "Inst_Asm_HW02_Pivot_Screw_A",
+      "source_definition": "HW02_Pivot_Screw_A",
+      "status": "PASS",
+      "volume_difference_mm3": 2.2382096176443156e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        0.0,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 69,
+        "brep_sha256": "756aa7b4ce583f8cc5f354cdee32080d2ce4b7a681b861b150af088efc2757ff",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0069_check.json",
+        "validity_record_sha256": "f91921fef2c1d195665163d8d38e1a85d4318e2e6ac42e6134b930df1e6f2daa"
+      }
+    },
+    {
+      "actual_solid_index": 70,
+      "native_occurrence": "Inst_Asm_HW01_Pivot_Washer_B",
+      "source_definition": "HW01_Pivot_Washer_B",
+      "status": "PASS",
+      "volume_difference_mm3": 2.6645352591003757e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 70,
+        "brep_sha256": "14a28f4b07413a8524cc9c1fa340f23b7b5bc2a1f6478d79d78bff15cbe5756c",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0070_check.json",
+        "validity_record_sha256": "7186a6fa588c285951cd1c5aad570c560adeff77c9aadeb4209b49f43472c833"
+      }
+    },
+    {
+      "actual_solid_index": 71,
+      "native_occurrence": "Inst_Asm_HW02_Pivot_Screw_B",
+      "source_definition": "HW02_Pivot_Screw_B",
+      "status": "PASS",
+      "volume_difference_mm3": 2.8421709430404007e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        0.0,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 71,
+        "brep_sha256": "41f5f8b99299e8d5304856a7981e2fc3362be5d6dc2edd5ab8c41d1c40304335",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0071_check.json",
+        "validity_record_sha256": "34800d77d0975a9509a61e33ff4ad1f0dd07031550af6c25a1187a2e3246a159"
+      }
+    },
+    {
+      "actual_solid_index": 72,
+      "native_occurrence": "Inst_AsmA_FBT6_Bolster",
+      "source_definition": "FBT6_Bolster",
+      "status": "PASS",
+      "volume_difference_mm3": 1.1880274541908875e-11,
+      "volume_tolerance_mm3": 0.00045596529485879755,
+      "world_bound_differences_mm": [
+        3.979039320256561e-13,
+        2.211564265053312e-12,
+        0.0,
+        7.489120434911456e-12,
+        2.3643309532417334e-12,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 7.489120434911456e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 72,
+        "brep_sha256": "545f8c2c3e42cfbd729f97be06e61e901267179f7a498de4a73efee5f518832b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0072_check.json",
+        "validity_record_sha256": "4c094eb4ba2a2cfd0624efd96cd5962e9bb4569a0914ce351f9537ca2aed30ff"
+      }
+    },
+    {
+      "actual_solid_index": 73,
+      "native_occurrence": "Inst_AsmB_FBT6_Bolster",
+      "source_definition": "FBT6_Bolster",
+      "status": "PASS",
+      "volume_difference_mm3": 2.2851054382044822e-11,
+      "volume_tolerance_mm3": 0.00045596529485879755,
+      "world_bound_differences_mm": [
+        2.4442670110147446e-12,
+        0.0,
+        0.0,
+        2.2311041902867146e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.4442670110147446e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 73,
+        "brep_sha256": "442246a931fc4d8611e8cb01bf095a80b47ec713091d77ffa1fc5682e3e81bb7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0073_check.json",
+        "validity_record_sha256": "7e81305cd01e48a2dd2d48f6e758e1da489e2c74b96cc7c20e969d20f614b2f9"
+      }
+    },
+    {
+      "actual_solid_index": 74,
+      "native_occurrence": "Inst_AsmA_FBT6_L_BearingCarrier",
+      "source_definition": "FBT6_L_BearingCarrier",
+      "status": "PASS",
+      "volume_difference_mm3": 4.803268893738277e-11,
+      "volume_tolerance_mm3": 0.00037572782958722727,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 74,
+        "brep_sha256": "6e206d8b7053e88e9789c4ab2f16377c36160691848271696416490f73c076f6",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0074_check.json",
+        "validity_record_sha256": "c66e54a5f7488258e1baff7d57e9324eb62a2c0a1078b3ad274fd69d5d62d23d"
+      }
+    },
+    {
+      "actual_solid_index": 75,
+      "native_occurrence": "Inst_AsmB_FBT6_L_BearingCarrier",
+      "source_definition": "FBT6_L_BearingCarrier",
+      "status": "PASS",
+      "volume_difference_mm3": 0.0,
+      "volume_tolerance_mm3": 0.0003757278295872272,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 75,
+        "brep_sha256": "e2f22d5b0ce85adecf62fe3173834a1919e95f84f07d4b00580147bcf4e4a767",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0075_check.json",
+        "validity_record_sha256": "eb5d421a1ee6e4bda6be708323cf68daa2fc188eb5a652c94119a1b5c1dc0292"
+      }
+    },
+    {
+      "actual_solid_index": 76,
+      "native_occurrence": "Inst_AsmA_FBT6_L_Sideframe",
+      "source_definition": "FBT6_L_Sideframe",
+      "status": "PASS",
+      "volume_difference_mm3": 1.6200374375330284e-12,
+      "volume_tolerance_mm3": 0.00015114937004650895,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        0.0,
+        2.149391775674303e-13,
+        4.760636329592671e-13,
+        8.881784197001252e-15,
+        3.552713678800501e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 76,
+        "brep_sha256": "b3cef9fe36f8653175a6c0f304c4b46436e845de813abe6ed3b7a0a8cc3bdf0f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0076_check.json",
+        "validity_record_sha256": "c505db5516ebf8bbc0d68aed3bb81e86cf5ec61c142bc4b6968992e3b5012894"
+      }
+    },
+    {
+      "actual_solid_index": 77,
+      "native_occurrence": "Inst_AsmB_FBT6_L_Sideframe",
+      "source_definition": "FBT6_L_Sideframe",
+      "status": "PASS",
+      "volume_difference_mm3": 1.1084466677857563e-11,
+      "volume_tolerance_mm3": 0.00015114937004650895,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        7.105427357601002e-15,
+        2.149391775674303e-13,
+        4.831690603168681e-13,
+        0.0,
+        3.552713678800501e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 77,
+        "brep_sha256": "14ca361e1fab29168d2396e3c5272287f2aef3b5c689dbf4bacce88cb2bd0ccd",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0077_check.json",
+        "validity_record_sha256": "11fcdca927817072e23a70dc1064f102f28bba8d62fdb1c3cd30a7bdc0106d68"
+      }
+    },
+    {
+      "actual_solid_index": 78,
+      "native_occurrence": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+      "source_definition": "FBT6_LA_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 7.535393109492361e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.689582056016661e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.760636329592671e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 78,
+        "brep_sha256": "c9a95ce0041bd8e50b7be3c862dbcacc2090ee27a98d869f44bff955c19b3341",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0078_check.json",
+        "validity_record_sha256": "5f9199446a9437dca51fcd9608350bd5e62db378321badb3f17d6c4dd15fb4cc"
+      }
+    },
+    {
+      "actual_solid_index": 79,
+      "native_occurrence": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+      "source_definition": "FBT6_LA_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 7.534849615353778e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        0.0,
+        4.689582056016661e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 79,
+        "brep_sha256": "8837e88c9ea0a3b485da45e076aa8ecb28ee311e0eb41bf9ea646fab03cf8bb0",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0079_check.json",
+        "validity_record_sha256": "0039ad4fbae5e73a91db3a6868c6cfdd96cc176c8cc7cce65340eeff06f282ca"
+      }
+    },
+    {
+      "actual_solid_index": 80,
+      "native_occurrence": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+      "source_definition": "FBT6_LA_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 1.4388490399142029e-11,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        3.552713678800501e-15,
+        0.0,
+        4.760636329592671e-13,
+        3.552713678800501e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 80,
+        "brep_sha256": "8832b452167e93cbd18ae35fa9bb1a5cbce37e6c3c364b695bd54e198c10eb3f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0080_check.json",
+        "validity_record_sha256": "d7ab581696c4a7f01ecdb92dda5d7c8a6fa3d24aee7215744cba0118d3938069"
+      }
+    },
+    {
+      "actual_solid_index": 81,
+      "native_occurrence": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+      "source_definition": "FBT6_LA_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 9.521272659185342e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 81,
+        "brep_sha256": "7e1b9516cfacc3c84b377e3f76deeaa8dac80596703b6a22fcdce6209d60a565",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0081_check.json",
+        "validity_record_sha256": "50512b6ac4576912ec032880b8eb240c57eb43aa4b4ff8857ba7e121a231cccc"
+      }
+    },
+    {
+      "actual_solid_index": 82,
+      "native_occurrence": "Inst_AsmA_FBT6_LA_MU23Reference",
+      "source_definition": "FBT6_LA_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0604850331219495e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 82,
+        "brep_sha256": "336ef6bd98c3c49ceb4dc8de8149659f9ebe7852942e461dcd07f246b43a1778",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0082_check.json",
+        "validity_record_sha256": "8ae4b88ce9e13995e2ca8c40125b894bc8ef12096bd975d49555c5095c495644"
+      }
+    },
+    {
+      "actual_solid_index": 83,
+      "native_occurrence": "Inst_AsmB_FBT6_LA_MU23Reference",
+      "source_definition": "FBT6_LA_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0622613899613498e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        0.0,
+        4.760636329592671e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 83,
+        "brep_sha256": "9c0e9f85166f18aa1fd6438ec745821f3fb82b093b0e04a8b2e25411247c4330",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0083_check.json",
+        "validity_record_sha256": "ddbe604b5065694ae629253d5d69cd2d6814e7902a947cbb5abacc30d6db9eb5"
+      }
+    },
+    {
+      "actual_solid_index": 84,
+      "native_occurrence": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+      "source_definition": "FBT6_LB_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 9.68450585503433e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.504840944719035e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 84,
+        "brep_sha256": "716d175400d4cc9b558410e8cdcbdbc2474b29af45a2e56219b1c349fe935197",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0084_check.json",
+        "validity_record_sha256": "40d92803569f229f5c064f4e65742ff2ed65571b870bbb4a98b2f8eb65301f55"
+      }
+    },
+    {
+      "actual_solid_index": 85,
+      "native_occurrence": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+      "source_definition": "FBT6_LB_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 9.683794672810109e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 85,
+        "brep_sha256": "af160c47d94346df9f46e4a4415e153d8c5dea883f770dbf7045a375308f559b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0085_check.json",
+        "validity_record_sha256": "097aa235d050bd5456c46a11d0b0ef315160620e9ec1a557b49904f5d87a0647"
+      }
+    },
+    {
+      "actual_solid_index": 86,
+      "native_occurrence": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+      "source_definition": "FBT6_LB_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 6.892264536872972e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        0.0,
+        0.0,
+        4.519051799434237e-12,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 86,
+        "brep_sha256": "42c038dfd2e59d116a8c5e124f42a30dd1186adaf499f735686657c22b2a01cc",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0086_check.json",
+        "validity_record_sha256": "0cc7bbaaf9ed9e5bd41379423225e978db274c6a5774ac96decf4c26a445cef8"
+      }
+    },
+    {
+      "actual_solid_index": 87,
+      "native_occurrence": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+      "source_definition": "FBT6_LB_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0231815394945443e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 87,
+        "brep_sha256": "4fe70829945465d1d5ceb0d2b9684fe80371632370c5c8fb69bcc042adef03da",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0087_check.json",
+        "validity_record_sha256": "a19cdd75dd7dea3444d0b25938552eabd8487582a9cde16efe46806fa21e8604"
+      }
+    },
+    {
+      "actual_solid_index": 88,
+      "native_occurrence": "Inst_AsmA_FBT6_LB_MU23Reference",
+      "source_definition": "FBT6_LB_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.06314956838105e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 88,
+        "brep_sha256": "bd15bc9ff3eed027cfa5a8704e1199576c3fb8f5a0bc59f227c559eeff3ebb13",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0088_check.json",
+        "validity_record_sha256": "2c35649d1bd9be09a41a13a760ec70b46973fbcf9befa6b14a52012388539196"
+      }
+    },
+    {
+      "actual_solid_index": 89,
+      "native_occurrence": "Inst_AsmB_FBT6_LB_MU23Reference",
+      "source_definition": "FBT6_LB_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.06314956838105e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 89,
+        "brep_sha256": "11c9cb71639b87d32c8cb84e1914da84c9853a88bb8d482e81bfaddd4c3b706f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0089_check.json",
+        "validity_record_sha256": "bd4bcab77e504ca66bea87e344c84bac5a18ddfd8c397e66524c61b5a321d0bb"
+      }
+    },
+    {
+      "actual_solid_index": 90,
+      "native_occurrence": "Inst_AsmA_FBT6_L_Handwheel",
+      "source_definition": "FBT6_L_Handwheel",
+      "status": "PASS",
+      "volume_difference_mm3": 1.7763568394002505e-15,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.504840944719035e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.504840944719035e-12,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.504840944719035e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 90,
+        "brep_sha256": "7427fa851bbcff491dc18efb223e1f87e8e0a21d2375695a752a40795b3dfa6b",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0090_check.json",
+        "validity_record_sha256": "7beab6b89639346717f86d1b6200b79048d78bf700274896d5c447e5408b1efa"
+      }
+    },
+    {
+      "actual_solid_index": 91,
+      "native_occurrence": "Inst_AsmB_FBT6_L_Handwheel",
+      "source_definition": "FBT6_L_Handwheel",
+      "status": "PASS",
+      "volume_difference_mm3": 0.0,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.973799150320701e-13,
+        0.0,
+        0.0,
+        4.973799150320701e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.973799150320701e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 91,
+        "brep_sha256": "6a67e75f3868af438b420639533efac13a103c948ce48dec7a9b5627fc4b699f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0091_check.json",
+        "validity_record_sha256": "9f15ca546b2cc4c96b952001b365811ef18e6dc26a80653b6d5cd2c1d7b3fc75"
+      }
+    },
+    {
+      "actual_solid_index": 92,
+      "native_occurrence": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+      "source_definition": "FBT6_L_CarrierScrew_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0658141036401503e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 92,
+        "brep_sha256": "06abb349eb28070e601ad6f573252b067a5f32e25a7ffa038b917e7b7afc94e7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0092_check.json",
+        "validity_record_sha256": "ad1fc621c4c4bd08d574e780458f1d8941bd8609f5dd877a6e7b23426a133767"
+      }
+    },
+    {
+      "actual_solid_index": 93,
+      "native_occurrence": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+      "source_definition": "FBT6_L_CarrierScrew_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0658141036401503e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 93,
+        "brep_sha256": "5881b07d3b541294d4a68383f30537b0252d8899dd4f3685249101b6770f8358",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0093_check.json",
+        "validity_record_sha256": "062fe1e65303c0eea65d38be9596da4dd235b0124814b5ed6d81d754d7affd80"
+      }
+    },
+    {
+      "actual_solid_index": 94,
+      "native_occurrence": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+      "source_definition": "FBT6_L_CarrierScrew_F",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0658141036401503e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 94,
+        "brep_sha256": "6f79eaf9b4ef5a5df6eb11d488037ca58cef67e276795dadd4ed2541c3d4db0d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0094_check.json",
+        "validity_record_sha256": "58048df0c873630437fa71d01ddfdc6d3b4b415ae271f2d51e188661080bd85e"
+      }
+    },
+    {
+      "actual_solid_index": 95,
+      "native_occurrence": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+      "source_definition": "FBT6_L_CarrierScrew_F",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0658141036401503e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 95,
+        "brep_sha256": "b2e40d7a6dc928f1c2370662be493b6a893b9fc4984a6e45bc9d7b9cc33a9250",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0095_check.json",
+        "validity_record_sha256": "d5a22d3ea50710f74ffbc57275e70a2136f5401634060b9ddffa548e13aca39e"
+      }
+    },
+    {
+      "actual_solid_index": 96,
+      "native_occurrence": "Inst_AsmA_FBT6_R_BearingCarrier",
+      "source_definition": "FBT6_R_BearingCarrier",
+      "status": "PASS",
+      "volume_difference_mm3": 4.7975845518521965e-11,
+      "volume_tolerance_mm3": 0.0003757278295872274,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        7.105427357601002e-15,
+        0.0,
+        4.760636329592671e-13,
+        2.6645352591003757e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 96,
+        "brep_sha256": "0f7d7314ab21208ee22831bcd08b4e8c271b14b2f6a634ff79d1cbdadf977e11",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0096_check.json",
+        "validity_record_sha256": "a51b4555a8097c625a8e48a8ebac0aebbafa9b72a9d3186461f4437a1f13f6d3"
+      }
+    },
+    {
+      "actual_solid_index": 97,
+      "native_occurrence": "Inst_AsmB_FBT6_R_BearingCarrier",
+      "source_definition": "FBT6_R_BearingCarrier",
+      "status": "PASS",
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "volume_tolerance_mm3": 0.0003757278295872273,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        5.329070518200751e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 97,
+        "brep_sha256": "a93f7f25466dc879ff8827fed90528d364bf931477a0627f3adff6d63a884e25",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0097_check.json",
+        "validity_record_sha256": "24b23a048d9afb3944e488e23affbeb1a446592e48223f019177fb8f6f96c508"
+      }
+    },
+    {
+      "actual_solid_index": 98,
+      "native_occurrence": "Inst_AsmA_FBT6_R_Sideframe",
+      "source_definition": "FBT6_R_Sideframe",
+      "status": "PASS",
+      "volume_difference_mm3": 2.8421709430404007e-12,
+      "volume_tolerance_mm3": 0.00015114937004650833,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        8.881784197001252e-15,
+        2.149391775674303e-13,
+        4.760636329592671e-13,
+        0.0,
+        3.552713678800501e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 98,
+        "brep_sha256": "313ab0d137bb2ca0df4e7088ec63b474ad22ef1c50ceb6d75b7c9efdf84e2421",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0098_check.json",
+        "validity_record_sha256": "02aad1952e582a33b9368861344e145631d4621056172750c18a4ea7fea2d534"
+      }
+    },
+    {
+      "actual_solid_index": 99,
+      "native_occurrence": "Inst_AsmB_FBT6_R_Sideframe",
+      "source_definition": "FBT6_R_Sideframe",
+      "status": "PASS",
+      "volume_difference_mm3": 1.4523493518936448e-11,
+      "volume_tolerance_mm3": 0.00015114937004650833,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        2.149391775674303e-13,
+        4.831690603168681e-13,
+        7.105427357601002e-15,
+        3.552713678800501e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 99,
+        "brep_sha256": "4014358db94dd38f153987c8bb534d2aa10eefd63fc7dfe9c31a0bf89780d653",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0099_check.json",
+        "validity_record_sha256": "1a1394682ff1a7656b5fd01ff44336dc39dbafae931631a6cf4fe6e6477c07f1"
+      }
+    },
+    {
+      "actual_solid_index": 100,
+      "native_occurrence": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+      "source_definition": "FBT6_RA_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2614930966492466e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.689582056016661e-13,
+        0.0,
+        0.0,
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 100,
+        "brep_sha256": "77608179949d7aa2752c13c0b5bd99df931357f19a3539848e8bc984f71cbdb7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0100_check.json",
+        "validity_record_sha256": "0aaec213bd91a40a0f21c6ed44f004af8758e99401100051954d87cfd0949e62"
+      }
+    },
+    {
+      "actual_solid_index": 101,
+      "native_occurrence": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+      "source_definition": "FBT6_RA_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 1.261507946992424e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        0.0,
+        4.689582056016661e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 101,
+        "brep_sha256": "5f17db381184e887e603e3461a48bee16068c8b21c3fe029dec7e3d730f2190e",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0101_check.json",
+        "validity_record_sha256": "82ef2d1a104334346eb94379afd52b7a700c68ceb614b7aa91bc9ba581683972"
+      }
+    },
+    {
+      "actual_solid_index": 102,
+      "native_occurrence": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+      "source_definition": "FBT6_RA_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 3.367972567502875e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.760636329592671e-13,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 102,
+        "brep_sha256": "29fccd31c4744826c2ad79e2605d121786ad6e9de4b9a4df3f72e95927f82ec0",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0102_check.json",
+        "validity_record_sha256": "7d1fb6eeb4fb44b136f64a3e7332c634ad5b122f4e7cf1fe2a52a03e86cac9c2"
+      }
+    },
+    {
+      "actual_solid_index": 103,
+      "native_occurrence": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+      "source_definition": "FBT6_RA_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2789769243681803e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 103,
+        "brep_sha256": "e1f16fbc5234de906fe486b963c3227bdfbf6cc8fd25403ef8ee428c837c619d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0103_check.json",
+        "validity_record_sha256": "a1d32b9678bb2d6a533cb754d670f24428d55a40a43022deb86fc44bfd75f49c"
+      }
+    },
+    {
+      "actual_solid_index": 104,
+      "native_occurrence": "Inst_AsmA_FBT6_RA_MU23Reference",
+      "source_definition": "FBT6_RA_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0675904604795505e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.760636329592671e-13,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 104,
+        "brep_sha256": "7decc7530bd30a347c98b13ccfe8c28beb695ed1bb64d7796385a8c47df557b3",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0104_check.json",
+        "validity_record_sha256": "083d59287e09fc57d4ac97c837e7888a5829918604a08d04ac1c134ec98f80b8"
+      }
+    },
+    {
+      "actual_solid_index": 105,
+      "native_occurrence": "Inst_AsmB_FBT6_RA_MU23Reference",
+      "source_definition": "FBT6_RA_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.0622613899613498e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        0.0,
+        0.0,
+        4.760636329592671e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 105,
+        "brep_sha256": "683a7500b33a4643b5a80c2c43424b1b6b35807a1222591aaf4a969af810ce0f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0105_check.json",
+        "validity_record_sha256": "0ea3f840404ee986fdf9894342a9a12b7503d6ee96957f035099435e357bffc8"
+      }
+    },
+    {
+      "actual_solid_index": 106,
+      "native_occurrence": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+      "source_definition": "FBT6_RB_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3816552524303916e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        0.0,
+        0.0,
+        4.504840944719035e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 106,
+        "brep_sha256": "b18e0223805e0a9f624f7e6a533699da48e810f9e6c490a527c58461a485d8a9",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0106_check.json",
+        "validity_record_sha256": "e1c6d7e1b874d7616070c45c027dbacb3c7038fafe63b94a7c936d7b281a9c15"
+      }
+    },
+    {
+      "actual_solid_index": 107,
+      "native_occurrence": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+      "source_definition": "FBT6_RB_AxleboxAndCoils",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3821070155017878e-07,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 107,
+        "brep_sha256": "b5daa723096a4ac28bc149eb3135051443bb0d68ccc1d5db706573d86c0785b9",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0107_check.json",
+        "validity_record_sha256": "d3845823f9494d8b5ce5969f0644db82ef5ea601c24487d0db21b2f5ea1b5e3e"
+      }
+    },
+    {
+      "actual_solid_index": 108,
+      "native_occurrence": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+      "source_definition": "FBT6_RB_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        3.552713678800501e-15,
+        0.0,
+        4.519051799434237e-12,
+        3.552713678800501e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 108,
+        "brep_sha256": "829d07fa85b8fe505bdcc01c5e29ddc00de083b37badf18324418854e28b61e7",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0108_check.json",
+        "validity_record_sha256": "b53016a2e4acb59ee8b3a29b188d9b4d35b74f2e90983ce5e5c1ad646a369ab7"
+      }
+    },
+    {
+      "actual_solid_index": 109,
+      "native_occurrence": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+      "source_definition": "FBT6_RB_DiscAndCalliper",
+      "status": "PASS",
+      "volume_difference_mm3": 1.4210854715202004e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        0.0,
+        4.831690603168681e-13,
+        1.7763568394002505e-15,
+        1.7763568394002505e-15
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 109,
+        "brep_sha256": "68eecf5981a13700a937e2a6cefa16d90829cf6e04ef4a19218ba4e5f76feb07",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0109_check.json",
+        "validity_record_sha256": "efa04e5d00242b5a672a833b7b132a8b107eab40efca52807c3ca7dd056391e2"
+      }
+    },
+    {
+      "actual_solid_index": 110,
+      "native_occurrence": "Inst_AsmA_FBT6_RB_MU23Reference",
+      "source_definition": "FBT6_RB_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.06314956838105e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 110,
+        "brep_sha256": "718ac3fa7a064c2fc03346e438e3e1c5499f6efce11196cd6141981e0c5aec2d",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0110_check.json",
+        "validity_record_sha256": "9ec88de485020d2247b7a943d12dd744b081919270fefe85539693c5d8a6e395"
+      }
+    },
+    {
+      "actual_solid_index": 111,
+      "native_occurrence": "Inst_AsmB_FBT6_RB_MU23Reference",
+      "source_definition": "FBT6_RB_MU23Reference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.06314956838105e-12,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 111,
+        "brep_sha256": "bc84f343f0ed6add0af8a5c1ba04aa6d425d89bd44b26c20fcd378eff8028a25",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0111_check.json",
+        "validity_record_sha256": "c13ea2d8a945579f20baf85163a0094f51bf98c394949ab7d8c5ed2b0e93014f"
+      }
+    },
+    {
+      "actual_solid_index": 112,
+      "native_occurrence": "Inst_AsmA_FBT6_R_Handwheel",
+      "source_definition": "FBT6_R_Handwheel",
+      "status": "PASS",
+      "volume_difference_mm3": 0.0,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        0.0,
+        0.0,
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 112,
+        "brep_sha256": "bd38ec3458a9921767d7f616b10e7bfba3bb8c620e4d367de466469a9655caec",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0112_check.json",
+        "validity_record_sha256": "cbc951d8720db02cd2a4adcc15dc3f8d350af92ea249467f024d7b21461e1b83"
+      }
+    },
+    {
+      "actual_solid_index": 113,
+      "native_occurrence": "Inst_AsmB_FBT6_R_Handwheel",
+      "source_definition": "FBT6_R_Handwheel",
+      "status": "PASS",
+      "volume_difference_mm3": 0.0,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.973799150320701e-13,
+        0.0,
+        0.0,
+        4.973799150320701e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.973799150320701e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 113,
+        "brep_sha256": "d8a5ef2c9aff312c218cdc634df124cceb4d360cfb6d70ca564ae13c9df9814f",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0113_check.json",
+        "validity_record_sha256": "2b4d343610b98f48a03c3bcf6e3e635ae463797f6e74423b5b80e61e207491b5"
+      }
+    },
+    {
+      "actual_solid_index": 114,
+      "native_occurrence": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+      "source_definition": "FBT6_R_CarrierScrew_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2434497875801753e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 114,
+        "brep_sha256": "bbed9549d8a7007eac96d70e26d7bca221ce2be6fb0429a1cdf7731a73cf5daf",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0114_check.json",
+        "validity_record_sha256": "8e69ff5192a5ca7c8c7c991f559847d2d7791175c6e31287bbab808a261833bb"
+      }
+    },
+    {
+      "actual_solid_index": 115,
+      "native_occurrence": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+      "source_definition": "FBT6_R_CarrierScrew_B",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2434497875801753e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 115,
+        "brep_sha256": "1b6dad04f738c13c793bce50308e6a22f03476eb92cdae1fd4b3cc545d931d3c",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0115_check.json",
+        "validity_record_sha256": "dab987e74a4be82bdf543a7e31babf9f52e94070955b11f48613b94d9e12af8a"
+      }
+    },
+    {
+      "actual_solid_index": 116,
+      "native_occurrence": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+      "source_definition": "FBT6_R_CarrierScrew_F",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2434497875801753e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        2.0179413695586845e-12,
+        0.0,
+        1.7763568394002505e-15,
+        2.0179413695586845e-12,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 2.0179413695586845e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 116,
+        "brep_sha256": "99ba05f12c980c2aae6131c1fd3a9f01b0ba6592b0ae5ae45dd06cfa907f4945",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0116_check.json",
+        "validity_record_sha256": "826f592833eed31701b529dc9a87da2eb0b39e1e156e3daa0837530d2fab29f0"
+      }
+    },
+    {
+      "actual_solid_index": 117,
+      "native_occurrence": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+      "source_definition": "FBT6_R_CarrierScrew_F",
+      "status": "PASS",
+      "volume_difference_mm3": 1.2434497875801753e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        1.4210854715202004e-14,
+        0.0,
+        1.7763568394002505e-15,
+        1.4210854715202004e-14,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 1.4210854715202004e-14,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 117,
+        "brep_sha256": "97d015054446d532391b602cb5c1277ed67abae5e7699b196ca9f72f7d4e5362",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0117_check.json",
+        "validity_record_sha256": "5dd3fd0c0438f823a8f7b1adeec7f7997c602a08c13607c6c273606085708395"
+      }
+    },
+    {
+      "actual_solid_index": 118,
+      "native_occurrence": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+      "source_definition": "FBT6_BrakeActuatorAndTransom",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3110864728105298e-05,
+      "volume_tolerance_mm3": 0.00010239785938043279,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0,
+        4.519051799434237e-12,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 118,
+        "brep_sha256": "1dd12d5ff23b8f1b033e8bceb187f3a8ea2b0b3e249fb322a44c4f94d35752ac",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0118_check.json",
+        "validity_record_sha256": "ba024b39e22e4296ca2c8c3e0c9abf82034bbcb69be9e2f09cb8c5a96c8fd616"
+      }
+    },
+    {
+      "actual_solid_index": 119,
+      "native_occurrence": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+      "source_definition": "FBT6_BrakeActuatorAndTransom",
+      "status": "PASS",
+      "volume_difference_mm3": 1.3110868522403507e-05,
+      "volume_tolerance_mm3": 0.00010239785938043277,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        0.0,
+        0.0,
+        4.831690603168681e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 119,
+        "brep_sha256": "2521c5bf26d316d51033fe7841aca7a4b871a0c975993734981a29b93bc50b27",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0119_check.json",
+        "validity_record_sha256": "970e4825c5197baae0c563f0e21c6e9fd34089678275937d4ce5a53ba9dbae54"
+      }
+    },
+    {
+      "actual_solid_index": 120,
+      "native_occurrence": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+      "source_definition": "FBT6_HandbrakeCrossShaft",
+      "status": "PASS",
+      "volume_difference_mm3": 1.4921397450962104e-13,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.504840944719035e-12,
+        3.552713678800501e-15,
+        0.0,
+        4.504840944719035e-12,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.504840944719035e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 120,
+        "brep_sha256": "38c116c9848a4adb02c9ccf85ee53de8077f30cc52f55286e95f43716f6c7643",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0120_check.json",
+        "validity_record_sha256": "523cf74ce76fb7fb652ae6edf23ac7695f660566413ae0fa2385a8bd94c97e62"
+      }
+    },
+    {
+      "actual_solid_index": 121,
+      "native_occurrence": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+      "source_definition": "FBT6_HandbrakeCrossShaft",
+      "status": "PASS",
+      "volume_difference_mm3": 9.592326932761353e-14,
+      "volume_tolerance_mm3": 0.0001,
+      "world_bound_differences_mm": [
+        4.973799150320701e-13,
+        0.0,
+        0.0,
+        4.973799150320701e-13,
+        0.0,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.973799150320701e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 121,
+        "brep_sha256": "d53925be10c941736982882bfb75aa963a63cf0cdfb95ddb7d3a1ab087dab8e8",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0121_check.json",
+        "validity_record_sha256": "6e3e75d611c010e5b7f25f3d5f2feee5fb1a26d04297feb648e7773e080d351a"
+      }
+    },
+    {
+      "actual_solid_index": 122,
+      "native_occurrence": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+      "source_definition": "FBT6_A_DapolWheelsetReference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.9326762412674725e-12,
+      "volume_tolerance_mm3": 0.0007071476390464132,
+      "world_bound_differences_mm": [
+        4.689582056016661e-13,
+        1.1368683772161603e-13,
+        0.0,
+        4.760636329592671e-13,
+        1.1723955140041653e-13,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 122,
+        "brep_sha256": "b7d4f11a9a26b47703ffdb19b91cc82ade01c9037b82c1ebb2c1522ca98d8dcd",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0122_check.json",
+        "validity_record_sha256": "d3ff5e77a10b541741bcc3c41cfdceaae0ec18163934cbba9c47008cf5c34833"
+      }
+    },
+    {
+      "actual_solid_index": 123,
+      "native_occurrence": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+      "source_definition": "FBT6_A_DapolWheelsetReference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.8189894035458565e-12,
+      "volume_tolerance_mm3": 0.0007071476390464131,
+      "world_bound_differences_mm": [
+        4.760636329592671e-13,
+        1.1546319456101628e-13,
+        0.0,
+        4.689582056016661e-13,
+        1.1546319456101628e-13,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.760636329592671e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 123,
+        "brep_sha256": "696a567ce28f333f0d97ef1bf3c8fd47d7385ffbce7ef6423bdc38a0a52df3cd",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0123_check.json",
+        "validity_record_sha256": "b48bca2bfe24f309b4d59fd0aec3b5f456cde5ebd0ea6cce46fec4cbc75b12a0"
+      }
+    },
+    {
+      "actual_solid_index": 124,
+      "native_occurrence": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+      "source_definition": "FBT6_B_DapolWheelsetReference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.8189894035458565e-12,
+      "volume_tolerance_mm3": 0.000707147639046413,
+      "world_bound_differences_mm": [
+        4.519051799434237e-12,
+        1.1368683772161603e-13,
+        0.0,
+        4.519051799434237e-12,
+        1.1013412404281553e-13,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.519051799434237e-12,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 124,
+        "brep_sha256": "60c46dccfb601cfd0621afd0935eb2546398a0864314a81c7759b3f3120410e5",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0124_check.json",
+        "validity_record_sha256": "a54b6fd107368dbb49f0c6818d0c50001926ec0694b93611fc6f42fa8bf948d5"
+      }
+    },
+    {
+      "actual_solid_index": 125,
+      "native_occurrence": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+      "source_definition": "FBT6_B_DapolWheelsetReference",
+      "status": "PASS",
+      "volume_difference_mm3": 1.7053025658242404e-12,
+      "volume_tolerance_mm3": 0.0007071476390464131,
+      "world_bound_differences_mm": [
+        4.831690603168681e-13,
+        1.1191048088221578e-13,
+        0.0,
+        4.831690603168681e-13,
+        1.1191048088221578e-13,
+        0.0
+      ],
+      "maximum_world_bound_difference_mm": 4.831690603168681e-13,
+      "bound_tolerance_mm": 0.001,
+      "metric_candidate_count": 1,
+      "actual_binding": {
+        "index": 125,
+        "brep_sha256": "1a3d576aa69b7ffb1b67e0006180adcec1f252f1e249a6f18d65c637c98c2dad",
+        "validity_record": "records/export_checkpoints/assembly_solids/solid_0125_check.json",
+        "validity_record_sha256": "35329346598e6847e9b071755c753413dfa7d8ec8f51a0a766d4e8507f7a5a25"
+      }
+    }
+  ]
+}

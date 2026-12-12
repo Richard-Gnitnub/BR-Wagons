@@ -1,0 +1,305 @@
+BR 3D MODELLING REFERENCE PACK - R01
+A reusable method for native FreeCAD construction and practical FDM parts
+22 November 2026
+
+00. PURPOSE AND USE
+
+Carry a dependable construction method from one subject to the next, while deriving each subject's shape from its own evidence.
+
+This pack defines how to create or revise detailed, editable FreeCAD models and prepare practical parts for fused deposition modelling (FDM). The method applies to locomotives, rolling stock, buildings, equipment, enclosures and other suitable subjects. It does not require the Class 47, Class 37 or any previous model to be present.
+
+The core method is subject-neutral. The optional railway profile supplies Billy's familiar OO and X1C starting settings. A job brief supplies the actual subject, scale, material, dimensions, features and interfaces. The included small CAD example demonstrates mechanisms; it is not a prototype drawing, production design or universal shape template.
+
+Layer | What it controls
+Core method | Evidence, geometry, editability, assembly, export and verification.
+Application profile | Convenient defaults for a particular scale and manufacturing process.
+Job brief | The requirements and references for the current model.
+Examples and results | Illustrations and checks with explicitly limited scope.
+
+Read the core method, apply an appropriate profile, then complete the brief from the available information. Current explicit user requirements take precedence over pack defaults. Resolve a material conflict with the accepted baseline visibly. Do not import a previous subject's dimensions, part count or feature layout merely because its result looked good.
+
+R01 is a reusable working standard, derived from accepted requirements [S1] and checked against the technical references listed at the end. Requirements in this document are not claims that a particular model has already passed them.
+
+
+01. ESTABLISH THE EVIDENCE AND BASELINE
+
+Know what is being modelled before choosing how to construct it.
+
+- Identify the subject, variant, period or condition, intended use, scale and model units. State the coordinate axes and reference origin.
+- Inventory supplied drawings, photographs, scans, meshes, CAD files, scripts and prior revisions. Check source units, orientation and scale against more than one useful dimension where evidence allows.
+- For revisions, identify the latest delivered file and the latest accepted changes separately. Preserve the original and write a new revision. Read the actual files before claiming that earlier features, corrections or validation are present.
+- Create a short feature inventory: overall envelope; characteristic profiles; openings; surface detail; separate fittings; assembly interfaces; and features that must remain accessible or open.
+- Use measured or authoritative dimensions where available. Reconcile drawing and photographic disagreements, including perspective and variant differences. A reference mesh is evidence, not automatic dimensional authority.
+
+Dimension category | What to record
+Measured or sourced | Value, units, source and the meaning of its endpoints.
+Inferred | Value, supporting comparison and uncertainty relevant to the decision.
+Manufacturing adjustment | Prototype value, model value and the practical reason for the change.
+
+Choose comparison views and critical dimensions before reconstruction. Align the references so a later overlay is meaningful. Set tolerances that reflect source quality and function; do not imply hundredth-millimetre prototype certainty from a photograph.
+
+Carry forward accepted detail and interfaces when they remain appropriate. If new evidence shows that an accepted feature is misplaced, explain the conflict and the proposed correction. Ask only when the unresolved choice materially changes the result and available evidence cannot resolve it.
+
+
+02. BUILD COHERENT PARENT GEOMETRY
+
+Resolve the main shape before the small detail makes it harder to repair.
+
+Reconstruct the defining envelope using suitable native FreeCAD sketches, arcs, curves, extrusions, revolutions, controlled lofts, sweeps and Boolean features. Choose the operation that represents the real shape clearly. No single sequence of primitives or lofts is prescribed for every subject.
+
+- Establish the principal sections, transitions and intentional changes of curvature. Use enough sections to control the shape without introducing unnecessary ripples or unstable dependencies.
+- Construct a complete affected surface when this produces a cleaner and more dependable result than repeated local patches. Use local repairs when the surrounding geometry is already sound.
+- Inspect the envelope in orthographic views and oblique lighting before cutting openings or adding detail. Check the roof or top, underside, ends and both sides where relevant.
+- Add openings, recesses, panel breaks, grilles, ribs, louvres and fittings as named dependent features. Preserve deliberate sharp edges and genuine differences between opposite sides or ends.
+- Separate appearance detail from structural geometry where that improves editing or manufacture. Keep separate inserts and metal fittings distinct when the job requires them.
+
+Imported meshes may remain aligned, labelled and normally hidden for comparison. Converting a mesh into a shape can enable further operations, but does not recover its original construction intent [S7]. Finer display tessellation or extra triangles cannot reconstruct a curve that has already been replaced by flat source faces.
+
+A smooth CAD result is only one part of the standard. A script can generate an attractive curved solid and leave a frozen object. The next section requires that meaningful edits also work in the saved document.
+
+
+03. MAKE THE SAVED MODEL GENUINELY EDITABLE
+
+A useful parameter changes the corresponding geometry through ordinary recompute.
+
+The normal deliverable is a native FCStd model whose printable components regenerate from their saved native features. Construction scripts may create the model. Ordinary edits must not require rerunning an external builder, replacing a mesh or reconstructing the document from scratch. The delivered native document or documented native document set must contain everything needed for ordinary editing, without an external builder or custom Python proxy dependency.
+
+- Give editable controls clear names, units, current values, intended effects and practical operating ranges. Include the dimensions and fits the user is likely to change, rather than promising that every point is freely adjustable.
+- Use constrained sketches, native feature parameters, spreadsheet aliases or suitable native properties with expressions. Drive related dimensions from one appropriate source. Avoid cyclic dependencies and uncontrolled duplicate values [S5].
+- Make wall thickness, relevant openings, joint clearances and assembly controls independent where that reflects the design. Separate manufacturing allowances from prototype dimensions.
+- Choose stable references and sensible feature dependencies. Explain any topology-sensitive or limited-range edits; a model that works at one setting is not proved to support every conceivable variant.
+- Keep reference geometry, construction features, final components, linked arrangements and export meshes clearly distinguishable in the tree.
+
+Do not infer editability solely from an object's class or the presence of a property panel. Part::Feature is also a base class for parametric objects; a frozen shape assigned to a bare feature is different from a native feature with working inputs. Custom scripted objects can be parametric, but requiring their Python proxies is a portability dependency. Any proposed departure from this pack's native, self-contained editing target must be disclosed.
+
+Prove representative behaviour: change a control; recompute; measure the expected change in geometry and dependent parts; restore the baseline; then save, close and reopen. A parameter inventory or successful script execution alone does not pass this check. A native pad is one example of a feature with editable construction controls [S10]; a simple copy is a frozen result [S8].
+
+
+04. DESIGN PARTS FOR MANUFACTURE AND ASSEMBLY
+
+Select divisions, thicknesses and joints for the actual job.
+
+Confirm the manufacturing process, printer, build volume, material, nozzle and layer height in the brief. Use a suitable profile as a starting point. The core standard prescribes no universal wall thickness, clearance, part count or printing orientation.
+
+- Divide the model into useful physical parts around geometry, access, visible seams, print orientation, build volume and assembly. Preserve an established arrangement when it still serves the job; explain consequential changes.
+- Give each part sufficient local thickness for its role. When revising a model, preserve accepted wall reinforcement and structural improvements unless the requested change requires a justified alteration. Prefer inward thickening where practical and check the resulting internal clearances.
+- Design locating faces, tabs, sockets, rebates and other joints with explicit clearance definitions. State whether a clearance is per side, diametral or total; those interpretations are not interchangeable.
+- Place joints and supports to protect visible surfaces. Concealed slopes, including 45-degree slopes where suitable, are design options to verify with the selected process, not a universal promise of support-free printing.
+- Check that thin ribs, fine openings, overhangs and separate fittings survive the intended slicing settings. Keep windows, access points and open undersides open where required.
+- Use small fit coupons when a changed joint or bought component interface needs physical confirmation. Name the hardware and measurement that the coupon is intended to establish.
+
+Define mechanical interfaces by datums, mating geometry, dimensions, clearances and motion envelopes. Reuse a motor, bogie or other common interface only when the new subject needs it. Keep unresolved hardware dimensions identifiable; do not silently turn an assumption into a fixed production feature.
+
+Printability remains a separate question from CAD validity. A watertight solid can still have weak features, inaccessible supports, poor surface orientation or a joint that binds after printing.
+
+
+05. USE ONE COMPONENT DEFINITION ACROSS VIEWS
+
+Assembly and exploded views must remain connected to the parts that will be delivered.
+
+Maintain one authoritative definition for each component. Build assembled and exploded arrangements from linked instances, such as App::Link, so source edits propagate to both. App::Link references its source geometry; it can refer to the same document or another saved document [S6].
+
+- Use a predictable origin, axes and component naming scheme. Describe the placement datums needed to rebuild the assembly.
+- Keep explosion offsets as presentation controls. They must not change the actual part dimensions or manufacturing fits.
+- Prefer same-document links where convenient. If external links are used, deliver and reopen the full dependency set with documented relative locations.
+- Show component identity and assembly order clearly. Export only intended physical parts; exclude reference meshes, duplicate display instances and exploded placement offsets from individual print files.
+- Prove link behaviour during a parameter edit. Check the source and each relevant arrangement; copied solids that look identical at baseline are insufficient evidence.
+
+GUI inspection and headless geometry checks answer different questions. Data properties are available without the GUI, whereas View properties require it [S9]. Report separately whether display properties, visibility, colours and the saved opening view were actually inspected.
+
+
+06. DIAGNOSE GEOMETRY, DISPLAY AND EXPORT SEPARATELY
+
+Choose the correction that matches the fault.
+
+Fault | Evidence to examine | Appropriate correction
+Underlying geometry | Native sections or source faces are wrong; a feature is misplaced; the silhouette is incorrect. | Reconstruct or reposition the affected geometry from the references.
+Display tessellation | Native geometry is sound, but its FreeCAD representation looks coarse. | Reduce relevant display deviation and angular settings, then inspect again.
+Export tessellation | Native geometry is sound, but the delivered mesh approximates curves poorly. | Remesh the native solids with explicit export settings and inspect the actual files.
+
+FreeCAD's View Deviation is a percentage related to object size. Angular Deflection is a separate angular control. Smaller values generally produce finer tessellation. The display setting is not an absolute millimetre tolerance [S2].
+
+Generate deliverable meshes explicitly from the final native geometry with stated linear and angular deflection. Disable relative deviation when an absolute linear target is intended [S3]. In MeshPart.meshFromShape, convert degrees to radians explicitly; this matches the Standard mesher GUI's conversion [S4].
+
+The relevant application profile supplies starting settings. Refine the components that show a material benefit. Preserve intended edges and openings, and consider file size and response time. Finite mesh faces will always approximate curved surfaces; the objective is fidelity appropriate to the job, not an impossible claim of an infinitely smooth mesh.
+
+Inspect and reimport the actual STL and geometry-only 3MF files. Do not assume every export route inherits the viewport settings. Record the final meshing settings and triangle counts. A requested deflection is a meshing target, not an independently measured surface-error bound and not a printer accuracy claim.
+
+
+07. VERIFY THE DELIVERED BEHAVIOUR
+
+Use enough evidence to resolve the actual risks, then finish the job.
+
+Check | Useful evidence
+Reference fidelity | Principal dimensions, selected sections and matching views against the job's sources.
+Feature preservation | Inventory comparison, including accepted changes on all relevant sides or ends.
+Geometry | Valid intended solids, connectivity, volume and checks of critical thin regions.
+Assembly | Mating datums, joint allowances, collision checks and required motion clearance.
+Editing | Representative input changes with measured expected downstream changes; baseline restored.
+Reopening | Saved file reopened and recomputed with dependencies available.
+Exports | Actual delivered meshes and STEP geometry inspected for size, orientation, connectivity and fidelity.
+Slicing | Named slicer and profile, warnings and relevant layer previews of actual exported parts.
+Physical trial | Printed or assembled samples with material, settings and measurements, when performed.
+
+Choose representative parameter tests before execution. Include a geometric control and an interface or thickness control when those are important. Stay within stated useful ranges; inspect the expected effect rather than recording only that recompute returned without an error.
+
+Measure critical wall regions directly or with an appropriate analysis tool and state coverage. A few spot checks do not establish a global minimum wall thickness. Similarly, sampled geometry comparisons are sampled results unless a complete error analysis was performed.
+
+Use these statuses in the validation record: PASS, FAIL, NOT RUN and NOT APPLICABLE. Include the method, evidence and reason where needed. A missing slicer, unavailable reference or absent physical print is NOT RUN, not PASS. Explain whether the result meets the requested delivery scope.
+
+Record the actual FreeCAD and relevant exporter/slicer versions used. Test the finished deliverables, including a clean reopen. Retest only what a correction could affect or what a required delivery check needs. Stop optional checks after the stated risks and acceptance criteria have been resolved.
+
+
+08. DELIVER, EXPLAIN AND RETAIN THE METHOD
+
+The next person should be able to edit, manufacture and understand the result.
+
+- Provide the native FCStd master with organised features, documented controls and connected views appropriate to the job.
+- Provide clearly named meshes for the intended physical components, with model units and orientation stated. Supply STEP geometry and geometry-only 3MF layouts when useful or requested.
+- Preserve the actual construction scripts or macros, dependencies and execution order. State the tested invocation. Separate build-time requirements from ordinary editing requirements.
+- Include the completed brief, parameter inventory, source/provenance notes, validation record and concise illustrated editing and assembly guidance.
+- Identify inferred geometry, unverified interfaces and physical trials still needed. State what changed, why, what was checked and any material limitations.
+
+For this standard the FCStd is the editable master. STEP is a geometry-exchange output; STL and 3MF meshes are manufacturing representations. Those outputs do not, by themselves, demonstrate that the native feature history or parameter dependencies have been retained.
+
+Proceed autonomously through ordinary reconstruction, corrections, export and proportionate verification. Use the user's established permissions. Ask only when a consequential ambiguity or missing essential reference cannot be resolved. Do not create repetitive approval gates or unlimited validation loops.
+
+Update this pack when a useful, demonstrated lesson changes the method. Record the reason and version. Keep a single current revision in active project sources and archive superseded versions separately. Model-specific dimensions stay with their job; transferable lessons belong in the method.
+
+
+09. OPTIONAL PROFILE: FINE-DETAIL RAILWAY MODELS
+
+Familiar defaults for Billy's railway work; replace them when the job requires different settings.
+
+Setting | Starting value or rule
+Scale and units | OO, 1:76.2; model dimensions in millimetres.
+Printer | Bambu Lab X1C.
+Fine-detail process | 0.2 mm nozzle and 0.08 mm layers.
+Material | Specify for the job; do not infer it from nozzle or layer height.
+Walls and joints | Set from geometry, function, process and available fit evidence.
+Part count | Choose for the job; preserve a useful existing split when revising.
+Mechanical interface | Reuse the project's agreed motor/bogie interface only where applicable.
+
+Application | Linear setting | Angular setting
+Final FreeCAD display | 0.01% View Deviation | 5 degrees
+Standard final mesh | 0.01 mm absolute deflection | 5 degrees
+Selective finer mesh | 0.005 mm absolute deflection | 2 degrees
+
+These meshing values are proposed project starting settings [S1], not official FreeCAD or Bambu recommendations and not results measured on every model. Use relative deviation disabled for the absolute mesh targets. Apply the finer option where inspection shows useful improvement; adapt the settings for a different scale or manufacturing requirement.
+
+Typical inspection areas include curved roofs and noses, cab and doorway transitions, grilles, panel recesses, thin underframe details and separate fittings. This list is illustrative. Identify the characteristic shapes and details of the actual subject; retain genuine differences between sides and ends.
+
+Use the source object rather than an assembled or exploded display copy for physical-part export. Scripts using the standard MeshPart mesher should use math.radians(5) for the 5-degree profile and math.radians(2) for the finer option [S4].
+
+
+10. A SHORT BRIEF FOR EACH JOB
+
+The standard carries the method. The brief carries the subject.
+
+Field | Enter or establish
+Subject | Name, variant, period/condition and intended use.
+Work type | New reconstruction, revision, repair or interface adaptation.
+Baseline | Actual file/revision and accepted changes, if applicable.
+References | Files and source roles; known disagreements or gaps.
+Scale and datums | Scale, model units, axes, origin and principal dimensions.
+Manufacture | Process, printer, material, nozzle/layer settings and build limits.
+Critical features | Shapes, openings, details and asymmetries that define success.
+Interfaces | Bought parts, mating dimensions, motion and clearance conventions.
+Editable controls | Required parameters, intended effects and useful ranges.
+Deliverables | Native master, parts, exchange files, scripts and guidance.
+Acceptance | Specific checks and physical trials required or still outstanding.
+
+Complete the brief from supplied evidence and established preferences. Leave consequential unknowns clearly marked. Do not demand a fully completed form before useful work starts; the form is a compact record of the job, not a new approval process.
+
+For an existing model, add the requested change, the features and interfaces to preserve, and the comparison that will demonstrate success. Preserve accepted improvements but allow a better underlying construction when the task authorises it.
+
+For a new model, use its own sources to establish the shape. A previous successful model can illustrate an operation, naming convention or check without becoming a geometric authority for this subject.
+
+
+11. PROVENANCE, SCOPE AND ONGOING USE
+
+Keep instructions, examples and verified results distinguishable.
+
+R01 extracts the reusable requirements from the edited prompt supplied in this conversation [S1]. It removes the Class 47 dependency, the Class 37025 identity, a mandatory fourteen-part arrangement and subject-specific defect locations. It retains the underlying disciplines and puts railway/printer defaults in an optional profile.
+
+The historical Class 47 and Class 37 CAD projects were not reopened or newly certified when drafting this pack. Their previously discussed success motivated the method. The included small generic example has its own separately recorded tests and limitations; it is the only new CAD demonstration packaged with R01.
+
+The technical references below were consulted on 22 November 2026. Several are official FreeCAD-maintained documentation pages in an archived repository. They establish the cited concepts; record and verify the actual installed runtime used for each job rather than assuming compatibility from a documentation date.
+
+Add the main text source to the project's sources and use the supplied short project instruction. The PDF is a readable companion generated from the same canonical content. Keep individual job briefs and their evidence alongside the method. Projects can hold reference material and instructions [S11]; adding files provides context, not a guarantee that a model has been built, tested or permanently remembered.
+
+The current chat's file tools can create the pack, but do not establish that it has been attached to a project's source list. Check that the chosen sources appear in the project before relying on them in a future chat.
+
+
+12. THE INCLUDED NATIVE EXAMPLE
+
+Native curved housing: independent method demonstrator
+CAD and mesh checks passed; slicing and physical fit untested.
+
+This newly built, generic two-part enclosure makes the construction method inspectable without any Class 37 or Class 47 file. Five fully constrained sketches use real circular arcs; native extrusions, cuts and a fusion create a hollow housing and removable locating-lip cover. Four App::Links share the two component definitions between assembled and exploded presentations.
+A spreadsheet drives the geometry. Wall thickness was changed from 1.5 to 1.8 mm and aperture width from 14 to 18 mm, separately. Actual geometry changed, all linked shapes followed, and baseline values and volumes restored successfully. The saved model reopened and recomputed successfully in FreeCAD 1.0.0.
+This is a bounded method example, not a prototype model or a print-qualified part. No slicer or physical test was available. Saved GUI properties were verified in the FCStd, but OpenGL visual inspection was unavailable. The accompanying image renders the delivered STL geometry with a CPU z-buffer.
+
+Native components | 2 valid single solids
+Sketches | 5 fully constrained
+Shared presentations | 4 App::Links, 2 component definitions
+Wall edit | 1.5 to 1.8 mm: PASS
+Aperture edit | 14 to 18 mm; final housing loses 42 mm^3: PASS
+Edit restoration | PASS
+Reopen and recompute | PASS
+Baseline interference | 0 mm^3
+STL export | 0.01 mm absolute; 5 degrees; Relative=False
+STL readback | 620 / 896 facets; both watertight
+Saved display settings | 0.01% deviation; 5 degrees
+Runtime tested | FreeCAD 1.0.0
+Slicing and physical print | NOT PERFORMED
+Actual maximum mesh deviation | NOT MEASURED
+
+Example files: examples/native_curved_enclosure/. Its generated/validation_record.json contains the detailed results. Read that record and the supplied build source before extending its claims.
+The example proves only its recorded checks in the stated runtime; it does not validate another model, a printer/material profile or a physical fit.
+
+TECHNICAL AND METHOD REFERENCES
+Consulted: 22 November 2026
+
+[S1] User-approved modelling requirements
+The edited Class 37025 reconstruction prompt and tessellation addition supplied in this conversation, 22 November 2026. These are requirements and preferences, not a fresh audit of a historical CAD model.
+
+[S2] FreeCAD: Part Feature
+View Deviation, angular deflection and size-dependent display tessellation.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Part_Feature.md
+
+[S3] FreeCAD: Mesh from Shape
+Explicit meshing and the difference between absolute and relative surface deviation.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Mesh_FromPartShape.md
+
+[S4] FreeCAD source: Tessellation.cpp
+The Standard mesher GUI converts angular input to radians for MeshPart.meshFromShape.
+https://github.com/FreeCAD/FreeCAD/blob/main/src/Mod/MeshPart/Gui/Tessellation.cpp
+
+[S5] FreeCAD: Expressions
+Expressions, spreadsheet aliases, units and dependencies.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Expressions.md
+
+[S6] FreeCAD: Std LinkMake
+App::Link references the source object's shape and can be used for repeated component instances.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Std_LinkMake.md
+
+[S7] FreeCAD: Part ShapeFromMesh
+Mesh conversion creates a shape; it does not recover a designed feature history.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Part_ShapeFromMesh.md
+
+[S8] FreeCAD: Part SimpleCopy
+A simple copy is a non-parametric copy of a result.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Part_SimpleCopy.md
+
+[S9] FreeCAD: Property editor
+Data properties and GUI-dependent View properties are different forms of evidence.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Property_editor.md
+
+[S10] FreeCAD: PartDesign Pad
+A native sketch-based feature exposes construction parameters.
+https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/PartDesign_Pad.md
+
+[S11] OpenAI: Projects in ChatGPT
+Projects support reference files and project instructions. Consult the current interface for available controls.
+https://help.openai.com/en/articles/10169521-projects-in-chatgpt

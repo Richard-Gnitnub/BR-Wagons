@@ -1,0 +1,161 @@
+REGENERATING BR BBA R01
+
+Tested native runtime: FreeCAD 1.0.0, Linux, ordinary built-in Part, Sketcher,
+Spreadsheet, Mesh and MeshPart modules. Geometry requires no external font,
+internet access, imported mesh, custom FeaturePython proxy or donor project.
+
+Extract the entire ZIP. Do not regenerate into the only copy of the baseline.
+Use a new output directory. Run the following from the extracted delivery folder
+on a Linux system with FreeCAD's Python library. Replace the example absolute
+path with the new working directory; keep it distinct from the delivery folder:
+
+  bba_work=/absolute/path/BBA_regenerated
+  mkdir -p "$bba_work/source"
+  cp -a source/. "$bba_work/source/"
+  /usr/bin/python3 source/build_bba.py --output "$bba_work"
+
+Copy source before verification: the native orchestrator starts its worker
+scripts from the target project's source directory. The builder alone creates
+the native model and inventories, but does not copy that source directory.
+
+The script adds /usr/lib/freecad/lib if FreeCAD cannot already be imported.
+On another installation, put its FreeCAD library directory on PYTHONPATH, or
+run the module from FreeCAD's own Python console with source/ on sys.path.
+The native FCStd itself needs none of those setup steps for normal editing.
+
+Example in the FreeCAD Python console, adjusting paths for your system and
+copying the source for subsequent worker-based checks:
+
+  import sys, shutil
+  from pathlib import Path
+  bba_source = Path('/absolute/path/BR_BBA_R01/source')
+  bba_work = Path('/absolute/path/BBA_regenerated')
+  shutil.copytree(bba_source, bba_work / 'source', dirs_exist_ok=True)
+  sys.path.insert(0, str(bba_source))
+  import build_bba
+  build_bba.build(str(bba_work))
+
+Build outputs: native FCStd; component and parameter inventories; build record;
+metal-mesh cutting template. Carry the evidence and supporting documentation
+alongside a regenerated master when distributing it, preserving their stated
+historical scopes. Do not overwrite the newly generated inventories with older
+ones or label old measured reports as checks of a new file. The builder reconstructs
+geometry; it does not manufacture a missing historical photograph or retest
+physical parts.
+
+Further shell commands, still run from the extracted delivery folder with the
+same bba_work variable. Each target names the newly generated project:
+
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/configure_view.py "$bba_work/BR_BBA_R01.FCStd"
+  /usr/bin/python3 source/verify_native.py --root "$bba_work" --parameters --intersections
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/export_bba.py --root "$bba_work"
+  /usr/bin/python3 source/verify_exports.py --root "$bba_work"
+  /usr/bin/python3 source/verify_assembly_occurrences.py --root "$bba_work"
+  /usr/bin/python3 source/curve_assessment.py --project "$bba_work"
+
+The occurrence check uses the completed export-readback checkpoints to match
+each actual assembled STEP solid to its native occurrence by volume and world
+bounds. It does not replace the separate native and STEP shape-validity checks.
+
+The fresh curve command checks the main native file. Without --vba-donor it
+does not re-read the original VBA model, so that optional peer comparison is
+NOT RUN. The published result also has a complete, smaller replay path using
+the packaged verification inputs and four native VBA buffer extracts. Run this
+separate replay from the extracted delivery folder against its unchanged
+delivered project (the dot target), not an unprepared new output directory:
+
+  /usr/bin/python3 source/verify_curve_amendment.py --project .
+  /usr/bin/python3 source/finish_curve_assessment.py --project .
+
+The first proves unchanged moving/buffer geometry and articulation controls,
+verifies that revised fixed headstocks only lose material within sweep scope,
+and freshly excludes the two relocated hoses from continuous-angle and service
+envelopes. It does not claim that all fixed material is identical. The second
+verifies the frozen checkpoint and reference-extract hashes,
+then repeats the 24 buffer scenarios. It needs no scratch directory or external
+donor file. Pass --vba-donor /absolute/path/to/VBA_R01.FCStd when you also want
+to revalidate the original donor bytes against the recorded extraction hash.
+
+The separate conditional No.17 assessment uses only the four delivered BBA
+buffer BREP members saved in the FCStd archive and the four supplied VBA
+BREP extracts. This command also targets the extracted delivered project:
+
+  /usr/bin/python3 source/assess_kadee_gap.py --project .
+
+It repeats the additional 14.22 mm buffer-gap scenarios and writes
+records/kadee_17_gap_assessment.json plus its readable findings. It preserves
+the established curve report and the native master. The gap depends on the
+unmeasured coupling-shoulder seating assumption; geometric results do not
+certify an actual Kadee installation or physical running.
+
+verification_inputs/curve_checked/ contains the exact measured sweep input,
+matching manifest, executed-source archive and checkpoint. That input includes
+the corrected headstock depth, ends and buffer bases. The final hidden flange
+relief and hose-route changes are covered by the targeted amendment, so the
+snapshot is not byte-identical to the final production model. These files are
+verification evidence; print and edit the main master. Their README explains
+the scope and hash checks. Replay is not a fresh measurement of modified geometry.
+Use the current source scripts and renew the affected checks for new work.
+
+Native verification uses separate FreeCAD workers bound to the same saved
+master. The baseline worker measures native geometry, applies eight combined
+dimensional changes, measures their effects and restores the baseline. That
+eight-change trial document is not the later save/reopen checking copy.
+
+The presentation-trial worker applies a smaller BufferProjection/CouplingFit
+geometry and interface trial, measures the source and assembled/exploded links,
+and restores those values. It then challenges presentation placements and
+checks that source BRep bytes stay identical. It saves the actual edited native
+copy and exits. A fresh restoration worker checks the saved file, measured
+checkpoint, manifest and checker hashes, opens that edited state and verifies
+its canonical spreadsheet contents. It restores the presentation controls,
+saves/closes/reopens its own restored copy, and checks the original geometric
+metrics, source volumes, parameter contents and full probed placements.
+Another worker checks static assembly intersections. The delivery master is
+never replaced. Detailed checks can take several minutes.
+
+The delivered phase-one evidence includes a transparent correction of the
+presentation-volume baseline. All 108 immediate before/during source signatures
+were identical; two volume differences came from the earlier geometry trial.
+The original failed checkpoint and executed checker remain preserved, alongside
+native Boolean comparisons of those coils. A separate reassessment authenticates
+that evidence and the exact edited native; the restoration worker then completed
+the actual restore/save/reopen sequence. See Verification_Method_and_Limits.txt
+and records/native_presentation_trial_reassessment.json. The genuine old executed
+checker hash is retained. No completed trial was relabelled as a new execution.
+
+Earlier interrupted attempts retain their raw checker and checkpoint under
+records/verification_attempts. Their completed partial measurements and failed
+process status remain explicit; they do not by themselves establish a complete
+final acceptance. The normal command above runs all required stages afresh.
+The normal edited handoff copy is transient and is removed after complete
+verification. For the delivered reassessment, its exact 4.6 MB edited native is
+also retained under records/verification_attempts/presentation_volume_diagnostic
+as evidence, not production CAD. The supplied normal workflow recreates a fresh
+trial from the main master. Optional --reuse-completed-stages accepts only exact
+completed records bound to current native, manifest and executed checker hashes.
+
+Configure display metadata before verifying or exporting a regenerated model,
+then keep that saved input fixed so the records share its exact file hash.
+configure_view writes ordinary FreeCAD GUI material/display/camera metadata.
+It preserves the verified native archive payload byte for byte. It does not
+prove an interactive OpenGL opening; that check remains NOT RUN in the delivered
+headless environment. Separate views come from actual native BRep tessellation.
+
+The export script uses absolute linear deflection 0.01 mm and angular deflection
+5 degrees, with 0.005 mm / 5 degrees for coil packs. These are requested meshing
+targets, not an independently measured maximum error or printer accuracy claim.
+It reuses mesh resources for repeated 3MF parts. It does not repair native or
+mesh geometry. Check export_verification.json before using revised exports.
+
+Render/report dependencies are separate from native CAD: Blender for model
+images; Pillow and NumPy for composition; ReportLab for PDF; standard system
+sans-serif fonts. See source/render_bba.py --help and source/generate_reports.py.
+Lettering source/lettering.py creates editable SVG paths without a runtime font
+dependency in the finished artwork. Native geometry does not depend on it.
+
+When changing source, preserve the delivered R01 folder. Use another revision
+folder, document the reason, rerun affected dimensional/clearance checks and
+regenerate exports. Keep prototype dimensions, inferred detail and manufacturing
+allowances separately identified. Test fit changes on coupons before making a
+complete replacement wagon.

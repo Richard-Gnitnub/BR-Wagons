@@ -1,0 +1,1647 @@
+{
+  "status": "PASS",
+  "completion_status": "COMPLETE",
+  "completed_view_count": 14,
+  "standard_view_count": 14,
+  "native_model_file": "BR_BBA_R01.FCStd",
+  "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "native_model_unchanged_by_renderer": true,
+  "component_manifest_sha256": "f64e83c9255e13f146990bbebe857db628135f7853c86d76ac83a0aa80499fb8",
+  "FreeCAD_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "source_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+  "method": "Native BRep source definitions tessellated once; exact saved App::Link placements; Blender CPU render. No generated imagery or photo-derived mesh.",
+  "source_script_hash_scope": "Current caption-composition and audit program. Each view independently records the SHA-256 and retained snapshot of the program that actually rendered it; earlier executions are not relabelled.",
+  "executed_render_programs": [
+    {
+      "sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "snapshot": "source/render_bba.py",
+      "views": [
+        "end_a",
+        "end_b",
+        "underframe",
+        "underframe_detail",
+        "frame_without_deck",
+        "bogie_detail",
+        "bogie_exploded",
+        "prototype_angle_1980"
+      ]
+    },
+    {
+      "sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "snapshot": "source/render_versions/render_bba_44051a0.py",
+      "views": [
+        "assembled",
+        "low_three_quarter",
+        "exploded",
+        "side_l",
+        "side_r",
+        "top"
+      ]
+    }
+  ],
+  "camera_framing_policy": "Horizontal sensor fit matches the framing calculation for both portrait and landscape views. Retained AUTO landscape views keep their original executed-code hash; portrait end views were rerendered. Every final raw silhouette must leave at least two pixels at every image edge.",
+  "mesh_cache_format": "per-definition-v2",
+  "mesh_cache_validation": "Each per-definition compressed topology file is SHA-256 checked before Blender import; stored vertex and triangle counts are checked. The storage change does not alter tessellation or geometry.",
+  "tessellation_scope": "0.01 mm absolute / 7.5 degree targets for presentation renders only; manufacturing export settings are separate. Relative deviation disabled. Actual maximum mesh-to-surface deviation was not independently measured.",
+  "geometric_scope": "Rendered parts are exactly the saved definitions. Angle-limited normal interpolation affects shading only. No bevel, smoothing subdivision, deformation, mesh repair or fabricated surface detail.",
+  "engine": {
+    "Blender_version": "4.3.2",
+    "engine": "Cycles CPU",
+    "denoising": false,
+    "normal_interpolation": "Angle-limited normal interpolation; sharp edges at 30 degrees; vertices unchanged",
+    "mesh_repair": false,
+    "geometry_bevels_or_subdivision": false,
+    "decals_or_lettering": false,
+    "lighting": "Neutral area lights and world fill; grey background composited afterwards",
+    "display_colours": "Illustrative dark frame and restrained red ends; no paint-match assertion"
+  },
+  "definitions": [
+    {
+      "id": "UF01_Open_Structural_Core",
+      "vertices": 4224,
+      "triangles": 8528,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF02_Solebar_LA",
+      "vertices": 96,
+      "triangles": 188,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF02_Solebar_LB",
+      "vertices": 96,
+      "triangles": 188,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF02_Solebar_RA",
+      "vertices": 96,
+      "triangles": 188,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF02_Solebar_RB",
+      "vertices": 96,
+      "triangles": 188,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF03_Headstock_A",
+      "vertices": 585,
+      "triangles": 1194,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF03_Headstock_B",
+      "vertices": 585,
+      "triangles": 1194,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF04_Pivot_Bush_A",
+      "vertices": 576,
+      "triangles": 1152,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "UF04_Pivot_Bush_B",
+      "vertices": 576,
+      "triangles": 1152,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "Deck_Comb_01",
+      "vertices": 173596,
+      "triangles": 350928,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "Deck_Comb_02",
+      "vertices": 173596,
+      "triangles": 350928,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "Deck_Comb_03",
+      "vertices": 173596,
+      "triangles": 350928,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "Deck_Comb_04",
+      "vertices": 159131,
+      "triangles": 321686,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "REF_Deck_Mesh_01",
+      "vertices": 11048,
+      "triangles": 27612,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "REF_Deck_Mesh_02",
+      "vertices": 11048,
+      "triangles": 27612,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "REF_Deck_Mesh_03",
+      "vertices": 11048,
+      "triangles": 27612,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "REF_Deck_Mesh_04",
+      "vertices": 11048,
+      "triangles": 27612,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN01_End_Frame_A",
+      "vertices": 640,
+      "triangles": 1284,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN02_Handrail_A",
+      "vertices": 499,
+      "triangles": 994,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN03_Access_Step_A",
+      "vertices": 1746,
+      "triangles": 3524,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN04_Lamp_Bracket_A",
+      "vertices": 16,
+      "triangles": 28,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BC01_Buffer_AL",
+      "vertices": 1930,
+      "triangles": 3856,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BC01_Buffer_AR",
+      "vertices": 1930,
+      "triangles": 3856,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN01_End_Frame_B",
+      "vertices": 640,
+      "triangles": 1284,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN02_Handrail_B",
+      "vertices": 504,
+      "triangles": 1004,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN03_Access_Step_B",
+      "vertices": 1746,
+      "triangles": 3524,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "EN04_Lamp_Bracket_B",
+      "vertices": 16,
+      "triangles": 28,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BC01_Buffer_BL",
+      "vertices": 1930,
+      "triangles": 3856,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BC01_Buffer_BR",
+      "vertices": 1930,
+      "triangles": 3856,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L01",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L02",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L03",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L04",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L05",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L06",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L07",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L08",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L09",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_L10",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R01",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R02",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R03",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R04",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R05",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R06",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R07",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R08",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R09",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF01_Stake_Socket_R10",
+      "vertices": 200,
+      "triangles": 400,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF02_Lifting_Lug_-1_-55",
+      "vertices": 204,
+      "triangles": 408,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF02_Lifting_Lug_-1_55",
+      "vertices": 204,
+      "triangles": 408,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF02_Lifting_Lug_1_-55",
+      "vertices": 204,
+      "triangles": 408,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "SF02_Lifting_Lug_1_55",
+      "vertices": 204,
+      "triangles": 408,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK01_Air_Reservoir",
+      "vertices": 12645,
+      "triangles": 25286,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK02_Distributor",
+      "vertices": 981,
+      "triangles": 1958,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK03_Main_Air_Pipe",
+      "vertices": 192,
+      "triangles": 380,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK04_Reservoir_Pipe",
+      "vertices": 1705,
+      "triangles": 3406,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK05_End_Cock_A",
+      "vertices": 408,
+      "triangles": 812,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK06_Hung_Air_Hose_A",
+      "vertices": 1127,
+      "triangles": 2250,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK05_End_Cock_B",
+      "vertices": 408,
+      "triangles": 812,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "BK06_Hung_Air_Hose_B",
+      "vertices": 1127,
+      "triangles": 2250,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP01_NEM_Swing_Arm_A",
+      "vertices": 432,
+      "triangles": 872,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP02_Coupling_Hanger_A",
+      "vertices": 392,
+      "triangles": 784,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP03_Cosmetic_Drawhook_A",
+      "vertices": 9388,
+      "triangles": 18776,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP01_NEM_Swing_Arm_B",
+      "vertices": 431,
+      "triangles": 870,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP02_Coupling_Hanger_B",
+      "vertices": 392,
+      "triangles": 784,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "CP03_Cosmetic_Drawhook_B",
+      "vertices": 8795,
+      "triangles": 17590,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "HW01_Pivot_Washer_A",
+      "vertices": 384,
+      "triangles": 768,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "HW02_Pivot_Screw_A",
+      "vertices": 390,
+      "triangles": 776,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "HW01_Pivot_Washer_B",
+      "vertices": 384,
+      "triangles": 768,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "HW02_Pivot_Screw_B",
+      "vertices": 390,
+      "triangles": 776,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_Bolster",
+      "vertices": 1600,
+      "triangles": 3216,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_L_BearingCarrier",
+      "vertices": 2176,
+      "triangles": 4364,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_L_Sideframe",
+      "vertices": 1696,
+      "triangles": 3388,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LA_AxleboxAndCoils",
+      "vertices": 60053,
+      "triangles": 120142,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LA_DiscAndCalliper",
+      "vertices": 1985,
+      "triangles": 3970,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LA_MU23Reference",
+      "vertices": 781,
+      "triangles": 1558,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LB_AxleboxAndCoils",
+      "vertices": 60073,
+      "triangles": 120182,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LB_DiscAndCalliper",
+      "vertices": 1985,
+      "triangles": 3970,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_LB_MU23Reference",
+      "vertices": 781,
+      "triangles": 1558,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_L_Handwheel",
+      "vertices": 576,
+      "triangles": 1152,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_L_CarrierScrew_B",
+      "vertices": 384,
+      "triangles": 764,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_L_CarrierScrew_F",
+      "vertices": 384,
+      "triangles": 764,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_R_BearingCarrier",
+      "vertices": 2176,
+      "triangles": 4364,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_R_Sideframe",
+      "vertices": 1694,
+      "triangles": 3384,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RA_AxleboxAndCoils",
+      "vertices": 59389,
+      "triangles": 118806,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RA_DiscAndCalliper",
+      "vertices": 1985,
+      "triangles": 3970,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RA_MU23Reference",
+      "vertices": 781,
+      "triangles": 1558,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RB_AxleboxAndCoils",
+      "vertices": 59414,
+      "triangles": 118856,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RB_DiscAndCalliper",
+      "vertices": 1985,
+      "triangles": 3970,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_RB_MU23Reference",
+      "vertices": 781,
+      "triangles": 1558,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_R_Handwheel",
+      "vertices": 576,
+      "triangles": 1152,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_R_CarrierScrew_B",
+      "vertices": 384,
+      "triangles": 764,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_R_CarrierScrew_F",
+      "vertices": 384,
+      "triangles": 764,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_BrakeActuatorAndTransom",
+      "vertices": 498,
+      "triangles": 996,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_HandbrakeCrossShaft",
+      "vertices": 192,
+      "triangles": 380,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_A_DapolWheelsetReference",
+      "vertices": 1946,
+      "triangles": 3888,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    },
+    {
+      "id": "FBT6_B_DapolWheelsetReference",
+      "vertices": 1946,
+      "triangles": 3888,
+      "linear_deflection_mm": 0.01,
+      "angular_deflection_degrees": 7.5
+    }
+  ],
+  "saved_link_transform_check": "PASS",
+  "max_native_link_bounds_difference_mm": 0.0,
+  "views": [
+    {
+      "name": "assembled",
+      "role": "assembled",
+      "camera": [
+        1.25,
+        -3.5,
+        1.55
+      ],
+      "size": [
+        2400,
+        1100
+      ],
+      "title": "BR BBA R01 | assembled native geometry",
+      "caption": "Unloaded original-family reconstruction. 910570 is a working identity; its 1987\u201389 condition remains unverified.",
+      "source": "BR-BB001B-I2;CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 234.68247985839844,
+      "target_mm": [
+        -0.1290646642446518,
+        0.36138105392456055,
+        16.93368911743164
+      ],
+      "raw_pixels": [
+        2400,
+        1100
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "06e4720214d1010e2b94635b7e4342c8229432a768995ec01884204c70ea2e3b",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        213,
+        2292,
+        863
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 213,
+        "right": 108,
+        "bottom": 237
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/assembled.png",
+      "sha256": "d8db3a3399366a4209be65251e45fe6ab60be02980efcb2501d00795b9a27108",
+      "delivered_pixels": [
+        2400,
+        1297
+      ]
+    },
+    {
+      "name": "low_three_quarter",
+      "role": "assembled",
+      "camera": [
+        1.65,
+        -4.4,
+        0.7
+      ],
+      "size": [
+        2400,
+        950
+      ],
+      "title": "BR BBA R01 | low three-quarter inspection",
+      "caption": "Lower viewpoint shows the wheelsets, FBT6A sideframes and solebar depth changes. No claim of a calibrated photographic overlay.",
+      "source": "CRAIG-BB001B-1999;BARTLETT-910570-1980",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 233.86265563964844,
+      "target_mm": [
+        -0.020071521401405334,
+        0.05352397635579109,
+        16.39733123779297
+      ],
+      "raw_pixels": [
+        2400,
+        950
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "76fe92b382ba28483b7f21cba79f0bf3ed30f1cff71237366bd5e1ad3f190dea",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        234,
+        2292,
+        706
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 234,
+        "right": 108,
+        "bottom": 244
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/low_three_quarter.png",
+      "sha256": "6a67e33231b372470ebc036cc52172fd2da84c6a89d58d660a529d1a779933cd",
+      "delivered_pixels": [
+        2400,
+        1147
+      ]
+    },
+    {
+      "name": "exploded",
+      "role": "exploded",
+      "camera": [
+        1.15,
+        -3.2,
+        1.8
+      ],
+      "size": [
+        2400,
+        1450
+      ],
+      "title": "BR BBA R01 | exploded assembly",
+      "caption": "Saved linked component definitions; explosion changes placements only. Physical printing, fit and running NOT RUN.",
+      "source": "MODEL-ENGINEERING-R01",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 284.43316650390625,
+      "target_mm": [
+        0.6191104650497437,
+        -1.722743034362793,
+        2.875593423843384
+      ],
+      "raw_pixels": [
+        2400,
+        1450
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "3870f92832b0ed74b3144a9eba1be7754d2fd9f1e9f0513e90967cdaffd282f3",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        217,
+        2292,
+        1232
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 217,
+        "right": 108,
+        "bottom": 218
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/exploded.png",
+      "sha256": "e5d622e284f544f9e5f0c3db7c51cf4c0a6f760c1e4394196a5b861033a45d2b",
+      "delivered_pixels": [
+        2400,
+        1647
+      ]
+    },
+    {
+      "name": "side_l",
+      "role": "assembled",
+      "camera": [
+        0,
+        -1,
+        0
+      ],
+      "size": [
+        2400,
+        760
+      ],
+      "title": "Side L | orthographic geometry",
+      "caption": "Native outline; model Side L does not establish photographed handedness. No unconfirmed lettering has been applied.",
+      "source": "CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 237.9002685546875,
+      "target_mm": [
+        0.0,
+        -1.9532730196735598e-13,
+        16.01358413696289
+      ],
+      "raw_pixels": [
+        2400,
+        760
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "4561a0d11bed3de5ba13ef08f214828d282278fd17be58ed01cfb85ff378de4a",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        211,
+        2292,
+        549
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 211,
+        "right": 108,
+        "bottom": 211
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/side_l.png",
+      "sha256": "7e12d1e0c94fdf1e4e57487c8091439c37ab5e37fbfa8b8856f7233667ad1f2c",
+      "delivered_pixels": [
+        2400,
+        957
+      ]
+    },
+    {
+      "name": "side_r",
+      "role": "assembled",
+      "camera": [
+        0,
+        1,
+        0
+      ],
+      "size": [
+        2400,
+        760
+      ],
+      "title": "Side R | orthographic geometry",
+      "caption": "Opposite-side frame and equipment. Unverified side markings remain absent.",
+      "source": "CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 237.9002685546875,
+      "target_mm": [
+        -6.791146915929858e-07,
+        1.2031670690131058e-13,
+        16.01358413696289
+      ],
+      "raw_pixels": [
+        2400,
+        760
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "35bacb72139985ef5d1d1511cbfee1a09d95391f59ad1f79c6a9625f74772cb6",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        211,
+        2292,
+        549
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 211,
+        "right": 108,
+        "bottom": 211
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/side_r.png",
+      "sha256": "af466abff97c69f9458eed8c95f6e093e7247bf1c79162c3301addb8e1f60a01",
+      "delivered_pixels": [
+        2400,
+        957
+      ]
+    },
+    {
+      "name": "end_a",
+      "role": "assembled",
+      "camera": [
+        -1,
+        0,
+        0
+      ],
+      "size": [
+        1300,
+        1450
+      ],
+      "title": "End A | negative X end",
+      "caption": "Four-upright structure and separate fittings; detailed selected-wagon end condition remains qualified.",
+      "source": "CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 38.038063049316406,
+      "target_mm": [
+        -4.835902864134059e-14,
+        -2.8683189157163724e-10,
+        16.01358413696289
+      ],
+      "raw_pixels": [
+        1300,
+        1450
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "dc9aa3927642c9e75611852ae831c8ca6284f836d4ce1bd91198a5b5ae82759b",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        58,
+        154,
+        1242,
+        1296
+      ],
+      "image_edge_margins_px": {
+        "left": 58,
+        "top": 154,
+        "right": 58,
+        "bottom": 154
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/end_a.png",
+      "sha256": "156af9f6f4152887ba730469c2782111e0df4a8e714421fbfa19b444678cdb3d",
+      "delivered_pixels": [
+        1300,
+        1610
+      ]
+    },
+    {
+      "name": "end_b",
+      "role": "assembled",
+      "camera": [
+        1,
+        0,
+        0
+      ],
+      "size": [
+        1300,
+        1450
+      ],
+      "title": "End B | positive X end",
+      "caption": "Independent end components and clear centre opening. No invented end markings.",
+      "source": "CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 38.038063049316406,
+      "target_mm": [
+        4.8333949689838285e-14,
+        2.8683189157163724e-10,
+        16.01358413696289
+      ],
+      "raw_pixels": [
+        1300,
+        1450
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "d504b314cb016d4c40725c57610075e1c2b8807e56ecf5dee35acaaa14c1474e",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        58,
+        154,
+        1242,
+        1296
+      ],
+      "image_edge_margins_px": {
+        "left": 58,
+        "top": 154,
+        "right": 58,
+        "bottom": 154
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/end_b.png",
+      "sha256": "dab2d950a4074d3a5f1e152530412dc943576d28ff7707ff37c7904401a451a1",
+      "delivered_pixels": [
+        1300,
+        1610
+      ]
+    },
+    {
+      "name": "top",
+      "role": "assembled",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "size": [
+        2400,
+        800
+      ],
+      "title": "Deck | orthographic top view",
+      "caption": "47 perforated transverse ribs and separate indicative metal mesh. Exact mesh stock and rib section remain provisional.",
+      "source": "CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 237.9002685546875,
+      "target_mm": [
+        0.0,
+        0.0,
+        16.013582229614258
+      ],
+      "raw_pixels": [
+        2400,
+        800
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "42db7e2c934dba33abbce95092d414f7f3ac966771402a001a9af4b7ce3477b0",
+      "executed_script_sha256": "44051a041a4b281c934a0059ba470917c21d1c24db59d7fbf0bce9cdf7142739",
+      "executed_script_snapshot": "source/render_versions/render_bba_44051a0.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "Recorded after execution from the unchanged source whose SHA-256 was already bound in the interim provenance.",
+      "camera_sensor_fit": "AUTO",
+      "silhouette_bounds_px": [
+        108,
+        224,
+        2292,
+        576
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 224,
+        "right": 108,
+        "bottom": 224
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/top.png",
+      "sha256": "189c1a4a6065df5cce1a1a26d3fe4ae53a9e801cbe9b189b84500842ad0a793c",
+      "delivered_pixels": [
+        2400,
+        997
+      ]
+    },
+    {
+      "name": "underframe",
+      "role": "assembled",
+      "camera": [
+        0,
+        0,
+        -1
+      ],
+      "size": [
+        2400,
+        900
+      ],
+      "title": "Underframe | orthographic underside",
+      "caption": "Actual saved geometry. Inner structure, equipment brackets and some pipe routes are disclosed reconstructions.",
+      "source": "CRAIG-BB001B-1999;MODEL-ENGINEERING-R01",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 237.9002685546875,
+      "target_mm": [
+        1.9071815415827587e-07,
+        -1.5545660403404327e-07,
+        16.013582229614258
+      ],
+      "raw_pixels": [
+        2400,
+        900
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "cd8fc2ed713102941214e7a1267f70cb04b1954371a4d41cdbe26d6cbac866ac",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        108,
+        274,
+        2292,
+        626
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 274,
+        "right": 108,
+        "bottom": 274
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/underframe.png",
+      "sha256": "586bbddde740f8e5cd8cfc3c72d92c40338629eb73476c19ec5513c0375a74f2",
+      "delivered_pixels": [
+        2400,
+        1097
+      ]
+    },
+    {
+      "name": "underframe_detail",
+      "role": "assembled",
+      "camera": [
+        1,
+        -3,
+        -1.8
+      ],
+      "size": [
+        2400,
+        1150
+      ],
+      "title": "Underframe | service-access inspection",
+      "caption": "Underside angle showing removable bogies, carriers, pivot retention and brake equipment; physical service trial NOT RUN.",
+      "source": "MODEL-ENGINEERING-R01",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 235.69760131835938,
+      "target_mm": [
+        0.19580577313899994,
+        -0.5874170064926147,
+        17.10139274597168
+      ],
+      "raw_pixels": [
+        2400,
+        1150
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "a7a2cd628beed88c97eb49cb28ea211ef60b91d4734bdcbf52108abb0acbbdf9",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        108,
+        208,
+        2292,
+        916
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 208,
+        "right": 108,
+        "bottom": 234
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/underframe_detail.png",
+      "sha256": "edb328019a50de3e8753f9b0b26143e2ea60f8d037049d7dd1a9cd2b4424e396",
+      "delivered_pixels": [
+        2400,
+        1347
+      ]
+    },
+    {
+      "name": "frame_without_deck",
+      "role": "assembled",
+      "camera": [
+        1.1,
+        -3,
+        2
+      ],
+      "size": [
+        2400,
+        1000
+      ],
+      "filter": "frame",
+      "title": "Open structural frame | deck and ends hidden",
+      "caption": "Inspection presentation only: deck and end assemblies hidden, with source geometry and placements unchanged.",
+      "source": "CRAIG-BB001B-1999;MODEL-ENGINEERING-R01",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 109,
+      "ortho_scale_mm": 234.25128173828125,
+      "target_mm": [
+        -0.1758226603269577,
+        0.479515939950943,
+        10.04609489440918
+      ],
+      "raw_pixels": [
+        2400,
+        1000
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "a991d2aa8621e84ca0eeb215173b8c021358549c2f4026f4323442f56afe0a39",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        108,
+        163,
+        2292,
+        808
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 163,
+        "right": 108,
+        "bottom": 192
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/frame_without_deck.png",
+      "sha256": "f82d396c89897c9f41cb89f2f3de401cc6c5495c7a67338f42fdcecdb2b7dbae",
+      "delivered_pixels": [
+        2400,
+        1197
+      ]
+    },
+    {
+      "name": "bogie_detail",
+      "role": "assembled",
+      "camera": [
+        1.2,
+        -2.5,
+        1.3
+      ],
+      "size": [
+        1800,
+        1300
+      ],
+      "filter": "bogie_b",
+      "title": "FBT6A | independent engineering assembly",
+      "caption": "New native geometry: cosmetic coils/disc brakes and replaceable functional carriers. Detailed prototype dimensions remain qualified.",
+      "source": "BR-BB001B-I2;CRAIG-BB001B-1999",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 27,
+      "ortho_scale_mm": 60.477046966552734,
+      "target_mm": [
+        73.760986328125,
+        0.09428966790437698,
+        7.043336868286133
+      ],
+      "raw_pixels": [
+        1800,
+        1300
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "02f56f0e3e2f1b40b53ecb708d1edac535e3737718d17c2284c90011e1be0245",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        81,
+        227,
+        1719,
+        1024
+      ],
+      "image_edge_margins_px": {
+        "left": 81,
+        "top": 227,
+        "right": 81,
+        "bottom": 276
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/bogie_detail.png",
+      "sha256": "8345e692813314e6498d8eefc097796e3b91af95b986104a779fd9d2ebcb7ae1",
+      "delivered_pixels": [
+        1800,
+        1460
+      ]
+    },
+    {
+      "name": "bogie_exploded",
+      "role": "bogie_exploded",
+      "camera": [
+        1,
+        -2.4,
+        1.3
+      ],
+      "size": [
+        1900,
+        1500
+      ],
+      "title": "FBT6A | exploded linked components",
+      "caption": "Saved source-linked explosion; bought wheels, bearings and screws are reference envelopes. Physical fit NOT RUN.",
+      "source": "MODEL-ENGINEERING-R01",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 27,
+      "ortho_scale_mm": 108.10551452636719,
+      "target_mm": [
+        6.898964881896973,
+        0.47748565673828125,
+        6.649616718292236
+      ],
+      "raw_pixels": [
+        1900,
+        1500
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "ad2be96dab5d5bd7afaaa22d22cc74e8df7f55c14a31502e66e7cba03d6e854b",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        93,
+        163,
+        1815,
+        1351
+      ],
+      "image_edge_margins_px": {
+        "left": 93,
+        "top": 163,
+        "right": 85,
+        "bottom": 149
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/bogie_exploded.png",
+      "sha256": "c09b9c66a6b27d9c232dd1299a5eb4ecd8ace240175161032576144c1b5e4d39",
+      "delivered_pixels": [
+        1900,
+        1663
+      ]
+    },
+    {
+      "name": "prototype_angle_1980",
+      "role": "assembled",
+      "camera": [
+        1.8,
+        -4.4,
+        1.15
+      ],
+      "size": [
+        2400,
+        900
+      ],
+      "title": "Approximate comparison angle | 1980 reference",
+      "caption": "Compare with Paul Bartlett, 910570, Ebbw Junction, 9 September 1980. Approximate angle only; no calibrated photo overlay.",
+      "source": "BARTLETT-910570-1980",
+      "projection": "orthographic",
+      "camera_sensor_fit": "HORIZONTAL",
+      "calibrated_photo_overlay": false,
+      "native_instance_count": 125,
+      "ortho_scale_mm": 232.16796875,
+      "target_mm": [
+        -0.05678747594356537,
+        0.13881422579288483,
+        16.633583068847656
+      ],
+      "raw_pixels": [
+        2400,
+        900
+      ],
+      "samples": 96,
+      "cpu_threads": 4,
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "raw_image_sha256": "00da6991e2f1d9532d3cb71455d46b7c47ae7782ced79e6e8ca4babae114a041",
+      "executed_script_sha256": "3f0bc50b1dfc85178c191f372bcf0227b23bd16c7b5aa40700de2cad3c62a265",
+      "executed_script_snapshot": "source/render_bba.py",
+      "executed_script_original_path": "source/render_bba.py",
+      "execution_hash_capture": "SHA-256 captured at process entry before rendering.",
+      "silhouette_bounds_px": [
+        108,
+        162,
+        2292,
+        723
+      ],
+      "image_edge_margins_px": {
+        "left": 108,
+        "top": 162,
+        "right": 108,
+        "bottom": 177
+      },
+      "silhouette_margin_check": "PASS",
+      "delivered_file": "views/prototype_angle_1980.png",
+      "sha256": "98cd58a2150aa8bb152c5c2701be0b9dbde962cce63d988c565f25522838a4cc",
+      "delivered_pixels": [
+        2400,
+        1097
+      ]
+    }
+  ],
+  "physical_tests": "NOT RUN",
+  "historical_1987_89_individual_acceptance": "FAIL \u2014 selected-period identity/condition evidence missing",
+  "comparison_policy": "Source photographs/drawings are linked in the source register, never embedded. Perspective resemblance is approximate; no view is a calibrated photographic overlay.",
+  "delivered_image_checks": [
+    {
+      "file": "views/assembled.png",
+      "sha256": "d8db3a3399366a4209be65251e45fe6ab60be02980efcb2501d00795b9a27108",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/low_three_quarter.png",
+      "sha256": "6a67e33231b372470ebc036cc52172fd2da84c6a89d58d660a529d1a779933cd",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/exploded.png",
+      "sha256": "e5d622e284f544f9e5f0c3db7c51cf4c0a6f760c1e4394196a5b861033a45d2b",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/side_l.png",
+      "sha256": "7e12d1e0c94fdf1e4e57487c8091439c37ab5e37fbfa8b8856f7233667ad1f2c",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/side_r.png",
+      "sha256": "af466abff97c69f9458eed8c95f6e093e7247bf1c79162c3301addb8e1f60a01",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/end_a.png",
+      "sha256": "156af9f6f4152887ba730469c2782111e0df4a8e714421fbfa19b444678cdb3d",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/end_b.png",
+      "sha256": "dab2d950a4074d3a5f1e152530412dc943576d28ff7707ff37c7904401a451a1",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/top.png",
+      "sha256": "189c1a4a6065df5cce1a1a26d3fe4ae53a9e801cbe9b189b84500842ad0a793c",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/underframe.png",
+      "sha256": "586bbddde740f8e5cd8cfc3c72d92c40338629eb73476c19ec5513c0375a74f2",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/underframe_detail.png",
+      "sha256": "edb328019a50de3e8753f9b0b26143e2ea60f8d037049d7dd1a9cd2b4424e396",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/frame_without_deck.png",
+      "sha256": "f82d396c89897c9f41cb89f2f3de401cc6c5495c7a67338f42fdcecdb2b7dbae",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/bogie_detail.png",
+      "sha256": "8345e692813314e6498d8eefc097796e3b91af95b986104a779fd9d2ebcb7ae1",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/bogie_exploded.png",
+      "sha256": "c09b9c66a6b27d9c232dd1299a5eb4ecd8ace240175161032576144c1b5e4d39",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    },
+    {
+      "file": "views/prototype_angle_1980.png",
+      "sha256": "98cd58a2150aa8bb152c5c2701be0b9dbde962cce63d988c565f25522838a4cc",
+      "native_model_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "status": "PASS"
+    }
+  ],
+  "final_render_audit_utc": "2026-11-27T19:45:50Z"
+}

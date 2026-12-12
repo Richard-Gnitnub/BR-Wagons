@@ -1,0 +1,82 @@
+{
+  "radii_mm": [
+    505,
+    572,
+    600,
+    900,
+    1200
+  ],
+  "reverse_transition_lengths_mm": [
+    0,
+    50,
+    168
+  ],
+  "junction_sample_step_mm": 5,
+  "buffer_margin_mm": 0.25,
+  "vehicles": {
+    "BDA": {
+      "name": "BR BDA R01",
+      "length": 221.6482939632546,
+      "headstocks": 208,
+      "span": 160,
+      "bogie_wheelbase": 23.62204724409449,
+      "width": 34.750761154855645,
+      "buffer_spacing": 22.49343832020997,
+      "buffer_half_width": 2.9986876640419946,
+      "buffer_height": 13.910761154855642,
+      "coupling_pivot_setback": 6.324146981627294,
+      "coupling_yaw_limit": 35.0,
+      "bogie_yaw_limit": 12.0
+    },
+    "BAA": {
+      "name": "BR BAA R01",
+      "length": 173.66141732283464,
+      "headstocks": 160.0,
+      "span": 104.98687664041995,
+      "bogie_wheelbase": 26.25,
+      "width": 32.4,
+      "buffer_spacing": 22.664041994750654,
+      "buffer_half_width": 3.0,
+      "buffer_height": 13.832020997375327,
+      "coupling_pivot_setback": 10.330708661417319,
+      "coupling_yaw_limit": 30.0,
+      "bogie_yaw_limit": 8.0
+    },
+    "BBA": {
+      "name": "BR BBA R01",
+      "length": 216.2729658792651,
+      "span": 146.01049868766404,
+      "buffer_spacing": 22.664041994750654,
+      "buffer_half_width": 3.0500000000000007,
+      "headstocks": 200.0,
+      "bogie_wheelbase": 26.246719160104988,
+      "width": 34.580052493438316,
+      "buffer_height": 13.832020997375327,
+      "coupling_pivot_setback": 9.93648293963254,
+      "coupling_yaw_limit": 15.0,
+      "bogie_yaw_limit": 7.0
+    }
+  },
+  "nominal_effective_reaches_mm": {
+    "BDA": 13.909999999999997,
+    "BAA": 13.5,
+    "BBA": 17.04648293963254
+  },
+  "drawbar_trial_reach_offsets_mm": {
+    "Nominal No.17 arrangement": 0.0,
+    "Equivalent paired reach shortened by 1.5 mm": -1.5,
+    "Equivalent paired reach lengthened by 1.5 mm": 1.5
+  },
+  "sources": {
+    "BDA": "BR Book 320 Part 1, p.92, 80 tonne GLW steel carrying wagon BD006C Issue 1, plus the saved model readback. Drawing buffer projection 520 mm, face diameter 457 mm, pitch 1,714 mm and height 1,060 mm. The stock model arm axis is at |x|104.50 mm and mouth at |x|111.30 mm, extending 0.476 mm beyond the nominal buffer plane. CAD mouth setting may be varied about 1.5 mm each way. The trial adjustment is the combined pair reach change. Actual maximum fixed-plan detail width is 34.751 mm; use that measured model width for the swept envelope.",
+    "BAA": "BR BAA R01 released records/running_inputs.json and native_running.json. Native master SHA-256 958a3f0dc5a43e277e0065cab4537003a6103d636f80868f4f08672a17d09bac. Nominal shoulder seating assumed in that release.",
+    "BBA": "BR BBA R01 delivered records/bba_curve_reference/reference.json and kadee_17_gap_assessment.json, with pivot/articulation values from the later BAA donor comparison. Saved master SHA-256 dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995. Nominal shoulder seating assumed in that release.",
+    "buffer_faces": "All drawn BDA and donor buffer faces are round in these referenced CAD variants. Millimetre heights are sufficiently similar for physical-overlap review based on horizontal projections.",
+    "hornby_R609": "https://uk.hornby.com/products/double-curve-3rd-radius-r609",
+    "hornby_R8262": "https://uk.hornby.com/products/double-curve-4th-radius-r8262",
+    "hornby_R600": "https://uk.hornby.com/products/straight-track-r600",
+    "kadee_17": "https://kadee.com/17-ho-scale-nem-362-european-style-couplers-short-7-11mm-280-inch-932",
+    "MOROP_NEM_362": "https://www.morop.eu/images/NEM_register/NEM_E/nem362_en_2004.pdf",
+    "BDA_works_drawing": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part1Issue.pdf#page=92"
+  }
+}

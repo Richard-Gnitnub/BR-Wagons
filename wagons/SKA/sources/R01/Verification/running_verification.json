@@ -1,0 +1,5443 @@
+{
+  "status": "PASS",
+  "physical_trials": "NOT RUN",
+  "checks": [
+    {
+      "name": "Straight gaps and yaw",
+      "status": "PASS"
+    },
+    {
+      "name": "SKA\u2013SKA closed-form yaw and buffer gap",
+      "status": "PASS"
+    },
+    {
+      "name": "Immediate reversal refinement",
+      "status": "PASS",
+      "screening_step_mm": 0.5,
+      "reported_step_mm": 0.25,
+      "maximum_absolute_margin_or_angle_change": 9e-05
+    },
+    {
+      "name": "Pair, radius, route and reach coverage",
+      "status": "PASS",
+      "nominal_curve_cases": 30,
+      "total_cases_including_straights_and_reach_variants": 99
+    }
+  ],
+  "method": "Rigid chord poses solving support and articulated pulling-face distances. Projected buffer registration at mean buffer axis height; conservative axial gap uses complete projected face radii. Conservative rectangular body ends. Signed margins use the common coupler axis. Uniform reversal sampling, no easing spiral or interposed straight.",
+  "limits": [
+    "Ideal pivots and effective reach describe geometric demand. Coupler-head compatibility, engagement, slack, height tolerances and centring forces require the installed hardware.",
+    "The screening reserve is 0.50 mm. Stock geometry requires separate checks for cushioning, flange guidance, ride, track tolerance, gradients and turnouts.",
+    "A CANDIDATE result identifies a tested digital trial configuration. Establish an operating radius with physical trials."
+  ],
+  "screening_margin_mm": 0.5,
+  "sources": {
+    "SPA": {
+      "native_master_sha256": "c8ccf385ea514bd70ee6b80444c250650df4e2b2186fd5860524b512d660f95d",
+      "running_inputs_sha256": "f98b9dc734c9f9ec8892496c484455585cb09ae1efa2daa86003ead90bdcb808",
+      "native_datums_sha256": "9afddaa966e722faec34f20e3e2032b2a457855d8d2527c6fc64698236863547"
+    },
+    "SDA": {
+      "native_master_sha256": "eefbcad7fc20e04062f01256ce6bad86e5f93c4cf4df99b63663ee7008694d02",
+      "running_inputs_sha256": "1320c760231dc7f95d0ca322dff1a2e1d43f8e0a138ecbe6edc459add00a16d9",
+      "native_datums_sha256": "a4c065d3c9acbfed6841d83aa17d8e7d044ee4dcb6f787615217ec0399bb1e40"
+    },
+    "SDA method": {
+      "original_solver_sha256": "cf2d80f875ccf5edef7b53ddcc868750d575893a66ab7c8054ac97cf92f6533a",
+      "original_cad_audit_sha256": "4e42a418cae0fd7eb2415e0b51889ca122ba519922080e5dfbfd151449f86fd5"
+    },
+    "SKA": {
+      "native_master_sha256": "3e8eaa47468459a3f8ccd871c6b21cadbe558169d727dfa23b93da73f5f5951f",
+      "native_running_datums_sha256": "ced3e04bbe6a4abf1cecb64a8eed36457716847201c6580d242342670be57ec4",
+      "native_manifest_sha256": "78689bc5dc0aa82c38c60389dfe501e1619b2ad2ae8787feca5bba641020b07b",
+      "measured_plan_envelopes_mm": {
+        "empty": {
+          "half_length_mm": 69.4895538057745,
+          "half_length_governing_part": "FixedEndA",
+          "half_width_mm": 16.76,
+          "half_width_governing_part": "FixedEndA"
+        },
+        "loaded": {
+          "half_length_mm": 69.4895538057745,
+          "half_length_governing_part": "FixedEndA",
+          "half_width_mm": 16.76,
+          "half_width_governing_part": "FixedEndA"
+        }
+      }
+    }
+  },
+  "vehicles": {
+    "SKA": {
+      "support_span_mm": 82.93963254593176,
+      "bogie_wheelbase_mm": null,
+      "buffer_face_x_mm": 75.39370078740157,
+      "buffer_half_spacing_mm": 11.246719160105,
+      "buffer_height_mm": 13.9107611548556,
+      "buffer_radius_mm": 2.998687664041995,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15,
+      "bogie_yaw_limit_deg": null,
+      "source": "BR SKA R01 exact reopened native master. Dimensions and the pocket and head-gauge swing derive from the retained SPA R01 chassis. Use the measured loaded plan, bounded below by the SPA donor design outline. Installed coupler head reach and operating travel remain pending bench measurement.",
+      "body_half_length_mm": 69.4895538057745,
+      "body_half_width_mm": 17.69028871391076
+    },
+    "SPA": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.48955380577428,
+      "body_half_width_mm": 17.69028871391076,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15.0,
+      "bogie_yaw_limit_deg": null,
+      "source": "BR_SPA_R01.FCStd Dims and fixed assembled detail envelope. The half-length includes the 0.92 mm external end stiffeners. The 2696 mm prototype outline is used as a conservative model half-width. BR SP020A Issue 3 sets the axle, headstock and buffer datums. The 3.25 mm pulling-face offset and \u00b115\u00b0 pivot range are release design settings. The selected purchased head and its mounting tolerances require physical measurement."
+    },
+    "SDA": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.48955380577428,
+      "body_half_width_mm": 17.69028871391076,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15.0,
+      "bogie_yaw_limit_deg": null,
+      "source": "SDA retains the native SPA axle, headstock, buffer and pivot datums. The SPA fixed outline is the conservative plan envelope for SDA, including its kept fixed ends and the inboard bolster/load assemblies. The manufactured coupling head reach and operating travel remain pending bench measurement."
+    }
+  },
+  "summary_limits": {
+    "SKA\u2013SKA": {
+      "nominal": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "compressed": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "short_SPA_ends": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        }
+      }
+    },
+    "SKA\u2013SPA": {
+      "nominal": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "compressed": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "short_SPA_ends": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        }
+      }
+    },
+    "SKA\u2013SDA": {
+      "nominal": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "compressed": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 505,
+          "candidates_mm": [
+            505,
+            572,
+            600,
+            900,
+            1200
+          ],
+          "restricted_mm": []
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 900,
+          "candidates_mm": [
+            900,
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600
+          ]
+        }
+      },
+      "short_SPA_ends": {
+        "steady_curve": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        },
+        "immediate_reversal": {
+          "first_tested_candidate_radius_mm": 1200,
+          "candidates_mm": [
+            1200
+          ],
+          "restricted_mm": [
+            505,
+            572,
+            600,
+            900
+          ]
+        }
+      }
+    }
+  },
+  "single_vehicle_steady": {
+    "SKA": {
+      "505": {
+        "centre_throw_in_mm": 1.7055987413664297,
+        "body_end_centre_throw_out_mm": 3.0689445600981458,
+        "buffer_plane_centre_throw_out_mm": 3.9100750198473975,
+        "body_envelope_in_mm_from_track_centre": 19.39588745527719,
+        "body_envelope_out_mm_from_track_centre": 20.59855904855158,
+        "body_corner_out_mm_beyond_straight_half_width": 2.908270334640818,
+        "support_angle_deg": 4.7103446317766275
+      },
+      "572": {
+        "centre_throw_in_mm": 1.5052547671569982,
+        "body_end_centre_throw_out_mm": 2.7112774484349984,
+        "buffer_plane_centre_throw_out_mm": 3.4550064572439396,
+        "body_envelope_in_mm_from_track_centre": 19.19554348106776,
+        "body_envelope_out_mm_from_track_centre": 20.275638741852617,
+        "body_corner_out_mm_beyond_straight_half_width": 2.585350027941857,
+        "support_angle_deg": 4.157573225176021
+      },
+      "600": {
+        "centre_throw_in_mm": 1.4348370158129455,
+        "body_end_centre_throw_out_mm": 2.585307177674281,
+        "buffer_plane_centre_throw_out_mm": 3.2946746464008356,
+        "body_envelope_in_mm_from_track_centre": 19.125125729723706,
+        "body_envelope_out_mm_from_track_centre": 20.160930594432216,
+        "body_corner_out_mm_beyond_straight_half_width": 2.4706418805214554,
+        "support_angle_deg": 3.963235473856565
+      },
+      "900": {
+        "centre_throw_in_mm": 0.9559219157903271,
+        "body_end_centre_throw_out_mm": 1.7255970784084411,
+        "buffer_plane_centre_throw_out_mm": 2.1997918735664825,
+        "body_envelope_in_mm_from_track_centre": 18.646210629701088,
+        "body_envelope_out_mm_from_track_centre": 19.36428979859579,
+        "body_corner_out_mm_beyond_straight_half_width": 1.674001084685031,
+        "support_angle_deg": 2.640985593958597
+      },
+      "1200": {
+        "centre_throw_in_mm": 0.7167747615719691,
+        "body_end_centre_throw_out_mm": 1.294740031109768,
+        "buffer_plane_centre_throw_out_mm": 1.650724818450044,
+        "body_envelope_in_mm_from_track_centre": 18.40706347548273,
+        "body_envelope_out_mm_from_track_centre": 18.9558366690851,
+        "body_corner_out_mm_beyond_straight_half_width": 1.2655479551743412,
+        "support_angle_deg": 1.9804322025628063
+      }
+    },
+    "SPA": {
+      "505": {
+        "centre_throw_in_mm": 1.7055987413651224,
+        "body_end_centre_throw_out_mm": 3.0689445600993963,
+        "buffer_plane_centre_throw_out_mm": 3.9100750198484207,
+        "body_envelope_in_mm_from_track_centre": 19.395887455275883,
+        "body_envelope_out_mm_from_track_centre": 20.59855904855283,
+        "body_corner_out_mm_beyond_straight_half_width": 2.9082703346420686,
+        "support_angle_deg": 4.71034463177482
+      },
+      "572": {
+        "centre_throw_in_mm": 1.5052547671558614,
+        "body_end_centre_throw_out_mm": 2.7112774484361353,
+        "buffer_plane_centre_throw_out_mm": 3.455006457244849,
+        "body_envelope_in_mm_from_track_centre": 19.195543481066622,
+        "body_envelope_out_mm_from_track_centre": 20.27563874185364,
+        "body_corner_out_mm_beyond_straight_half_width": 2.58535002794288,
+        "support_angle_deg": 4.157573225174426
+      },
+      "600": {
+        "centre_throw_in_mm": 1.4348370158118087,
+        "body_end_centre_throw_out_mm": 2.585307177675304,
+        "buffer_plane_centre_throw_out_mm": 3.294674646401745,
+        "body_envelope_in_mm_from_track_centre": 19.12512572972257,
+        "body_envelope_out_mm_from_track_centre": 20.160930594433353,
+        "body_corner_out_mm_beyond_straight_half_width": 2.4706418805225923,
+        "support_angle_deg": 3.963235473855046
+      },
+      "900": {
+        "centre_throw_in_mm": 0.955921915789645,
+        "body_end_centre_throw_out_mm": 1.7255970784090096,
+        "buffer_plane_centre_throw_out_mm": 2.199791873567051,
+        "body_envelope_in_mm_from_track_centre": 18.646210629700406,
+        "body_envelope_out_mm_from_track_centre": 19.364289798596474,
+        "body_corner_out_mm_beyond_straight_half_width": 1.6740010846857132,
+        "support_angle_deg": 2.6409855939575855
+      },
+      "1200": {
+        "centre_throw_in_mm": 0.716774761571287,
+        "body_end_centre_throw_out_mm": 1.2947400311104502,
+        "buffer_plane_centre_throw_out_mm": 1.6507248184507262,
+        "body_envelope_in_mm_from_track_centre": 18.407063475482047,
+        "body_envelope_out_mm_from_track_centre": 18.955836669085784,
+        "body_corner_out_mm_beyond_straight_half_width": 1.2655479551750233,
+        "support_angle_deg": 1.9804322025620476
+      }
+    },
+    "SDA": {
+      "505": {
+        "centre_throw_in_mm": 1.7055987413651224,
+        "body_end_centre_throw_out_mm": 3.0689445600993963,
+        "buffer_plane_centre_throw_out_mm": 3.9100750198484207,
+        "body_envelope_in_mm_from_track_centre": 19.395887455275883,
+        "body_envelope_out_mm_from_track_centre": 20.59855904855283,
+        "body_corner_out_mm_beyond_straight_half_width": 2.9082703346420686,
+        "support_angle_deg": 4.71034463177482
+      },
+      "572": {
+        "centre_throw_in_mm": 1.5052547671558614,
+        "body_end_centre_throw_out_mm": 2.7112774484361353,
+        "buffer_plane_centre_throw_out_mm": 3.455006457244849,
+        "body_envelope_in_mm_from_track_centre": 19.195543481066622,
+        "body_envelope_out_mm_from_track_centre": 20.27563874185364,
+        "body_corner_out_mm_beyond_straight_half_width": 2.58535002794288,
+        "support_angle_deg": 4.157573225174426
+      },
+      "600": {
+        "centre_throw_in_mm": 1.4348370158118087,
+        "body_end_centre_throw_out_mm": 2.585307177675304,
+        "buffer_plane_centre_throw_out_mm": 3.294674646401745,
+        "body_envelope_in_mm_from_track_centre": 19.12512572972257,
+        "body_envelope_out_mm_from_track_centre": 20.160930594433353,
+        "body_corner_out_mm_beyond_straight_half_width": 2.4706418805225923,
+        "support_angle_deg": 3.963235473855046
+      },
+      "900": {
+        "centre_throw_in_mm": 0.955921915789645,
+        "body_end_centre_throw_out_mm": 1.7255970784090096,
+        "buffer_plane_centre_throw_out_mm": 2.199791873567051,
+        "body_envelope_in_mm_from_track_centre": 18.646210629700406,
+        "body_envelope_out_mm_from_track_centre": 19.364289798596474,
+        "body_corner_out_mm_beyond_straight_half_width": 1.6740010846857132,
+        "support_angle_deg": 2.6409855939575855
+      },
+      "1200": {
+        "centre_throw_in_mm": 0.716774761571287,
+        "body_end_centre_throw_out_mm": 1.2947400311104502,
+        "buffer_plane_centre_throw_out_mm": 1.6507248184507262,
+        "body_envelope_in_mm_from_track_centre": 18.407063475482047,
+        "body_envelope_out_mm_from_track_centre": 18.955836669085784,
+        "body_corner_out_mm_beyond_straight_half_width": 1.2655479551750233,
+        "support_angle_deg": 1.9804322025620476
+      }
+    }
+  },
+  "pairings": [
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 18.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 17.80829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92502,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.10623,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92548,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.62174,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92864,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.23048,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 187.25
+        },
+        "buffer_registration_mm": {
+          "value": -1.53604,
+          "first_wagon_track_station_mm": -81.25
+        },
+        "body_end_gap_mm": {
+          "value": 11.32229,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.42137,
+          "first_wagon_track_station_mm": -99.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.42139,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 195.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 180.25
+        },
+        "buffer_registration_mm": {
+          "value": -1.56137,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 10.80091,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.44841,
+          "first_wagon_track_station_mm": -98.5
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.44844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 195.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 162.0
+        },
+        "buffer_registration_mm": {
+          "value": -1.76443,
+          "first_wagon_track_station_mm": -79.0
+        },
+        "body_end_gap_mm": {
+          "value": 7.13011,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.67948,
+          "first_wagon_track_station_mm": -95.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.67949,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 164.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94091,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.68122,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94127,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.19514,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94374,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.79272,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": -203.75
+        },
+        "buffer_registration_mm": {
+          "value": -0.64996,
+          "first_wagon_track_station_mm": -81.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.07398,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.8531,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.85312,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 201.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": -203.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.67235,
+          "first_wagon_track_station_mm": -80.75
+        },
+        "body_end_gap_mm": {
+          "value": 11.55464,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.87697,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.87699,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 157.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": -197.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.85179,
+          "first_wagon_track_station_mm": -74.25
+        },
+        "body_end_gap_mm": {
+          "value": 7.90007,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 12.0809,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 12.08093,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 146.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94604,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.88577,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94637,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.39912,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94861,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.99266,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": -202.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.33821,
+          "first_wagon_track_station_mm": -76.25
+        },
+        "body_end_gap_mm": {
+          "value": 12.3429,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.30114,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.30115,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 158.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": -199.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.35957,
+          "first_wagon_track_station_mm": -76.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.8243,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.32389,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.32391,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 174.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 183.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.53066,
+          "first_wagon_track_station_mm": -78.75
+        },
+        "body_end_gap_mm": {
+          "value": 8.1757,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.51829,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.51831,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 178.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97452,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.30967,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97466,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.8189,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97566,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.38355,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 123.0
+        },
+        "buffer_registration_mm": {
+          "value": 1.78338,
+          "first_wagon_track_station_mm": -77.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.23437,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 137.75
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 180.5
+        },
+        "buffer_registration_mm": {
+          "value": 1.76916,
+          "first_wagon_track_station_mm": -76.75
+        },
+        "body_end_gap_mm": {
+          "value": 13.7213,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -0.5
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 130.75
+        },
+        "buffer_registration_mm": {
+          "value": 1.65521,
+          "first_wagon_track_station_mm": -78.0
+        },
+        "body_end_gap_mm": {
+          "value": 10.11677,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 28.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98451,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 16.04117,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98459,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.54821,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98515,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.09751,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 192.75
+        },
+        "buffer_registration_mm": {
+          "value": 2.84189,
+          "first_wagon_track_station_mm": -79.75
+        },
+        "body_end_gap_mm": {
+          "value": 15.21798,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 130.5
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 71.25
+        },
+        "buffer_registration_mm": {
+          "value": 2.83124,
+          "first_wagon_track_station_mm": -79.5
+        },
+        "body_end_gap_mm": {
+          "value": 14.70794,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 140.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SKA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 149.25
+        },
+        "buffer_registration_mm": {
+          "value": 2.74594,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 11.1276,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 187.5
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 18.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 17.80829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92502,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.10623,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92548,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.62174,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92864,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.23048,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 157.5
+        },
+        "buffer_registration_mm": {
+          "value": -1.53604,
+          "first_wagon_track_station_mm": -81.25
+        },
+        "body_end_gap_mm": {
+          "value": 11.32229,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.42137,
+          "first_wagon_track_station_mm": -99.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.42139,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 179.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 203.0
+        },
+        "buffer_registration_mm": {
+          "value": -1.56137,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 10.80091,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.44841,
+          "first_wagon_track_station_mm": -98.5
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.44844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 172.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 188.25
+        },
+        "buffer_registration_mm": {
+          "value": -1.76443,
+          "first_wagon_track_station_mm": -79.0
+        },
+        "body_end_gap_mm": {
+          "value": 7.13011,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.67948,
+          "first_wagon_track_station_mm": -95.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.67949,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 186.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94091,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.68122,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94127,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.19514,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94374,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.79272,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": -202.75
+        },
+        "buffer_registration_mm": {
+          "value": -0.64996,
+          "first_wagon_track_station_mm": -81.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.07398,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.8531,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.85312,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 193.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": -202.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.67235,
+          "first_wagon_track_station_mm": -80.75
+        },
+        "body_end_gap_mm": {
+          "value": 11.55464,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.87697,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.87699,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 186.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": -196.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.85179,
+          "first_wagon_track_station_mm": -74.25
+        },
+        "body_end_gap_mm": {
+          "value": 7.90007,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 12.0809,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 12.08093,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 178.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94604,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.88577,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94637,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.39912,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94861,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.99266,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": -201.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.33821,
+          "first_wagon_track_station_mm": -76.25
+        },
+        "body_end_gap_mm": {
+          "value": 12.3429,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.30114,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.30115,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 176.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": -199.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.35957,
+          "first_wagon_track_station_mm": -76.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.8243,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.32389,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.32391,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 161.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 195.25
+        },
+        "buffer_registration_mm": {
+          "value": -0.53066,
+          "first_wagon_track_station_mm": -78.75
+        },
+        "body_end_gap_mm": {
+          "value": 8.1757,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.51829,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.51831,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 178.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97452,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.30967,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97466,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.8189,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97566,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.38355,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 119.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.78338,
+          "first_wagon_track_station_mm": -77.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.23437,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 33.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 200.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.76916,
+          "first_wagon_track_station_mm": -76.75
+        },
+        "body_end_gap_mm": {
+          "value": 13.7213,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 144.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 180.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.65521,
+          "first_wagon_track_station_mm": -78.0
+        },
+        "body_end_gap_mm": {
+          "value": 10.11677,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 173.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98451,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 16.04117,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98459,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.54821,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98515,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.09751,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 193.5
+        },
+        "buffer_registration_mm": {
+          "value": 2.84189,
+          "first_wagon_track_station_mm": -79.75
+        },
+        "body_end_gap_mm": {
+          "value": 15.21798,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 181.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 189.75
+        },
+        "buffer_registration_mm": {
+          "value": 2.83124,
+          "first_wagon_track_station_mm": -79.5
+        },
+        "body_end_gap_mm": {
+          "value": 14.70794,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 154.5
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SPA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 198.0
+        },
+        "buffer_registration_mm": {
+          "value": 2.74594,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 11.1276,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -106.25
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 18.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 6.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 17.80829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": null,
+      "route": "straight",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.99738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.30829,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 0.0,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92502,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.10623,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.90911,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92548,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.62174,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.88082,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.92864,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.23048,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 8.68276,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.5074,
+          "first_wagon_track_station_mm": 157.5
+        },
+        "buffer_registration_mm": {
+          "value": -1.53604,
+          "first_wagon_track_station_mm": -81.25
+        },
+        "body_end_gap_mm": {
+          "value": 11.32229,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.42137,
+          "first_wagon_track_station_mm": -99.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.42139,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 179.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.01865,
+          "first_wagon_track_station_mm": 203.0
+        },
+        "buffer_registration_mm": {
+          "value": -1.56137,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 10.80091,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.44841,
+          "first_wagon_track_station_mm": -98.5
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.44844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 172.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 505,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -1.40238,
+          "first_wagon_track_station_mm": 188.25
+        },
+        "buffer_registration_mm": {
+          "value": -1.76443,
+          "first_wagon_track_station_mm": -79.0
+        },
+        "body_end_gap_mm": {
+          "value": 7.13011,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 13.67948,
+          "first_wagon_track_station_mm": -95.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 13.67949,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": -186.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.71034,
+          "first_wagon_track_station_mm": 186.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94091,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.68122,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.86819,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94127,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.19514,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.8432,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94374,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.79272,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.66824,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.92726,
+          "first_wagon_track_station_mm": -202.75
+        },
+        "buffer_registration_mm": {
+          "value": -0.64996,
+          "first_wagon_track_station_mm": -81.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.07398,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.8531,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.85312,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 193.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.4375,
+          "first_wagon_track_station_mm": -202.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.67235,
+          "first_wagon_track_station_mm": -80.75
+        },
+        "body_end_gap_mm": {
+          "value": 11.55464,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.87697,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.87699,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 186.25
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 572,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.99063,
+          "first_wagon_track_station_mm": -196.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.85179,
+          "first_wagon_track_station_mm": -74.25
+        },
+        "body_end_gap_mm": {
+          "value": 7.90007,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 12.0809,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 12.08093,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": -180.0
+        },
+        "support_angle_b_deg": {
+          "value": 4.15757,
+          "first_wagon_track_station_mm": 178.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94604,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.88577,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.50182,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94637,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 13.39912,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.47799,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.94861,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 9.99266,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.31116,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.07806,
+          "first_wagon_track_station_mm": -201.5
+        },
+        "buffer_registration_mm": {
+          "value": -0.33821,
+          "first_wagon_track_station_mm": -76.25
+        },
+        "body_end_gap_mm": {
+          "value": 12.3429,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.30114,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.30115,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 176.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 2.58793,
+          "first_wagon_track_station_mm": -199.0
+        },
+        "buffer_registration_mm": {
+          "value": -0.35957,
+          "first_wagon_track_station_mm": -76.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.8243,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.32389,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.32391,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 161.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 600,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": -0.84285,
+          "first_wagon_track_station_mm": 195.25
+        },
+        "buffer_registration_mm": {
+          "value": -0.53066,
+          "first_wagon_track_station_mm": -78.75
+        },
+        "body_end_gap_mm": {
+          "value": 8.1757,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 11.51829,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 11.51831,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": -182.25
+        },
+        "support_angle_b_deg": {
+          "value": 3.96324,
+          "first_wagon_track_station_mm": 178.75
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: negative geometry margin",
+        "buffer_registration_mm: negative geometry margin"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97452,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.30967,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.00421,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97466,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.8189,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.9883,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.97566,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 11.38355,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 4.87698,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.14738,
+          "first_wagon_track_station_mm": 119.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.78338,
+          "first_wagon_track_station_mm": -77.0
+        },
+        "body_end_gap_mm": {
+          "value": 14.23437,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.53844,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 33.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 3.65441,
+          "first_wagon_track_station_mm": 200.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.76916,
+          "first_wagon_track_station_mm": -76.75
+        },
+        "body_end_gap_mm": {
+          "value": 13.7213,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.55361,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 144.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 900,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.20375,
+          "first_wagon_track_station_mm": 180.25
+        },
+        "buffer_registration_mm": {
+          "value": 1.65521,
+          "first_wagon_track_station_mm": -78.0
+        },
+        "body_end_gap_mm": {
+          "value": 10.11677,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 7.68315,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": -141.75
+        },
+        "support_angle_b_deg": {
+          "value": 2.64099,
+          "first_wagon_track_station_mm": 173.5
+        }
+      },
+      "geometry_screen": "RESTRICT",
+      "restrictions": [
+        "buffer_gap_mm: below 0.5 mm planning reserve"
+      ],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98451,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 16.04117,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.75394,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98459,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 15.54821,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.74201,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "steady_curve",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "buffer_registration_mm": {
+          "value": 5.98515,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "body_end_gap_mm": {
+          "value": 12.09751,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_a_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "coupler_yaw_b_deg": {
+          "value": 3.65849,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 0.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "nominal",
+      "straight_face_gap_mm": 6.5,
+      "coupler_face_offsets_per_end_mm": [
+        3.25,
+        3.25
+      ],
+      "samples": 1633,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.70929,
+          "first_wagon_track_station_mm": 193.5
+        },
+        "buffer_registration_mm": {
+          "value": 2.84189,
+          "first_wagon_track_station_mm": -79.75
+        },
+        "body_end_gap_mm": {
+          "value": 15.21798,
+          "first_wagon_track_station_mm": -78.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -99.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.65497,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 181.0
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "compressed",
+      "straight_face_gap_mm": 6.0,
+      "coupler_face_offsets_per_end_mm": [
+        3.0,
+        3.0
+      ],
+      "samples": 1629,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 4.21474,
+          "first_wagon_track_station_mm": 189.75
+        },
+        "buffer_registration_mm": {
+          "value": 2.83124,
+          "first_wagon_track_station_mm": -79.5
+        },
+        "body_end_gap_mm": {
+          "value": 14.70794,
+          "first_wagon_track_station_mm": -78.25
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -98.75
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.66635,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": 154.5
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    },
+    {
+      "pair": [
+        "SKA",
+        "SDA"
+      ],
+      "radius_mm": 1200,
+      "route": "immediate_reversal",
+      "scenario": "short_SPA_ends",
+      "straight_face_gap_mm": 2.5,
+      "coupler_face_offsets_per_end_mm": [
+        1.25,
+        1.25
+      ],
+      "samples": 1601,
+      "extrema": {
+        "buffer_gap_mm": {
+          "value": 0.75291,
+          "first_wagon_track_station_mm": 198.0
+        },
+        "buffer_registration_mm": {
+          "value": 2.74594,
+          "first_wagon_track_station_mm": -75.5
+        },
+        "body_end_gap_mm": {
+          "value": 11.1276,
+          "first_wagon_track_station_mm": -76.5
+        },
+        "coupler_yaw_a_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -95.25
+        },
+        "coupler_yaw_b_deg": {
+          "value": 5.76349,
+          "first_wagon_track_station_mm": -58.0
+        },
+        "support_angle_a_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -191.75
+        },
+        "support_angle_b_deg": {
+          "value": 1.98043,
+          "first_wagon_track_station_mm": -106.25
+        }
+      },
+      "geometry_screen": "CANDIDATE",
+      "restrictions": [],
+      "unverified_limits": [],
+      "physical_trials": "NOT RUN"
+    }
+  ],
+  "inputs_sha256": "468431944bc57478ac5c8ca3e722d50dc678a8dc82e96a96356cde6048c94f46",
+  "solver_sha256": "15426f23de54485da3ac4fc4e019c97b09767da66340afcf795f6ecc9701c885"
+}

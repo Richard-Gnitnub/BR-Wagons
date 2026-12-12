@@ -1,0 +1,282 @@
+{
+  "status": "PASS",
+  "source_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "checks": [
+    {
+      "feature": "Solebar vertical web",
+      "native_object": "SolebarWebRA",
+      "method": "Native BRep intersection with stated line; total solid chord",
+      "line_start_mm": [
+        -10,
+        14.01049868766405,
+        14
+      ],
+      "line_end_mm": [
+        -10,
+        17.01049868766405,
+        14
+      ],
+      "measured_mm": 0.6500000000000004,
+      "expected_mm": 0.65,
+      "difference_mm": 3.3306690738754696e-16,
+      "status": "PASS",
+      "meaning": "Supported resin appearance web; whole solebar has separate flanges/stiffeners"
+    },
+    {
+      "feature": "End plate",
+      "native_object": "EndUPlateB",
+      "method": "Native BRep intersection with stated line; total solid chord",
+      "line_start_mm": [
+        96,
+        8,
+        25
+      ],
+      "line_end_mm": [
+        101,
+        8,
+        25
+      ],
+      "measured_mm": 0.7000000000000028,
+      "expected_mm": 0.7,
+      "difference_mm": 2.886579864025407e-15,
+      "status": "PASS",
+      "meaning": "Plate between its reinforcing channels; source plate measured independently"
+    },
+    {
+      "feature": "Exterior lower end band",
+      "native_object": "EndOuterLowerBandB",
+      "method": "Native BRep intersection with stated line; total solid chord",
+      "line_start_mm": [
+        95,
+        0,
+        22
+      ],
+      "line_end_mm": [
+        101,
+        0,
+        22
+      ],
+      "measured_mm": 0.6999999999999886,
+      "expected_mm": 0.7,
+      "difference_mm": -1.1324274851176597e-14,
+      "status": "PASS",
+      "meaning": "Horizontal chord through the separately constructed sloping lower band; not a normal-thickness or works-gauge claim"
+    },
+    {
+      "feature": "Vertical inboard load faces",
+      "measured_inside_length_mm": 192.02099737532808,
+      "expected_mm": 192.02099737532808,
+      "status": "PASS",
+      "meaning": "The end load plates sit304mm inboard of each headstock at baseline and remain vertical."
+    },
+    {
+      "feature": "Headstock A lower edge",
+      "measured_z_mm": 12.073490813648293,
+      "expected_mm": 12.0734908136483,
+      "measured_depth_mm": 6.0367454068241475,
+      "status": "PASS",
+      "meaning": "Corrected inferred lower outline; not an original works section dimension."
+    },
+    {
+      "feature": "End A outboard upright taper",
+      "measured_inward_top_offset_mm": 2.0209973753280934,
+      "expected_mm": 2.02099737532809,
+      "status": "PASS",
+      "meaning": "Outboard face tapers inward; the load-facing plate remains vertical."
+    },
+    {
+      "feature": "BufferRectangularBaseAL headstock support",
+      "base_yz_inside_headstock_outline": true,
+      "lower_edge_margin_mm": 0.1585301837270343,
+      "bolt_centres_in_actual_headstock_solid": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "meaning": "Actual rectangular flange outline and all four projected mounting-bolt centres lie on the headstock. Central spigot hole is intentional."
+    },
+    {
+      "feature": "Headstock A / solebar LA concealed joint",
+      "method": "Minimum native-solid distance plus vertical native line chords at the inboard headstock edge",
+      "measured_minimum_gap_mm": 0.14601257524793798,
+      "expected_slope_normal_gap_mm": 0.14601257524794575,
+      "measured_vertical_gap_mm": 0.15000235294116848,
+      "required_total_vertical_gap_mm": 0.15,
+      "line_xy_mm": [
+        -98.80001,
+        -14.81049868766405
+      ],
+      "status": "PASS",
+      "meaning": "The0.15mm TOTAL vertical gap above the sloping flange corresponds to a0.146013mm shortest normal gap. Lateral allowance is0.15mm PER SIDE. Physical fit NOT RUN."
+    },
+    {
+      "feature": "BufferRectangularBaseAR headstock support",
+      "base_yz_inside_headstock_outline": true,
+      "lower_edge_margin_mm": 0.1585301837270343,
+      "bolt_centres_in_actual_headstock_solid": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "meaning": "Actual rectangular flange outline and all four projected mounting-bolt centres lie on the headstock. Central spigot hole is intentional."
+    },
+    {
+      "feature": "Headstock A / solebar RA concealed joint",
+      "method": "Minimum native-solid distance plus vertical native line chords at the inboard headstock edge",
+      "measured_minimum_gap_mm": 0.14601257524793798,
+      "expected_slope_normal_gap_mm": 0.14601257524794575,
+      "measured_vertical_gap_mm": 0.15000235294116848,
+      "required_total_vertical_gap_mm": 0.15,
+      "line_xy_mm": [
+        -98.80001,
+        14.81049868766405
+      ],
+      "status": "PASS",
+      "meaning": "The0.15mm TOTAL vertical gap above the sloping flange corresponds to a0.146013mm shortest normal gap. Lateral allowance is0.15mm PER SIDE. Physical fit NOT RUN."
+    },
+    {
+      "feature": "End A buffer / hung hose separation",
+      "method": "Minimum distance between actual final native solids",
+      "measured_minimum_gap_mm": 0.1012796335137276,
+      "required_minimum_gap_mm": 0.1,
+      "status": "PASS",
+      "meaning": "Indicative flexible hose moved0.30mm INBOARD; required0.10mm TOTAL geometric separation. A routing adjustment, not a prototype dimension or physical-fit claim."
+    },
+    {
+      "feature": "Headstock B lower edge",
+      "measured_z_mm": 12.073490813648293,
+      "expected_mm": 12.0734908136483,
+      "measured_depth_mm": 6.0367454068241475,
+      "status": "PASS",
+      "meaning": "Corrected inferred lower outline; not an original works section dimension."
+    },
+    {
+      "feature": "End B outboard upright taper",
+      "measured_inward_top_offset_mm": 2.020997375328079,
+      "expected_mm": 2.02099737532809,
+      "status": "PASS",
+      "meaning": "Outboard face tapers inward; the load-facing plate remains vertical."
+    },
+    {
+      "feature": "BufferRectangularBaseBL headstock support",
+      "base_yz_inside_headstock_outline": true,
+      "lower_edge_margin_mm": 0.1585301837270343,
+      "bolt_centres_in_actual_headstock_solid": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "meaning": "Actual rectangular flange outline and all four projected mounting-bolt centres lie on the headstock. Central spigot hole is intentional."
+    },
+    {
+      "feature": "Headstock B / solebar LB concealed joint",
+      "method": "Minimum native-solid distance plus vertical native line chords at the inboard headstock edge",
+      "measured_minimum_gap_mm": 0.14601257524793798,
+      "expected_slope_normal_gap_mm": 0.14601257524794575,
+      "measured_vertical_gap_mm": 0.15000235294117203,
+      "required_total_vertical_gap_mm": 0.15,
+      "line_xy_mm": [
+        98.80001,
+        -14.81049868766405
+      ],
+      "status": "PASS",
+      "meaning": "The0.15mm TOTAL vertical gap above the sloping flange corresponds to a0.146013mm shortest normal gap. Lateral allowance is0.15mm PER SIDE. Physical fit NOT RUN."
+    },
+    {
+      "feature": "BufferRectangularBaseBR headstock support",
+      "base_yz_inside_headstock_outline": true,
+      "lower_edge_margin_mm": 0.1585301837270343,
+      "bolt_centres_in_actual_headstock_solid": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "meaning": "Actual rectangular flange outline and all four projected mounting-bolt centres lie on the headstock. Central spigot hole is intentional."
+    },
+    {
+      "feature": "Headstock B / solebar RB concealed joint",
+      "method": "Minimum native-solid distance plus vertical native line chords at the inboard headstock edge",
+      "measured_minimum_gap_mm": 0.14601257524793798,
+      "expected_slope_normal_gap_mm": 0.14601257524794575,
+      "measured_vertical_gap_mm": 0.15000235294117203,
+      "required_total_vertical_gap_mm": 0.15,
+      "line_xy_mm": [
+        98.80001,
+        14.81049868766405
+      ],
+      "status": "PASS",
+      "meaning": "The0.15mm TOTAL vertical gap above the sloping flange corresponds to a0.146013mm shortest normal gap. Lateral allowance is0.15mm PER SIDE. Physical fit NOT RUN."
+    },
+    {
+      "feature": "End B buffer / hung hose separation",
+      "method": "Minimum distance between actual final native solids",
+      "measured_minimum_gap_mm": 0.1012796335137276,
+      "required_minimum_gap_mm": 0.1,
+      "status": "PASS",
+      "meaning": "Indicative flexible hose moved0.30mm INBOARD; required0.10mm TOTAL geometric separation. A routing adjustment, not a prototype dimension or physical-fit claim."
+    },
+    {
+      "feature": "Perforated deck cap between holes",
+      "native_object": "DeckRibPerforatedMaster",
+      "method": "Native BRep intersection with stated line; total solid chord",
+      "line_start_mm": [
+        0,
+        0.575,
+        18.3175853018373
+      ],
+      "line_end_mm": [
+        0,
+        0.575,
+        19.5175853018373
+      ],
+      "measured_mm": 0.30000000000003624,
+      "expected_mm": 0.3,
+      "difference_mm": 3.624878175401136e-14,
+      "status": "PASS",
+      "meaning": "Clear cap land halfway between two perforation centres"
+    },
+    {
+      "feature": "Stake socket transverse walls",
+      "native_object": "StakeSocketR",
+      "method": "Native transverse centreline chord, both walls separately",
+      "measured_wall_lengths_mm": [
+        0.31476377952751733,
+        0.3147637795275209
+      ],
+      "expected_each_mm": 0.31476377952755036,
+      "pilot_diameter_mm": 0.65,
+      "status": "PASS",
+      "meaning": "0.65mm pilot replaces1.00mm bore to retain at least0.30mm here. No installed tall stakes."
+    },
+    {
+      "feature": "Pivot A retained axial freedom",
+      "bush_lower_z_mm": 11.450000000000001,
+      "washer_top_z_mm": 11.45,
+      "bogie_underside_z_mm": 11.6,
+      "measured_gap_mm": 0.15000000000000036,
+      "expected_mm": 0.15,
+      "status": "PASS",
+      "meaning": "Washer clamps against shoulder end; nominal gap is TOTAL axial movement. Cured material and screw tightening NOT RUN."
+    },
+    {
+      "feature": "Pivot B retained axial freedom",
+      "bush_lower_z_mm": 11.450000000000001,
+      "washer_top_z_mm": 11.45,
+      "bogie_underside_z_mm": 11.6,
+      "measured_gap_mm": 0.15000000000000036,
+      "expected_mm": 0.15,
+      "status": "PASS",
+      "meaning": "Washer clamps against shoulder end; nominal gap is TOTAL axial movement. Cured material and screw tightening NOT RUN."
+    }
+  ],
+  "coverage": "Named spot sections only; not an exhaustive minimum-thickness field. Fine supported details and helix wire sizes are additionally listed in manufacturing_schedule.csv.",
+  "physical_strength_and_fit": "NOT RUN"
+}

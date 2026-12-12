@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "version": "BambuStudio-02.09.02.62:",
+  "imports": [
+    {
+      "file": "fdm_geometry_plate_01.3mf",
+      "sha256": "8188927616f1d7d8aef4bf3cb035cb828795937c3054407c1e8ec5a2daaee82e",
+      "geometry_instances": 15,
+      "manifold_instances": 15,
+      "expected_instances": 15,
+      "status": "PASS"
+    },
+    {
+      "file": "resin_geometry_plate_01.3mf",
+      "sha256": "e51c19ca2fbc643f62f45f602839d810ef2c58d743e23f97dc3163b5d2a6fdb9",
+      "geometry_instances": 17,
+      "manifold_instances": 17,
+      "expected_instances": 17,
+      "status": "PASS"
+    },
+    {
+      "file": "resin_geometry_plate_02.3mf",
+      "sha256": "cfe321150f1286a9ff78c021109c6220936f225a5b12f136aecf8462cdd0614a",
+      "geometry_instances": 29,
+      "manifold_instances": 29,
+      "expected_instances": 29,
+      "status": "PASS"
+    },
+    {
+      "file": "resin_geometry_plate_03.3mf",
+      "sha256": "d9a04fd697fb1a87b0c04fcb33c8b5a4e6a46bc5c1f856c698fb9f8384a5f6e5",
+      "geometry_instances": 38,
+      "manifold_instances": 38,
+      "expected_instances": 38,
+      "status": "PASS"
+    }
+  ],
+  "fdm_slices": [
+    {
+      "file": "fdm_geometry_plate_01.3mf",
+      "sha256": "8188927616f1d7d8aef4bf3cb035cb828795937c3054407c1e8ec5a2daaee82e",
+      "status": "PASS",
+      "support_enabled": false,
+      "profile_sha256": {
+        "machine": "192c587149e9bb292d82c9674adc9f5701672421a90d09213aab1bd22e0bd43e",
+        "process": "6bc17e381cd76880d4f198005dbdb12f311696b56fbf2358fe5871104ce53f7e",
+        "filament": "38793cfb86f95a447a5267db539ebc622a8fef75cf8088f858aaebc0126a8795"
+      },
+      "diagnostic_toolpath_bytes": 6252821,
+      "g1_moves_with_extrusion_word": 140707,
+      "reported_layer_height_mm": 0.07999999821186066,
+      "return_code": 0,
+      "reported_status": "Success.",
+      "surface_warnings": [
+        "It seems object y25_carrier_l has floating regions. Please re-orient the object or enable support generation.",
+        "It seems object y25_carrier_r has floating regions. Please re-orient the object or enable support generation."
+      ],
+      "sliced_objects": 15,
+      "expected_objects": 15,
+      "support_paths_found": false,
+      "internal_clipping_diagnostic_count": 0,
+      "missing_optional_resources_reported": true,
+      "layer_visual_preview": "NOT RUN",
+      "physical_trial": "NOT RUN"
+    },
+    {
+      "file": "fdm_geometry_plate_01.3mf",
+      "sha256": "8188927616f1d7d8aef4bf3cb035cb828795937c3054407c1e8ec5a2daaee82e",
+      "status": "PASS",
+      "support_enabled": true,
+      "profile_sha256": {
+        "machine": "192c587149e9bb292d82c9674adc9f5701672421a90d09213aab1bd22e0bd43e",
+        "process": "9e3c8f696269677d180d994675bedb72ad4a27f2e1f207229f4b7e38fcfd5fdb",
+        "filament": "38793cfb86f95a447a5267db539ebc622a8fef75cf8088f858aaebc0126a8795"
+      },
+      "diagnostic_toolpath_bytes": 7072007,
+      "g1_moves_with_extrusion_word": 157014,
+      "reported_layer_height_mm": 0.07999999821186066,
+      "return_code": 0,
+      "reported_status": "Success.",
+      "surface_warnings": [],
+      "sliced_objects": 15,
+      "expected_objects": 15,
+      "support_paths_found": true,
+      "internal_clipping_diagnostic_count": 0,
+      "missing_optional_resources_reported": true,
+      "layer_visual_preview": "NOT RUN",
+      "physical_trial": "NOT RUN"
+    }
+  ],
+  "native_sha256": "8ff3c45d46ef91a9e9888b7084d8a3561fa53ca05418542beac2c178bdcaf334",
+  "verification_script_sha256": "205ce3cba7060f064a71ca7472ca9221d5aec562a11ccd30f34a53c68571423c",
+  "layout_placement": "Preserved. Auto-arrange and auto-orient disabled.",
+  "machine": "Bambu Lab X1 Carbon 0.2 nozzle",
+  "process": "0.08mm Standard @BBL X1C 0.2 nozzle",
+  "filament": "Generic PETG HF @BBL X1C 0.2 nozzle",
+  "build_surface": "Textured PEI Plate, diagnostic assumption",
+  "resin_slicing": "NOT RUN",
+  "physical_print": "NOT RUN",
+  "scope": "Geometry imports and diagnostic toolpath generation only. Inspect supports, thin features and actual layers in the intended slicer before printing."
+}

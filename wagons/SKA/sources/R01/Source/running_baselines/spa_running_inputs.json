@@ -1,0 +1,95 @@
+{
+  "radii_mm": [
+    505,
+    572,
+    600,
+    900,
+    1200
+  ],
+  "station_step_mm": 0.5,
+  "minimum_screening_margin_mm": 0.5,
+  "coupling_scenarios": {
+    "nominal": {
+      "face_offset_delta_per_end_mm": 0.0,
+      "spa_extra_offset_per_end_mm": 0.0
+    },
+    "compressed": {
+      "face_offset_delta_per_end_mm": -0.25,
+      "spa_extra_offset_per_end_mm": 0.0
+    },
+    "short_SPA_head": {
+      "face_offset_delta_per_end_mm": 0.0,
+      "spa_extra_offset_per_end_mm": -2.0
+    }
+  },
+  "vehicles": {
+    "SPA": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.48955380577428,
+      "body_half_width_mm": 17.69028871391076,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15.0,
+      "bogie_yaw_limit_deg": null,
+      "source": "BR_SPA_R01.FCStd Dims and fixed assembled detail envelope. The half-length includes the 0.92 mm external end stiffeners. The 2696 mm prototype outline is used as a conservative model half-width. BR SP020A Issue 3 sets the axle, headstock and buffer datums. The 3.25 mm pulling-face offset and \u00b115\u00b0 pivot range are release design settings. The selected purchased head and its mounting tolerances require physical measurement."
+    },
+    "OCA_T05": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.8409,
+      "body_half_width_mm": 16.8635170604,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.2467191601,
+      "buffer_height_mm": 13.9107611549,
+      "buffer_radius_mm": 2.998687664,
+      "coupler_pivot_x_mm": 59.5695538058,
+      "coupler_face_offset_mm": 4.1558530184,
+      "coupler_yaw_limit_deg": null,
+      "bogie_yaw_limit_deg": null,
+      "source": "OCA_Wagon_T05.FCStd outputs PrintedParts, BodyEndA/B, Parameters.FrameLength/BufferHeight/BufferSpacing/FutureFixingInset. SHA-256 f982030e305fdca5d8b8e80f0d7472d242e1f9475ebb35754bca0854a33652ef. T05 supplies pilot centres and an M2 future mount. OBA buffering and head reach are used as explicit hypothetical peer hardware.",
+      "proxy_hardware": true
+    },
+    "OBA_R01": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.7258530183727,
+      "body_half_width_mm": 17.545931758530184,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.2467191601,
+      "buffer_height_mm": 13.7795275591,
+      "buffer_radius_mm": 2.998687664,
+      "coupler_pivot_x_mm": 58.5695538058,
+      "coupler_face_offset_mm": 4.1558530184,
+      "coupler_yaw_limit_deg": null,
+      "bogie_yaw_limit_deg": null,
+      "source": "BR_OBA_R01.FCStd Parameters.FrameLength/Wheelbase/BufferHeight/BufferSpacing/BufferProjection/BufferHeadDiameter/NEMPivotSetback/NEMPocketFrontSetback and OBA verification guide p. 14. SHA-256 d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77. Kadee No.20 nominal 11.68 mm reach from native pocket front. Pocket swivel available in principle; actual arm limit unverified."
+    },
+    "BFA_R01": {
+      "support_span_mm": 160.0,
+      "bogie_wheelbase_mm": 23.6220472441,
+      "body_half_length_mm": 104.31,
+      "body_half_width_mm": 17.375,
+      "buffer_face_x_mm": 110.8241469816,
+      "buffer_half_spacing_mm": 11.2467191601,
+      "buffer_height_mm": 13.9107611549,
+      "buffer_radius_mm": 2.998687664,
+      "coupler_pivot_x_mm": 104.5,
+      "coupler_face_offset_mm": 7.5858530184,
+      "coupler_yaw_limit_deg": 35.0,
+      "bogie_yaw_limit_deg": 12.0,
+      "source": "BR_BFA_R01.FCStd Parameters, Headstock, HandBrakeLever and assembled links; BFA assembly guide and records/running_inputs.json. SHA-256 5ecf07a3c11c9a6173892ada3165236886843ba407c46bdbcd27144a3f43169b. Native 111.30 mm socket mouth plus 7.11 mm nominal Kadee No.17 reach. Released worksheet limits \u00b135\u00b0 coupler pivot and \u00b112\u00b0 bogie yaw."
+    }
+  },
+  "prototype_curve_reference": {
+    "drawing": "British Rail Book 320 Part 4, p.20, 46 tonne G.L.W. PLATE WAGON SP020A, Issue 3",
+    "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf#page=20",
+    "full_size_single_mm": 41000,
+    "full_size_close_coupled_mm": 50000,
+    "ratio": 76.2
+  }
+}

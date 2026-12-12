@@ -1,0 +1,112 @@
+BR BBA R01 — VERIFICATION METHOD AND LIMITS
+
+The final native master is identified by its SHA-256 in the release summary.
+Read each PASS within its stated scope. Historical acceptance for one documented
+1987–89 individual remains FAIL. Physical printing, fitting, painting, assembly
+and running remain NOT RUN.
+
+ASSEMBLY CORRECTIONS
+
+A complete native intersection pass found four lower-solebar/headstock clashes
+and two very small buffer-bolt/hose clashes after the earlier end corrections.
+The final model removes material from concealed headstock corners and moves the
+indicative hoses 0.30 mm inboard. No principal prototype dimension changed.
+The final whole-assembly interference pass reports no unresolved clash.
+
+The headstock allowance is directional: 0.15 mm PER SIDE laterally and 0.15 mm
+TOTAL vertically above the rising lower flange. Its shortest normal distance is
+0.146013 mm because the flange slopes. A first comparator incorrectly demanded
+0.15 mm in that normal direction. The corrected test measures native vertical
+line chords as well as the shortest distance; it records both values explicitly.
+No geometry changed to conceal this distinction. The measured hose/buffer gap
+is about 0.101280 mm TOTAL, before physical wire forming or paint.
+
+NATIVE EDITING CHECKS
+
+The baseline/dimensional check, presentation-and-reopening check and interference
+check run in fresh stock-FreeCAD processes. Each records the input native and
+component-manifest hashes. Temporary test documents disable undo retention;
+allocator trimming releases unused working memory. These are verification
+runtime controls, not custom geometry proxies or dependencies of the model.
+Earlier combined processes exceeded available memory. Their partial observations
+were not treated as a completed final-model acceptance. The final reports show
+which measured stages actually completed against the delivered model.
+
+A Compound exposed by App::Link has no direct CenterOfMass property in the
+verified FreeCAD runtime. The source-invariance checker therefore calculates
+its centre from the actual contained solids. The method was checked against
+all 108 definitions before rerunning the parameter/presentation stage.
+
+The measured presentation trial initially failed two volume comparisons because
+the checker used values from before its earlier geometry-edit trial. That was
+the wrong baseline for a placement-only check. The corrected comparison uses
+the recorded source signatures immediately before presentation changes, after
+geometry restoration. All 108 before/during presentation signatures are exactly
+identical, including serialized native BReps and measured volumes. The original
+487.75-second trial was not repeated or retrospectively described as having run
+the corrected checker.
+
+The original FAIL report, genuinely executed checker and exact saved edited
+native remain under records/verification_attempts/presentation_volume_diagnostic.
+The separate native_presentation_trial_reassessment.json derives its corrected
+assessment from those preserved measurements. The two earlier coil volume
+drifts were 0.000031001 and 0.000065343 cubic millimetres (about 0.553 and 1.165
+parts per million). Direct original/trial native BREP comparisons found valid
+single solids, equal topology, optimal bounds matching within 8e-15 mm, and
+empty cuts in both directions and empty symmetric differences. The kernel
+resolved no material difference. This supports numerical mass-property drift;
+it does not claim symbolic or exact mathematical identity of the differently
+serialised regenerated coils.
+
+The restoration worker authenticates the archived phase-one checker through
+that reassessment, opens the exact measured edited native, restores its four
+presentation controls and saves, closes and ordinarily reopens a restored copy.
+Source-volume checks use the immediate before-presentation baseline; the
+earlier geometry-restoration diagnostic remains separately referenced. All six
+original control values, the four full XYZ/quaternion placements and the four
+source/assembly/explosion/interface geometry measurements must be restored.
+The completed eight-control dimensional challenge is reused only when its
+PASS status, exact 108-component inventory, eight distinct measurements and
+restorations, master, manifest and executed core-checker hashes match. It is a
+completed current-model stage, not recovery of an interrupted process.
+
+SOURCE REGENERATION
+
+The independent rebuild compares all component shapes, native dependencies,
+expressions, spreadsheet cells/aliases, sketch states and placements. Native
+archive save/reload can change a placement by roughly 4e-14 mm. The comparator
+uses declared numerical tolerances for placement matrices while comparing
+non-placement graph data exactly. This numerical tolerance is not a claim about
+prototype measurement or printer accuracy.
+
+CURVE SCOPE
+
+The 35-state bogie sweep and 10 combined coupling states retain their exact
+measured input. The final amendment proves unchanged moving geometry, checks
+that the headstocks only lost material and checks the relocated hoses against
+continuous moving/service envelopes. This is a targeted proof of the final
+clearances, not a claim that changed fixed geometry is identical to the input.
+The buffer assessments retain adverse immediate-reverse cases. Neither the
+main sweep nor the conditional No.17 spacing proves physical running ability.
+
+EXPORT AND DELIVERY
+
+The export reader assesses the actual STEP, print STL and geometry-only 3MF
+files. Whole assembled STEP readback previously exceeded memory during validity
+checking. The bounded method imports that actual STEP once, extracts each of
+its readback solids and validates each in a fresh process, with hashes and
+measured correspondence preserved. No healing or mesh repair conceals native
+errors. Read export_pipeline_notes.md and export_verification.json for the
+actual completed checks and any tessellation-warning decisions.
+
+The finished ZIP is read member by member through CRC and SHA-256 checks.
+Every exported file must match the manifest bound to its independent readback
+report. The final native file and its reader metadata are extracted and opened
+in stock FreeCAD. The delivery sidecar records the actual ZIP hash, file counts,
+export bindings and native reopening result. It stays outside the ZIP to avoid
+a self-referential archive hash.
+
+The 3MF layouts contain geometry and placement only. Slicer projects, supports,
+exposure settings and toolpaths are not supplied. Interactive OpenGL display
+and manufacturer-slicer opening remain NOT RUN; saved display settings and
+actual-CAD rendered illustrations are checked separately.

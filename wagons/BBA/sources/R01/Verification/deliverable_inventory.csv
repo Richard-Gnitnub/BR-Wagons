@@ -1,0 +1,23 @@
+number,deliverable,paths,delivery_or_acceptance_status,scope
+1,Editable native FreeCAD model,BR_BBA_R01.FCStd,PASS,"Native construction, ordinary edits and reopening checked."
+2,Complete reproducible build source,source/build_bba.py; source/native.py; source/bba_parameters.py,PASS,All authoring modules are in source/; no custom proxy required for editing.
+3,Regeneration instructions,docs/Regeneration_Instructions.txt,PASS,"Tested runtime, dependencies and execution order."
+4,Assembled STEP export,exports/BR_BBA_R01_Assembly.step,PASS,Actual exchange geometry read back independently.
+5,Individual component STEP exports,exports/step_parts,PASS,"One file per source definition, including identified hardware references and coupons."
+6,Separate print-oriented STL files,exports/resin; exports/fdm,PASS,Use manifest quantities and process assignments; hardware references are not print instructions.
+7,Geometry-only 3MF parts and layouts,exports/3mf_parts; exports/3mf_layouts,PASS,Geometry and placement only; slicer preparation NOT RUN.
+8,Assembled and exploded views,views/assembled.png; views/exploded.png,PASS,Rendered from the final native definitions and linked placements.
+9,Orthographic views,views/side_l.png; views/side_r.png; views/top.png; views/end_a.png; views/end_b.png,PASS,"Both sides, both ends and plan."
+10,Bogie and underframe detail views,views/bogie_detail.png; views/bogie_exploded.png; views/underframe_detail.png,PASS,Separate exploded bogie and exposed underframe.
+11,Prototype identification and dated-condition record,records/prototype_identity.json; docs/Prototype_and_Evidence.txt,FAIL,Record delivered; requested 1987–89 individual condition remains unproved.
+12,Source photograph and drawing references,references/source_register.csv,PASS,"Links, examination scope and licensing recorded; third-party images not redistributed."
+13,Dimension and parameter inventories,records/dimensions_evidence.csv; records/parameter_inventory.csv; records/parameter_usage.csv,PASS,"Source categories, inference and manufacturing adjustments distinguished."
+14,Component provenance and compatibility record,records/component_provenance.csv; records/provenance/COMPATIBILITY_REVIEW.md,PASS,Donor methods inspected; no physical donor component copied without compatibility.
+15,Manufacturing and orientation brief,records/manufacturing_schedule.csv; docs/Manufacturing_and_Assembly.txt,PASS,Candidate processes and provisional allowances; physical process qualification NOT RUN.
+16,Illustrated assembly instructions,docs/BR_BBA_R01_Engineering_Guide.pdf,PASS,Illustrated guide with complete accompanying editable text and HTML.
+17,Materials list,records/materials_list.csv,PASS,Published specifications distinguished from unmeasured hardware and process assumptions.
+18,Lettering artwork and placement guide,artwork/Confirmed_Identity_Content.svg; artwork/Provisional_Livery_Sheet.svg; artwork/Lettering_Placement_Candidates.csv,FAIL,"Vector files delivered; exact late-1980s placement, font, panels and maintenance marks remain unaccepted."
+19,Measured verification report,records/native_verification.json; records/export_verification.json; docs/Verification_Method_and_Limits.txt,PASS,Individual measured checks and limits; adverse buffer scenarios retained.
+20,Outstanding historical and physical checks,docs/Outstanding_Checks.txt,PASS,Historical FAIL and physical NOT RUN states remain explicit.
+21,SHA-256 checksums,,,Final status is in the external delivery audit; SHA256SUMS.txt covers package members and the ZIP sidecar binds the archive.
+22,Complete ZIP archive,,,"Final status is in the external delivery audit, which checks the finished archive and extracted native model."

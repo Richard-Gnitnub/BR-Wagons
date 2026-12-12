@@ -1,0 +1,6949 @@
+{
+  "schema": "BR-BFA-R01-native-running-1",
+  "execution": "PASS",
+  "status": "PASS",
+  "native_master": "BR_BFA_R01.FCStd",
+  "native_master_sha256": "8ff3c45d46ef91a9e9888b7084d8a3561fa53ca05418542beac2c178bdcaf334",
+  "configuration_sha256": "8e1eeb4fb4582c47d894cad4e1e83f2395c67c0d128b90eb8258382c32330e69",
+  "source_sha256": "47747a74651668af6783ebfff59a788b88707e785e8095ed604002cfed655995",
+  "manifest_sha256": "8734e092b924211a3543af68aaa2b46083fdcbc963504753930a2c5dab59be08",
+  "freecad_version": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "native_common_volume_limit_mm3": 1e-06,
+  "physical_running": "NOT RUN",
+  "model_readback_for_planar_solver": {
+    "name": "BR BFA R01",
+    "length": 221.6482939632546,
+    "headstocks": 208.0,
+    "span": 160.0,
+    "bogie_wheelbase": 23.6220472440945,
+    "width": 34.750761154855645,
+    "buffer_spacing": 22.49343832021,
+    "buffer_half_width": 2.998687664041995,
+    "buffer_height": 13.9107611548556,
+    "coupling_pivot_setback": 6.324146981627294,
+    "coupling_yaw_limit": 35.0,
+    "bogie_yaw_limit": 12.0
+  },
+  "required_circular_bogie_yaws_deg": {
+    "505.0": 9.11747321039181,
+    "572.0": 8.041479061889028,
+    "600.0": 7.663749576400206,
+    "900.0": 5.100129275336581,
+    "1200.0": 3.8227391732862683
+  },
+  "nominal_headstock_width_mm": 33.9107611548556,
+  "socket_entry_abs_x_mm": 111.3,
+  "coupler_pivot_abs_x_mm": 104.5,
+  "method": "Reopened saved solids; copy and rotate about declared native datums; test exact solid common volume after bounding-box screening. Closest separation omits named seating contacts but continues to test them for positive-volume overlap. Angular samples are finite.",
+  "sweeps": [
+    {
+      "end": "A",
+      "bogie_pivot_mm": [
+        -80.0,
+        0.0,
+        12.25
+      ],
+      "coupler_pivot_mm": [
+        -104.5,
+        0.0,
+        8.5
+      ],
+      "excluded_intended_contact_pairs": [],
+      "designed_seating_pairs": [
+        {
+          "pair": [
+            "Assembled_underframe_1",
+            "Assembled_y25_bolster_2"
+          ],
+          "reason": "Designed body support/bogie seating interface. Exact positive-volume check remains active."
+        }
+      ],
+      "bogie_sweep": [
+        {
+          "angle_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 34
+        },
+        {
+          "angle_deg": -11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 34
+        },
+        {
+          "angle_deg": -11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": -10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.35190815386028007
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.3747650631397745
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": -9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.41822059138216017
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.4625093747738996
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": -9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.4776698752292814
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": -8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_underframe_1"
+            ],
+            "separation_mm": 0.5400000000000009
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": -8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.5006400432133634
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.4942359023921166
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.4432742370571498
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.41921415912215565
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.350346511583376
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.29286403555413565
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.25569469525530075
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.2281205233362989
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.20616871917305649
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.20068557053315683
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.17338541761919873
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.14621569819090277
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.1366139470411584
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.11917209593090022
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.1036239951205581
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 23
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.11917209593089462
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.13661394704115473
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.14621569819089908
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.17338541761919507
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.20068557053315317
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2061687191730511
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2281205233362935
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.25569469525529537
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2928640355541258
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.35034651158336266
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.419214159122142
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.44327423705713437
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.49423590239210213
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.5006400432133488
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_underframe_1"
+            ],
+            "separation_mm": 0.5400000000000009
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": 9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.4776698752292814
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.4625093747738996
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": 9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.41822059138216017
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 32
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.3747650631397745
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": 10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.35190815386028007
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": 11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 33
+        },
+        {
+          "angle_deg": 11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 34
+        },
+        {
+          "angle_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_2",
+              "Assembled_headstock_2"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 34
+        }
+      ],
+      "coupling_arm_sweep": [
+        {
+          "angle_deg": -35.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -32.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 32.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 35.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_2",
+              "Assembled_coupler_mast_2"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        }
+      ],
+      "combined_bogie_arm_sweep": [
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250203
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137925
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.6698156886911812
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379247
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250185
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.16576642702502
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379256
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.6698156886911812
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379247
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250185
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379394
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250336
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379394
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250314
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250336
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.37671738913794
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025032
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250194
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250194
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250336
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025032
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.165766427025047
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.3767173891379527
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.6698156886912083
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.376717389137952
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_2",
+              "Assembled_nem_swing_arm_2"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        }
+      ],
+      "wheel_truss_sweep": [
+        {
+          "angle_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.7127187745447932
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.7059140377228578
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.69916072590596
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.6924575553811577
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.6858032679420171
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.6791966299481792
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.6722622899971007
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.6531640969726618
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.5727010497356619
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.5006400432133634
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.4942359023921166
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.4432742370571498
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.41921415912215565
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.350346511583376
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.29286403555413565
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.25569469525530075
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.2281205233362989
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.20616871917305649
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.20068557053315683
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.17338541761919873
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.14621569819090277
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.1366139470411584
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.11917209593090022
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_handed_2"
+            ],
+            "separation_mm": 0.1036239951205581
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.11917209593089462
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.13661394704115473
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.14621569819089908
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.17338541761919507
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.20068557053315317
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2061687191730511
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2281205233362935
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.25569469525529537
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.2928640355541258
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.35034651158336266
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.419214159122142
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.44327423705713437
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.49423590239210213
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.5006400432133488
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.5727010497356473
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.6531640969726474
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.6722622899970832
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.6791966299481792
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.685803267942017
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.6924575553811559
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.69916072590596
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.7059140377228578
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_2",
+              "Assembled_inner_truss_half_2"
+            ],
+            "separation_mm": 0.712718774544793
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        }
+      ]
+    },
+    {
+      "end": "B",
+      "bogie_pivot_mm": [
+        80.0,
+        0.0,
+        12.25
+      ],
+      "coupler_pivot_mm": [
+        104.5,
+        0.0,
+        8.5
+      ],
+      "excluded_intended_contact_pairs": [],
+      "designed_seating_pairs": [
+        {
+          "pair": [
+            "Assembled_underframe_1",
+            "Assembled_y25_bolster_1"
+          ],
+          "reason": "Designed body support/bogie seating interface. Exact positive-volume check remains active."
+        }
+      ],
+      "bogie_sweep": [
+        {
+          "angle_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 31
+        },
+        {
+          "angle_deg": -11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": -11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": -10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.35190815386028007
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.3747650631397745
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": -9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.41822059138216017
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.4625093747738996
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_l_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.4776698752292814
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_underframe_1"
+            ],
+            "separation_mm": 0.5400000000000009
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": -8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.5006400432133568
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.49423590239210996
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.4432742370571428
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.4192141591221495
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.3503465115833695
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.29286403555413115
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 25
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.25569469525529875
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.22812052333629546
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.20616871917305454
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.2006855705331551
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.173385417619197
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.14621569819090105
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": -3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.13661394704115817
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.11917209593089656
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.10362399512056093
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 19
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 18
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.11917209593089634
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": 3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.13661394704115642
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.1462156981909008
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 20
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.1733854176191968
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 22
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.2006855705331551
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.20616871917305282
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.22812052333629523
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.25569469525529875
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 24
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.29286403555413076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 25
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.3503465115833695
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.41921415912214827
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.4432742370571415
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.4942359023921088
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.5006400432133561
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 26
+        },
+        {
+          "angle_deg": 8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_underframe_1"
+            ],
+            "separation_mm": 0.5400000000000009
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.4776698752292814
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.4625093747738996
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.41822059138216017
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 28
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.3747650631397745
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": 10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.35190815386028007
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": 11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 29
+        },
+        {
+          "angle_deg": 11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 30
+        },
+        {
+          "angle_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_sideframe_r_1",
+              "Assembled_headstock_1"
+            ],
+            "separation_mm": 0.34918635170600076
+          },
+          "clashes": [],
+          "solid_pairs": 1178,
+          "exact_boolean_count": 31
+        }
+      ],
+      "coupling_arm_sweep": [
+        {
+          "angle_deg": -35.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -32.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 32.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        },
+        {
+          "angle_deg": 35.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_nem_swing_arm_1",
+              "Assembled_coupler_mast_1"
+            ],
+            "separation_mm": 0.1999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 80,
+          "exact_boolean_count": 0
+        }
+      ],
+      "combined_bogie_arm_sweep": [
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379394
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379376
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -35.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137952
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.165766427025032
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -25.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137952
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.165766427025032
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -15.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.165766427025033
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -10.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": -5.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 0.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.165766427025032
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 5.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 10.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 15.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137939
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137952
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379385
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 25.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137952
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250327
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.3767173891379394
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.669815688691195
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.376717389137938
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        },
+        {
+          "coupler_deg": 35.0,
+          "bogie_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_end_tie_b_1",
+              "Assembled_nem_swing_arm_1"
+            ],
+            "separation_mm": 2.1657664270250323
+          },
+          "clashes": [],
+          "solid_pairs": 19,
+          "exact_boolean_count": 0
+        }
+      ],
+      "wheel_truss_sweep": [
+        {
+          "angle_deg": -12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.712718774544793
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.7059140377228578
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.69916072590596
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.6924575553811577
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.685803267942017
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.6791966299481792
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.6722622899970928
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.6531640969726539
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.5727010497356549
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.5006400432133568
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.49423590239210996
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.4432742370571428
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.4192141591221495
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.3503465115833695
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.29286403555413115
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.25569469525529875
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.22812052333629546
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.20616871917305454
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.2006855705331551
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.173385417619197
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.14621569819090105
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.13661394704115817
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.11917209593089656
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_handed_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.10362399512056093
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.09918635170599899
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.11917209593089634
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 3.8227391732862683,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.13661394704115642
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.1462156981909008
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.1733854176191968
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.2006855705331551
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.100129275336581,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.20616871917305282
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.22812052333629523
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.25569469525529875
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.29286403555413076
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.3503465115833695
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.41921415912214827
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 7.663749576400206,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.4432742370571415
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.4942359023921088
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.041479061889028,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.5006400432133561
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 8.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.5727010497356543
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.6531640969726532
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.11747321039181,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.672262289997091
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 9.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.6791966299481792
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.685803267942017
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 10.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.6924575553811577
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 11.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.69916072590596
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 11.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.7059140377228577
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        },
+        {
+          "angle_deg": 12.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_y25_wheelset_a_1",
+              "Assembled_inner_truss_half_1"
+            ],
+            "separation_mm": 0.712718774544793
+          },
+          "clashes": [],
+          "solid_pairs": 16,
+          "exact_boolean_count": 2
+        }
+      ]
+    }
+  ],
+  "live_yaw_control_checks": [
+    {
+      "alias": "BogieYawA",
+      "angle_deg": -9.11747321039181,
+      "link": "Assembled_y25_sideframe_l_2",
+      "bounds_delta_mm": 8.171241461241152e-14,
+      "solid_centre_delta_mm": 5.712030027927116e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "CouplerYawA",
+      "angle_deg": -35.0,
+      "link": "Assembled_nem_swing_arm_2",
+      "bounds_delta_mm": 2.842170943040401e-14,
+      "solid_centre_delta_mm": 3.827420411968639e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "BogieYawB",
+      "angle_deg": -9.11747321039181,
+      "link": "Assembled_y25_sideframe_l_1",
+      "bounds_delta_mm": 8.348877145181177e-14,
+      "solid_centre_delta_mm": 5.797022905113892e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "CouplerYawB",
+      "angle_deg": -35.0,
+      "link": "Assembled_nem_swing_arm_1",
+      "bounds_delta_mm": 5.240252676230739e-14,
+      "solid_centre_delta_mm": 6.031771294470064e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "BogieYawA",
+      "angle_deg": 9.11747321039181,
+      "link": "Assembled_y25_sideframe_l_2",
+      "bounds_delta_mm": 7.993605777301127e-14,
+      "solid_centre_delta_mm": 5.687116766346677e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "CouplerYawA",
+      "angle_deg": 35.0,
+      "link": "Assembled_nem_swing_arm_2",
+      "bounds_delta_mm": 1.4210854715202004e-14,
+      "solid_centre_delta_mm": 8.557911336343625e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "BogieYawB",
+      "angle_deg": 9.11747321039181,
+      "link": "Assembled_y25_sideframe_l_1",
+      "bounds_delta_mm": 7.460698725481052e-14,
+      "solid_centre_delta_mm": 5.797022905113892e-14,
+      "status": "PASS"
+    },
+    {
+      "alias": "CouplerYawB",
+      "angle_deg": 35.0,
+      "link": "Assembled_nem_swing_arm_1",
+      "bounds_delta_mm": 1.509903313490213e-14,
+      "solid_centre_delta_mm": 4.787108657286817e-14,
+      "status": "PASS"
+    }
+  ],
+  "tool_approach_checks": [
+    {
+      "end": "A",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        -80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        -78.52632956463559,
+        9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_2"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        -81.47367043536441,
+        -9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_2"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        -80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        -80.0,
+        9.3,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_2"
+        ],
+        "separation_mm": 1.1806777714516348
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 1
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        -80.0,
+        -9.3,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_2"
+        ],
+        "separation_mm": 1.1806777714516348
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 1
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        -80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        -81.47367043536441,
+        9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_2"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "A",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        -78.52632956463559,
+        -9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_2"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        81.47367043536441,
+        9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_1"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": -9.11747321039181,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        78.52632956463559,
+        -9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_1"
+        ],
+        "separation_mm": 1.1806777714516363
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        80.0,
+        9.3,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_1"
+        ],
+        "separation_mm": 1.1806777714516348
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 1
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 0.0,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        80.0,
+        -9.3,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_1"
+        ],
+        "separation_mm": 1.1806777714516348
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 1
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 bogie retaining screw",
+      "nominal_head_underside_mm": [
+        80.0,
+        0.0,
+        8.2
+      ],
+      "shaft_diameter_mm": 3.0,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_underframe_1"
+        ],
+        "separation_mm": 1.1000000000000014
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 0
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 carrier screw, left",
+      "nominal_head_underside_mm": [
+        78.52632956463559,
+        9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_l_1"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    },
+    {
+      "end": "B",
+      "bogie_yaw_deg": 9.11747321039181,
+      "tool_target": "M1.6 carrier screw, right",
+      "nominal_head_underside_mm": [
+        81.47367043536441,
+        -9.18249941181228,
+        6.760000000000001
+      ],
+      "shaft_diameter_mm": 2.5,
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "Approach cylinder",
+          "Assembled_y25_carrier_r_1"
+        ],
+        "separation_mm": 1.180677771451635
+      },
+      "clashes": [],
+      "solid_pairs": 81,
+      "exact_boolean_count": 3
+    }
+  ],
+  "loaded_plan_and_swing_envelope": {
+    "status": "PASS",
+    "load_occurrences": 6,
+    "minimum_load_to_moving_vertical_bound_mm": 7.708582677165351,
+    "load_height_above_rail_mm": 27.708582677165353,
+    "load_within_headstock_length_and_body_width_rectangle": true
+  },
+  "tool_approach_limits": "Vertical gauge cylinders from 1 mm below railhead to the nominal screw-head underside. A 0.30 mm washer and 0.80 mm screw head set the reference position. The gauge does not represent a grip, tool-tip profile, screw threading or the removal path."
+}

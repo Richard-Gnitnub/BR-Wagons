@@ -1,0 +1,145 @@
+{
+  "number": "900276",
+  "condition_short": "Llanwern Steelworks, 2 November 1988",
+  "scope": "BAA 900276 in documented 1988 revenue service. The native master includes an empty wagon and an optional arrangement of three upright coils. The guide identifies where the photograph constrains the geometry and where detail remains inferred.",
+  "hero_caption": "Empty native wagon rendered using a working finish. Dated photographic evidence and its limits accompany the release.",
+  "baseline": [
+    [
+      "Length over headstocks",
+      "160.00 mm",
+      "40 ft family dimension"
+    ],
+    [
+      "Length over buffers",
+      "173.66 mm",
+      "Published BAA family figure"
+    ],
+    [
+      "Bogie centres",
+      "104.99 mm",
+      "8,000 mm metric lot"
+    ],
+    [
+      "Deck crown above rail",
+      "17.80 mm",
+      "Inferred native geometry"
+    ],
+    [
+      "Wheel tread diameter",
+      "12.50 mm",
+      "Dapol stock envelope"
+    ],
+    [
+      "Rail datum",
+      "Z = 0",
+      "CAD axes and dimensions in millimetres"
+    ]
+  ],
+  "prototype": [
+    "BR Ashford built 900276 in 1976 to lot 3860, design code BA002A, metric TOPS subclass BAA-M. Jamerail photographed it loaded at Llanwern Steelworks exchange sidings on 2 November 1988.",
+    "This lot uses 8 m bogie centres, a deeper central solebar and revised ends. The dated side view shows oblique stepped solebar transitions, close deck pitch, two light handwheels of different designs and three upright coil envelopes.",
+    "Charcoal-brown sides and dark oxidised red-brown ends describe the photograph. The weathered finish is an appearance interpretation. The paint boundary, exact repaint and opposite-side details remain open."
+  ],
+  "prototype_sources": [
+    {
+      "label": "Jamerail | BAA 900276 at Llanwern Steelworks, 2 November 1988",
+      "url": "https://www.flickr.com/photos/95430950@N07/50806753276/"
+    },
+    {
+      "label": "LTSV | BAA family profile, metric lot history and construction",
+      "url": "https://www.ltsv.com/rd/profile_detail.php?id=32"
+    },
+    {
+      "label": "LTSV | BR Ashford lot lists and design codes",
+      "url": "https://www.ltsv.com/rd/pdfs/lot_list_pdf.php"
+    },
+    {
+      "label": "LTSV | BA002A design reference index",
+      "url": "https://www.ltsv.com/rd/design_detail.php?id=DBWN-BA002A"
+    }
+  ],
+  "coupon_steps": [
+    [
+      "Protect visible sections",
+      "Test 0.36, 0.55, 0.68 and 0.72 mm resin witnesses. Compare strength, cleaning and paint retention. Check the real headstock and frame interfaces before bonding."
+    ],
+    [
+      "Fit the metal deck",
+      "Try 0.10, 0.15 and 0.20 mm in-plane allowances per edge on the 7.00 mm test piece. Check the cured bays against the scaled SVG mesh cutting template before trimming stock."
+    ],
+    [
+      "Fit the cups and pivot",
+      "Try the 2.05, 2.16 and 2.25 mm cup bores and the 3.10, 3.20 and 3.30 mm pivot bores. Check the real shoulder, then measure wheel end float in the completed carrier."
+    ],
+    [
+      "Fit the coupling head",
+      "Try 0.07, 0.10 and 0.15 mm allowance per edge. Check fit, retention, reach, height and swing with the actual head. The coupon checks receptacle fit with the selected stock."
+    ],
+    [
+      "Fit the brake shaft",
+      "Trial the 0.80 mm wire in the resin bore ladder before assembling the handwheels. Clear cured resin from the selected hole and check free assembly without splitting the hub."
+    ]
+  ],
+  "bogie_steps": [
+    [
+      "Prepare the bearings",
+      "Seat the eight brass cups in the four removable carriers. Check actual cup and axle dimensions. Aim for free rotation with slight measured end float."
+    ],
+    [
+      "Assemble each bogie",
+      "Fit two wheelsets and close the carriers with M1.6 × 3.0 mm screws and captive nuts. Use the 1.20 mm total carrier adjustment to check each axle. Verify the nominal 0.65 mm wheel-face gap."
+    ],
+    [
+      "Form the brake shaft",
+      "Bend the 0.80 mm shaft using the native reference. Feed the wire through the detached cosmetic sideframes before locating them and fitting the handwheels. The central bend clears the coupling area."
+    ],
+    [
+      "Make the bogies removable",
+      "Place each fitted bogie's brake handwheel towards its nearest headstock. Retain the bogie on its 3 mm shoulder using the central M2 fixing. Leave the screw accessible from below."
+    ],
+    [
+      "Verify the coupling and access",
+      "Check the free-pivoting arm and trial centring with the selected head. Back out the M2 retainer to remove the bogie. Remove the M1.6 carrier fixings to replace cups or wheelsets."
+    ]
+  ],
+  "verification_files": {
+    "Native CAD": "records/native_verification.json",
+    "Export readback": "records/export_verification.json",
+    "Running geometry": "records/running_geometry.json",
+    "Native running clearance": "records/native_running.json",
+    "Slicer imports and FDM trials": "records/independent_slicer_verification.json"
+  },
+  "frame_steps": [
+    [
+      "Prepare the open ladder core",
+      "Check the PETG core against a flat datum. Clear support residues from the pivot seats and locating areas. Keep each bogie, wheelset and coupling accessible."
+    ],
+    [
+      "Fit the solebars and ends",
+      "Dry-fit both solebars, the two headstocks and the paired load-end structures. Check matching deck height and the explicit left/right and A/B labels. Treat the buffer mounts as separate joints."
+    ],
+    [
+      "Install the deck and mesh",
+      "Seat 45 transverse ribs and both end landings. Fit 88 support blocks, one on each side of each bay. Baseline mesh strip is 1.38 × 29.70 mm. Measure the cured bays before cutting 44 strips."
+    ],
+    [
+      "Fit smaller components and finish",
+      "Trial the thin registration panel. Fit the observed-side TOPS decal at Z 11.10 mm and use the artwork guide for the separate warning. Keep the bearing and coupling interfaces clear."
+    ]
+  ],
+  "running_note": "The nominal BAA pair clears the steady 505 mm arc. It fails the immediate 505 and 600 mm reverse-curve buffer screens. A mixed pair with the BBA exceeds the BBA’s tested bogie yaw at 505 mm.",
+  "load_steps": [
+    [
+      "Identify the arrangement",
+      "Open the linked loaded view. The three upright coil envelopes use centres X −55, −4 and +52 mm. Parts share one native coil definition and remain separate from the deck."
+    ],
+    [
+      "Make the removable load",
+      "Use the coil STL or equivalent light stock. The baseline coil is 24 mm nominal diameter and 18 mm height. Inspect bore and band detail after cure. The inner eye and band geometry are modelling interpretations."
+    ],
+    [
+      "Seat the coils on a level deck",
+      "Check each contact on the crown of the transverse ribs. Confirm stable seating and remove the load when servicing the deck. Specific cradle, binding and load restraint details remain unresolved."
+    ]
+  ]
+}

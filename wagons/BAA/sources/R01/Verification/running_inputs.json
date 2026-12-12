@@ -1,0 +1,93 @@
+{
+  "radii_mm": [
+    505,
+    600,
+    900,
+    1200
+  ],
+  "track_reference": {
+    "manufacturer": "Hornby",
+    "part": "R609",
+    "gauge_mm": 16.5,
+    "radius_mm": 505,
+    "arc_deg": 45,
+    "url": "https://uk.hornby.com/products/double-curve-3rd-radius-r609",
+    "reverse_straight_part_168mm": "https://uk.hornby.com/products/straight-track-r600"
+  },
+  "reverse_transition_lengths_mm": [
+    0,
+    50,
+    100,
+    168
+  ],
+  "gaps_mm": [
+    2,
+    4,
+    6,
+    6.338582677165363,
+    8,
+    10.27929133858268,
+    12,
+    14.22
+  ],
+  "buffer_margin_mm": 0.25,
+  "baa": {
+    "name": "BR BAA R01",
+    "length": 173.66141732283464,
+    "headstocks": 160.0,
+    "span": 104.98687664041995,
+    "bogie_wheelbase": 26.25,
+    "width": 32.4,
+    "buffer_spacing": 22.664041994750654,
+    "buffer_half_width": 3.0,
+    "buffer_height": 13.832020997375327,
+    "coupling_pivot_setback": 10.330708661417319,
+    "coupling_yaw_limit": 30.0,
+    "bogie_yaw_limit": 8.0
+  },
+  "donors": [
+    {
+      "name": "BR BBA R01",
+      "span": 146.01049868766404,
+      "length": 216.2729658792651,
+      "buffer_spacing": 22.664041994750654,
+      "buffer_radius": 3.0500000000000007,
+      "source_native_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "reference_record": "BR BBA R01/records/bba_curve_reference/reference.json",
+      "supplemental_dimensions": {
+        "headstocks": 200.0,
+        "bogie_wheelbase": 26.246719160104988,
+        "width": 34.580052493438316,
+        "buffer_height": 13.832020997375327,
+        "coupling_pivot_setback": 9.93648293963254,
+        "coupling_yaw_limit": 15.0,
+        "bogie_yaw_limit": 7.0
+      }
+    },
+    {
+      "name": "VBA 200586 R01 actual donor",
+      "span": 83.00524934383202,
+      "length": 147.6509186351706,
+      "buffer_spacing": 22.49343832020997,
+      "buffer_radius": 2.998687664041995,
+      "source_native_sha256": "36488bac283ceacd5d988916b6e699c667cdf2bb8650aef1bcd82364e145686a",
+      "reference_record": "BR BBA R01/records/vba_curve_reference/reference.json",
+      "supplemental_dimensions": {
+        "headstocks": 0.0,
+        "bogie_wheelbase": 0.0,
+        "width": 0.0,
+        "buffer_height": null
+      }
+    }
+  ],
+  "candidate_reaches_mm": {
+    "BR BAA R01": 13.5,
+    "BR BBA R01": 17.04648293963254
+  },
+  "candidate_reach_note": "BAA geometry assumes the short Kadee No.17 pulling face lies 7.11 mm in front of the socket mouth at nominal shoulder seating. The BAA mouth at |X| 82.89 and pivot at |X| 76.50 give 13.50 mm nominal pivot-to-pulling-face reach and 3.1693 mm face projection beyond each buffer plane. BBA uses the same head model and seating assumption at its existing pocket face. Physical shank seating, pull/push clearances and head coupling remain NOT RUN. VBA has no working NEM pocket.",
+  "alternative_baa_reach_mm": 12.4,
+  "provenance": {
+    "baa": "Final chosen nominal dimensions. Additional native swept-clearance results are separate.",
+    "baa_wheel_rail_geometry": "26.25 mm bogie wheelbase. Dapol 12.5 mm tread and 14.4 mm back-to-back. The planar centre-line solve depends on the bogie wheelbase and does not model flange contact."
+  }
+}
