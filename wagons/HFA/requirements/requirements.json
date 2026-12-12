@@ -1,0 +1,342 @@
+{
+  "model": "HFA",
+  "requirements": [
+    {
+      "acceptance_criteria": "Preserve 73.0 mm wheelbase, 105.0 mm over headstocks and 118.667 mm over buffers. Present 358764 with the aerodynamic canopy installed in the principal view.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the HFA photo evidence, HAA R02 donor and R01 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/Buffer_1__1.stl",
+        "Manufacture/Resin/Buffer__1__1.stl",
+        "Manufacture/Resin/Chassis.stl",
+        "Manufacture/Resin/Hopper_and_Cradle.stl",
+        "Manufacture/STEP/BR_HFA_R01_Installed.step",
+        "Native/BR_HFA_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Retain the donor body and underframe datums for the dated HF001A subject.",
+      "evidence": {
+        "research/prototype-evidence.md": "db6c7fbe38125a255dcfe346551ac528ffee5037fffbcc3253bb8e9470d5b1b9",
+        "sources/R01/Verification/manufacturing-verification.json": "446bf5c40008ff9e85ef7a04f6f994a56171017fe8d455f7b7acfd4fc3b6514e",
+        "sources/R01/Verification/native-verification.json": "c89388462fd0a3fc6de55ff85e97c0497f6634a5d3428a0016a1ac171e0ae562",
+        "sources/R01/Verification/native_census.json": "4733e6c7835a36c6ef0a54ce013171d50d4745a2f96321df40cd2ebff01f502f",
+        "sources/R01/Views/views.json": "e82a42542c4fa23aa2edf2eb953a8fae85e2652ee37a5e1e75606f783cfcd5dd"
+      },
+      "id": "HFA-R01-001",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure the fitted model with the intended wheelsets and compare the visible donor equipment to dated evidence."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_HFA_R01_Installed.step",
+            "Manufacture/Resin/Hopper_and_Cradle.stl",
+            "Manufacture/Resin/Chassis.stl",
+            "Manufacture/Resin/Buffer__1__1.stl",
+            "Manufacture/Resin/Buffer_1__1.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_HFA_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the fitted model with the intended wheelsets and compare the visible donor equipment to dated evidence."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_HFA_R01_Common_Wagon_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Pin the inherited geometry, verify the new native components and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Preserve the dated silhouette as provisional geometry. Keep a clear loading passage, continuous walls, and separate installed and bare arrangements. Verify that canopy parameters remain editable.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the HFA photo evidence, HAA R02 donor and R01 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/Canopy.stl",
+        "Manufacture/STEP/BR_HFA_R01_Bare.step",
+        "Manufacture/STEP/BR_HFA_R01_Installed.step",
+        "Native/BR_HFA_R01.FCStd",
+        "Verification/canopy-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Provide an editable tapered canopy with an open loading aperture.",
+      "evidence": {
+        "sources/R01/Verification/canopy-fit.json": "bed0ea6068007dc8f1e97b5eb7b55a3c67b5669a6b89fcaaf37f4ad2a63b759e",
+        "sources/R01/Verification/export_manifest.json": "9f4f1b68f36c82415403e07e8d73bec96874dece63c84ac17c4f827f47865300",
+        "sources/R01/Verification/manufacturing-verification.json": "446bf5c40008ff9e85ef7a04f6f994a56171017fe8d455f7b7acfd4fc3b6514e",
+        "sources/R01/Verification/native-verification.json": "c89388462fd0a3fc6de55ff85e97c0497f6634a5d3428a0016a1ac171e0ae562",
+        "sources/R01/Verification/printed-features.json": "9cb75cb4e9a9e4fabe41c648d335b8f83246c64c5acd22fd11f85f3f2ed8c967"
+      },
+      "id": "HFA-R01-002",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Inspect the canopy wall and loading opening after printing and finishing. Confirm canopy sections against measured prototype evidence if available."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_HFA_R01_Installed.step",
+            "Manufacture/STEP/BR_HFA_R01_Bare.step",
+            "Manufacture/Resin/Canopy.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS",
+            "CAD-FEATURES",
+            "CAD-PARAMETERS",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_HFA_R01.FCStd",
+            "Verification/canopy-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Inspect the canopy wall and loading opening after printing and finishing. Confirm canopy sections against measured prototype evidence if available."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_HFA_R01_Canopy_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-FEATURES",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Pin the inherited geometry, verify the new native components and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Retain the seating flange and contact with the donor rim. Check each sampled vertical lift against the assembled donor, and preserve the same geometry through export.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the HFA photo evidence, HAA R02 donor and R01 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Fit_Trials/Resin/Canopy_End_Fit_Coupon.stl",
+        "Manufacture/Resin/Canopy.stl",
+        "Manufacture/Resin/Hopper_and_Cradle.stl",
+        "Native/BR_HFA_R01.FCStd",
+        "Verification/canopy-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Seat the removable canopy on the retained hopper rim and preserve fitting geometry.",
+      "evidence": {
+        "sources/R01/Verification/canopy-fit.json": "bed0ea6068007dc8f1e97b5eb7b55a3c67b5669a6b89fcaaf37f4ad2a63b759e",
+        "sources/R01/Verification/manufacturing-verification.json": "446bf5c40008ff9e85ef7a04f6f994a56171017fe8d455f7b7acfd4fc3b6514e",
+        "sources/R01/Verification/native-verification.json": "c89388462fd0a3fc6de55ff85e97c0497f6634a5d3428a0016a1ac171e0ae562",
+        "sources/R01/Verification/printed-features.json": "9cb75cb4e9a9e4fabe41c648d335b8f83246c64c5acd22fd11f85f3f2ed8c967"
+      },
+      "id": "HFA-R01-003",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Dry-fit the canopy on the printed hopper after curing and finishing. Establish vertical removal and positive retention for service."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/Resin/Canopy.stl",
+            "Manufacture/Resin/Hopper_and_Cradle.stl",
+            "Manufacture/Fit_Trials/Resin/Canopy_End_Fit_Coupon.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INTERFACES",
+            "CAD-FEATURES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_HFA_R01.FCStd",
+            "Verification/canopy-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Dry-fit the canopy on the printed hopper after curing and finishing. Establish vertical removal and positive retention for service."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_HFA_R01_Canopy_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_HFA_R01_Coupons_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STL"
+      ],
+      "verification_method": "Pin the inherited geometry, verify the new native components and inspect actual manufacturing exports."
+    },
+    {
+      "acceptance_criteria": "Retain the wheelset references, suspension and closed discharge geometry. Establish clearance and running with the intended hardware and loading condition.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the HFA photo evidence, HAA R02 donor and R01 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/AL_Suspension_Final.stl",
+        "Manufacture/Resin/AR_Suspension_Final.stl",
+        "Manufacture/Resin/BL_Suspension_Final.stl",
+        "Manufacture/Resin/BR_Suspension_Final.stl",
+        "Manufacture/Resin/Handbrake_Assembly_1.stl",
+        "Manufacture/Resin/Handbrake_Assembly__1.stl",
+        "Manufacture/STEP/BR_HFA_R01_Installed.step",
+        "Native/BR_HFA_R01.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the donor running interfaces for HFA-specific trials.",
+      "evidence": {
+        "sources/R01/Verification/manufacturing-verification.json": "446bf5c40008ff9e85ef7a04f6f994a56171017fe8d455f7b7acfd4fc3b6514e",
+        "sources/R01/Verification/native-verification.json": "c89388462fd0a3fc6de55ff85e97c0497f6634a5d3428a0016a1ac171e0ae562",
+        "sources/R01/Verification/native_census.json": "4733e6c7835a36c6ef0a54ce013171d50d4745a2f96321df40cd2ebff01f502f"
+      },
+      "id": "HFA-R01-004",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Check bearing and coupling fit, brake clearance, and operation on the agreed curves, turnouts and reverse curves."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_HFA_R01_Installed.step",
+            "Manufacture/Resin/AL_Suspension_Final.stl",
+            "Manufacture/Resin/AR_Suspension_Final.stl",
+            "Manufacture/Resin/BL_Suspension_Final.stl",
+            "Manufacture/Resin/BR_Suspension_Final.stl",
+            "Manufacture/Resin/Handbrake_Assembly__1.stl",
+            "Manufacture/Resin/Handbrake_Assembly_1.stl"
+          ]
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_HFA_R01.FCStd"
+          ],
+          "reason": "Donor geometry retained. HFA-specific hardware, coupling articulation and running remain outstanding."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check bearing and coupling fit, brake clearance, and operation on the agreed curves, turnouts and reverse curves."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_HFA_R01_Common_Wagon_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing remains outstanding."
+        }
+      },
+      "test_identifiers": [
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Pin the inherited geometry, verify the new native components and inspect actual manufacturing exports."
+    }
+  ],
+  "schema": 1
+}

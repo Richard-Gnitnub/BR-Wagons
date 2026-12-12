@@ -1,0 +1,117 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "blocked-canopy-aperture": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "canopy-open-loading-aperture-and-walls: obstructed void samples [[0.0, 0.0, 45.0], [25.0, 0.0, 47.5], [-25.0, 0.0, 47.5]], missing walls []",
+          "observed_check_status": "FAIL"
+        },
+        "canopy-lowered-into-rim": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "canopy-seats-on-hopper: clearance 0 mm, overlap 142.00142 mm\u00b3",
+          "observed_check_status": "FAIL"
+        },
+        "missing-fitted-canopy": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Installed: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "canopy-crown-height": 48.0,
+        "canopy-lower-flange-width": 34.739999999999995,
+        "canopy-nominal-upper-opening": 20.5,
+        "canopy-upper-lip-width": 22.880000000000003,
+        "hopper-rim-height": 42.80000000000002,
+        "length-over-buffers": 118.6666667,
+        "length-over-headstocks": 105.00000000000003,
+        "wheelbase": 73.0
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "canopy-open-loading-aperture-and-walls": {
+          "material_samples": 4,
+          "native_object": "Canopy",
+          "void_samples": 3
+        },
+        "fit-coupon-retains-aperture-and-shell": {
+          "material_samples": 2,
+          "native_object": "Canopy_End_Fit_Coupon",
+          "void_samples": 1
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "canopy-seats-on-hopper": {
+          "clearance_mm": 7.105427357601002e-15,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 25,
+      "objects": 1118,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "Rise": {
+          "measured_delta_mm": 0.6499999999999986,
+          "native_volume_delta_mm3": 178.99306441019758
+        },
+        "UpperBreadth": {
+          "measured_delta_mm": 1.0,
+          "native_volume_delta_mm3": 5.586187052560035
+        },
+        "Wall": {
+          "measured_delta_mm": -0.23999999999999844,
+          "native_volume_delta_mm3": 155.97265415987476
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "Static removable canopy candidate. Hardware articulation and HFA running require their own verification.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Bare": 23,
+        "Exploded": 24,
+        "Fit_Coupons": 1,
+        "Installed": 24
+      },
+      "linked_instances": 72,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "2d9f31030d47525ef765f85c41d913ae71dfb6052262d1d4ec18963cb86173f0",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}

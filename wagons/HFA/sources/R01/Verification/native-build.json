@@ -1,0 +1,1525 @@
+{
+  "status": "PASS",
+  "native_uid": "ab536064-401b-5454-b043-43c4126396aa",
+  "runtime": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "object_count": 1118,
+  "donor_sha256": "245d95554903f66619e6b46f66be5c3f807ef97da26b2ed6d80115843a352b8a",
+  "donor_components_sha256": "b36a0babc701b0123306288763930cf1ed7a1606f6dc19c2356a6ffc89d2767d",
+  "canopy_design_sha256": "50537e847718965bdedca76177f191b1d820b16acab925fc8a958b221b99ab29",
+  "donor_shapes_reconciled": 23,
+  "donor_view_instances_reconciled": 69,
+  "removed_donor_presentation": "Original HAA links and mesh comparison reference",
+  "native_reopen_and_recompute": "PASS",
+  "definitions": {
+    "Hopper_and_Cradle": {
+      "solids": 1,
+      "volume_mm3": 7413.086971030591,
+      "bounds_mm": [
+        -52.0,
+        -17.5,
+        10.0,
+        52.0,
+        17.5,
+        43.1
+      ],
+      "process": "resin",
+      "group": "body"
+    },
+    "Chassis": {
+      "solids": 1,
+      "volume_mm3": 2864.0319999999983,
+      "bounds_mm": [
+        -52.50000000000002,
+        -14.0,
+        12.2,
+        52.500000000000014,
+        14.0,
+        16.0
+      ],
+      "process": "resin",
+      "group": "chassis"
+    },
+    "Discharge_Door_1": {
+      "solids": 1,
+      "volume_mm3": 223.59595627018447,
+      "bounds_mm": [
+        -32.48248037224745,
+        -6.6,
+        8.85,
+        -13.482480372247451,
+        6.7,
+        10.2
+      ],
+      "process": "resin",
+      "group": "discharge"
+    },
+    "Discharge_Door_2": {
+      "solids": 1,
+      "volume_mm3": 223.59595627018447,
+      "bounds_mm": [
+        -9.5,
+        -6.6,
+        8.85,
+        9.5,
+        6.7,
+        10.2
+      ],
+      "process": "resin",
+      "group": "discharge"
+    },
+    "Discharge_Door_3": {
+      "solids": 1,
+      "volume_mm3": 223.59595627018453,
+      "bounds_mm": [
+        13.482480372247448,
+        -6.6,
+        8.85,
+        32.48248037224745,
+        6.7,
+        10.2
+      ],
+      "process": "resin",
+      "group": "discharge"
+    },
+    "Buffer__1__1": {
+      "solids": 1,
+      "volume_mm3": 36.54273754584124,
+      "bounds_mm": [
+        -59.33333335,
+        -13.7666665,
+        11.200000000000001,
+        -52.5,
+        -8.5666665,
+        16.400000000000002
+      ],
+      "process": "resin",
+      "group": "buffers"
+    },
+    "Buffer__1_1": {
+      "solids": 1,
+      "volume_mm3": 36.54273754584124,
+      "bounds_mm": [
+        -59.33333335,
+        8.5666665,
+        11.200000000000001,
+        -52.5,
+        13.7666665,
+        16.400000000000002
+      ],
+      "process": "resin",
+      "group": "buffers"
+    },
+    "Buffer_1__1": {
+      "solids": 1,
+      "volume_mm3": 36.54273754584124,
+      "bounds_mm": [
+        52.5,
+        -13.7666665,
+        11.200000000000001,
+        59.33333335,
+        -8.5666665,
+        16.400000000000002
+      ],
+      "process": "resin",
+      "group": "buffers"
+    },
+    "Buffer_1_1": {
+      "solids": 1,
+      "volume_mm3": 36.54273754584124,
+      "bounds_mm": [
+        52.5,
+        8.5666665,
+        11.200000000000001,
+        59.33333335,
+        13.7666665,
+        16.400000000000002
+      ],
+      "process": "resin",
+      "group": "buffers"
+    },
+    "Operating_Gear__1": {
+      "solids": 1,
+      "volume_mm3": 172.73288601392773,
+      "bounds_mm": [
+        -52.5,
+        -15.7,
+        3.1,
+        52.5,
+        -14.0,
+        19.5
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "Operating_Gear_1": {
+      "solids": 1,
+      "volume_mm3": 172.69184449656632,
+      "bounds_mm": [
+        -52.5,
+        14.0,
+        3.1,
+        52.5,
+        15.7,
+        19.5
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "Handbrake_Assembly__1": {
+      "solids": 1,
+      "volume_mm3": 27.62184932429566,
+      "bounds_mm": [
+        12.82,
+        -16.35,
+        4.0,
+        51.5,
+        -14.38,
+        14.5
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "Handbrake_Assembly_1": {
+      "solids": 1,
+      "volume_mm3": 27.6218493242959,
+      "bounds_mm": [
+        -51.5,
+        14.38,
+        4.0,
+        -12.82,
+        16.350000000000005,
+        14.5
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "Air_Unit__1": {
+      "solids": 1,
+      "volume_mm3": 61.72221565830067,
+      "bounds_mm": [
+        -46.45,
+        -3.3000000000000003,
+        8.05,
+        -43.55,
+        3.3000000000000003,
+        12.2
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "Air_Unit_1": {
+      "solids": 1,
+      "volume_mm3": 79.41905974033342,
+      "bounds_mm": [
+        43.2,
+        -3.3000000000000003,
+        7.7,
+        46.8,
+        3.3000000000000003,
+        12.2
+      ],
+      "process": "resin",
+      "group": "brake"
+    },
+    "End_Grab__1": {
+      "solids": 1,
+      "volume_mm3": 1.436789762489134,
+      "bounds_mm": [
+        -50.8,
+        -2.0,
+        16.0,
+        -50.199999999999996,
+        2.0,
+        18.010314745641153
+      ],
+      "process": "resin",
+      "group": "fittings"
+    },
+    "End_Grab_1": {
+      "solids": 1,
+      "volume_mm3": 1.436789762489134,
+      "bounds_mm": [
+        50.2,
+        -2.0,
+        16.0,
+        50.800000000000004,
+        2.0,
+        18.010314745641153
+      ],
+      "process": "resin",
+      "group": "fittings"
+    },
+    "AL_Suspension_Final": {
+      "solids": 1,
+      "volume_mm3": 120.2334528820751,
+      "bounds_mm": [
+        -46.2,
+        -15.5,
+        2.75,
+        -26.8,
+        -12.399999999999999,
+        13.0
+      ],
+      "process": "resin",
+      "group": "suspension"
+    },
+    "AR_Suspension_Final": {
+      "solids": 1,
+      "volume_mm3": 120.23345288207511,
+      "bounds_mm": [
+        -46.2,
+        12.399999999999999,
+        2.75,
+        -26.800000000000004,
+        15.5,
+        13.0
+      ],
+      "process": "resin",
+      "group": "suspension"
+    },
+    "BL_Suspension_Final": {
+      "solids": 1,
+      "volume_mm3": 120.23345288207508,
+      "bounds_mm": [
+        26.800000000000004,
+        -15.5,
+        2.75,
+        46.2,
+        -12.399999999999999,
+        13.0
+      ],
+      "process": "resin",
+      "group": "suspension"
+    },
+    "BR_Suspension_Final": {
+      "solids": 1,
+      "volume_mm3": 120.23345288207513,
+      "bounds_mm": [
+        26.8,
+        12.399999999999999,
+        2.75,
+        46.2,
+        15.5,
+        13.0
+      ],
+      "process": "resin",
+      "group": "suspension"
+    },
+    "Wheelset_Reference__1": {
+      "solids": 1,
+      "volume_mm3": 733.8171390163213,
+      "bounds_mm": [
+        -43.25,
+        -13.0,
+        -0.5,
+        -29.75,
+        13.0,
+        13.0
+      ],
+      "process": "bought",
+      "group": "hardware"
+    },
+    "Wheelset_Reference_1": {
+      "solids": 1,
+      "volume_mm3": 733.8171390163213,
+      "bounds_mm": [
+        29.75,
+        -13.0,
+        -0.5,
+        43.25,
+        13.0,
+        13.0
+      ],
+      "process": "bought",
+      "group": "hardware"
+    },
+    "Canopy": {
+      "solids": 1,
+      "volume_mm3": 1504.6741264778861,
+      "bounds_mm": [
+        -52.14,
+        -17.369999999999997,
+        42.3,
+        52.14,
+        17.369999999999997,
+        48.0
+      ],
+      "process": "resin",
+      "group": "canopy"
+    },
+    "Canopy_End_Fit_Coupon": {
+      "solids": 1,
+      "volume_mm3": 243.7119786368181,
+      "bounds_mm": [
+        -50.94,
+        -17.369999999999997,
+        42.3,
+        52.14,
+        17.369999999999997,
+        48.0
+      ],
+      "process": "resin",
+      "group": "coupon"
+    }
+  },
+  "links": {
+    "Installed": {
+      "HFA_A_Hopper_and_Cradle": {
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Chassis": {
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Discharge_Door_1": {
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Discharge_Door_2": {
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Discharge_Door_3": {
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Buffer__1__1": {
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Buffer__1_1": {
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Buffer_1__1": {
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Buffer_1_1": {
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Operating_Gear__1": {
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Operating_Gear_1": {
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Handbrake_Assembly__1": {
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Handbrake_Assembly_1": {
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Air_Unit__1": {
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Air_Unit_1": {
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_End_Grab__1": {
+        "part": "End_Grab__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_End_Grab_1": {
+        "part": "End_Grab_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_AL_Suspension_Final": {
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_AR_Suspension_Final": {
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_BL_Suspension_Final": {
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_BR_Suspension_Final": {
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Wheelset_Reference__1": {
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Wheelset_Reference_1": {
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_A_Canopy": {
+        "part": "Canopy",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Bare": {
+      "HFA_B_Hopper_and_Cradle": {
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Chassis": {
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Discharge_Door_1": {
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Discharge_Door_2": {
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Discharge_Door_3": {
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Buffer__1__1": {
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Buffer__1_1": {
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Buffer_1__1": {
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Buffer_1_1": {
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Operating_Gear__1": {
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Operating_Gear_1": {
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Handbrake_Assembly__1": {
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Handbrake_Assembly_1": {
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Air_Unit__1": {
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Air_Unit_1": {
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_End_Grab__1": {
+        "part": "End_Grab__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_End_Grab_1": {
+        "part": "End_Grab_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_AL_Suspension_Final": {
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_AR_Suspension_Final": {
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_BL_Suspension_Final": {
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_BR_Suspension_Final": {
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Wheelset_Reference__1": {
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_B_Wheelset_Reference_1": {
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Exploded": {
+      "HFA_E_Hopper_and_Cradle": {
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          30.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Chassis": {
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Discharge_Door_1": {
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -16.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Discharge_Door_2": {
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -20.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Discharge_Door_3": {
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -24.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Buffer__1__1": {
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          -16.0,
+          -5.6,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Buffer__1_1": {
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          -16.0,
+          5.6,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Buffer_1__1": {
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          16.0,
+          -5.6,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Buffer_1_1": {
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          16.0,
+          5.6,
+          0.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Operating_Gear__1": {
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          -28.8,
+          -2.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Operating_Gear_1": {
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          28.8,
+          -2.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Handbrake_Assembly__1": {
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          -35.2,
+          -8.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Handbrake_Assembly_1": {
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          35.2,
+          -8.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Air_Unit__1": {
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          -4.8,
+          0.0,
+          -19.2
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Air_Unit_1": {
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          4.8,
+          0.0,
+          -19.2
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_End_Grab__1": {
+        "part": "End_Grab__1",
+        "translate_mm": [
+          -6.4,
+          0.0,
+          12.8
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_End_Grab_1": {
+        "part": "End_Grab_1",
+        "translate_mm": [
+          6.4,
+          0.0,
+          12.8
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_AL_Suspension_Final": {
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          -20.8,
+          -6.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_AR_Suspension_Final": {
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          20.8,
+          -6.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_BL_Suspension_Final": {
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          -20.8,
+          -6.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_BR_Suspension_Final": {
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          20.8,
+          -6.4
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Wheelset_Reference__1": {
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -28.8
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Wheelset_Reference_1": {
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -28.8
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      },
+      "HFA_E_Canopy": {
+        "part": "Canopy",
+        "translate_mm": [
+          0.0,
+          0.0,
+          47.0
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    },
+    "Fit_Coupons": {
+      "HFA_C_Canopy_End_Fit_Coupon": {
+        "part": "Canopy_End_Fit_Coupon",
+        "translate_mm": [
+          -43.4,
+          0.0,
+          -42.3
+        ],
+        "rotation_quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "link_transform": true
+      }
+    }
+  },
+  "fit_screen": {
+    "nominal_lateral_clearance_each_mm": 0.25,
+    "nominal_axial_clearance_each_mm": 0.25,
+    "rim_contact_gap_mm": 7.105427357601002e-15,
+    "sampled_lifts": [
+      {
+        "upward_motion_mm": 0,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 0.25,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 1,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 3,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 7,
+        "overlap_mm3": 0.0
+      },
+      {
+        "upward_motion_mm": 14,
+        "overlap_mm3": 0.0
+      }
+    ],
+    "negative_fixture_lowered_0.4_mm_overlap_mm3": 111.74722083518132,
+    "method": "Native nominal geometry, vertical withdrawal only. Does not qualify printing or physical fit."
+  },
+  "parameter_edits_and_restore": [
+    {
+      "parameter": "Rise",
+      "changed_by_mm": 0.65,
+      "observed_change_mm": 0.6499999999999986,
+      "observed_volume_change_mm3": 178.99306441019758
+    },
+    {
+      "parameter": "Wall",
+      "changed_by_mm": 0.12,
+      "observed_change_mm": -0.23999999999999844,
+      "observed_volume_change_mm3": 155.97265415987476
+    },
+    {
+      "parameter": "UpperBreadth",
+      "changed_by_mm": 1.0,
+      "observed_change_mm": 1.0,
+      "observed_volume_change_mm3": 5.586187052560035
+    }
+  ],
+  "fresh_slicing": "NOT RUN",
+  "physical_trials": "NOT RUN",
+  "scope": "Donor rim from the preserved HAA R02 drawing-controlled native geometry. HFA HF001A canopy proportions are a provisional engineering interpretation of dated 358764 and family comparison photographs. Model opening, folded offsets and concealed tabs are design inputs, not verified prototype dimensions.",
+  "native_master_sha256": "2d9f31030d47525ef765f85c41d913ae71dfb6052262d1d4ec18963cb86173f0"
+}

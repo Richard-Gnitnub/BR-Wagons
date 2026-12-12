@@ -4,6 +4,7 @@ All 25 model records in the live Wagon Family Reference v14 catalogue have an or
 The [migration register](docs/migration-register.md) links each model to its source identity and outstanding scope.
 The native candidates for [FPA](wagons/FPA/), [SHA](wagons/SHA/), [ZAA Pike](wagons/ZAA_PIKE/) and [SEA](wagons/SEA/)
 use separately retained R01 archives. The SEA archive was recovered and verified against its original checksum.
+The [HFA 358764 R01 native candidate](wagons/HFA/) derives from the retained HAA R02 donor.
 
 | Area | State | Evidence |
 | --- | --- | --- |
@@ -15,6 +16,7 @@ use separately retained R01 archives. The SEA archive was recovered and verified
 | SHA R02 native and manufacturing geometry | PASS within check scope | SH003A datums, native coil lift screen, and geometry checks for two STEP, 78 STL and five 3MF outputs. [SHA project state](wagons/SHA/PROJECT_STATE.md) |
 | ZAA Pike R02 native and manufacturing geometry | PASS within check scope | SP020A datums, native load insertion, and geometry checks for four STEP, 74 STL and seven 3MF outputs. [Pike project state](wagons/ZAA_PIKE/PROJECT_STATE.md) |
 | SEA R02 native and manufacturing geometry | PASS within check scope | Rebuilt hood lofts, native lift screens, and geometry checks for two STEP, 114 STL and eight 3MF outputs. [SEA project state](wagons/SEA/PROJECT_STATE.md) |
+| HFA R01 native and manufacturing geometry | PASS within check scope | Pinned donor geometry, editable canopy, aperture and seat checks, and native-derived STEP, resin STL and 3MF outputs. [HFA project state](wagons/HFA/PROJECT_STATE.md) |
 | Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
 | Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
 | GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |
