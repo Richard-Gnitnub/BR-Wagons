@@ -18,7 +18,6 @@ Once an approved engine is available, run the present native, manufacturing and 
 a replacing adapter. Check report identity and state semantics, toolchain pins, negative detection and existing
 wagon results. Obtain owner review before changing any mandatory gate or removing the corresponding implementation.
 
-The [historical candidate archives](historical-candidates) retain FPA, SHA and ZAA Pike R01. The
-[FPA R02](../wagons/FPA/), [SHA R02](../wagons/SHA/) and [ZAA Pike R02](../wagons/ZAA_PIKE/) native candidates are in
-the active registry. SEA has a checksum and source chat reference and still needs a native master. Existing Site records
-use their own access and publishing workflow.
+The [historical candidate archives](historical-candidates) retain FPA, SHA, ZAA Pike and SEA R01. The
+[FPA R02](../wagons/FPA/), [SHA R02](../wagons/SHA/), [ZAA Pike R02](../wagons/ZAA_PIKE/) and [SEA R02](../wagons/SEA/)
+native candidates are in the active registry. Existing Site records use their own access and publishing workflow.

@@ -38,7 +38,7 @@ See the [one-off native readback](../integration/evidence/r01-native-smoke/), wh
 - **ZAA Pike R01.** Original candidate ZIP and sidecar preserved. The archived recipe and SPA donor build [ZAA Pike R02](../wagons/ZAA_PIKE/) after correction of mixed-unit expressions in the optional loads. Original SHA-256 `421c14727b99f55cf3150e77e9d66e605572c6c5b00cc6ac7b0fb976c20dd35d`. [Provenance](../integration/historical-candidates/ZAA_PIKE/R01/provenance.json).
 
 - **FPA R01.** Original candidate and checksum preserved. The archive delivered exchange geometry and a FreeCAD macro. The macro now runs under pinned FreeCAD, and [FPA R02](../wagons/FPA/) is the native development candidate. [R01 provenance](../integration/historical-candidates/FPA/R01/provenance.json).
-- **SEA R01.** Original checksum preserved. The project ZIP link yielded no local archive. The delivery identifies its wagon-native master as unbuilt. [Provenance](../integration/historical-candidates/SEA/R01/provenance.json).
+- **SEA R01.** Original candidate ZIP recovered from its project chat and verified against the retained sidecar. The archived recipe and SPA donor build [SEA R02](../wagons/SEA/) after correction of mixed-unit expressions in the hood sketches and runner cuts. [Provenance](../integration/historical-candidates/SEA/R01/provenance.json).
 
 VGA R03 includes an older R02 snapshot. 602 of 1,227 R02 inventory entries are retained in the R03 ZIP. The complete R02 archive was not recovered.
 

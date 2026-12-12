@@ -7,8 +7,8 @@ CAD, manufacturing evidence and release status. Shared components use exact, sep
 
 ## Models created
 
-The 28 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
-Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 28.
+The 29 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 29.
 
 | Preview | Model | Revision | Digital verification |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | [![CAD render of OTA T200945 — ex-VDA timber](docs/thumbnails/ota-ex-vda.webp)](wagons/OTA_EX_VDA/sources/R01/Views/01_empty_assembled.png) | [OTA T200945 — ex-VDA timber](wagons/OTA_EX_VDA/) | R01 | Native readback passed |
 | [![CAD render of Plasmor OBA 110535](docs/thumbnails/plasmor-oba.webp)](wagons/PLASMOR_OBA/sources/R01/Views/assembled.png) | [Plasmor OBA 110535](wagons/PLASMOR_OBA/) | R01 | Native readback passed |
 | [![CAD render of SDA 460920 — Shildon slab carrier](docs/thumbnails/sda.webp)](wagons/SDA/sources/R01/Views/BR_SDA_R01_Empty.png) | [SDA 460920 — Shildon slab carrier](wagons/SDA/) | R01 | Native readback passed |
+| [![CAD render of SEA 461005 with the extended hood](docs/thumbnails/sea.webp)](wagons/SEA/sources/R02/Views/closed-assembled.png) | [SEA 461005 — Slideflex hooded rod-coil carrier](wagons/SEA/) | R02 | Native CAD and export geometry passed |
 | [![CAD render of ZCA Seahorse DC112040](docs/thumbnails/seahorse.webp)](wagons/SEAHORSE/sources/R01/Views/render_isometric.png) | [ZCA Seahorse DC112040](wagons/SEAHORSE/) | R01 | Native readback passed |
 | [![CAD render of SHA 460726 with three removable coils](docs/thumbnails/sha.webp)](wagons/SHA/sources/R02/Views/loaded-assembled.png) | [SHA 460726 — tinplate coil carrier](wagons/SHA/) | R02 | Native CAD and export geometry passed |
 | [![CAD render of SKA 460659 — Coil O rod-coil carrier](docs/thumbnails/ska.webp)](wagons/SKA/sources/R01/Views/BR_SKA_R01_Empty.png) | [SKA 460659 — Coil O rod-coil carrier](wagons/SKA/) | R01 | Native readback passed |
@@ -45,7 +46,6 @@ Native readback covers opening and recomputing the master. Physical trials remai
 
 | Model | What remains |
 | --- | --- |
-| [SEA R01](integration/historical-candidates/SEA/R01/) | Recover the candidate ZIP and build the native FreeCAD master. |
 | Further HAA and TTA variants | Confirm which variants are in scope and whether source packages exist. |
 
 See the [migration register](docs/migration-register.md) for archive provenance and detailed verification status.
