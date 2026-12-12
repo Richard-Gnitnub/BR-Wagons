@@ -8,6 +8,12 @@ The gallery identifies Storage & Transport Services as owner of the Hays-operate
 
 The February photograph establishes a blue barrel with Hays lettering, light identity markings, a dark underframe and the upper access walkway and guardrail profile. The diagram supplies the cylindrical tank with dished ends, access from one end towards the central roof gear, principal barrel supports and lower visible controls. The diagram specifies secondary coil suspension, roller bearings and air disc and hand-screw brakes. The bogie frame subtype, brake linkage routing, platform section, shell wall, fittings and opposite-side finish remain provisional. The colour study shows approximate paint placement. [Warrington photograph](https://paulbartlett.zenfolio.com/stssulphuricacid/h1B6521D#h1b6521d) · [BR diagram TE004A](http://www.barrowmoremrg.co.uk/BRBDocuments/BRPOWagons1Issue.pdf#page=196)
 
+## R02 detail evidence
+
+The dated photographs show the 8006 cap on the end away from the ladder. The Port Clarence view exposes the stepped buffer stocks, rounded buffer faces, sloped tank support webs, open X-braced bogie sides, spring packs and yellow axlebox faces. The TE004A side and end elevations supply the raked ladder, wraparound end guard, shorter lower valve deck, flank pipe and six-spoke wheel. The light fitting in the photographs guides the wheel's finish. [Port Clarence photograph](https://paulbartlett.zenfolio.com/stssulphuricacid/h1B92E8BB) · [BR diagram TE004A](http://www.barrowmoremrg.co.uk/BRBDocuments/BRPOWagons1Issue.pdf#page=196)
+
+R02 uses an inferred tangent knuckle at the heads and an open tread pattern for the access decks. The head knuckle, casting sections, grating pitch, small valve shapes and allowance for printing are modelling choices. The fine section of the separate pipe stays within the drawing envelope. The colour view places approximate Hays, STL 85706, 8006 and hazard panel markings on their photographed faces. [R02 colour study](../sources/R02/Views/hays-colour-study.png)
+
 ## Drawing dimensions
 
 The primary source is BR diagram TE004A, formerly P.O. diagram 6/370. Its dimensioned general arrangement governs the nominal model at OO scale, 1:76.2. The visible photo details guide the otherwise undimensioned sections. The wheel diameter range on the drawing is 876–952 mm. Model hardware selection and measured assembly clearances remain trial work. [BR diagram TE004A](http://www.barrowmoremrg.co.uk/BRBDocuments/BRPOWagons1Issue.pdf#page=196)
