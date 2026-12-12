@@ -7,8 +7,8 @@ CAD, manufacturing evidence and release status. Shared components use exact, sep
 
 ## Models created
 
-The 29 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
-Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 29.
+The 30 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 30.
 
 | Preview | Model | Revision | Digital verification |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | [![CAD render of Ferry van — B787148 VJX](docs/thumbnails/ferry-van.webp)](wagons/FERRY_VAN/sources/R01/Views/assembled_clean.png) | [Ferry van — B787148 VJX](wagons/FERRY_VAN/) | R01 | Native readback passed |
 | [![CAD render of FPA 400193 with empty Russell coal container](docs/thumbnails/fpa.webp)](wagons/FPA/sources/R02/Views/empty-container.png) | [FPA 400193 — Russell coal container flat](wagons/FPA/) | R02 | Native CAD and export geometry passed |
 | [![CAD render of HAA hopper](docs/thumbnails/haa.webp)](wagons/HAA/sources/R02/Views/HAA_R02_assembled.png) | [HAA hopper](wagons/HAA/) | R02 | Native readback passed |
+| [![CAD render of HFA 358764 with its aerodynamic canopy](docs/thumbnails/hfa.webp)](wagons/HFA/sources/R01/Views/assembled.png) | [HFA 358764 — aerodynamic-canopy coal hopper](wagons/HFA/) | R01 | Native CAD and export geometry passed |
 | [![CAD render of Norsk Hydro–Isis Holdall](docs/thumbnails/holdall.webp)](wagons/HOLDALL/sources/R01/Views/assembled.png) | [Norsk Hydro–Isis Holdall](wagons/HOLDALL/) | R01 | Native readback passed |
 | [![CAD render of OBA 110678 — Shildon production](docs/thumbnails/oba.webp)](wagons/OBA/sources/R01/Views/assembled.png) | [OBA 110678 — Shildon production](wagons/OBA/) | R01 | Native readback passed |
 | [![CAD render of OCA open wagon](docs/thumbnails/oca.webp)](wagons/OCA/sources/T05/Source/historical/render_assembled.png) | [OCA open wagon](wagons/OCA/) | T05 | Native readback blocked by Python proxies |
@@ -46,7 +47,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 
 | Model | What remains |
 | --- | --- |
-| Further HAA and TTA variants | Confirm which variants are in scope and whether source packages exist. |
+| Further variants in the HAA and TTA families | Confirm which variants are in scope and whether source packages exist. |
 
 See the [migration register](docs/migration-register.md) for archive provenance and detailed verification status.
 

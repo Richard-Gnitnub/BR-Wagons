@@ -1,0 +1,1005 @@
+{
+  "allow_headless_native": true,
+  "archived_slice_not_applicable": "First HFA R01 manufacturing candidate. Fresh slicing remains outstanding.",
+  "basis": "HFA 358764 R01 provisional native development. HF001A photographed silhouette, retained HAA R02 donor and declared canopy model dimensions.",
+  "census": {
+    "path": "Verification/native_census.json",
+    "sha256": "4733e6c7835a36c6ef0a54ce013171d50d4745a2f96321df40cd2ebff01f502f"
+  },
+  "clearances": [
+    {
+      "against": "Hopper_and_Cradle",
+      "id": "canopy-seats-on-hopper",
+      "maximum_mm": 0.001,
+      "minimum_mm": 0,
+      "part": "Canopy"
+    }
+  ],
+  "component_count": 25,
+  "contract_revision": "R01",
+  "dimensions": [
+    {
+      "expected_mm": 118.6666667,
+      "id": "length-over-buffers",
+      "terms": [
+        [
+          "Buffer_1_1",
+          "XMax"
+        ],
+        [
+          "Buffer__1__1",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 73.0,
+      "id": "wheelbase",
+      "terms": [
+        [
+          "Wheelset_Reference_1",
+          "Center.x"
+        ],
+        [
+          "Wheelset_Reference__1",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 105.0,
+      "id": "length-over-headstocks",
+      "terms": [
+        [
+          "Chassis",
+          "XLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 42.8,
+      "id": "hopper-rim-height",
+      "terms": [
+        [
+          "Top_Capping_Angle",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 48.0,
+      "id": "canopy-crown-height",
+      "terms": [
+        [
+          "CanopyOuterSection5",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 34.74,
+      "id": "canopy-lower-flange-width",
+      "terms": [
+        [
+          "CanopyOuterSection0",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 22.88,
+      "id": "canopy-upper-lip-width",
+      "terms": [
+        [
+          "CanopyOuterSection5",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 20.5,
+      "id": "canopy-nominal-upper-opening",
+      "terms": [
+        [
+          "CanopyThroatSection5",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    }
+  ],
+  "document_label": "BR_HFA_R01",
+  "document_uuid": "ab536064-401b-5454-b043-43c4126396aa",
+  "export_paths": {
+    "Manufacture/3MF/": "Manufacture/3MF/",
+    "Manufacture/Fit_Trials/Resin/": "Manufacture/Fit_Trials/Resin/",
+    "Manufacture/Resin/": "Manufacture/Resin/",
+    "Manufacture/STEP/": "Manufacture/STEP/"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "9f4f1b68f36c82415403e07e8d73bec96874dece63c84ac17c4f827f47865300"
+  },
+  "expressions": {
+    "CanopyOuterSection5": {
+      ".Placement.Base.z": "CanopyDims.SeatZ + CanopyDims.Rise"
+    },
+    "CanopySideStiffener00": {
+      "LengthFwd": "CanopyDims.RibLength"
+    }
+  },
+  "features": [
+    {
+      "id": "canopy-open-loading-aperture-and-walls",
+      "material_points_mm": [
+        [
+          0,
+          14.15,
+          45.0
+        ],
+        [
+          0,
+          -14.15,
+          45.0
+        ],
+        [
+          50.55,
+          0,
+          45.0
+        ],
+        [
+          0,
+          17.0,
+          42.97
+        ]
+      ],
+      "part": "Canopy",
+      "void_points_mm": [
+        [
+          0,
+          0,
+          45.0
+        ],
+        [
+          25,
+          0,
+          47.5
+        ],
+        [
+          -25,
+          0,
+          47.5
+        ]
+      ]
+    },
+    {
+      "id": "fit-coupon-retains-aperture-and-shell",
+      "material_points_mm": [
+        [
+          46,
+          14.15,
+          45.0
+        ],
+        [
+          46,
+          17.0,
+          42.97
+        ]
+      ],
+      "part": "Canopy_End_Fit_Coupon",
+      "void_points_mm": [
+        [
+          46,
+          0,
+          45.0
+        ]
+      ]
+    }
+  ],
+  "link_configurations": {
+    "Bare": {
+      "HFA_B_AL_Suspension_Final": {
+        "link_transform": true,
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_AR_Suspension_Final": {
+        "link_transform": true,
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Air_Unit_1": {
+        "link_transform": true,
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Air_Unit__1": {
+        "link_transform": true,
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_BL_Suspension_Final": {
+        "link_transform": true,
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_BR_Suspension_Final": {
+        "link_transform": true,
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Buffer_1_1": {
+        "link_transform": true,
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Buffer_1__1": {
+        "link_transform": true,
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Buffer__1_1": {
+        "link_transform": true,
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Buffer__1__1": {
+        "link_transform": true,
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Chassis": {
+        "link_transform": true,
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Discharge_Door_1": {
+        "link_transform": true,
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Discharge_Door_2": {
+        "link_transform": true,
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Discharge_Door_3": {
+        "link_transform": true,
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_End_Grab_1": {
+        "link_transform": true,
+        "part": "End_Grab_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_End_Grab__1": {
+        "link_transform": true,
+        "part": "End_Grab__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Handbrake_Assembly_1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Handbrake_Assembly__1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Hopper_and_Cradle": {
+        "link_transform": true,
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Operating_Gear_1": {
+        "link_transform": true,
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Operating_Gear__1": {
+        "link_transform": true,
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Wheelset_Reference_1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_B_Wheelset_Reference__1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Exploded": {
+      "HFA_E_AL_Suspension_Final": {
+        "link_transform": true,
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          -20.8,
+          -6.4
+        ]
+      },
+      "HFA_E_AR_Suspension_Final": {
+        "link_transform": true,
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          20.8,
+          -6.4
+        ]
+      },
+      "HFA_E_Air_Unit_1": {
+        "link_transform": true,
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          4.8,
+          0.0,
+          -19.2
+        ]
+      },
+      "HFA_E_Air_Unit__1": {
+        "link_transform": true,
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          -4.8,
+          0.0,
+          -19.2
+        ]
+      },
+      "HFA_E_BL_Suspension_Final": {
+        "link_transform": true,
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          -20.8,
+          -6.4
+        ]
+      },
+      "HFA_E_BR_Suspension_Final": {
+        "link_transform": true,
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          20.8,
+          -6.4
+        ]
+      },
+      "HFA_E_Buffer_1_1": {
+        "link_transform": true,
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          16.0,
+          5.6,
+          0.0
+        ]
+      },
+      "HFA_E_Buffer_1__1": {
+        "link_transform": true,
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          16.0,
+          -5.6,
+          0.0
+        ]
+      },
+      "HFA_E_Buffer__1_1": {
+        "link_transform": true,
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          -16.0,
+          5.6,
+          0.0
+        ]
+      },
+      "HFA_E_Buffer__1__1": {
+        "link_transform": true,
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          -16.0,
+          -5.6,
+          0.0
+        ]
+      },
+      "HFA_E_Canopy": {
+        "link_transform": true,
+        "part": "Canopy",
+        "translate_mm": [
+          0.0,
+          0.0,
+          47.0
+        ]
+      },
+      "HFA_E_Chassis": {
+        "link_transform": true,
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_E_Discharge_Door_1": {
+        "link_transform": true,
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -16.0
+        ]
+      },
+      "HFA_E_Discharge_Door_2": {
+        "link_transform": true,
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -20.0
+        ]
+      },
+      "HFA_E_Discharge_Door_3": {
+        "link_transform": true,
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -24.0
+        ]
+      },
+      "HFA_E_End_Grab_1": {
+        "link_transform": true,
+        "part": "End_Grab_1",
+        "translate_mm": [
+          6.4,
+          0.0,
+          12.8
+        ]
+      },
+      "HFA_E_End_Grab__1": {
+        "link_transform": true,
+        "part": "End_Grab__1",
+        "translate_mm": [
+          -6.4,
+          0.0,
+          12.8
+        ]
+      },
+      "HFA_E_Handbrake_Assembly_1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          35.2,
+          -8.0
+        ]
+      },
+      "HFA_E_Handbrake_Assembly__1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          -35.2,
+          -8.0
+        ]
+      },
+      "HFA_E_Hopper_and_Cradle": {
+        "link_transform": true,
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          30.4
+        ]
+      },
+      "HFA_E_Operating_Gear_1": {
+        "link_transform": true,
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          28.8,
+          -2.4
+        ]
+      },
+      "HFA_E_Operating_Gear__1": {
+        "link_transform": true,
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          -28.8,
+          -2.4
+        ]
+      },
+      "HFA_E_Wheelset_Reference_1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -28.8
+        ]
+      },
+      "HFA_E_Wheelset_Reference__1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -28.8
+        ]
+      }
+    },
+    "Fit_Coupons": {
+      "HFA_C_Canopy_End_Fit_Coupon": {
+        "link_transform": true,
+        "part": "Canopy_End_Fit_Coupon",
+        "translate_mm": [
+          -43.4,
+          0.0,
+          -42.3
+        ]
+      }
+    },
+    "Installed": {
+      "HFA_A_AL_Suspension_Final": {
+        "link_transform": true,
+        "part": "AL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_AR_Suspension_Final": {
+        "link_transform": true,
+        "part": "AR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Air_Unit_1": {
+        "link_transform": true,
+        "part": "Air_Unit_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Air_Unit__1": {
+        "link_transform": true,
+        "part": "Air_Unit__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_BL_Suspension_Final": {
+        "link_transform": true,
+        "part": "BL_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_BR_Suspension_Final": {
+        "link_transform": true,
+        "part": "BR_Suspension_Final",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Buffer_1_1": {
+        "link_transform": true,
+        "part": "Buffer_1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Buffer_1__1": {
+        "link_transform": true,
+        "part": "Buffer_1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Buffer__1_1": {
+        "link_transform": true,
+        "part": "Buffer__1_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Buffer__1__1": {
+        "link_transform": true,
+        "part": "Buffer__1__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Canopy": {
+        "link_transform": true,
+        "part": "Canopy",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Chassis": {
+        "link_transform": true,
+        "part": "Chassis",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Discharge_Door_1": {
+        "link_transform": true,
+        "part": "Discharge_Door_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Discharge_Door_2": {
+        "link_transform": true,
+        "part": "Discharge_Door_2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Discharge_Door_3": {
+        "link_transform": true,
+        "part": "Discharge_Door_3",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_End_Grab_1": {
+        "link_transform": true,
+        "part": "End_Grab_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_End_Grab__1": {
+        "link_transform": true,
+        "part": "End_Grab__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Handbrake_Assembly_1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Handbrake_Assembly__1": {
+        "link_transform": true,
+        "part": "Handbrake_Assembly__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Hopper_and_Cradle": {
+        "link_transform": true,
+        "part": "Hopper_and_Cradle",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Operating_Gear_1": {
+        "link_transform": true,
+        "part": "Operating_Gear_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Operating_Gear__1": {
+        "link_transform": true,
+        "part": "Operating_Gear__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Wheelset_Reference_1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference_1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HFA_A_Wheelset_Reference__1": {
+        "link_transform": true,
+        "part": "Wheelset_Reference__1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "master": "Native/BR_HFA_R01.FCStd",
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "native_mutations": [
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "canopy-open-loading-aperture-and-walls: obstructed void",
+      "id": "blocked-canopy-aperture",
+      "inject": [
+        0,
+        0,
+        10
+      ],
+      "kind": "translation",
+      "object": "Canopy_Open_Throat"
+    },
+    {
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "canopy-seats-on-hopper:",
+      "id": "canopy-lowered-into-rim",
+      "inject": [
+        0,
+        0,
+        -0.5
+      ],
+      "kind": "translation",
+      "object": "Canopy"
+    },
+    {
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "Installed: native configuration membership differs",
+      "id": "missing-fitted-canopy",
+      "inject": "HFA_A_Canopy",
+      "kind": "remove-instance",
+      "object": "Installed"
+    }
+  ],
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyColor",
+    "App::PropertyDistance",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyIntegerList",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkListHidden",
+    "App::PropertyLinkSub",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyPrecision",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyFilletEdges",
+    "Part::PropertyGeometryList",
+    "Part::PropertyPartShape",
+    "Sketcher::PropertyConstraintList",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "object_count": 1118,
+  "object_inventory_sha256": "154bbef37143cb72283601255f0477c5eb9d2ef7da4e19fdaa6be9167c9b944b",
+  "overlap_mm3": 1e-05,
+  "parameter_edits": [
+    {
+      "alias": "Rise",
+      "change_volume": true,
+      "component": "Canopy",
+      "edited": "=5.85 mm",
+      "expected_delta": 0.65,
+      "measure": [
+        "Canopy",
+        "ZLength"
+      ],
+      "original": "=5.2 mm"
+    },
+    {
+      "alias": "Wall",
+      "change_volume": true,
+      "component": "Canopy",
+      "edited": "=1.17 mm",
+      "expected_delta": -0.24,
+      "measure": [
+        "Canopy_Open_Throat",
+        "YLength"
+      ],
+      "original": "=1.05 mm"
+    },
+    {
+      "alias": "UpperBreadth",
+      "change_volume": true,
+      "component": "Canopy",
+      "edited": "=23.6 mm",
+      "expected_delta": 1.0,
+      "measure": [
+        "CanopyOuterSection5",
+        "YLength"
+      ],
+      "original": "=22.6 mm"
+    }
+  ],
+  "print_envelope_mm": [
+    165,
+    105,
+    100
+  ],
+  "spreadsheet": "CanopyDims",
+  "step_bounds_tolerance_mm": 0.01,
+  "step_configurations": [
+    {
+      "exclude_groups": [
+        "coupon"
+      ],
+      "file": "Manufacture/STEP/BR_HFA_R01_Installed.step"
+    },
+    {
+      "exclude_groups": [
+        "canopy",
+        "coupon"
+      ],
+      "file": "Manufacture/STEP/BR_HFA_R01_Bare.step"
+    }
+  ],
+  "step_relative_volume_tolerance": 0.001,
+  "sweeps": [],
+  "sweeps_not_applicable": "Static removable canopy candidate. Hardware articulation and HFA running require their own verification."
+}

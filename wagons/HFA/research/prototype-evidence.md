@@ -1,0 +1,17 @@
+# HFA 358764 at Margam Knuckle Yard
+
+## Dated subject
+
+Adrian Nicholls photographed wagon 358764 at Margam Knuckle Yard on 23 September 1994. The visible number and HFA plate identify the wagon and its condition. The date-specific Rail Data listing records HFA and design HF001A on 1 August 1994. Its later 8 January 1999 entry records HFA-A and the same design. Lot 3869 placed 358764 in Shildon's 1975 build of 358497–358856. The photograph caption gives HA002F as the earlier HAA design. [Dated photograph and caption](https://www.flickr.com/photos/36034969@N08/9680035771) · [358764 individual record](https://www.ltsv.com/rd/number_detail.php?id=WA-358764) · [Batch register, page 127](https://www.ltsv.com/rd/pdfs/batch_list_pdf.php#page=127)
+
+The dated side and near end show a low continuous canopy with an inward taper above a narrow projecting flange, a raked trapezoidal end and raised features on the sloping side. The visible wagon has a grey hopper, yellow belt and end framework, a dark chassis and the Barry depot marking. The loading opening lies above the camera's sight line. The far side, small lettering, coating shades, canopy fastenings and concealed brake gear remain provisional. [Dated photograph and caption](https://www.flickr.com/photos/36034969@N08/9680035771)
+
+## Canopy evidence
+
+Simon Burrell's photographs of HF001A wagons 359194 at Cardiff Central on 25 August 1994 and 359384 at Thornton Junction on 2 July 1993 corroborate the wide lower flange, inward slope, rounded lower transition, short top lip and shallow trapezoidal ends. They show local features spaced along the sides. This comparison supports the general geometry. It supplies no direct measurement of 358764. [359194, same design, August 1994](https://www.ltsv.com/rd/photo_view.php?id=9340&size=XL) · [359384, same design](https://www.ltsv.com/rd/photo_view.php?id=9339&size=XL)
+
+The available HF001A register supplies neither dimensions nor a drawing. Bartlett identifies the drawing references *Model Railway Constructor Annual 1987*, pp. 20–36, *Merry-go-round on the rails* (2011), and *An illustrated history of British Railways Hopper Wagons* (2022), and records canopy transfers between wagons. The aerodynamic variant is documented from the early 1990s, so an earlier illustrated top skip cannot establish 358764's configuration by itself. The CAD canopy rise, tapers, aperture, section thickness and mounting treatment are provisional. Its open longitudinal throat is inferred from the wagon's top-loading function. [HF001A design register](https://www.ltsv.com/rd/design_detail.php?id=DBWN-HF001A) · [HFA classification](https://www.ltsv.com/rd/tops_detail.php?id=T-HFA) · [Bartlett's canopy collection and bibliography](https://paulbartlett.zenfolio.com/brhaatopskip)
+
+## Donor scope
+
+The retained HAA R02 master supplies the working donor at 1:76.2. Its CAD controls are 73.0 mm wheelbase, 105.0 mm over headstocks, 118.667 mm over buffer faces and a 100.0 mm nominal hopper top length. These are HAA family or donor dimensions. The HAA geometry uses photographs of several different wagons and its underframe details remain subject to date-specific checks for 358764. [HAA R02 build brief](../../HAA/sources/R02/Source/historical/BUILD_BRIEF_AND_SOURCES.txt) · [HAA Wagon Family Reference](https://br-wagon-family-reference.smokyburr8.chatgpt.site/) · [HAA family history](https://www.ltsv.com/rd/profile_detail.php?id=7)
