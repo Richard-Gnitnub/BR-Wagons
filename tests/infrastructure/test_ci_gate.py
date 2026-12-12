@@ -215,3 +215,75 @@ def test_changed_documentation_requires_utf8(plan, tmp_path):
     (docs / "requirements.md").write_bytes(b"binary\x00data")
     with pytest.raises(gate.GateError, match="Unexpected binary data"):
         gate.check_documentation(tmp_path, plan)
+
+
+@pytest.fixture
+def fleet(repository, plan):
+    files = [
+        "registry/models.json",
+        "registry/dependencies.json",
+        "wagons/SPA/model.json",
+        "wagons/SPA/sources/R01/Native/Model.FCStd",
+        "wagons/SPA/sources/R02/Native/Model.FCStd",
+        "wagons/SPA/docs/unchanged.md",
+        "wagons/VDA/sources/R01/Native/Model.FCStd",
+        "shared/underframes/SPA_Shildon/R01/component.json",
+        "shared/underframes/SPA_Shildon/R02/component.json",
+        "docs/change.md",
+        "docs/photo.png",
+        "engineering/adapters/verification.py",
+    ]
+    for relative in files:
+        path = repository / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(relative, encoding="utf-8")
+    plan["head"], plan["tree"] = commit(repository)
+    return files
+
+
+def scoped_snapshot(repository, plan, destination, kind):
+    key = next(job["key"] for job in gate.matrix(plan)["include"] if job["kind"] == kind)
+    files = gate.snapshot(repository, plan["head"], destination, tree=plan["tree"], plan=plan, key=key)
+    assert {path.relative_to(destination).as_posix() for path in destination.rglob("*") if path.is_file()} == files.keys()
+    assert gate.selected_objects(repository, plan, key) == sorted(set(files.values()))
+    return set(files)
+
+
+def test_model_snapshot_contains_only_owner_and_registry(repository, plan, tmp_path, fleet):
+    files = scoped_snapshot(repository, plan, tmp_path / "snapshot", "model")
+    assert files == {path for path in fleet if path.startswith(("registry/", "wagons/SPA/"))}
+
+
+def test_component_snapshot_contains_only_exact_revision_and_registry(repository, plan, tmp_path, fleet):
+    plan["components"] = {"SPA_Shildon/R01": ["manual component request"]}
+    files = scoped_snapshot(repository, plan, tmp_path / "snapshot", "component")
+    assert files == {
+        path for path in fleet if path.startswith(("registry/", "shared/underframes/SPA_Shildon/R01/"))
+    }
+
+
+def test_lightweight_snapshot_only_includes_changed_text_documents(repository, plan, tmp_path, fleet):
+    plan["documentation"] = True
+    plan["changes"] = [
+        {"status": "R", "paths": ["docs/old.md", "docs/change.md"]},
+        {"status": "M", "paths": ["docs/photo.png"]},
+    ]
+    assert scoped_snapshot(repository, plan, tmp_path / "snapshot", "lightweight") == {"docs/change.md"}
+
+
+def test_lightweight_native_fixture_uses_only_spa_reference_source(repository, plan, tmp_path, fleet):
+    plan["changes"] = [{"status": "M", "paths": ["engineering/adapters/verification.py"]}]
+    files = scoped_snapshot(repository, plan, tmp_path / "snapshot", "lightweight")
+    assert files == {"wagons/SPA/sources/R01/Native/Model.FCStd"}
+
+
+def test_lightweight_without_data_still_materialises_snapshot(repository, plan, tmp_path, fleet):
+    assert not scoped_snapshot(repository, plan, tmp_path / "snapshot", "lightweight")
+
+
+def test_scoped_inventory_rejects_nonregular_files_even_outside_worker_scope(repository, plan, fleet):
+    (repository / "unrelated").symlink_to("/tmp/elsewhere")
+    plan["head"], plan["tree"] = commit(repository)
+    key = next(job["key"] for job in gate.matrix(plan)["include"] if job["kind"] == "model")
+    with pytest.raises(gate.GateError, match="requires regular files"):
+        gate.selected_objects(repository, plan, key)

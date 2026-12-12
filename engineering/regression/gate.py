@@ -14,6 +14,9 @@ from typing import Any
 SHA_PATTERN = re.compile(r"[0-9a-f]{40}")
 ID_PATTERN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*(?:/[A-Za-z0-9][A-Za-z0-9_.-]*)*")
 NATIVE_INFRASTRUCTURE = ("engineering/adapters/", "engineering/runtime/", "tests/integration/")
+DOCUMENT_SUFFIXES = {".md", ".rst", ".txt"}
+REGISTRY_PATHS = {PurePosixPath("registry/models.json"), PurePosixPath("registry/dependencies.json")}
+SPA_FIXTURE = ("wagons", "SPA", "sources", "R01")
 
 
 class GateError(ValueError):
@@ -226,16 +229,13 @@ def _safe_path(raw_path: bytes) -> PurePosixPath:
     return path
 
 
-def snapshot(repo: Path, commit: str, destination: Path, *, tree: str) -> None:
-    """Materialise regular Git blobs without checkout filters or source execution."""
+def _inventory(repo: Path, commit: str, tree: str) -> dict[PurePosixPath, str]:
     object_id(commit)
     object_id(tree)
     observed_tree = _git(repo, "rev-parse", "--verify", f"{commit}^{{tree}}").decode().strip()
     if observed_tree != tree:
         raise GateError("Candidate tree changed after selection")
-    if destination.exists():
-        raise GateError("Snapshot destination already exists")
-    entries = []
+    entries = {}
     for row in _git(repo, "ls-tree", "-rz", "--full-tree", commit).split(b"\0"):
         if not row:
             continue
@@ -244,9 +244,74 @@ def snapshot(repo: Path, commit: str, destination: Path, *, tree: str) -> None:
         path = _safe_path(raw_path)
         if mode not in {"100644", "100755"} or object_type != "blob":
             raise GateError(f"Snapshot requires regular files: {path}")
-        entries.append((object_id(oid), path))
+        entries[path] = object_id(oid)
+    return entries
 
-    for oid, path in entries:
+
+def _changed_documents(plan: dict[str, Any]) -> set[PurePosixPath]:
+    paths = set()
+    for change in plan.get("changes", []):
+        for filename in change["paths"]:
+            path = _safe_path(filename.encode("utf-8"))
+            if path.suffix.lower() in DOCUMENT_SUFFIXES:
+                paths.add(path)
+    return paths
+
+
+def _scope(
+    entries: dict[PurePosixPath, str], plan: dict[str, Any], key: str
+) -> dict[PurePosixPath, str]:
+    job = _entry(plan, key)
+    if job["kind"] == "lightweight":
+        documents = _changed_documents(plan) if plan["documentation"] else set()
+        return {
+            path: oid for path, oid in entries.items()
+            if path in documents or (job["runtime"] == "native" and path.parts[:4] == SPA_FIXTURE)
+        }
+    if job["kind"] == "model":
+        prefix: tuple[str, ...] = ("wagons", job["id"])
+    else:
+        component = tuple(job["id"].split("/"))
+        prefixes = {
+            path.parts[:4] for path in entries
+            if len(path.parts) >= 5 and path.parts[0] == "shared" and path.parts[2:4] == component
+        }
+        if len(prefixes) != 1:
+            raise GateError(f"Missing or ambiguous snapshot scope for {job['id']}")
+        prefix = next(iter(prefixes))
+    if not REGISTRY_PATHS <= entries.keys():
+        raise GateError("Scoped snapshot requires both registry files")
+    owned = {path: oid for path, oid in entries.items() if path.parts[:len(prefix)] == prefix}
+    if not owned:
+        raise GateError(f"Missing snapshot source for {job['id']}")
+    return owned | {path: entries[path] for path in REGISTRY_PATHS}
+
+
+def selected_objects(repo: Path, plan: dict[str, Any], key: str) -> list[str]:
+    """List the Git blobs a validated worker must fetch before going offline."""
+    entries = _inventory(repo, plan["head"], plan["tree"])
+    return sorted(set(_scope(entries, plan, key).values()))
+
+
+def snapshot(
+    repo: Path,
+    commit: str,
+    destination: Path,
+    *,
+    tree: str,
+    plan: dict[str, Any] | None = None,
+    key: str | None = None,
+) -> dict[str, str]:
+    """Materialise only regular Git blobs without filters or source execution."""
+    if destination.exists():
+        raise GateError("Snapshot destination already exists")
+    entries = _inventory(repo, commit, tree)
+    if key is not None:
+        if plan is None or plan["head"] != commit or plan["tree"] != tree:
+            raise GateError("Snapshot scope does not match the candidate identity")
+        entries = _scope(entries, plan, key)
+
+    for path, oid in entries.items():
         target = destination.joinpath(*path.parts)
         target.parent.mkdir(parents=True, exist_ok=True)
         with target.open("xb") as handle:
@@ -258,20 +323,17 @@ def snapshot(repo: Path, commit: str, destination: Path, *, tree: str) -> None:
         if completed.returncode:
             raise GateError(f"Cannot export verified Git blob for {path}")
     destination.mkdir(parents=True, exist_ok=True)
+    return {path.as_posix(): oid for path, oid in entries.items()}
 
 
 def check_documentation(repo: Path, plan: dict[str, Any]) -> None:
     """Validate changed Markdown and text documents as UTF-8, excluding deleted files."""
-    for change in plan.get("changes", []):
-        for filename in change["paths"]:
-            relative = _safe_path(filename.encode("utf-8"))
-            if relative.suffix.lower() not in {".md", ".rst", ".txt"}:
-                continue
-            path = repo.joinpath(*relative.parts)
-            if path.is_file():
-                content = path.read_text(encoding="utf-8")
-                if "\0" in content:
-                    raise GateError(f"Unexpected binary data in documentation file {relative}")
+    for relative in sorted(_changed_documents(plan)):
+        path = repo.joinpath(*relative.parts)
+        if path.is_file():
+            content = path.read_text(encoding="utf-8")
+            if "\0" in content:
+                raise GateError(f"Unexpected binary data in documentation file {relative}")
 
 
 def main() -> int:
@@ -279,10 +341,16 @@ def main() -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     matrix_parser = sub.add_parser("matrix")
     matrix_parser.add_argument("--plan", type=Path, required=True)
+    objects = sub.add_parser("objects")
+    objects.add_argument("--repo", type=Path, required=True)
+    objects.add_argument("--plan", type=Path, required=True)
+    objects.add_argument("--key", required=True)
     snapshot_parser = sub.add_parser("snapshot")
     snapshot_parser.add_argument("--repo", type=Path, required=True)
     snapshot_parser.add_argument("--plan", type=Path, required=True)
     snapshot_parser.add_argument("--destination", type=Path, required=True)
+    snapshot_parser.add_argument("--key", required=True)
+    snapshot_parser.add_argument("--manifest", type=Path, required=True)
     light = sub.add_parser("lightweight")
     light.add_argument("--repo", type=Path, required=True)
     light.add_argument("--plan", type=Path, required=True)
@@ -309,8 +377,18 @@ def main() -> int:
         plan = read_json(args.plan)
         if args.command == "matrix":
             print(json.dumps(matrix(plan), separators=(",", ":")))
+        elif args.command == "objects":
+            for oid in selected_objects(args.repo, plan, args.key):
+                print(oid)
         elif args.command == "snapshot":
-            snapshot(args.repo, plan["head"], args.destination, tree=plan["tree"])
+            files = snapshot(
+                args.repo, plan["head"], args.destination,
+                tree=plan["tree"], plan=plan, key=args.key,
+            )
+            write_json(args.manifest, {
+                "schema": 1, "commit": plan["head"], "tree": plan["tree"],
+                "job": _entry(plan, args.key), "files": files,
+            })
         elif args.command == "lightweight":
             if plan["documentation"]:
                 check_documentation(args.repo, plan)
