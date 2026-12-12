@@ -1,0 +1,216 @@
+{
+  "project": "BR OBA R01",
+  "retrieved": "2026-11-27",
+  "status": "Research input; physical manufacture NOT RUN",
+  "printer": {
+    "identity": "Formlabs Form Studio 1",
+    "verified": true,
+    "build_volume_mm": [
+      200,
+      125,
+      235
+    ],
+    "xy_pixel_um": 35,
+    "sources": [
+      {
+        "url": "https://formlabs.com/uk/products/form-studio-1-complete-founders-edition/",
+        "ref": "turn898324282search0",
+        "supports": "Exact printer identity and build volume."
+      },
+      {
+        "url": "https://formlabs.com/company/press/formlabs-introduces-form-studio-1/",
+        "ref": "turn898324282search1",
+        "supports": "Introduction14Oct2026 and35µm XY pixels."
+      }
+    ],
+    "material": {
+      "name": "Alpha Model Resin V1",
+      "code": "FLAPMD01",
+      "sku": "RS-C2-APMD-01",
+      "supported_layers_um": [
+        30,
+        50
+      ],
+      "proposed_project_start_um": 50,
+      "optional_detail_coupon_um": 30,
+      "shrinkage_compensation": "None assumed. Adjust only after measured cured coupons.",
+      "source": {
+        "url": "https://formlabs.com/products/alpha-model-resin/?fl_pdp_static=true",
+        "ref": "turn709001715view0"
+      },
+      "layer_source": {
+        "url": "https://formlabs.com/support/PreForm-Release-Notes/",
+        "ref": "turn654174174search6"
+      },
+      "post_processing_source": {
+        "url": "https://formlabs.com/eu/materials/tds/alpha-model-resin/",
+        "ref": "turn898324282search4"
+      },
+      "post_processing": "Official TDS: wash5min or until clean in>90%IPA or Resin Washing Solution; dry30min at room temperature or compressed air; Form Studio Wash+Cure cure5min. Form Cure V2 alternative1min room temperature default or5min60°C maximum strength. Confirm live resin/version/device instructions when printing.",
+      "test_conditions_caution": "TDS material properties footnote uses100µm specimen settings although product settings are30/50µm; do not imply quoted properties were measured on the selected fine-wagon settings.",
+      "unverified": "No physical print, curing, shrinkage, wall durability or fit measured. No dedicated Studio1/AlphaModel thin-wall design guide retrieved. Pixel size is not a dimensional tolerance or minimum robust wall."
+    }
+  },
+  "fdm": {
+    "identity": "Bambu Lab X1 Carbon",
+    "build_volume_mm": [
+      256,
+      256,
+      256
+    ],
+    "nozzle_installed_mm": 0.4,
+    "fine_detail_profile_nozzle_mm": 0.2,
+    "fine_detail_profile_layer_mm": 0.08,
+    "source": {
+      "url": "https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250715085516",
+      "ref": "turn898324282search5"
+    },
+    "note": "0.2mm/0.08mm is user reference-pack starting profile, not an assertion that0.2 nozzle is fitted. Material remains project-specific. Chassis must be rechecked for nozzle choice."
+  },
+  "wheel_candidates": [
+    {
+      "name": "Dapol4A-003-002",
+      "type": "3-hole disc",
+      "tread_diameter_mm": 12.5,
+      "pinpoint_length_mm": 26,
+      "back_to_back_mm": 14.4,
+      "back_to_back_tolerance_mm": 0.1,
+      "material": "Nickel-plated metal wheels with ABS insulating bushes",
+      "source": {
+        "url": "https://www.dapol.co.uk/products/4a-003-002-wagon-3-hole-disc-12-5mm-wheels-pack-20-wheels-on-10-axles",
+        "ref": "turn246365444view1"
+      },
+      "caution": "Appropriate nominal rolling diameter; face configuration must match prototype. Axle diameter, flange thickness/depth and tread width not published here. Do not infer running suitability from12.5mm alone."
+    },
+    {
+      "name": "Alan Gibson4013 (specify OO)",
+      "type": "Disc wheels with disc brakes",
+      "catalogue_diameter_mm": 12,
+      "represented_prototype_diameter": "3ft1.5in",
+      "pinpoint_length_mm": 26,
+      "axle_diameter_mm": 2,
+      "source": {
+        "url": "https://www.alangibsonworkshop.com/catalogue.pdf",
+        "ref": "turn299384889view1",
+        "page": 8
+      },
+      "caution": "Nominal12mm product; do not model12.5mm and claim measured fit. More suitable disc-brake appearance if confirmed. Measure delivered tread/flange/B2B."
+    }
+  ],
+  "bearing_candidate": {
+    "name": "ScaleLink WPY54 top-hat brass pinpoint bearings",
+    "body_diameter_mm": 2,
+    "body_depth_mm": 2.25,
+    "flange_diameter_mm": 3.15,
+    "flange_depth_mm": 0.25,
+    "source": {
+      "url": "https://www.scalelink.co.uk/acatalog/Locomotive_Bogie___Tender__wagon___coach_wheels.html",
+      "ref": "turn141017750search0"
+    },
+    "provisional_seat": "Ø2.05mm bore is0.05mm diametral/0.025mm radial clearance relative to nominalØ2.00mm cup. It is a trial bore, not a verified cured press fit.",
+    "unverified": "Cup cone geometry/depth, exact overall depth interpretation, tolerances and current samples; physical measurement needed before setting definitive bearing span/end-float."
+  },
+  "coupling": {
+    "standard": "MOROP NEM362 (2004 English edition), adopted for4mm OO by DOGA June2007",
+    "internal_width_mm": {
+      "nominal": 3.2,
+      "lower": 3.1,
+      "upper": 3.2
+    },
+    "internal_height_mm": {
+      "nominal": 1.75,
+      "lower": 1.7,
+      "upper": 1.75
+    },
+    "pocket_length_mm": {
+      "nominal": 7.1,
+      "lower": 7,
+      "upper": 7.1
+    },
+    "aperture_roof_height_above_rail_mm": {
+      "nominal": 8.5,
+      "tolerance": 0.2
+    },
+    "aperture_centre_nominal_above_rail_mm": 7.625,
+    "aperture_bottom_nominal_above_rail_mm": 6.75,
+    "setback_from_buffer_plane_mm": {
+      "nominal": 7.5,
+      "lower": 7,
+      "upper": 7.5
+    },
+    "caveat": "8.5mm datum is roof/top of internal aperture in the official drawing, not centreline.7.5mm setback binding only with close-coupling kinematics; pivot mounts require distance suitable for operation.",
+    "sources": [
+      {
+        "url": "https://www.morop.org/images/NEM_register/NEM_E/nem362_en_2004.pdf",
+        "ref": "turn654174174view0"
+      },
+      {
+        "url": "https://doubleogauge.com/nem-coupling-pockets/",
+        "ref": "turn319557115view1"
+      }
+    ],
+    "local_image": "NEM362_reference.png",
+    "kadee_reference": {
+      "source": {
+        "url": "https://www.kadee.com/media/documents/NEM-362.pdf",
+        "ref": "turn246365444view0"
+      },
+      "pulling_face_to_dovetail_shoulder_mm": {
+        "17": 7.11,
+        "18": 8.63,
+        "19": 10.61,
+        "20": 11.68
+      },
+      "knuckle_centre_height_mm": 9.9,
+      "note": "Underset shank. These dimensions do not certify complete CAD envelope, spring forces or curve operation. Printed pocket coupons and installed height gauge remain necessary."
+    }
+  },
+  "curve_geometry": {
+    "script": "curve_geometry.py",
+    "report": "curve_geometry_provisional.json",
+    "status": "Idealised planar analysis only; defaults exceptWB83mm and headstock137.25mm are illustrative and MUST be replaced by delivered CAD measurements.",
+    "formulae": {
+      "half_wheelbase": "a=WB/2",
+      "body_centre_track_radius": "h=sqrt(R²-a²)",
+      "centre_inward_sweep": "R-h",
+      "axle_attack_angle": "asin(a/R)",
+      "end_centre_outward_sweep": "sqrt((Lbody/2)²+h²)-R",
+      "outer_corner_radius": "sqrt((Lbody/2)²+(h+Wbody/2)²)",
+      "symmetric_paired_wagons_coupler_yaw": "beta=atan(p/h)+asin(l/sqrt(h²+p²)); p=centre-to-pivot, l=pivot-to-pulling-face distance",
+      "inner_buffer_edge_gap_conservative": "2*((p-Lbuffers/2)*cos(beta)+l-(buffer_half_spacing+buffer_head_radius)*sin(beta))"
+    },
+    "WB83_results": [
+      {
+        "radius": 505,
+        "inward_sweep_mm": 1.70808669,
+        "axle_attack_angle_deg": 4.7137808
+      },
+      {
+        "radius": 600,
+        "inward_sweep_mm": 1.43692897,
+        "axle_attack_angle_deg": 3.96612472
+      },
+      {
+        "radius": 900,
+        "inward_sweep_mm": 0.9573147,
+        "axle_attack_angle_deg": 2.64290919
+      },
+      {
+        "radius": 1200,
+        "inward_sweep_mm": 0.71781886,
+        "axle_attack_angle_deg": 1.98187423
+      }
+    ],
+    "limits": "No flange contact, wheel conicity, rail profile, side-play, suspension twist, transition/reverse curves, load, gradients or coupling spring dynamics. Digital geometric clearance can PASS while track-running remains NOT RUN."
+  },
+  "suggested_physical_gate": [
+    "Measure wheel tread/flange/B2B/axle/cones and bearing dimensions.",
+    "Print bearing-seat bores and carrier-span shims; assess wheelspin and axial end-float after full cure.",
+    "Test0.10/0.15/0.20mm per-side door/stanchion/body locators; choose by measured fit.",
+    "Test0.25/0.30/0.35/0.40mm fine details and wire holes with0.05/0.10/0.15mm diametral relief.",
+    "Print flat-door and upright-end samples at50µm; compare selected fine parts at30µm.",
+    "Verify brass-wire handholds and replaceable stanchion sockets before full body batch.",
+    "Confirm native geometry and support/raft allowance fit inside envelope; actual PreForm supports, drainage islands and cleaning/curing access remain NOT RUN until slicer inspected.",
+    "Run empty and loaded vehicle in both directions at505/600/900/1200mm radii, turnout/crossover/reverse curves, and couple to representative mixed stock."
+  ]
+}

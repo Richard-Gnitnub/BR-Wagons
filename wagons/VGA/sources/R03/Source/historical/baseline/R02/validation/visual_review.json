@@ -1,0 +1,77 @@
+{
+  "status": "PASS within the recorded visual scope",
+  "reviewed_at_utc": "2026-11-23T19:03:29.500415+00:00",
+  "native_source_sha256": "bb4c90d1f2fe1e6ed5cd4c8adbd768a5819422a1e34ff6594fdc9ccab62811af",
+  "parts_manifest_sha256": "cb648765b1b82f0d6dfbb1d58435a289722d9d6b5b8e23034f2309d2883e916f",
+  "render_inputs_sha256": "289fc97a99ac08a2dbc3d9e103ace8e5fb1d82715002b3c4f10bd8c1ef5484e3",
+  "render_manifest_sha256": "1248caa4add43fa4dd718b00a7c88561a4801157183d047fb32353f2b42fea12",
+  "method": "Visual review of final native desktop captures and matching R01/R02 renders of the delivered assembly STL files. Blender images use flat face shading with no smoothing, subdivision or mesh repair. Native B-rep inspection and numerical validation are recorded separately.",
+  "reviewed_images": [
+    {
+      "path": "previews/assembled_overview.png",
+      "sha256": "3eba642aa3402d975ed450ae3dd36b5ca7fdfec05ad6c3b71f14857b79b506f2"
+    },
+    {
+      "path": "previews/exploded_overview.png",
+      "sha256": "c08bf0f016ce30ddb8f4cc8f6060242dd6504d9e518bb0409152685db5643215"
+    },
+    {
+      "path": "previews/matched_views_contact.png",
+      "sha256": "6084d7fd7bd1204719a2cffe6457295cb0a1e08e099b7a1e98a825ac313498b6"
+    },
+    {
+      "path": "previews/details_contact.png",
+      "sha256": "b5ec0d68ccb2980b4cd4799a633b23affe297fc6a9e753b8addb06d8697da04a"
+    },
+    {
+      "path": "previews/detail_upper_seam.png",
+      "sha256": "7a355a740fa0f70442731bfbef7ef8a83dd9330424aea6c84ec9d640d37e1666"
+    },
+    {
+      "path": "previews/detail_ribs.png",
+      "sha256": "f10dd4c2397f00a41ff2e431f1f57b8f83f9ed53925bf24a40f70144f0212ab6"
+    },
+    {
+      "path": "previews/detail_end_framing.png",
+      "sha256": "aadb88fc9f9b0cef396d2b588b3234cd7830e5e86e97e24fda57f522e46a66c0"
+    },
+    {
+      "path": "previews/detail_suspension.png",
+      "sha256": "956e7f6b3818f90acd782369cb95f2c41c0cebe2b990c19aecb42fde98199aa5"
+    },
+    {
+      "path": "previews/detail_rib_runner_coupon.png",
+      "sha256": "09820f7cd3c347fc66d112275ab1ca2b43c6a76e6478eb8f87b28542c3c9b584"
+    },
+    {
+      "path": "previews/native_freecad_assembled.png",
+      "sha256": "68953f73dc81bb07491a95f1fbe1b67bd3c3a9dc12da3f9808c3cbbeccc15c7d"
+    },
+    {
+      "path": "previews/native_freecad_exploded.png",
+      "sha256": "f919c6acd35289c85a3a4d3329df6850c0a03433e77906189db74c76a8ad49dc"
+    },
+    {
+      "path": "previews/native_freecad_assembled_gui.png",
+      "sha256": "a29642b1c32b350120acaa625fc4f6501d797774ee660bfad0fc15c19cf6ac7a"
+    },
+    {
+      "path": "previews/native_freecad_exploded_gui.png",
+      "sha256": "3bfaf555ffdf4a505a1381ab3c0eb40f8b3b2f7ecdcd8495df72296f8d2632aa"
+    }
+  ],
+  "observations": [
+    "Matched side A, side B, end A, end B, top, underside and three-quarter views retain the accepted principal envelope while showing the revised detail. No unintended panel waviness or bowing was apparent at the reviewed image scales.",
+    "The shoulder seal follows the native upper curve and stops below the fixed-roof lip. The controlled joint remains visible; the numeric 0.20 mm clearance is recorded separately.",
+    "The rib fields remain straight, with paired circular head relief visible in the delivered meshes. Both runner edges and the narrow recess appear on the actual six-millimetre panel sample.",
+    "The end framing shows broad T-like upright faces, open section depth and shallow channel returns. The wire references remain separate from printable solids.",
+    "The suspension close-up shows curved leaf relief, sloping long links with windows and axlebox cover heads. No residual tessellation artefact requiring another export was identified in the reviewed buffers, upper curves or suspension images.",
+    "Actual native FreeCAD assembled and exploded captures both contain the complete arrangement, without clipped roof or unexpected source-mesh overlays. The native capture report records saved display settings and shared definitions."
+  ],
+  "mesh_refinement_decision": "Retain final controlled export settings: 0.01 mm/5 degrees standard and 0.005 mm/2 degrees for buffers, suspension and the bore coupon. No image-driven re-export was necessary after the final inspection.",
+  "limits": [
+    "Visual inspection at the supplied image scales is not a measured maximum surface-deviation test.",
+    "Image lighting, colours and render grain are illustrative, not predictions of a printed surface.",
+    "Toolpath retention is reviewed in the separate slicing evidence. Physical feature survival, paint build-up, support removal, fit and running have not been tested."
+  ]
+}

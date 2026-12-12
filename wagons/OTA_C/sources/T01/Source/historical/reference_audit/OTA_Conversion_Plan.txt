@@ -1,0 +1,63 @@
+OCA T05 TO OTA T01 — NATIVE CONVERSION PLAN
+24 November 2026
+
+Scope
+This is a read-only implementation audit of the accepted OCA T05. It does not identify the OTA subtype, number, stake count, station spacing or extension height. Those remain for the prototype research. No CAD changes, recomputes, bearing studies or running tests were made. The ten audited OCA files retained identical SHA-256 hashes.
+
+1. Reusable foundation
+The accepted assembly has 22 printed objects. Removing the six closed doors and four original intermediate posts leaves a 12-object foundation: MainFrame, FixedCarrier, RockingCarrier, four bearing-holder/suspension assemblies, SolebarLeft/Right, BodyEndA/B and TimberFloorInsertBody. The 21 bought-hardware references remain reference objects.
+
+MainFrame and the two carrier/four suspension assemblies can carry forward as native features. The new work need not revisit their bearing parameters. The sideframes can retain their channel, lips, internal ribs, chevrons, fixed suspension supports and model mounting bosses; see the cleat exception below. Keep the corrected OCA rail-top datum: FloorTop = 1298/76.2 = 17.034120735 mm. The original floor support finishes at Z16.434120735; the deck underside is Z15.234120735. Original wheelbase is 82.939632546 mm and frame length over headstocks is 137.139107612 mm. These are inherited OCA datums, not independently verified OTA dimensions.
+
+The retained solebar outside flange is Y +/-16.6 mm. The channel web occupies positive Y15.05..15.65, mirrored opposite. MainFrame's structural deck is 32.955380577 mm wide. These dimensions describe different features; do not equate either with an OTA load width or maximum stake envelope.
+
+2. Clean removal of OCA side fittings
+Do not call the complete T05 build_body() and merely hide its doors. Extract the end-building branch into a new OTA-owned module and omit creation of the following feature families:
+- Six BodyDoorLeft/Right A/B/C outputs and all their skin, rail, channel, lower strap, keeper, pin/collar and chain inputs.
+- Four BodyStanchionLeft/Right A/B outputs and the BodyPostInnerFlange, OuterFlange, Web and LowerBlade inputs.
+- Their native mirrors, print-manifest entries and exploded presentation links.
+
+The end dependency graph contains no door or post geometry. It can be reconstructed independently while retaining the actual headstock objects.
+
+Important embedded exception: SolebarRight is a 74-input native union containing nine T04FrameFoldedCleat1..9Body inputs. The left solebar inherits the same cleats through its native mirrors. Their stations are 0, +/-16.75, +/-22.25, about +/-44.4198 and +/-65.2996 mm, closely matching OCA door hinge stations. Their precise prototype function was not established in T04. They will survive if the complete solebar is copied unchanged. In the OTA copy of the frame module, omit this small cleat-building loop unless the selected OTA photos show retained lugs. Retain channel stiffening and suspension hangers; those are separate branches. Do not modify the accepted OCA module.
+
+3. Floor conversion
+The existing floor is a native constrained outline Pad, followed by FloorFirstGroove Pocket and FloorPlankGrooves LinearPattern. Its length is 136.781627297 mm, width 31.755380577 mm, thickness 0.6 mm, with four notches for the removed OCA posts at X +/-19.573490814.
+
+Reuse the native pocket/pattern construction and editable plank pitch/direction, but rebuild the base outline without those four notches. Add only cut-outs demanded by the chosen OTA stakes or bolsters. Floor width must become an explicit retained/new floor datum rather than remain defined as clearance between doors which no longer exist. Original plank direction and approximate pitch are source-model references, not a verified prototype floor survey.
+
+Keep the removable insert concept where feasible so the deck fixings remain accessible. A transverse bolster attached permanently to MainFrame across the insert would trap the present one-piece lift-out floor. Choose separate bolster pieces, locally split floor panels, or another explicit assembly arrangement if the photographed conversion needs such bolsters. A 0.6 mm loose decorative insert should not silently become the structural anchor for tall stakes.
+
+4. Extend original ends, retaining one headstock each
+Each current BodyEnd is already the complete native OCA end assembly:
+  BodyEndABlank = BodyEndSuperstructureA + HeadstockA
+  BodyEndBBlank = BodyEndSuperstructureB + HeadstockB
+  BodyEndA/B = corresponding blank minus local deck relief and buffer pilot tools.
+The original panels, intermediate end uprights, corner posts, headstock, bonding ledge and buffer pilot positions belong to these final solids. BodyEndA/B top is Z28.910761155 (2203/76.2); the inner end planes are X +/-68.490813648. The end's lowest edge is Z10.6. Current ends are each one valid solid of 682.806684371 mm3 in the accepted verification.
+
+Rebuild these retained ends through the same native profile/boolean method in the new OTA module. Add new extension panels, corner extensions, framing and cap as distinct features above the retained original end. Finish with one OTAEndA and one OTAEndB output. Do not export HeadstockA/B, retained BodyEndA/B and OTAEndA/B together, which would duplicate material.
+
+Do not simply increase BodyTop: that variable stretches the original OCA wall and uprights and moves its cap, losing the distinction between retained lower structure and added conversion. Preserve an OCARetainedEndTop datum and add OTAEndTop/OTAExtensionHeight. Whether the old cap remains as an intermediate seam, is cut locally, or is replaced must follow the selected photograph. A small concealed overlap can join native print solids but should be labelled a model adaptation. Preserve/reapply the existing deck clearance and buffer pilot axes through any additional lower material.
+
+5. New timber-carrying interfaces
+Stake count, stations, height, section and left/right arrangement remain unset. Prefer an explicit research-backed station table and separate native source stake/pocket features; use regular patterning only if the prototype layout is regular. Separate original OCA frame width, retained floor width, stake inside clearance and OTA overall width aliases. Do not enlarge the whole original wagon to fit taller/wider furniture.
+
+Pockets should attach to the documented frame or bolster location. Keep their inner faces and any floor cut-outs explicit. A pocket occupying the original side skin's position is not automatically clear of the retained solebar flange. The fixed channel top, deck underside, finished floor and outer flange are suitable named interfaces for local native features.
+
+Bolsters or cross-bearers should use their own X stations, upper seating height and end forms. If none are visible on the chosen wagon, do not invent them. Tensioners, strap guides, ratchet housings and fixing plates should be added as separate native components or connected relief on the relevant frame/pocket. Their side and station may be asymmetric; do not assume the whole OTA superstructure mirrors merely because the OCA base does. Decorative straps should not be represented as tested functional restraint mechanisms.
+
+The four sideframe fixings remain at X +/-20, Y +/-13.1, and the deck also exposes carrier fixings when the floor is lifted. Reserve their access until the new assembly arrangement is established. This is an interface constraint, not a request to repeat bearing-fit work.
+
+6. Builder and module hand-off
+Root should create a new document/output directory and copy the reusable helper/build code into OTA ownership. Keep all accepted OCA files untouched. Suggested module API:
+  register_ota_parameters(ctx)
+  build_ota_superstructure(ctx)
+Return arrays for ends, stakes, pockets, bolsters, tensioners and parts, with modelling/source notes. A floor builder may remain separate.
+
+The new builder should replace T05 body/floor imports and final parts assembly. Rebuild PrintedParts, manifests, native exploded links, labels and readme from the new arrays. Remove OCA-only presentation rules and old door/post print exports. The old StructuralDeckWidth formula depends on DoorWallThickness; decouple that retained engineering width before OTA stake or side detail parameters are introduced. Similarly decouple retained end top from the new OTA upper envelope. Keep the native parameter/sketch/Pad/Pocket/Pattern/boolean approach; do not freeze the uploaded mesh into a CAD part.
+
+Evidence files
+- oca_reuse_audit.json records selected saved native feature links, end dependencies, accepted dimensions, excluded output names and source hashes.
+- audit_oca_reuse.py reproduces that audit by reading Document.xml inside the FCStd, the existing manifest and verification. It writes only to this reference_audit directory.
+- Accepted source code: oca_body_t05/build_oca_t05.py, t05_body_module.py, t05_floor_module.py and t04_frame_module.py.
+- Accepted measurements: oca_body_t05/verification_t05.json, printed_solids and dimensions.

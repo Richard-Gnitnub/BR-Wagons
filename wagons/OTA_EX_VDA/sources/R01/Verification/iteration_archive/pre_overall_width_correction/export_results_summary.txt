@@ -1,0 +1,37 @@
+OTA EX-VDA R01 — FINAL ACTUAL EXPORT READBACK
+
+Overall: PASS. Native master and build manifest preserved: PASS.
+FreeCAD 1.0.0; OpenCascade 7.8.1.
+
+DELIVERED GEOMETRY
+65 individually separated print STL files: PASS.
+65 assembled-coordinate printed-part meshes: PASS.
+93 hardware/representative timber reference meshes: PASS for geometry only; DO NOT PRINT.
+67 STEP files: 65 individual printed parts, coupons and options; one 56-solid empty vehicle assembly; one separate hardware-reference assembly. Every actual file reopened with Part.read and passed its millimetre declaration, solid validity, count, bounds and volume checks.
+6 geometry-only 3MF files: five resin layouts and one FDM layout. Every actual ZIP/XML inspection and stock FreeCAD Mesh readback passed.
+
+MEASURED RESULTS
+Print STL facets: 462,348.
+Maximum print STL/native volume difference: 0.089715% (Hydraulic_Buffer_AR), required below 0.5%.
+Maximum print STL/native bounding-coordinate difference: 0.003714367 mm (Structural_Floor), required below 0.02 mm.
+Maximum STEP bounding-coordinate difference: 8.00071120466e-12 mm. These are numerical exchange comparisons, not manufacturing-accuracy claims.
+
+MESH TARGETS
+Resin: 0.005 mm absolute linear deflection; 2 degrees explicitly converted to radians; Relative=False.
+FDM: 0.01 mm absolute linear deflection; 5 degrees explicitly converted to radians; Relative=False.
+Requested deflections are meshing targets, not independently measured global surface-error bounds.
+
+LAYOUTS
+Resin: 200 x 125 x 235 mm envelope, 10 mm per bed edge and 20 mm TOTAL between part bounds, allowing 10 mm PER SIDE for later support planning. A 6 mm height allowance is reserved, but no support geometry is present.
+FDM: 256 x 256 x 256 mm envelope, 5 mm per bed edge and 5 mm TOTAL between part bounds.
+Transformed bounds, non-overlap, separation, object/facet counts and volumes passed on actual readback.
+
+LIMITS
+The 3MF files contain geometry only. Supports, exposure/material/layer settings, slicer preparation and all physical printing, fit and running trials are NOT RUN. A global mesh self-intersection search was NOT RUN; native validity, closedness, component count, edge manifoldness, winding, corrupted facets, signed volumes and bounds were checked. No mesh repair was applied. Reference hardware and timber are DO NOT PRINT.
+
+WARNING AND REVISION RECORD
+The first export pass is archived as superseded evidence because an expanded hardware-clearance check prompted native air-pipe reliefs in two disc-brake bracket regions and the distributor. All files were regenerated from the final master and rechecked.
+The earlier optional UCX VFS socket diagnostic was suppressed using the process-local UCX_VFS_ENABLE=n setting before FreeCAD import. The final log has no warning/error/failure matches and the process exited 0. No geometry or mesh was changed to suppress that runtime diagnostic.
+
+Native SHA-256: bbf614cb769bbb9ace088c6e86a4af7066f5ccf491a8709612cdc45902097ea2
+Build manifest SHA-256: 6476ab2b88d5ebe0be9d1b1023cdd80d6fa99a11c65a3f73010db43b0e51787d

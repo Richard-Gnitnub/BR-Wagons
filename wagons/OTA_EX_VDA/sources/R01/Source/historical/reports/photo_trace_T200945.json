@@ -1,0 +1,327 @@
+{
+  "record": "T200945 Mossend photographic trace, OTA Ex-VDA R01",
+  "record_version": "2026-11-26_03_end_and_handbrake_reinspection",
+  "condition": {
+    "photographer": "Tom Smith",
+    "location_caption": "Mossend",
+    "date": null,
+    "dated_condition_status": "NOT RUN",
+    "selected_fallback": "Loaded blue/grey/yellow Kronospan-branded wagon with Transrail-era prefix/identity; undated photograph. Do not label 1988 or 1989.",
+    "traffic_evidence": "Visible loaded timber establishes timber carrying at photography; the image does not identify a train service, route, consignment or operating date."
+  },
+  "source_photo": {
+    "page_url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OTA-timber-carriers/i-dqgmPhW/A",
+    "image_url": "https://photos.smugmug.com/photos/n-FSRN2/i-dqgmPhW/1/NRp7bHgR8HwTdps8wGx8jmMkPb5GnWg387BKFxX42/D/OTA_200945_T_Mossend_TomSmith-D.jpg",
+    "local_internal_path": "/workspace/scratch/4cd62ef9bc15/research/OTA_200945_T_Mossend_TomSmith_reference.jpg",
+    "width_px": 1840,
+    "height_px": 1232,
+    "sha256": "c32fe148cb8d5b472abc639eb1d9e4f359bbcc9f72010a37a0a1111d5abf6775",
+    "inspection": "Actual image visually inspected. Do not distribute the full photograph unnecessarily; retain source attribution and link."
+  },
+  "coordinate_convention": {
+    "X": "Longitudinal, origin halfway between headstocks, positive to the right/receding end in the photograph.",
+    "Y": "Transverse; observed near-side sign is an assembly convention.",
+    "Z": "Height above rail; floor Z=1199 mm full size.",
+    "pixel": "u right, v down, origin upper-left; manually traced visible features, not surveyed."
+  },
+  "published_calibration": {
+    "source": "Original BR OT002A Issue 1, Book320Part03Dugdale01_Issue.pdf page26, actually inspected",
+    "headstock_spacing_full_mm": 10210,
+    "wheelbase_full_mm": 6320,
+    "rail_to_floor_full_mm": 1199,
+    "wheel_diameter_full_mm": 860,
+    "independence_warning": "These dimensions are calibration inputs. The photo does not independently confirm them."
+  },
+  "horizontal_projection": {
+    "method": "Least-squares 1D projective fit u=(a*X+b)/(c*X+1); inverse X=(b-u)/(u*c-a).",
+    "a": 0.17490430940521579,
+    "b": 1176.837611570101,
+    "c": 3.661290406853368e-05,
+    "anchors": [
+      {
+        "name": "Near headstock/end station",
+        "X_full_mm": -5105.0,
+        "u_px": 346.0,
+        "residual_px": 3.2242178276359255
+      },
+      {
+        "name": "Near axle projected approximately to deck",
+        "X_full_mm": -3160.0,
+        "u_px": 711.0,
+        "residual_px": -5.201380799011417
+      },
+      {
+        "name": "Far axle projected approximately to deck",
+        "X_full_mm": 3160.0,
+        "u_px": 1545.0,
+        "residual_px": 5.183943493574361
+      },
+      {
+        "name": "Far headstock/end station",
+        "X_full_mm": 5105.0,
+        "u_px": 1747.0,
+        "residual_px": -3.2063910650767866
+      }
+    ],
+    "limitations": [
+      "End corner/post outlines are proxies for headstock stations; panel thickness is not resolved.",
+      "Axlebox centres and deck edge lie in different transverse planes; their image projections do not share exactly the same 1D homography.",
+      "Approximate vertical projection of axle centres to floor is an inference; camera calibration, lens distortion and exact camera pose are unavailable.",
+      "Four anchor residuals of about 3-5 pixels are not independent validation.",
+      "Use individual traced positions as an engineering reconstruction, not exact prototype dimensions."
+    ],
+    "position_uncertainty_model_mm": 1.2,
+    "uncertainty_interpretation": "Conservative engineering allowance per position, not a statistical confidence interval; includes feature picking, plane mismatch and end-station uncertainty."
+  },
+  "near_side_stanchions": {
+    "count": 8,
+    "end_corner_posts_count_separately": 2,
+    "status": "Observed count; inferred dimensions and positions",
+    "positions": [
+      {
+        "id": 1,
+        "u_foot_px": 460.0,
+        "X_full_mm_inferred": -4535.2,
+        "X_model_mm_inferred": -59.516,
+        "X_model_mm_recommended_rounded": -59.5
+      },
+      {
+        "id": 2,
+        "u_foot_px": 698.0,
+        "X_full_mm_inferred": -3206.2,
+        "X_model_mm_inferred": -42.076,
+        "X_model_mm_recommended_rounded": -42.1
+      },
+      {
+        "id": 3,
+        "u_foot_px": 925.0,
+        "X_full_mm_inferred": -1785.6,
+        "X_model_mm_inferred": -23.433,
+        "X_model_mm_recommended_rounded": -23.4
+      },
+      {
+        "id": 4,
+        "u_foot_px": 1114.0,
+        "X_full_mm_inferred": -468.5,
+        "X_model_mm_inferred": -6.149,
+        "X_model_mm_recommended_rounded": -6.1
+      },
+      {
+        "id": 5,
+        "u_foot_px": 1293.0,
+        "X_full_mm_inferred": 910.6,
+        "X_model_mm_inferred": 11.95,
+        "X_model_mm_recommended_rounded": 12.0
+      },
+      {
+        "id": 6,
+        "u_foot_px": 1436.0,
+        "X_full_mm_inferred": 2118.6,
+        "X_model_mm_inferred": 27.803,
+        "X_model_mm_recommended_rounded": 27.8
+      },
+      {
+        "id": 7,
+        "u_foot_px": 1580.0,
+        "X_full_mm_inferred": 3444.2,
+        "X_model_mm_inferred": 45.199,
+        "X_model_mm_recommended_rounded": 45.2
+      },
+      {
+        "id": 8,
+        "u_foot_px": 1701.0,
+        "X_full_mm_inferred": 4654.0,
+        "X_model_mm_inferred": 61.076,
+        "X_model_mm_recommended_rounded": 61.1
+      }
+    ],
+    "successive_spacings_full_mm_inferred": [
+      1329.0,
+      1420.6,
+      1317.1,
+      1379.1,
+      1208.0,
+      1325.6,
+      1209.8
+    ],
+    "successive_spacings_model_mm_inferred": [
+      17.441,
+      18.643,
+      17.285,
+      18.099,
+      15.853,
+      17.396,
+      15.877
+    ],
+    "vacant_pockets": "No confidently identifiable vacant load-stanchion pocket in this loaded near-side view; do not report zero vacant pockets as a verified all-round condition.",
+    "far_side_count": "NOT RUN: timber obscures most of the far side; a second central upright is visible adjacent to the fourth near-side post, but the full far-side arrangement is unresolved.",
+    "diagram_comparison": "OT002A Issue1 side elevation has ten freestanding stanchions plus two ends. Photo has eight broad near-side load stanchions. Original drawing error, different arrangement or later alteration cannot be distinguished from available evidence.",
+    "height_exposed_above_deck_full_mm_inferred": 2100,
+    "height_engineering_uncertainty_full_mm": 200,
+    "height_exposed_model_mm_inferred": 27.559,
+    "height_model_uncertainty_mm": 2.625,
+    "height_basis": "Approximate local vertical scaling using rail-to-floor1199 and wheel-centre430; deck upper edge differs from lower post/pocket edge. Constrained vertical projection gives roughly2015-2196mm across posts; plane mismatch and perspective justify a 2100±200mm working estimate. This is not a dimensioned drawing value.",
+    "section_longitudinal_full_mm_inferred": 150,
+    "section_transverse_full_mm_inferred": 100,
+    "section_uncertainty_percent": 25,
+    "section_basis": "Broad rectangular/channel-like visible faces. Exact hollow/open section, wall and cap shape cannot be resolved. 150×100 is a modelling inference, not a measured RHS specification.",
+    "base_gussets": "Visible triangular heel/gusset plates on the negative-X side of near-side posts; approximate rise350-450mm and longitudinal extent150-250mm. Attachment details and welds remain incompletely resolved.",
+    "prototype_removability": "Not established; visible gusseted base does not prove a removable prototype post. Hidden replaceability is a model manufacturing choice.",
+    "top_detail": "Some receding tops appear rounded/loop-like, but lifting eyes and retention details are not resolved well enough to repeat as confirmed fittings on every post."
+  },
+  "near_side_restraints": {
+    "visible_drum_count": 8,
+    "arrangement": "Four pairs between stanchions1-2,3-4,5-6,7-8; thin cranked strips are straps/restraints, not additional load stanchions.",
+    "positions": [
+      {
+        "id": 1,
+        "u_px": 549.0,
+        "X_full_mm_inferred": -4055.7,
+        "X_model_mm_inferred": -53.224
+      },
+      {
+        "id": 2,
+        "u_px": 648.0,
+        "X_full_mm_inferred": -3498.1,
+        "X_model_mm_inferred": -45.907
+      },
+      {
+        "id": 3,
+        "u_px": 1006.0,
+        "X_full_mm_inferred": -1237.3,
+        "X_model_mm_inferred": -16.238
+      },
+      {
+        "id": 4,
+        "u_px": 1080.0,
+        "X_full_mm_inferred": -715.4,
+        "X_model_mm_inferred": -9.388
+      },
+      {
+        "id": 5,
+        "u_px": 1352.0,
+        "X_full_mm_inferred": 1396.8,
+        "X_model_mm_inferred": 18.331
+      },
+      {
+        "id": 6,
+        "u_px": 1406.0,
+        "X_full_mm_inferred": 1856.7,
+        "X_model_mm_inferred": 24.366
+      },
+      {
+        "id": 7,
+        "u_px": 1625.0,
+        "X_full_mm_inferred": 3883.3,
+        "X_model_mm_inferred": 50.962
+      },
+      {
+        "id": 8,
+        "u_px": 1677.0,
+        "X_full_mm_inferred": 4406.5,
+        "X_model_mm_inferred": 57.829
+      }
+    ],
+    "route": "Visible straps rise from low-mounted drums then turn inward over the timber; upper contact route and opposite anchors are obscured.",
+    "uncertainty_model_mm": 1.5,
+    "empty_configuration": "Strap stowage on an empty wagon is not shown. Any removable/stowed strap arrangement is an explicitly labelled model option."
+  },
+  "ends": {
+    "near_outer_face": "Enlarged image shows three heavy visible vertical members at approximately u125,230,350. The centre member at u230 is unambiguously an intermediate rib; the flanking members appear to be cornerposts from cap termination, edge brackets and feet. Two broad exposed sheet bays and two horizontal ribs are visible. Adjacent-wagon occlusion leaves the full true far-edge interpretation uncertain.",
+    "far_inner_face": "Partly visible above and beside timber. Full panel, inner ribs and floor joint are obscured.",
+    "drawing_basis": "VD001A Issue3 original roofed-van end elevation depicts two intermediate vertical ribs. This is type-drawing evidence, not photographic confirmation of the selected visible EndA. Total roof height3745 is published; profile and rib stations are traced, not separately dimensioned.",
+    "original_roof_apex_Z_full_mm_published": 3745,
+    "suggested_retained_panel_apex_Z_full_mm_inferred": 3700,
+    "suggested_retained_panel_corner_Z_full_mm_inferred": 3250,
+    "profile_uncertainty_full_mm": 100,
+    "suggested_arc_rise_full_mm_inferred": 450,
+    "arc_radius_for_width2692_and_rise450_full_mm": 2238.0,
+    "horizontal_rib_heights_above_floor_full_mm_inferred": [
+      830,
+      1850
+    ],
+    "rib_position_uncertainty_full_mm": 80,
+    "panel_thickness": "Not measured; choose explicit manufacturable model wall with concealed reinforcement and report manufacturing adjustment.",
+    "conversion_features": "Roof removed, curved end panels and outer framing retained. Torn/uneven top edges and paint loss visible; exact removed attachments, inner reinforcement and weld details need additional photographs.",
+    "asymmetry": "Do not duplicate the observed lettering, damage or weathering onto the hidden end or side.",
+    "near_end_visible_intermediate_rib_count": 1,
+    "near_end_visible_heavy_member_u_px": [
+      125,
+      230,
+      350
+    ],
+    "near_end_corner_interpretation": "The two flanking members are interpreted as corners for the observed reconstruction. Full all-round count is not proved; no extra hidden panel/rib is asserted.",
+    "selected_EndA_model_intermediate_rib_count": 1,
+    "selected_EndA_intermediate_rib_transverse_centre_full_mm_inferred": 0,
+    "selected_EndB_model_intermediate_rib_count": 2,
+    "selected_EndB_scope": "Two intermediate ribs remain original-VDA-type inference; this end is not verified by a clear photograph.",
+    "VD001A_drawing_only_intermediate_rib_transverse_centres_full_mm_inferred": [
+      -500,
+      500
+    ],
+    "diagram_photo_disagreement": "Original VD001A type drawing has two intermediate ribs; the visible T200945 end is reconstructed with one central intermediate rib. Occlusion, individual variation or alteration cannot be distinguished, and no conversion-alteration history is claimed.",
+    "evidence_correction": "26 November 2026 enlarged-photo reinspection corrected an earlier overclaim: two intermediate ribs were not confirmed in the photograph. Three heavy visible members occur at approximately u125,230,350; only u230 is unambiguously intermediate. The flanking members most plausibly act as corners, but overlap with the neighbouring wagon leaves the true far-edge/full-end interpretation uncertain."
+  },
+  "lineage": {
+    "original_number": "200945",
+    "original_batch": "200650–200979",
+    "quantity": 330,
+    "build_year_recorded": 1976,
+    "builder_recorded": "BR Ashford",
+    "lot": 3855,
+    "number_record_url": "http://www.ltsv.com/rd/number_detail.php?id=WA-200945",
+    "batch_record_url": "http://www.ltsv.com/rd/batch_detail.php?id=BWA-200650",
+    "inspection": "Independently read local text snapshots of actual records; web tool returned inaccessible, runtime retrieval by prototype researcher succeeded.",
+    "original_classification_recorded": "VDA-E",
+    "original_design": "VD001A",
+    "original_diagram": "1/284 (allocated)",
+    "original_design_basis": "Actually inspected VD001A Issue3 p47 lists lots3855 and3908, long-link suspension and860mm wheels. Not derived from donor model210283.",
+    "ota_design_recorded": "OT002A",
+    "ota_listing_date": "1994-08-01",
+    "ota_classification_in_1994_listing": "OTA",
+    "later_classification": "OTA-D",
+    "conversion_date": "Unknown for this individual; generic1988programme must not be forced into an individual month.",
+    "donor_metadata_correction": "VDA R01 record1/264 conflicts with actually inspected1/284. Preserve donor accepted files and record correction only in new project."
+  },
+  "verification_boundary": {
+    "calibrated_photographic_overlay": "NOT RUN",
+    "approximate_photo_comparison": "Available",
+    "all_round_historical_coverage": "NOT RUN",
+    "actual_dated_condition": "NOT RUN",
+    "primary_OT002A_dimensions": "PASS — actual sheet inspected",
+    "individual_build_record": "PASS — secondary individual/batch records inspected; original works register not inspected"
+  },
+  "near_side_handbrake": {
+    "source": "Same actually inspected T200945 photograph; enlarged underframe crop",
+    "pivot_u_px_interpreted": 1048,
+    "guide_retaining_assembly_u_px_range": [
+      1378,
+      1395
+    ],
+    "white_grip_tip_u_px_range": [
+      1425,
+      1430
+    ],
+    "pivot_X_model_mm_inferred": -12.384,
+    "guide_X_model_mm_range_inferred": [
+      21.212,
+      23.121
+    ],
+    "grip_tip_X_model_mm_range_inferred": [
+      26.535,
+      27.111
+    ],
+    "recommended_model_controls_mm": {
+      "HandbrakePivotL": -12.4,
+      "HandbrakeGuideL": 22.5,
+      "HandbrakeLengthL": 39.4
+    },
+    "meaning_of_length": "Pivot-to-tip longitudinal distance; recommended tipX=27.0mm.",
+    "position_engineering_uncertainty_model_mm": 1.5,
+    "pivot_evidence_limit": "The long lever appears to emerge nearu1048; exact pivot axis is less securely resolved than guide/grip. An intermediate hanging bracket nearu1288 must not automatically be read as the pivot.",
+    "calibration_limit": "Uses the existing frame/wheelbase-calibrated1D horizontal projective map. Underframe height and transverse-plane differences add uncertainty; values are not independent measured prototype dimensions.",
+    "donor_comparison": "Actual donor210283 geometry4/38/42mm pivot/guide/tip does not match selectedT200945 apparent arrangement. Use a modified SideL lever.",
+    "far_side": "Unobserved; keep independently adjustable and explicitly type-inferred.",
+    "unresolved": "Pivot detail, guide-hole count, trueZprofile, width, thickness and linkage route are incompletely resolved."
+  }
+}

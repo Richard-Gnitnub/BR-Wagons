@@ -1,0 +1,145 @@
+BR BBA R01 — running-clearance findings
+
+Measured native geometry passes the stated isolated-wagon clearance checks.
+This is not physical running acceptance. Printing, fits, track running, coupling
+retention and wheel-profile compatibility remain NOT RUN.
+
+SAVED-SOLID CHECKS
+
+The measured checkpoint contains 35 bogie-yaw states: half-degree increments
+from -7 to +7 degrees plus the exact angles for 600, 900 and 1,200 mm curves.
+Both ends passed every sampled position with no native intersection above
+0.00001 mm3. Ten combined coupling-arm cases also passed: -15, -10, 0, +10 and
++15 degrees with the bogies at each sign of the 600 mm curve angle.
+
+The smallest measured free separation was 0.2280218 mm between the outward
+brake actuator/transom and coupling hanger at the 7-degree limit. This is a
+modest manufacturing margin. It must be checked after printing, finishing and
+assembly, particularly if either mounting position or the purchased wheel
+profile changes.
+
+All four source wheel-to-stationary-disc distances measured 0.450000 mm. These
+checks use the published Dapol 12.5 mm tread diameter, 26 mm pinpoint length and
+14.4 +/-0.1 mm back-to-back, together with explicitly provisional 2.5 mm wheel
+width, 0.65 mm flange envelope and 2 mm axle diameter. Measure real wheelsets
+before accepting those interfaces. The model's cosmetic discs are stationary;
+the prototype's wheel-face discs rotate. The gap is a disclosed manufacturing
+compromise, not a prototype dimension.
+
+At each pivot, the shoulder bottom measured 11.450000 mm above rail. A washer
+top at that level leaves 0.150000 mm total axial freedom below the bolster.
+The 3.2 mm bore and nominal 3.0 mm shoulder provide 0.20 mm total diametral,
+or 0.10 mm radial, clearance. A 3 mm diameter screwdriver approach from below
+to the washer underside at z=11.15 mm found no obstruction. Physical access
+with the purchased screw head and actual tool remains NOT RUN.
+
+CURVE GEOMETRY
+
+Radius 600 mm: bogie/body yaw 6.988805 degrees; inward centre throw 4.458034 mm;
+headstock-centre outward throw 3.879320 mm; buffer-centre outward throw 5.279879 mm.
+
+Radius 900 mm: yaw 4.652771 degrees; centre throw 2.965868 mm; headstock throw
+2.590845 mm; buffer-centre throw 3.528490 mm.
+
+Radius 1,200 mm: yaw 3.487898 degrees; centre throw 2.222795 mm; headstock throw
+1.944355 mm; buffer-centre throw 2.648632 mm.
+
+These calculations use 11,126 mm prototype bogie centres and 16,480 mm over
+buffers at 1:76.2. The primary 15,240 mm dimension is over headstocks. Nominal
+bogie pivots follow the track centreline in this initial model. Accounting for
+the finite 2,000 mm bogie wheelbase shifts the pivot's axle-chord centre inward
+by approximately 0.144/0.096/0.072 mm at the three radii and changes yaw by less
+than 0.002 degree. The sampled +/-7-degree envelope covers that correction at
+600 mm. No wheel/rail conicity, creep, track twist or suspension dynamics has
+been calculated.
+
+BUFFER AND COUPLING LIMITATIONS
+
+The report evaluates actual saved buffer solids at prescribed face-centre gaps
+of 0, 1, 2, 3, 4, 5, 6, 8, 10 and 12 mm. These are scenario variables. They do not claim
+that any particular commercial coupling will create the gap or maintain it
+while pushing, pulling or reversing. Conservative circular-face projections
+also flag faces passing one another even after thin solid heads no longer
+intersect. PASS applies to the declared geometric scenario only.
+
+For two BBAs on the same constant curve, the smallest tested gaps passing the
+buffer screen were 6 mm at 600 radius, 4 mm at 900 and 3 mm at 1,200. At 600 radius a
+4 mm gap gives a conservative inside-buffer edge gap of -1.232336 mm.
+
+An immediate reverse curve has no straight between opposite arcs. With two
+BBAs and a 4 mm nominal gap, lateral offset at the reversal is 11.473904 mm at
+600 radius, 7.596931 mm at 900 and 5.684159 mm at 1,200. The 6.1 mm buffer faces lose
+projected overlap at 600 and 900. At 1,200 the remaining projected overlap is only
+0.415841 mm. Increasing coupling separation does not necessarily cure this:
+it can increase lateral offset at the reversal. Coupler articulation and a
+straight transition need physical assessment; a satisfactory isolated bogie
+sweep is insufficient evidence for reliable coupled running.
+
+The actual accepted VBA 200586 R01 donor was measured read-only: 147.650919 mm
+over convex buffer faces, 83.005249 mm axle centres, 22.493438 mm buffer spacing
+and 5.997375 mm buffer-head diameter. Its native file remains unchanged. Four
+checksum-recorded native buffer BREP extracts support independently repeatable
+comparison without loading the entire donor model alongside the BBA.
+
+For BBA–VBA same-curve scenarios, the smallest tested buffer gaps passing were
+5 mm at 600 radius, 3 mm at 900 and 3 mm at 1,200. At the centre of an immediate
+reverse curve with 4 mm gap, lateral offset was 9.096244/6.036774/4.520468 mm at
+600/900/1,200. The first two lose projected buffer overlap in this model;
+the 900 mm result is only 0.074467 mm beyond the modelled overlap boundary and
+therefore particularly sensitive to actual buffer dimensions and tolerances.
+The saved VBA has schematic screw-coupling references and no working NEM
+socket. This is a body/buffer comparison, not a working coupling compatibility
+claim.
+
+The BBA uses a short independent swing arm near each headstock. Its outward
+position clears the bogie machinery, but offers less lateral travel than a
+longer centrally pivoted mechanism. The NEM-derived opening includes 0.10 mm
+per-side manufacturing allowance. Nominal top is 8.5 mm above rail; the trial
+opening reaches 8.6 mm and measures 3.4 by 1.95 mm internally. This deliberately
+oversized trial socket requires coupon, latch and gauge testing. Formal NEM
+conformance and a selected coupling's reach/retention are NOT RUN.
+
+PROVENANCE AND REPLAY
+
+curve_clearance_assessment.json carries the measured 35 bogie states,
+10 coupling states and 24 buffer scenarios, containing 240 prescribed-gap
+cases. The complete sweep followed correction of the headstocks, end
+structures/fittings and rectangular buffer bases. Its exact saved input is:
+2114a7acc4cb50824702006d95ecee008730b0c79a5f2162e92ecd7ce922137b.
+
+A subsequent static assembly check found small flange/headstock and buffer/hose
+intersections. The final model removes concealed headstock material and moves
+the two indicated hose routes 0.30 mm inboard. Its final native SHA-256 is:
+dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995.
+
+The targeted final amendment is separate from the 35-state measurement. It
+accounts for all 125 assembled occurrences. Each revised headstock is a subset
+of the checked predecessor: 1.689882353 mm3 removed within the swept scope,
+with no added material. Both relocated hoses clear conservative continuous
++/-7-degree bogie, +/-15-degree arm and service-tool envelopes by at least
+2.592765769 mm. The moving solids, buffers, articulation centres and saved
+parameter contents retain their measured geometry. The original limiting
+brake-transom/hanger pair is unchanged, preserving the 0.228021824 mm measured
+minimum. This is a native subset/envelope proof, not blanket fixed-geometry
+equivalence and not another complete sweep.
+
+The frozen measured input, matching manifest, executed source and checkpoint
+are supplied under verification_inputs/curve_checked/. It is verification
+evidence, not the final model to print or edit. The binding record remains
+curve_scope_equivalence.json, with its targeted-amendment schema and explicit
+method. Run source/verify_curve_amendment.py, then source/finish_curve_assessment.py
+from the project root to replay that scope and the 24 buffer scenarios. No
+external donor file is needed because the measured VBA extracts are included.
+
+The conditional No.17 14.22 mm supplement was separately repeated using the
+actual final buffer BREP members. All six constant-curve scenarios pass its
+buffer criterion; eleven of eighteen immediate-reverse cases lose projected
+face overlap. None has a native solid intersection. This does not test actual
+coupler seating, retention or running. See kadee_17_gap_assessment.json.
+
+The main assessment uses native shape copies for presentation-only rotation.
+It does not rebuild or edit source solids, and does not use mesh collision
+proxies or mesh repair. Ordinary spreadsheet mutation/recompute is verified
+separately. The finite samples do not constitute a mathematical continuous
+sweep proof. Physical manufacture, bearing adjustment, paint, assembly and
+track trials remain NOT RUN.

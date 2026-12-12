@@ -1,0 +1,118 @@
+VGA R03 - Form Studio 1 resin candidate
+Process note, checked 23 November 2026
+All model dimensions are millimetres. Scale remains OO 1:76.2.
+
+STATUS AND PURPOSE
+R03 prepares the editable VGA for a resin detail trial. The acceptance record in
+validation/ determines which digital checks were completed. A model render,
+mesh check or independent geometric section does not demonstrate a successful
+resin print. PreForm preparation, physical print, cured fit and running trials
+require separate evidence. No Form Studio 1 hardware result is claimed here.
+
+PROCESS BASIS
+Printer: Formlabs Form Studio 1; published build volume 200 x 125 x 235 mm.
+Material candidate: Alpha Model Resin V1 (FLAPMD01).
+First comparison: 50-micron layers; repeat the same detail coupon at 30 microns
+if the installed PreForm material profile provides it. The current manufacturer
+compatibility table lists both. Its 35-micron XY pixel size is not a guaranteed
+fit tolerance, printable wire diameter or surface accuracy.
+
+PRINT PREPARATION
+Use the current supported PreForm version and select the exact printer,
+material version, tank and layer height. Formlabs states that Studio 1 does not
+accept third-party slicers or print-preparation software. The geometry-only
+STL/3MF exports are input geometry, not a supported Studio 1 build job.
+
+Import individual printable components without rescaling. Check units and at
+least one known envelope dimension after import. Use the native model's separate
+printable definitions; assembled/exploded display links are not support layouts.
+Reserve space for supports, rafts and removal access inside the actual build
+envelope. A mesh bounding box alone does not establish a printable layout.
+
+Begin with the two resin comparison coupons, relevant retained fit coupons and one
+suspension module. Then print one full panel to test straightness through
+washing, curing and priming before committing a complete wagon. Use the same
+resin lot, profile, orientation, support strategy and post-processing for useful
+comparisons. Record all deviations.
+
+Native PrintRotation records the following candidate orientations. Panels have
+their outer face upwards and their long axis tilted 25 degrees. Put contacts on
+concealed inside edges where possible. These angles are trial suggestions, not
+qualified orientations. Adjust them after reviewing actual PreForm islands,
+cups, support loads and the available envelope. Avoid making an entire broad
+panel start in one large layer. Protect rib faces, runner grooves and seals.
+
+The roof starts crown upwards with its long axis tilted 30 degrees, supported
+from concealed inside and end margins. Check drainage, crown/eave starts and key
+access. Ends and buffers start with their exposed face upwards at a 25-degree
+face tilt. Suspension starts detail-up at 20 degrees, supported from the inboard
+structure. Chassis detail faces upwards at 25 degrees with supports on the
+hidden deck side. The ballast ring remains open-through and tilted 25 degrees;
+its cover prints separately. Couplings and retainers start at 25 degrees, keeping
+their sockets and fixing faces accessible. The exported manifest records each
+fixed-XYZ native rotation. Geometry-only layouts reserve 5 mm laterally and 6 mm
+under parts, as planning allowances rather than designed supports.
+
+Inspect actual layers around heads, slots, brake parts and openings. Do not seal
+a cavity that retains uncured resin; verify cleaning and drainage access for
+each orientation. The real support footprint may require rearrangement.
+
+Review the actual manufacturer's warnings, all first appearances of detached
+islands, fine relief, supports and cavities. Save the .form job, profile/version
+screens, layer previews, support layout and the job's material/time estimates.
+Those estimates may only be reported after the actual job has been generated.
+
+WASH, DRY AND CURE
+For Alpha Model V1, the manufacturer's 28 September 2026 TDS and current Studio
+Wash+Cure table give: wash for 5 minutes or until clean using over 90 percent
+IPA or Resin Washing Solution; dry for 30 minutes at room temperature or use
+compressed air; cure for 5 minutes in Studio Wash+Cure. Confirm the current
+material/device instructions when the printer arrives. Form Cure V2 has different
+settings. Do not transfer those settings to Studio Wash+Cure.
+
+Keep long panels supported during careful handling and compare straightness
+after wash, after complete drying, after cure and after a light primer coat.
+Choose support removal timing and tooling with the actual resin workflow; do
+not force slender fittings. These are project trial controls, not measured
+manufacturer performance. Follow the resin and solvent SDS for handling.
+
+DETAIL AND FIT DECISIONS
+The 1.4 mm body/roof walls, 1.8 mm deck and retained joint/bearing/coupling datums
+remain conservative starting geometry. A finer process does not justify a
+general reduction in wall thickness. Keep wire operating rods and grabrails
+as metal parts with their existing mounting provisions. Confirm bought-part
+dimensions before committing bearing or coupling fits. Coupon dimensions are
+candidates, not validated manufacturing minima.
+
+Measure cured parts and coupons, not just green prints. Compare fastener
+diameters/relief, separated grooves, bore opening, surface straightness, edge
+damage and handling strength. Repeat after primer. Select the smallest feature
+that both looks appropriate and survives the complete workflow. Change the
+named native control and recompute; do not compensate by uniformly scaling the
+whole wagon. ResinCouponControls changes the trial pieces independently; transfer
+the chosen values to the corresponding BodyDetails or UFrame property. Re-export
+from native solids after any parameter change.
+
+REPRODUCING THE MODEL AND GUIDE
+The project's construction/export/validation instructions define the CAD
+environment. Normal parameter editing takes place in the saved FCStd and does
+not require rebuilding. The guide source is source/build_resin_guide.py; its
+input record is guide/r03/R03_resin_guide_inputs.json. Required Python packages:
+reportlab, Pillow and pypdf; URW Nimbus Sans Type 1 fonts must be installed.
+Run python3 source/build_resin_guide.py --inputs guide/r03/R03_resin_guide_inputs.json
+from the project directory. Final mode rejects missing figures and unsupported
+PASS claims. Render the PDF and review every page after any content change.
+
+PRIMARY SOURCES AND LIMITS
+See reference/r03/form_studio_1_sources.json for URLs, dates and source scope.
+F1  https://formlabs.com/uk/3d-printers/resin/tech-specs/
+F2  https://formlabs.com/support/Choosing-the-Right-Material/
+F3  https://formlabs.com/uk/materials/tds/alpha-model-resin/
+F4  https://formlabs.com/uk/support/form-studio-wash-cure-time-settings/
+F5  https://formlabs.com/global/3d-printers/form-studio-1/
+F6  https://formlabs.com/support/Design-specifications-for-3D-models-Form-4-generation/
+
+F2 governs the 30/50-micron candidate layers; F3's mechanical-test footnote uses
+100-micron specimens and does not establish that as a project profile. F6 was
+developed with Form 4 / Grey V5 at 50 microns, so its numeric minimum features are
+not treated as proven Studio 1 / Alpha Model limits.

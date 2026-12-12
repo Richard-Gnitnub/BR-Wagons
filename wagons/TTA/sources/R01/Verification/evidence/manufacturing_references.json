@@ -1,0 +1,64 @@
+{
+  "reviewed_on": "2026-11-24",
+  "status": "Manufacturing brief recommendations, not a completed slicer or physical validation",
+  "confirmed_manufacturer_facts": [
+    {
+      "fact": "Form Studio 1 build volume is 200 x 125 x 235 mm",
+      "url": "https://formlabs.com/support/What-is-the-largest-part-I-can-print-on-a-Formlabs-printer/",
+      "web_ref": "turn440113223search0"
+    },
+    {
+      "fact": "Form Studio 1 has 35 micrometre pixels; pixel pitch is not a guaranteed part dimensional accuracy",
+      "url": "https://formlabs.com/3d-printers/form-studio-1/",
+      "web_ref": "turn503088359search11"
+    },
+    {
+      "fact": "Alpha Model Resin V1 is supported on Form Studio 1 at 30 and 50 micrometre layers",
+      "url": "https://formlabs.com/support/Choosing-the-Right-Material/",
+      "web_ref": "turn503088359view2"
+    },
+    {
+      "fact": "Alpha Model Resin primary layer height is 50 micrometres; marketed for scale models, figurines, sculptures and busts",
+      "url": "https://formlabs.com/products/alpha-model-resin/?fl_pdp_static=true",
+      "web_ref": "turn233449516search3"
+    },
+    {
+      "fact": "Manufacturer hollowing guidance calls for drainage openings, one near the build platform and at least one additional opening, with more where cupping occurs; PreForm can flag cups",
+      "url": "https://formlabs.com/global/blog/how-to-hollow-out-3d-models/",
+      "web_ref": "turn503088359view0"
+    },
+    {
+      "fact": "Form 4 numerical design minima were tested on Form 4 generation materials and cannot certify Form Studio 1 with Alpha Model Resin",
+      "url": "https://formlabs.com/support/Design-specifications-for-3D-models-Form-4-generation/",
+      "web_ref": "turn503088359view1"
+    },
+    {
+      "fact": "Bambu Lab X1 Carbon build volume is 256 cubed mm; 0.4 mm nozzle supplied, 0.2 mm optional",
+      "url": "https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250715085516",
+      "web_ref": "turn503088359search46"
+    }
+  ],
+  "proposed_process_brief": {
+    "fine_visible_components": "Form Studio 1 with Alpha Model Resin V1 at 50 micrometres; optional selected 30 micrometre coupon comparison. Actual installed resin remains unconfirmed.",
+    "functional_components": "Bambu X1C, unfilled PLA for rigid supports or measured PETG where toughness suits function; 0.4 mm nozzle and 0.12-0.16 mm layers as provisional functional starting settings. Retain 0.2 mm / 0.08 mm for detail if needed, not as mandatory structural profile.",
+    "all_numerical_allowances_below": "Engineering starting choices, not manufacturer minima or demonstrated printed tolerances",
+    "tank_shell_wall_mm": "About 1.0-1.2 nominal inward thickness, with local locating lands; thinner choices require distortion/handling test. Keep prototype external contour.",
+    "resin_locating_fit_clearance_mm_per_side": 0.15,
+    "fdm_locating_fit_clearance_mm_per_side": 0.20,
+    "coupon_clearances_mm_per_side": [0.10, 0.15, 0.20, 0.25],
+    "fragile_fittings": "Use separate etched or metal wire for long thin handrails, grabs and rods (typically 0.3-0.4 mm wire if prototype reference supports it). Retain native geometry/wire paths in assembly; avoid claiming resin rods are durable solely from resolution.",
+    "small_holes": "Represent pilot holes or centres and ream/drill to actual wire diameter after cure; tiny CAD holes are not guaranteed open prints.",
+    "tank_drainage": "Prefer open-ended barrel and separate end closure for washing/access, or explicit hidden through drainage openings with access for internal cleaning and curing. Check actual orientation slice by slice for cups; no sealed resin cavity.",
+    "orientation": "Start barrel tilted 20-35 degrees from platform for assessment, protect visible tank flanks and domes, place support contacts underneath or on concealed joint faces; final orientation is a PreForm decision and remains unvalidated.",
+    "hardware": "Metal wheelsets/brass bearings and actual couplings control functional fits. Reuse interfaces only after TTA wheel diameter, axle length and prototype suspension confirm compatibility. Cosmetic suspension must not be misrepresented as working springing."
+  },
+  "outstanding_checks": [
+    "Actual resin product and machine setup confirmation",
+    "PreForm import with current Form Studio 1/Alpha Model V1 profile",
+    "Layer preview, islands, cupping, support contacts and removable support access",
+    "Physical fit coupon after prescribed wash and cure",
+    "Bought wheelset, bearing and coupler measurement",
+    "Physical handling, tank distortion and running trial"
+  ],
+  "source_caution": "Alpha Model TDS footnote mentions 100 micrometre specimen settings whereas current supported-layer table lists 30/50. Do not infer 100 micrometres is a currently available Model V1 printing profile from the TDS specimen statement."
+}

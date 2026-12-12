@@ -1,0 +1,106 @@
+{
+  "project": "VGA R03 - Form Studio 1 resin candidate",
+  "checked_date": "2026-11-23",
+  "scope": "Primary-source process facts and their limits. This is not a printer profile or a qualification record.",
+  "sources": [
+    {
+      "id": "F1",
+      "title": "Formlabs resin printers: technical specifications",
+      "url": "https://formlabs.com/uk/3d-printers/resin/tech-specs/",
+      "facts": {
+        "printer": "Form Studio 1",
+        "technology": "MSLA / Low Force Display",
+        "build_volume_mm": [200, 125, 235],
+        "xy_pixel_size_mm": 0.035,
+        "hardware_layer_range_um": [25, 250]
+      },
+      "scope_limits": [
+        "Pixel size does not establish achievable fit accuracy or a reliable minimum feature.",
+        "The hardware layer range does not establish the layers available for a particular resin.",
+        "Published typical XY tolerance tests use Alpha Grey at 100 microns; they do not qualify this Alpha Model candidate."
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "Choosing the right resin - Alpha Model Resin V1",
+      "url": "https://formlabs.com/support/Choosing-the-Right-Material/",
+      "facts": {
+        "printer": "Form Studio 1",
+        "material": "Alpha Model Resin V1",
+        "available_layers_um": [30, 50],
+        "compatible_tanks": "Form Studio 1 Tank (all)"
+      },
+      "project_decision": "Use 50 microns as the first trial; compare 30 microns on the detail coupon using the actual available PreForm profile. This is an engineering trial plan, not a successful print result."
+    },
+    {
+      "id": "F3",
+      "title": "Alpha Model Resin Technical Data Sheet",
+      "url": "https://formlabs.com/uk/materials/tds/alpha-model-resin/",
+      "document_version": "V1",
+      "revision_date": "2026-09-28",
+      "material_code": "FLAPMD01",
+      "facts": {
+        "wash_minutes": 5,
+        "wash_qualification": "or until clean",
+        "wash_medium": "over 90 percent IPA or Formlabs Resin Washing Solution",
+        "drying": "30 minutes at room temperature, or compressed air",
+        "studio_wash_cure_minutes": 5,
+        "form_cure_v2_default": "1 minute at room temperature",
+        "form_cure_v2_max_strength": "5 minutes at 60 degrees C"
+      },
+      "scope_limits": [
+        "Cure instructions depend on the post-processing device. Do not transfer Form Cure V2 settings to Studio Wash+Cure.",
+        "The TDS mechanical-test footnote uses 100-micron settings; the current material compatibility table lists 30/50 microns. No 100-micron project profile or bulk-strength qualification is inferred."
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "Form Studio Wash+Cure time settings",
+      "url": "https://formlabs.com/uk/support/form-studio-wash-cure-time-settings/",
+      "facts": {
+        "alpha_model_v1_wash": "5 minutes or until clean",
+        "alpha_model_v1_cure_minutes": 5,
+        "sequence": "Wash, dry, post-cure"
+      },
+      "scope_limits": [
+        "The manufacturer may update material settings.",
+        "Part geometry and solvent condition may require a changed wash time. Use cleanliness and the current manufacturer instructions; do not treat extended soaking as a default."
+      ]
+    },
+    {
+      "id": "F5",
+      "title": "Form Studio 1 product FAQ - print preparation software",
+      "url": "https://formlabs.com/global/3d-printers/form-studio-1/",
+      "facts": {
+        "print_preparation": "PreForm",
+        "third_party_slicer_compatibility": false
+      },
+      "scope_limits": [
+        "Independent geometric sections, raster diagnostics or third-party SLA slices are not Form Studio 1 jobs or approved material profiles.",
+        "No R03 result should be labelled PreForm-sliced without a saved actual PreForm job and corresponding preview evidence."
+      ]
+    },
+    {
+      "id": "F6",
+      "title": "Design specifications for 3D models - Form 4 generation",
+      "url": "https://formlabs.com/support/Design-specifications-for-3D-models-Form-4-generation/",
+      "test_basis": "Form 4, Grey Resin V5, 50-micron layers",
+      "scope_limits": [
+        "This guide is not dedicated Form Studio 1 / Alpha Model qualification.",
+        "Its minimum-feature figures are not used as proven R03 manufacturing limits."
+      ]
+    }
+  ],
+  "source_disagreements": [
+    {
+      "topic": "Alpha Model layer thickness",
+      "evidence": "F2 currently lists 30/50 microns. F3 mechanical-test footnote describes 100-micron specimens.",
+      "decision": "F2 governs candidate profile selection. F3 supports post-processing only. Actual PreForm availability must be recorded before printing."
+    },
+    {
+      "topic": "Minimum feature design guidance",
+      "evidence": "The specification site's linked design guide F6 names a different printer/material/test layer.",
+      "decision": "Do not transfer its numeric minima as Studio 1 guarantees. Use the R03 comparison coupon and retain conservative structural dimensions until measured."
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "project": "Norsk_Hydro_Holdall_R01",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "R01_clean_native_build",
+      "status": "PASS",
+      "method": "Copy delivered source into an empty temporary directory and run build_holdall.py in a fresh FreeCAD Python process",
+      "measured": {
+        "returncode": 0,
+        "objects": 974,
+        "returned_parts": 76,
+        "build_errors": []
+      },
+      "expected": "No source from donor folders, no cached native file, no custom proxy; complete valid build",
+      "notes": "No original source path is imported."
+    },
+    {
+      "id": "R02_component_agreement",
+      "status": "PASS",
+      "method": "Analytic component bounds, solid counts, volumes and two-way BRep difference where needed",
+      "measured": {
+        "parts": 76,
+        "max_analytic_bound_difference_mm": 3.019806626980426e-13,
+        "max_volume_difference_mm3": 4.637556116904307e-09,
+        "failures": []
+      },
+      "expected": "Same accepted native geometry",
+      "notes": "FreeCAD file timestamps and GUI metadata need not be byte-identical."
+    },
+    {
+      "id": "R03_master_preserved",
+      "status": "PASS",
+      "method": "SHA-256 before and after read-only regeneration comparison",
+      "measured": {
+        "before": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "after": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474"
+      },
+      "expected": "Master unchanged",
+      "notes": ""
+    }
+  ],
+  "parts": [
+    {
+      "id": "Hood_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.8474111129762605e-13,
+      "volume_difference_mm3": 1.0368239600211382e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "Hood_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 8.526512829121202e-14,
+      "volume_difference_mm3": 3.2741809263825417e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "Fixed_End_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 6.548361852765083e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "Operating_Wheel_A_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 3.375077994860476e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "Operating_Wheel_A_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 3.197442310920451e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "Upper_Guide_A_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.440892098500626e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "Upper_Guide_A_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.220446049250313e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "End_Step_A_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.509903313490213e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "End_Step_A_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.554312234475219e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "Fixed_End_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 3.019806626980426e-13,
+      "volume_difference_mm3": 2.4556356947869062e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "Operating_Wheel_B_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.220446049250313e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "Operating_Wheel_B_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.3092638912203256e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "Upper_Guide_B_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.220446049250313e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "Upper_Guide_B_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.220446049250313e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "End_Step_B_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.1760371282653068e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "End_Step_B_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.1316282072803006e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "10_Frame_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "10_Frame_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "11_Splice_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.7763568394002505e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "11_Splice_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.7763568394002505e-14,
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "12_Solebar_L_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 8.58335624798201e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "12_Solebar_L_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.3874235921539366e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "12_Solebar_R_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.149569576838985e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "12_Solebar_R_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 6.252776074688882e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "13_Buffer_AL",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "13_Buffer_AR",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.8474111129762605e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "13_Buffer_BL",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.637556116904307e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "13_Buffer_BR",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.0373923942097463e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "14_AirEquipment",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.6645352591003757e-14,
+      "volume_difference_mm3": 1.0231815394945443e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "16_Handbrake_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 1.5631940186722204e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "15_NEM_Drawbar_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "15_NEM_Drawbar_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "REF_BogieWasher_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "REF_BogieWasher_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "REF_AirPipe",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.263256414560601e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "91_JointCoupon_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.7763568394002505e-14,
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "91_JointCoupon_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.7763568394002505e-14,
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "92_PivotRetentionCoupon",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 4.547473508864641e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_Bolster",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BearingCarrier_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 4.263256414560601e-14,
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_LeafSideframe_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 7.673861546209082e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BearingCarrier_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 1.1368683772161603e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_LeafSideframe_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 9.094947017729282e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BrakeRigging",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtWheelset_1",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtBearing_1L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtBearing_1R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtWheelset_2",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtBearing_2L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieA_BoughtBearing_2R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_Bolster",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 1.1368683772161603e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BearingCarrier_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_LeafSideframe_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 9.947598300641403e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BearingCarrier_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 4.263256414560601e-14,
+      "volume_difference_mm3": 5.684341886080802e-14,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_LeafSideframe_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 7.673861546209082e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BrakeRigging",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtWheelset_1",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtBearing_1L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtBearing_1R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtWheelset_2",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtBearing_2L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "BogieB_BoughtBearing_2R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "Coupon_BogieBearingFit",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 0.0,
+      "volume_difference_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "SideL_Guide_Rail_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.7053025658242404e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "SideL_Guide_Rail_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.405364961712621e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "Yellow_Lug_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 8.526512829121202e-14,
+      "volume_difference_mm3": 1.7763568394002505e-15,
+      "status": "PASS"
+    },
+    {
+      "id": "Yellow_Loop_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 2.220446049250313e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "Yellow_Loop_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 4.440892098500626e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "Yellow_Lug_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 8.526512829121202e-14,
+      "volume_difference_mm3": 2.6645352591003757e-15,
+      "status": "PASS"
+    },
+    {
+      "id": "REF_EndB_Handrail_L",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.440892098500626e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "REF_EndB_Handrail_R",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 4.440892098500626e-16,
+      "status": "PASS"
+    },
+    {
+      "id": "EndB_SideL_Upper_Catch",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 1.1368683772161603e-13,
+      "volume_difference_mm3": 1.2079226507921703e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "Coupon_Hood_Interface_A",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.1316282072803006e-14,
+      "volume_difference_mm3": 7.958078640513122e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "Coupon_Hood_Interface_B",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 2.842170943040401e-14,
+      "volume_difference_mm3": 3.979039320256561e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "Coupon_Thin_Panel_and_Foot",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 9.947598300641403e-14,
+      "volume_difference_mm3": 1.0118128557223827e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "Coupon_Fine_Operating_Wheel",
+      "valid": true,
+      "same_solid_count": true,
+      "max_analytic_bound_difference_mm": 0.0,
+      "volume_difference_mm3": 2.842170943040401e-14,
+      "status": "PASS"
+    }
+  ],
+  "seconds": 30.019375801086426,
+  "command": "QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/build_holdall.py --output-dir <empty-directory>",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "source_sha256": {
+    "source/build_holdall.py": "82e683ce41dc9ca27609fec62b6db046c66bcf3f584eba7f1bab8c202d125573",
+    "source/configure_view.py": "e58ec37af2bb527a19144ae376547a3d66f6b227dbe26c3fa15ab218135c114d",
+    "source/curve_assessment.py": "f2b586b72ac0f325cb54cce32c245999c55b1a6498247f0537af44922621f262",
+    "source/export_holdall.py": "e9d3a4cdca290c3b51df8d034846c75261d0a073fc9f3f1c27f03c6c9f590d65",
+    "source/holdall_body.py": "b770e24f5f79ffc4f6e44219c8daa1fa5326512274e90b77a334299c72d294e1",
+    "source/holdall_bogies.py": "321c51df3f964c7223a3ab854fa69d00da69fc5c70bea5cc8b903e6ee8129a3f",
+    "source/holdall_chassis.py": "43dffacf24d96e9f33047663844e67a4df209e9a019e25579499f2c76e2584c3",
+    "source/holdall_details.py": "06c04c156415242a42e92ea00e24f4e358bd61a560b32925f4041288e393ae09",
+    "source/make_reports.py": "7786b3ae01a76923cc1ec4b3a399bdc4afb96332718ebdb6ed9e74ee76514298",
+    "source/mesh_renderer.py": "c030f3a98b2ae94d03393026724d4328800bb6839190cd335e432060739aa809",
+    "source/native.py": "264fd69fc201460182822ec8139cd9647d342c1a8ee6e374828c7a2234502550",
+    "source/package_project.py": "51c5dcb0ff99ef9df1ebd18a8d5ebfe79358351f5108925d29c7583504c17fc2",
+    "source/render_holdall.py": "cbf8b02a67f7bc1dbcb84220ac08c5b5aa8bdf31f38e42c214020a0244c20e04",
+    "source/scan_interference.py": "15f315559a006758d44595851732bd36246bf0f863824019acf548a9a38fb949",
+    "source/verify_exports.py": "2ebf0fb84c52c4c0c79e106abc71ce9f0c87f7b90f54be55f84eeadfc2c3957b",
+    "source/verify_native.py": "1f13104d2371116af79c94df2e7aacd8eca3c2f5038b7d580dbdc1db96da67c0",
+    "source/verify_regeneration.py": "5a7a4fa78e0fd20c9c483a72de45530adcd9dcba034ea400f15d2a4c5683ec4a"
+  },
+  "temporary_build_path": "/tmp/holdall_regeneration_h13iklnd",
+  "compared_documents": {
+    "accepted_name": "Norsk_Hydro_Holdall_R01",
+    "regenerated_name": "Norsk_Hydro_Holdall_R02",
+    "accepted_file": "/workspace/scratch/7d0c461e271d/Norsk_Hydro_Holdall_R01/Norsk_Hydro_Holdall_R01.FCStd",
+    "regenerated_file": "/tmp/holdall_regeneration_h13iklnd/Norsk_Hydro_Holdall_R01.FCStd"
+  }
+}

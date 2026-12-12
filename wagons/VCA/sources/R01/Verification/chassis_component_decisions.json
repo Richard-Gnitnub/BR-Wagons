@@ -1,0 +1,78 @@
+{
+  "scope": "Source-level decisions; actual geometry comparisons and final integrated collision checks recorded separately.",
+  "items": [
+    {
+      "component": "Native authoring helper",
+      "source": "VBB R02 / VDA R01 native.py",
+      "decision": "UNCHANGED METHOD",
+      "evidence": "Expression-driven native primitives, sketches and booleans; stock FreeCAD recompute. No donor geometry authority inferred."
+    },
+    {
+      "component": "Floor / body fasteners",
+      "source": "VBB R02",
+      "decision": "RETAINED INTERFACE, VCA FLOOR VARIANT",
+      "evidence": "Original VCA principal datums match VBB; four fixings X\u00b154 Y\u00b112.6, same M1.6 pilot/counterbore architecture. Air-only seats remove VBB through-vacuum pipe."
+    },
+    {
+      "component": "Bearing blocks",
+      "source": "VBB R02",
+      "decision": "UNCHANGED GEOMETRY AND TRIAL INTERFACE \u2014 NATIVE COMPARISON PASS",
+      "evidence": "26 mm nominal axle / 22 mm mouth convention, 2.15\u00d72.8 mm sockets and 3.2\u00d70.4 flange recess. Actual bearing cone geometry and cured fit remain unmeasured."
+    },
+    {
+      "component": "Hydraulic buffers",
+      "source": "VBB R02, also carried through VDA R01",
+      "decision": "UNCHANGED GEOMETRY AND DATUMS \u2014 NATIVE COMPARISON PASS",
+      "evidence": "VC010A and VC010D match VBB 520 mm projection,457 mm head,1054 mm height,1714 mm centres. Barrel/collar/bolts remain same-family estimates."
+    },
+    {
+      "component": "Solebars",
+      "source": "VBB R02 native construction",
+      "decision": "VCA VARIANT / COMPATIBLE OUTLINE METHOD",
+      "evidence": "VC010A/D directly show raised lower flange over axle bays. VDA deep centre outline rejected. Local depth/rise/flanges remain trace/manufacturing estimates."
+    },
+    {
+      "component": "Suspension",
+      "source": "VDA R01 method",
+      "decision": "VCA VARIANT",
+      "evidence": "VC010A/D specify LONG LINK and roller bearings. Selected VCA 200480 photo gives about18 mm spring span; VDA22 mm not copied. Cosmetic solebar inward-flange reach reduced0.55mm to clear long-link guides/tabs by0.15mm with VBB26mm axle convention. Eleven leaf bands and cap detail explicitly inferred."
+    },
+    {
+      "component": "Headstocks",
+      "source": "VBB/VDA native methods",
+      "decision": "NEW VCA VARIANT",
+      "evidence": "Plain face, retained buffer pegs/coupling pilot and air hole. VDA recessed post lands removed; VBB later-photo lower V bracket and through-vacuum hole omitted."
+    },
+    {
+      "component": "Brake packs",
+      "source": "VDA R01 native disc method",
+      "decision": "VCA VARIANT",
+      "evidence": "VC010A/D AIR DISC & HAND LEVER overrides initial block-brake hypothesis. 12.5mm nominal wheels and26mm axle datums; upward service slots retained. Rotor diameter/8 sockets/caliper details inferred, not confirmed VCA works geometry. Stationary discs moved0.15mm inward from bearing mouth; explicit DiscBearingClearance parameter."
+    },
+    {
+      "component": "Handbrake levers",
+      "source": "VCA 200480 photograph, VBB/VDA native outline method",
+      "decision": "NEW VCA OUTLINE",
+      "evidence": "Long lever pivotu16, guide54, grip60 mm; low crank and downturned grip traced approximately. Opposite side independent and inferred; opposite side of selected wagon/date unavailable."
+    },
+    {
+      "component": "Air reservoir / actuator",
+      "source": "VBB/VDA general construction method",
+      "decision": "INFERRED VCA VARIANT",
+      "evidence": "System type confirmed; hidden positions/pipe routing not established by obtained works drawings."
+    },
+    {
+      "component": "Screw coupling / wire air hose",
+      "source": "VBB/VDA reference-envelope method",
+      "decision": "RETAINED METHOD, AIR ONLY",
+      "evidence": "Bought components only. Coupling pilot1.2\u00d72.2mm unproved; exact hardware fit not certified. Wire/hose references excluded from print/manufacturing STEP."
+    },
+    {
+      "component": "Bearing fit coupon",
+      "source": "VBB R02",
+      "decision": "UNCHANGED GEOMETRY \u2014 NATIVE COMPARISON PASS",
+      "evidence": "Three2.05/2.15/2.25mm nominal sockets, flange3.2\u00d70.4mm,depth2.8mm. Coupon not physically tested."
+    }
+  ],
+  "geometry_audit": "chassis_interfaces.json: nine native solids and21 retained parameters compared against saved VBB R02; bind candidate to final delivered master by rerunning supplied verifier."
+}

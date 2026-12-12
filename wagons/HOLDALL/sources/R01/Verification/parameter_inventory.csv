@@ -1,0 +1,156 @@
+alias,value_or_expression,resolved_report_value_mm_unless_angle_or_multiplier,role,evidence_category,description
+LengthOverBuffers,272.4409448818898,272.44094488189,driving parameter,PUBLISHED FAMILY,"Touax Sfins 2 later operator sheet. Applicability to 012 in 1988 inferred, not ILE690 inspection."
+BufferProjection,8.136482939632545,8.13648293963255,driving parameter,ENGINEERING INFERENCE,Headstock to buffer face. Manufacturing layout assumption; exact production drawing absent.
+FrameLength,=LengthOverBuffers-2*BufferProjection,256.1679790026249,derived expression,DERIVED,Structural end/headstock reference length; changes with length over buffers and buffer projection.
+BodyWidth,35.95800524934383,35.9580052493438,driving parameter,PUBLISHED FAMILY,"Maximum outer transverse envelope, including hood ribs."
+OverallHeight,51.70603674540682,51.7060367454068,driving parameter,PUBLISHED FAMILY,Maximum crown above railhead.
+FloorHeight,17.454068241469816,17.4540682414698,driving parameter,PUBLISHED FAMILY,Nominal top of floor above rail; printed wheels are reference envelopes only.
+FloorThickness,1.5,1.5,driving parameter,MANUFACTURING,Hidden FDM deck; 1.4-1.9 mm useful trial range.
+FloorWidth,=BodyWidth-2*(RibRelief+HoodWall+JointClearance),32.6580052493438,derived expression,DERIVED,Inward hood wall and 0.15 mm clearance PER SIDE determine deck width.
+BufferHeight,13.648293963254593,13.6482939632546,driving parameter,INFERENCE,"Centre above rail, provisional standard-height interpretation; not directly dimensioned E690."
+BufferSpacing,22.965879265091864,22.9658792650919,driving parameter,INFERENCE,"Transverse centres; provisional interface, original E690 not inspected."
+BogieCentres,194.48818897637796,194.488188976378,driving parameter,PHOTO INFERENCE,Comparative 010 lower-side stencil appears 14.82 m; reading uncertain. Operator sketch scaling gives about14.65 m and is not metrically consistent.
+BogieWheelbase,23.62204724409449,23.6220472440945,driving parameter,ENGINEERING INFERENCE,Inspected DB665 leaf-sprung family drawing gives1.8m; visible family arrangement resembles production photographs. Exact Holdall subtype unresolved. Inconsistent operator sketch scales about1.9m.
+WheelDiameter,12.0,12.0,driving parameter,BOUGHT CANDIDATE,"Alan Gibson4009 nominal12mm plain disc. Prototype920mm plausible family inference, not confirmed012 wheel size."
+AxleLength,26.0,26.0,driving parameter,SUPPLIER NOMINAL,Alan Gibson4009 nominal26mm pinpoint axle; actual points and seating unmeasured.
+AxleDiameter,2.0,2.0,driving parameter,SUPPLIER NOMINAL,Alan Gibson catalogue nominal axle shaft diameter.
+JointClearance,0.15,0.15,driving parameter,MANUFACTURING,Clearance PER SIDE unless an individual parameter explicitly states otherwise.
+PivotHeight,13.2,13.2,driving parameter,MANUFACTURING,Body support contact datum above rail; chosen bogie/carrier architecture.
+PivotDia,3.0,3.0,driving parameter,MANUFACTURING,Body shoulder outside diameter.
+PivotClearance,0.2,0.2,driving parameter,MANUFACTURING,DIAMETRAL clearance:3.0mm shoulder in3.2mm bogie bore.
+Explode,1,1.0,presentation,PRESENTATION,Dimensionless exploded-view offset multiplier; physical geometry unchanged.
+HoodWall,1.0,1.0,driving parameter,MANUFACTURING,Normal wall offset; inward reinforcement. Useful trial range 0.9-1.3 mm.
+RibRelief,0.5,0.5,driving parameter,PHOTO INFERENCE,"Rib proud of skin, within the stated external envelope."
+RibWidth,1.1,1.1,driving parameter,PHOTO INFERENCE,Eight recessed bays per hood in inspected production photographs; rib width trial 0.9-1.3 mm.
+ShoulderZ,40.68241469816273,40.6824146981627,driving parameter,INFERRED EXTERIOR,Outside lower shoulder bend above rail; derived from later loading envelope and production silhouette.
+Shoulder2Z,44.881889763779526,44.8818897637795,driving parameter,INFERRED EXTERIOR,Second roof/profile break above rail.
+Shoulder2HalfWidth,15.682414698162729,15.6824146981627,driving parameter,INFERRED EXTERIOR,Half width at second break.
+Shoulder3Z,49.08136482939632,49.0813648293963,driving parameter,INFERRED EXTERIOR,Upper roof/profile break above rail.
+Shoulder3HalfWidth,10.36745406824147,10.3674540682415,driving parameter,INFERRED EXTERIOR,Half width at upper break.
+HoodBottomOffset,0.2,0.2,driving parameter,PHOTO / MANUFACTURING,Hood skirt below nominal floor level.
+HoodSeamGap,0.3,0.3,driving parameter,MANUFACTURING,TOTAL axial clearance at the closed centre seam.
+HoodEndGap,0.2,0.2,driving parameter,MANUFACTURING,Axial clearance PER END to fixed end sheet.
+EndWall,1.2,1.2,driving parameter,MANUFACTURING,End sheet inward thickness; outer face retained at headstock datum.
+RailHeight,1.2,1.2,driving parameter,PHOTO INFERENCE,Visible hood top/bottom longitudinal edge beam depth.
+HoodLipLength,2.0,2.0,driving parameter,MANUFACTURING,"Hidden centre overlap insertion, axial length."
+HoodLipWall,0.65,0.65,driving parameter,MANUFACTURING,Hidden overlap normal wall.
+HoodLipClearance,0.2,0.2,driving parameter,MANUFACTURING,Normal clearance PER MATING FACE under the opposite hood.
+HoodFootLength,5.2,5.2,driving parameter,MANUFACTURING,Hidden screw foot length along wagon.
+HoodFootHeight,2.6,2.6,driving parameter,MANUFACTURING,Hidden foot above floor; M1.6 nut pocket open at top.
+HoodFootWidth,3.85,3.85,driving parameter,MANUFACTURING,Foot reaches inwards from side skin; local reinforcement.
+HoodScrewDiameter,1.8,1.8,driving parameter,MANUFACTURING,TOTAL hole diameter for nominal M1.6 screw; untested.
+HoodNutAF,3.5,3.5,driving parameter,MANUFACTURING,Pocket across flats; nominal 3.2 mm nut plus 0.15 mm PER FACE.
+HandwheelDiameter,6.6,6.6,driving parameter,PHOTO INFERENCE,"End operating wheels, roughly 503 mm prototype; not a handbrake."
+HandwheelWire,0.4,0.4,driving parameter,MANUFACTURING,Printed rim section diameter; metal replacement preferred if fragile.
+HandwheelZ,24.0,24.0,driving parameter,PHOTO INFERENCE,End operating-wheel centre above rail.
+HandwheelY,12.2,12.2,driving parameter,PHOTO INFERENCE,Opposed end operating-wheel stations from centreline.
+EndChannelDepth,1.05,1.05,driving parameter,PHOTO INFERENCE,Prominent external end framing depth.
+EndChannelWidth,1.35,1.35,driving parameter,PHOTO INFERENCE,Width of end vertical framing members.
+DetailRelief,0.1,0.1,driving parameter,MANUFACTURING,Fine fastening relief. Physical resolution and survival NOT RUN.
+RollerDiameter,1.35,1.35,driving parameter,PHOTO INFERENCE,Visible hood guide roller diameter; mechanism not operational.
+GuideRailHeight,0.85,0.85,driving parameter,PHOTO / MANUFACTURING,"Visible outer longitudinal channel below hood; model section, not original drawing."
+GuideRodDiameter,0.65,0.65,driving parameter,PHOTO / MANUFACTURING,"Visible lower round run; inferred representation, not a complete working transmission."
+GuideMountPeg,0.6,0.6,driving parameter,MANUFACTURING,Guide assembly locator diameter; socket adds0.20mm DIAMETRAL.
+DetailSocketAllowance,0.2,0.2,driving parameter,MANUFACTURING,DIAMETRAL locator clearance for added detail pegs.
+YellowLugPlate,0.5,0.5,driving parameter,MANUFACTURING,Visible yellow plate / eye thickness; fine-detail trial.
+YellowLugAX,=-FrameLength/2+EndWall+HoodEndGap+1.75*((FrameLength/2-EndWall-HoodEndGap-HoodSeamGap/2)/8),-99.00467929790035,derived expression,PHOTO INFERENCE,A outer yellow fitting: about70-80percent through A bay2; approximately+/-3mm uncertainty.
+YellowLoopAX,=-FrameLength/2+EndWall+HoodEndGap+6*((FrameLength/2-EndWall-HoodEndGap-HoodSeamGap/2)/8),-31.783497375328125,derived expression,PHOTO INFERENCE,A inner loop at bay6/7 boundary; approximately+/-3mm uncertainty.
+YellowLoopBX,=HoodSeamGap/2+(7.0/3)*((FrameLength/2-EndWall-HoodEndGap-HoodSeamGap/2)/8),37.055746937882795,derived expression,PHOTO INFERENCE,B inner loop aboutone-third through B bay3 fromcentre; approximately+/-3mm uncertainty.
+YellowLugBX,=HoodSeamGap/2+6.05*((FrameLength/2-EndWall-HoodEndGap-HoodSeamGap/2)/8),95.84132956036754,derived expression,PHOTO INFERENCE,B outer hooked plate justinto B bay7; approximately+/-3mm uncertainty.
+EndHandrailWire,0.45,0.45,driving parameter,CANDIDATE HARDWARE,"Brass or nickel-silver wire diameter; end B observed form, exact stations inferred."
+EndHandrailBendRadius,0.6,0.6,driving parameter,PROVISIONAL FORMED-WIRE CHOICE,Centreline radius of native tangent quarter bends. Bending trial and actual prototype radius unverified; end points and overall envelope remain fixed.
+EndHandrailY,15.8,15.8,driving parameter,PHOTO INFERENCE,End B side handrail distance from centreline; hand-bending trial.
+EndHandrailLowZ,15.0,15.0,driving parameter,PHOTO INFERENCE,Lower end B handrail centreline above rail.
+EndHandrailHighZ,33.0,33.0,driving parameter,PHOTO INFERENCE,Upper end B handrail centreline above rail.
+FrameCentreGap,0.3,0.3,driving parameter,MANUFACTURING,Total longitudinal gap between two FDM frame halves.
+FloorEndInset,1.4,1.4,driving parameter,MANUFACTURING,Each floor end stops this far inside structural end face.
+FrameRibDepth,2.6,2.6,driving parameter,MANUFACTURING,Hidden FDM longitudinal ribs below floor; provisional stiffness choice.
+FrameRibWidth,1.4,1.4,driving parameter,MANUFACTURING,Two hidden longitudinal reinforcement webs at Y +/-6.
+SpliceLength,20.0,20.0,driving parameter,MANUFACTURING,"Each separate underfloor splice plate length; two plates, four M2 screws."
+SpliceWidth,4.8,4.8,driving parameter,MANUFACTURING,"Splice plate width, centred Y +/-6."
+SpliceThickness,1.5,1.5,driving parameter,MANUFACTURING,Underfloor FDM plate; no physical strength qualification.
+SplicePegDia,3.2,3.2,driving parameter,MANUFACTURING,"Two annular alignment pegs per splice, outer diameter."
+SplicePegHeight,0.8,0.8,driving parameter,MANUFACTURING,Peg penetration above plate seating face.
+SpliceBoltX,6.0,6.0,driving parameter,MANUFACTURING,"Four M2 splice bolt axes X +/-6, Y +/-6."
+M2Clearance,2.2,2.2,driving parameter,MANUFACTURING,"M2 through-hole diameter, 0.20 mm total diametral nominal clearance."
+M2NutAF,4.0,4.0,driving parameter,HARDWARE NOMINAL,Nominal M2 hex nut AF; measure supplied nuts.
+M2NutHeight,1.6,1.6,driving parameter,HARDWARE NOMINAL,"Nominal M2 nut thickness, physical hardware unmeasured."
+M16Clearance,1.8,1.8,driving parameter,MANUFACTURING,M1.6 clearance hole diameter;0.20 mm total diametral nominal clearance.
+M16NutAF,3.2,3.2,driving parameter,HARDWARE NOMINAL,Nominal M1.6 hex nut AF; measure supplied nuts.
+PivotAxialPlay,0.15,0.15,driving parameter,MANUFACTURING,Total vertical end play between bogie underside and retaining washer; no clamping.
+PivotShoulderDepth,=BogieBolsterDepth+PivotAxialPlay,2.35,derived expression,DERIVED MANUFACTURING,Shoulder passes through bolster plus axial end play; retaining washer bears this shoulder.
+PivotWasherOD,5.0,5.0,driving parameter,CANDIDATE HARDWARE,"Bought M2 retaining washer outside diameter, not confirmed hardware."
+PivotWasherID,2.2,2.2,driving parameter,CANDIDATE HARDWARE,Bought M2 retaining washer bore;0.20 mm nominal diametral screw clearance.
+PivotWasherThickness,0.3,0.3,driving parameter,CANDIDATE HARDWARE,Thin bought retaining washer thickness; confirm actual product.
+PivotPadY,9.0,9.0,driving parameter,MANUFACTURING,Negative-X bogie two support-pad centres Y +/-9.
+PivotPadRadius,1.2,1.2,driving parameter,MANUFACTURING,Each negative-X lateral support-pad radius.
+PivotCentralRelief,0.05,0.05,driving parameter,MANUFACTURING,Negative-X central seating face is this far above side-pad plane.
+SolebarWeb,0.55,0.55,driving parameter,MANUFACTURING,Resin web; provisional visible section.
+SolebarFlange,0.35,0.35,driving parameter,MANUFACTURING,Resin flange and supported stiffener thickness.
+SolebarCentralDepth,6.0,6.0,driving parameter,PHOTO INFERENCE,"Deep central solebar, estimated from010-8 in1990; not an ILE690 dimension."
+SolebarBogieDepth,2.5,2.5,driving parameter,PHOTO INFERENCE,"Shallower solebar over bogies, inferred section."
+SolebarDeepInset,30.0,30.0,driving parameter,INFERENCE / MANUFACTURING,Deep solebar starts this far inboard from pivot; revised from15mm after600mm sweep. Visible geometry compromise pending originaldrawing.
+SolebarShallowInset,17.0,17.0,driving parameter,INFERENCE / MANUFACTURING,Shallow solebar ends this far inboard from pivot; revised from4mm to clear inner leaf/frame sweep. Not independently photo-measured.
+BufferFaceWidth,8.0,8.0,driving parameter,PHOTO INFERENCE,Rectangular buffer face width in OO; not measured on012-4.
+BufferFaceHeight,5.2,5.2,driving parameter,PHOTO INFERENCE,Rectangular buffer face height in OO; not measured on012-4.
+BufferCornerRadius,0.55,0.55,driving parameter,PHOTO / MANUFACTURING,Analytic rounded-corner radius.
+BufferFaceRadius,25.0,25.0,driving parameter,ENGINEERING INFERENCE,"Shallow spherical contact face, model radius, not prototype measurement."
+BufferPegDia,1.5,1.5,driving parameter,MANUFACTURING,Integral locating peg diameter; headstock socket1.8 gives0.15 radial clearance.
+BufferPegDepth,0.8,0.8,driving parameter,MANUFACTURING,Peg enters headstock; matching socket supplied in body module.
+AirPipeDiameter,0.5,0.5,driving parameter,MODEL WIRE,Bought formed wire reference only; route is inferred.
+AirPipeBore,0.75,0.75,driving parameter,MANUFACTURING,Pipe guide diameter:0.125 mm radial nominal allowance.
+HandbrakeDiameter,5.5,5.5,driving parameter,PHOTO INFERENCE,"Approximate white side handwheel diameter from010-8 image; estimated +/-0.8mm, not an independent measured dimension."
+HandbrakeHangerOutboard,0.8,0.8,driving parameter,MANUFACTURING,Hanger only moves outboard0.8mm to clear intermediate bogie yaw; wheel datum unchanged. Hanger may extend about0.13mm beyond rim frontplane.
+HandbrakeHangerOffset,0.4,0.4,driving parameter,MANUFACTURING,Support hanger only is displaced longitudinally towards centre by0.4mm to clear600mm bogie sweep; wheel and peg datum unchanged.
+HandbrakeRimRadius,0.15,0.15,driving parameter,MANUFACTURING,Half-thickness of0.30x0.30mm annular rim section. Replaces unverified round section to avoid torus/spoke meshing crossings. Outside diameter unchanged; physical survival untested.
+HandbrakeX,=-BogieCentres/2+BogieWheelbase/2+8 mm,-77.43307086614176,derived expression,PHOTO INFERENCE,"SideL only, approximately8mm towards wagon centre from inner axle of negative-X bogie."
+HandbrakeZ,=WheelDiameter/2+0.8 mm,6.8,derived expression,PHOTO INFERENCE,Centre approximately0.8mm above nominal axle; image-based estimate.
+CouplingPivotInset,16.0,16.0,driving parameter,MODEL INTERFACE,Swivel drawbar pivot behind headstock; not a prototype dimension.
+CouplingSetback,7.5,7.5,driving parameter,MODEL INTERFACE,Buffer face to NEM socket mouth; chosen coupling unmeasured.
+CouplingCeiling,8.5,8.5,driving parameter,NEM NOMINAL,Internal socket ceiling above railhead; not socket centre.
+CouplingWidth,3.2,3.2,driving parameter,NEM NOMINAL,Internal width; print/hardware clip fit untested.
+CouplingHeight,1.75,1.75,driving parameter,NEM NOMINAL,Internal socket height; print/hardware clip fit untested.
+CouplingLength,7.1,7.1,driving parameter,NEM NOMINAL,Internal sleeve length.
+CouplingWall,0.8,0.8,driving parameter,MANUFACTURING,FDM socket wall and roof thickness; trial.
+CouplingRootZ,9.7,9.7,driving parameter,MANUFACTURING,Drawbar root underside above rail.
+CouplingRootThickness,1.5,1.5,driving parameter,MANUFACTURING,Root plate thickness.
+CouplingAxialGap,0.15,0.15,driving parameter,MANUFACTURING,Total vertical running gap between root top and chassis boss underside.
+CouplingYawA,0 deg,0.0,driving parameter,ASSEMBLY STATE,Signed yaw of negative-X drawbar; source part dimensions unchanged.
+CouplingYawB,0 deg,0.0,driving parameter,ASSEMBLY STATE,Signed yaw of positive-X drawbar; source part dimensions unchanged.
+BogieYawA,0 deg,0.0,driving parameter,ASSEMBLY STATE,"Negative-X bogie yaw about its pivot; native links move together, dimensions unchanged"
+BogieYawB,0 deg,0.0,driving parameter,ASSEMBLY STATE,"Positive-X bogie yaw about its pivot; native links move together, dimensions unchanged"
+BearingMouthSpacing,22.0,22.0,driving parameter,M - PROVISIONAL,Total distance between inward bearing mouth planes; actual bought cups unmeasured
+BearingBodyDiameter,2.0,2.0,driving parameter,M - PROVISIONAL,Assumed brass cup body outside diameter; measure actual 4M63 before printing
+BearingBodyDepth,2.4,2.4,driving parameter,M - PROVISIONAL,"Assumed total cup body length, including flange region"
+BearingFlangeDiameter,3.2,3.2,driving parameter,M - PROVISIONAL,Assumed brass cup flange diameter
+BearingFlangeThickness,0.4,0.4,driving parameter,M - PROVISIONAL,Assumed cup flange thickness
+BearingBoreAllowance,0.15,0.15,driving parameter,M - PROVISIONAL,DIAMETRAL clearance added to assumed cup body and flange outside diameter
+BearingDepthAllowance,0.15,0.15,driving parameter,M - PROVISIONAL,TOTAL axial allowance in blind bearing pocket
+BearingConeDepth,2.05,2.05,driving parameter,M - PROVISIONAL,"Illustrative cup apex depth, gives nominal 0.10mm total axle endplay; not hardware measurement"
+BogieCarrierOuterY,14.0,14.0,driving parameter,M - DESIGN,"Positive bearing-carrier outside datum, negative side linked by 180 degree rotation"
+BogieCarrierRailZ,7.1,7.1,driving parameter,M - DESIGN,Functional carrier horizontal rail lower surface
+BogieCarrierRailHeight,2.0,2.0,driving parameter,M - DESIGN,Functional carrier rail thickness
+BogieCarrierFootZ,9.0,9.0,driving parameter,M - DESIGN,Carrier fixing-foot lower datum
+BogieMountX,3.4,3.4,driving parameter,M - DESIGN,Two M1.6 carrier axes each side; moved inboard to retain walls around nuts and clear wheels
+BogieMountY,10.2,10.2,driving parameter,M - DESIGN,Carrier fixing axes y plus/minus this value
+BogieMountHoleDia,1.8,1.8,driving parameter,M - PROVISIONAL,M1.6 screw clearance; DIAMETRAL allowance 0.2mm
+BogieNutAF,3.2,3.2,driving parameter,BOUGHT NOMINAL,M1.6 nut across flats; pocket adds 2xJointClearance TOTAL
+BogieNutDepth,1.4,1.4,driving parameter,M - PROVISIONAL,M1.6 nut recess depth from underside of carrier fixing foot
+BogieBolsterDepth,2.2,2.2,driving parameter,M - DESIGN,"Bolster top is PivotHeight; carrier foot height derives from its underside, preserving the joint"
+BogieSideframeGap,0.2,0.2,driving parameter,M - DESIGN,TOTAL lateral gap between functional carrier and decorative resin sideframe
+BogieSideframeThickness,1.0,1.0,driving parameter,M - DESIGN,Visible sideframe nominal web thickness
+BogieSideframeBottom,3.3,3.3,driving parameter,I - PHOTO / M,"Inferred lower sideframe datum, adjusted for robust model web"
+BogieFrameLength,43.832020997375324,43.8320209973753,driving parameter,I - COMPARATIVE DRAWING,Overall frame length inferred from inspected DB665 family drawing; exact Holdall subtype unverified
+BogieFrameTop,11.5,11.5,driving parameter,I - PHOTO / M,Upper central sideframe face; inferred from leaf-sprung production photographs
+BogieSpringCrown,12.2,12.2,driving parameter,I - PHOTO / M,Highest leaf surface above rail; inferred photo detail
+BogieLeafThickness,0.22,0.22,driving parameter,M - PROVISIONAL,"Local curved leaf thickness, coupon required"
+BogieSpringRadius,16.0,16.0,driving parameter,I - PHOTO / M,Shallow analytic leaf curvature giving roughly1200mm family leaf span; not an original Holdall dimension
+BogieSpringLeafStep,0.25,0.25,driving parameter,M - DESIGN,Radial step per leaf; 0.03mm nominal separation before centre clamp
+BogieDecorPinDia,0.8,0.8,driving parameter,M - DESIGN,Decorative sideframe locator diameter
+BogieDecorPinAllowance,0.2,0.2,driving parameter,M - PROVISIONAL,DIAMETRAL locator-hole allowance; optional adhesive retains cosmetic part
+BrakeTreadGap,0.45,0.45,driving parameter,M - DESIGN,RADIAL gap between nominal tread and inferred brake-shoe inner surface
+BrakeBeamOffset,1.35,1.35,driving parameter,M - DESIGN,Brake beam beyond nominal wheel tread radius; clears assumed flange envelope
+WheelTyreWidth,2.5,2.5,driving parameter,M - PROVISIONAL,Nominal bought wheel envelope width; measure selected wheelset
+WheelBackToBack,14.5,14.5,driving parameter,M - PROVISIONAL,TOTAL distance between nominal wheel back planes; check gauge and chosen wheels
+WheelFlangeHeight,0.6,0.6,driving parameter,M - PROVISIONAL,RADIAL flange extension below nominal tread; conservative envelope
+WheelFlangeThickness,0.45,0.45,driving parameter,M - PROVISIONAL,Axial flange-envelope thickness

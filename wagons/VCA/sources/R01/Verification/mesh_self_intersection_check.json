@@ -1,0 +1,4788 @@
+{
+  "schema": "VCA-mesh-self-intersection-check-1",
+  "scope": "Only self-intersection detection of frozen printable STL files; no repair or repeated export checks.",
+  "started_utc": "2026-11-25T09:19:10Z",
+  "input_report": "records/independent_exports.json",
+  "input_report_sha256": "8cfc3da7e33f6a1758a9894b79e77ac0faf85d1c143a1836357c4c92295380e9",
+  "master_sha256_from_export_report": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "checker_sha256": "6052d82f1e8512ef2471ead80e697b84f3e448bed4e0f8af2db373e8fd330794",
+  "reader": "Stock FreeCAD Mesh",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "method": "Mesh.Mesh(path).hasSelfIntersections()",
+  "method_docstring": "Check if the mesh intersects itself",
+  "api_sanity_controls": [
+    {
+      "name": "closed_tetrahedron_shared_edges",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "name": "separated_triangles",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "name": "crossing_triangles",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "expected_printable_files": 29,
+  "per_file_runtime_limit_seconds": 300,
+  "total_runtime_limit_seconds": 600,
+  "limitations": [
+    "Result is the stock FreeCAD Mesh implementation at its native internal tolerances.",
+    "No claim of a formal exact-arithmetic intersection proof or successful slicing/printing."
+  ],
+  "files": [
+    {
+      "file": "exports/resin/Solebar_L.stl",
+      "sha256": "032327edb6cde3f14477f681b63b5cbe748f54f583503a0d96b657642b9558e2",
+      "expected_sha256": "032327edb6cde3f14477f681b63b5cbe748f54f583503a0d96b657642b9558e2",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 488,
+      "load_seconds": 0.070837,
+      "check_seconds": 0.001165,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.118024,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Solebar_R.stl",
+      "sha256": "5bede6b9c493366a9f971a7d401cccd08ec87ffd339cc2210e359f6190afbb2b",
+      "expected_sha256": "5bede6b9c493366a9f971a7d401cccd08ec87ffd339cc2210e359f6190afbb2b",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 488,
+      "load_seconds": 0.045303,
+      "check_seconds": 0.001717,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.094459,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/92_VCA_RoofJointCoupon.stl",
+      "sha256": "a6e954362b30fe49502278ac0da058ba591a0c93795075572cceb56eef900cbf",
+      "expected_sha256": "a6e954362b30fe49502278ac0da058ba591a0c93795075572cceb56eef900cbf",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 560,
+      "load_seconds": 0.058757,
+      "check_seconds": 0.000819,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.088199,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Air_Reservoir.stl",
+      "sha256": "09f3d3457417c621b3a9c1fffaf547214174125e0cd5d433c47bf6b5793dba75",
+      "expected_sha256": "09f3d3457417c621b3a9c1fffaf547214174125e0cd5d433c47bf6b5793dba75",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 988,
+      "load_seconds": 0.052877,
+      "check_seconds": 0.002682,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.116311,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Brake_Cylinder.stl",
+      "sha256": "1e5c61f0f59e6c155ad27ca757a3a20e3bdc7080e3aa1b6eae9b344efe8c49aa",
+      "expected_sha256": "1e5c61f0f59e6c155ad27ca757a3a20e3bdc7080e3aa1b6eae9b344efe8c49aa",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 1224,
+      "load_seconds": 0.052843,
+      "check_seconds": 0.009002,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.095639,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/02_VCA_Roof.stl",
+      "sha256": "137b28c0ad9577ea39b0a57db870170579c7b229dc8d473dbdcee683d7d19bd3",
+      "expected_sha256": "137b28c0ad9577ea39b0a57db870170579c7b229dc8d473dbdcee683d7d19bd3",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 1676,
+      "load_seconds": 0.053688,
+      "check_seconds": 0.00659,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.096598,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Bearing_Block_AL.stl",
+      "sha256": "eea5152193c43a4b376560238c2c94b73e5221f119c1ae27738bafe109e325b0",
+      "expected_sha256": "eea5152193c43a4b376560238c2c94b73e5221f119c1ae27738bafe109e325b0",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 2136,
+      "load_seconds": 0.046018,
+      "check_seconds": 0.007357,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.081257,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Bearing_Block_AR.stl",
+      "sha256": "1ff5032405ae4ac6c7381165fc163f3e057c30fe27d8466f5c4169e78f9d5f5e",
+      "expected_sha256": "1ff5032405ae4ac6c7381165fc163f3e057c30fe27d8466f5c4169e78f9d5f5e",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 2136,
+      "load_seconds": 0.046014,
+      "check_seconds": 0.008136,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.0854,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Bearing_Block_BL.stl",
+      "sha256": "c8d582df5d8e9e7294c9e3e4a5bf8cb019960f174f51660cdfe37a238a36a39f",
+      "expected_sha256": "c8d582df5d8e9e7294c9e3e4a5bf8cb019960f174f51660cdfe37a238a36a39f",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 2136,
+      "load_seconds": 0.060038,
+      "check_seconds": 0.007197,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.096027,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Bearing_Block_BR.stl",
+      "sha256": "f03aca2d3d6ac140e8b51052a7f08ab5f8cfb649ae7a63b0bc0b69f58bb684f3",
+      "expected_sha256": "f03aca2d3d6ac140e8b51052a7f08ab5f8cfb649ae7a63b0bc0b69f58bb684f3",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 2136,
+      "load_seconds": 0.045535,
+      "check_seconds": 0.007505,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.083647,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Bearing_Fit_Coupon.stl",
+      "sha256": "50b11a88bd56385dce660d30fe25a634cab241da93579dcf0acd96afbd5e7617",
+      "expected_sha256": "50b11a88bd56385dce660d30fe25a634cab241da93579dcf0acd96afbd5e7617",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 3476,
+      "load_seconds": 0.044037,
+      "check_seconds": 0.010399,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.081098,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Handbrake_L.stl",
+      "sha256": "011d8b573ddf77d23d0398af2bf0fc1352c22d259137cd7b3b3c1dcd53e2c373",
+      "expected_sha256": "011d8b573ddf77d23d0398af2bf0fc1352c22d259137cd7b3b3c1dcd53e2c373",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 5712,
+      "load_seconds": 0.043685,
+      "check_seconds": 0.013635,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.090203,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Handbrake_R.stl",
+      "sha256": "0029994a161e6aa12d79a94e72a0be3390b8d164c342d0aa5fd33a47a6df0ab3",
+      "expected_sha256": "0029994a161e6aa12d79a94e72a0be3390b8d164c342d0aa5fd33a47a6df0ab3",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 5712,
+      "load_seconds": 0.048596,
+      "check_seconds": 0.013883,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.0898,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Suspension_AR.stl",
+      "sha256": "7c8040d985750ed674216f534702e7f0973ba914dcf61f5bc99e3b28e2b2f9cd",
+      "expected_sha256": "7c8040d985750ed674216f534702e7f0973ba914dcf61f5bc99e3b28e2b2f9cd",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 7844,
+      "load_seconds": 0.046005,
+      "check_seconds": 0.00602,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.081009,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 50,
+        "unique_triangle_pairs": 50,
+        "classification_counts": {
+          "disjoint": 50
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.0013701793220928186
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3850,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3852,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3874,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3876,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3922,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5943,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6082,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7843,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                3874,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.359481692314148,
+                  0.8449990749359131,
+                  1.0089577436447144
+                ],
+                [
+                  -1.359481692314148,
+                  0.7350003719329834,
+                  1.0089577436447144
+                ],
+                [
+                  -1.3613775968551636,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577955961227417,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.368320345878601,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3613775968551636,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ],
+                [
+                  -1.359481692314148,
+                  0.8449990749359131,
+                  1.0089577436447144
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022371447851949052,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3876,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3613775968551636,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ],
+                [
+                  -1.3613775968551636,
+                  0.7350003719329834,
+                  1.0040777921676636
+                ],
+                [
+                  -1.3634871244430542,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577955961227417,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.368320345878601,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3634871244430542,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3613775968551636,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006825695283482373,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3878,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3634871244430542,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3634871244430542,
+                  0.7350003719329834,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3658026456832886,
+                  0.8449990749359131,
+                  0.994590163230896
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577955961227417,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.368320345878601,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3658026456832886,
+                  0.8449990749359131,
+                  0.994590163230896
+                ],
+                [
+                  -1.3634871244430542,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0002279376222240935,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3886,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3739432096481323,
+                  0.8449990749359131,
+                  0.9811710119247437
+                ],
+                [
+                  -1.3739432096481323,
+                  0.7350003719329834,
+                  0.9811710119247437
+                ],
+                [
+                  -1.3770407438278198,
+                  0.8449990749359131,
+                  0.976948618888855
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577955961227417,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.368320345878601,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3770407438278198,
+                  0.8449990749359131,
+                  0.976948618888855
+                ],
+                [
+                  -1.3739432096481323,
+                  0.8449990749359131,
+                  0.9811710119247437
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006887029946393529,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.104371,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "7c8040d985750ed674216f534702e7f0973ba914dcf61f5bc99e3b28e2b2f9cd",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Suspension_BR.stl",
+      "sha256": "638070031ca89194d50202c2d50a1ee06b8449096dc7a4f297849bb012ac5531",
+      "expected_sha256": "638070031ca89194d50202c2d50a1ee06b8449096dc7a4f297849bb012ac5531",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 7844,
+      "load_seconds": 0.148783,
+      "check_seconds": 0.016198,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.234893,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 50,
+        "unique_triangle_pairs": 50,
+        "classification_counts": {
+          "disjoint": 50
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.001370175182366485
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3850,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3852,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3874,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3876,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3922,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5943,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6082,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7843,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                3874,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.359481930732727,
+                  0.8449990749359131,
+                  1.0089577436447144
+                ],
+                [
+                  -1.359481930732727,
+                  0.7350003719329834,
+                  1.0089577436447144
+                ],
+                [
+                  -1.3613778352737427,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577958345413208,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.3683205842971802,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3613778352737427,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ],
+                [
+                  -1.359481930732727,
+                  0.8449990749359131,
+                  1.0089577436447144
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022371447851949052,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3876,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3613778352737427,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ],
+                [
+                  -1.3613778352737427,
+                  0.7350003719329834,
+                  1.0040777921676636
+                ],
+                [
+                  -1.3634873628616333,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577958345413208,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.3683205842971802,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3634873628616333,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3613778352737427,
+                  0.8449990749359131,
+                  1.0040777921676636
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006825695283482373,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3878,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3634873628616333,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3634873628616333,
+                  0.7350003719329834,
+                  0.9992855787277222
+                ],
+                [
+                  -1.3658028841018677,
+                  0.8449990749359131,
+                  0.994590163230896
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577958345413208,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.3683205842971802,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3658028841018677,
+                  0.8449990749359131,
+                  0.994590163230896
+                ],
+                [
+                  -1.3634873628616333,
+                  0.8449990749359131,
+                  0.9992855787277222
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0002279376222240935,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                3886,
+                6082
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3739434480667114,
+                  0.8449990749359131,
+                  0.9811710119247437
+                ],
+                [
+                  -1.3739434480667114,
+                  0.7350003719329834,
+                  0.9811710119247437
+                ],
+                [
+                  -1.377040982246399,
+                  0.8449990749359131,
+                  0.976948618888855
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  0.8449990749359131,
+                  0.9651473760604858
+                ],
+                [
+                  -1.3577958345413208,
+                  0.8449990749359131,
+                  1.0139154195785522
+                ],
+                [
+                  -1.3683205842971802,
+                  0.8449990749359131,
+                  0.9900001287460327
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.377040982246399,
+                  0.8449990749359131,
+                  0.976948618888855
+                ],
+                [
+                  -1.3739434480667114,
+                  0.8449990749359131,
+                  0.9811710119247437
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006887029946393529,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.081945,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "638070031ca89194d50202c2d50a1ee06b8449096dc7a4f297849bb012ac5531",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Suspension_AL.stl",
+      "sha256": "01d5682ff09b0c0ab9f8bba1ad753e7b9f5246ea6d1ed022314501e0ed6b45db",
+      "expected_sha256": "01d5682ff09b0c0ab9f8bba1ad753e7b9f5246ea6d1ed022314501e0ed6b45db",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 7846,
+      "load_seconds": 0.103556,
+      "check_seconds": 0.005836,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.187939,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 50,
+        "unique_triangle_pairs": 50,
+        "classification_counts": {
+          "disjoint": 50
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.0013697830030139626
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2746,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2748,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2773,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2775,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3923,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5066,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5205,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7845,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                2773,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.359481692314148,
+                  -0.8449990749359131,
+                  1.091042399406433
+                ],
+                [
+                  -1.359481692314148,
+                  -0.7350003719329834,
+                  1.091042399406433
+                ],
+                [
+                  -1.3613775968551636,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577955961227417,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.368320345878601,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.359481692314148,
+                  -0.8449990749359131,
+                  1.091042399406433
+                ],
+                [
+                  -1.3613775968551636,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022388705771379306,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2775,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3613775968551636,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3613775968551636,
+                  -0.7350003719329834,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3634871244430542,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577955961227417,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.368320345878601,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3613775968551636,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3634871244430542,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006823774148510197,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2777,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3634871244430542,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ],
+                [
+                  -1.3634871244430542,
+                  -0.7350003719329834,
+                  1.100714087486267
+                ],
+                [
+                  -1.3658026456832886,
+                  -0.8449990749359131,
+                  1.1054099798202515
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577955961227417,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.368320345878601,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3634871244430542,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ],
+                [
+                  -1.3658026456832886,
+                  -0.8449990749359131,
+                  1.1054099798202515
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022814829928219444,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2785,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3739432096481323,
+                  -0.8449990749359131,
+                  1.1188291311264038
+                ],
+                [
+                  -1.3739432096481323,
+                  -0.7350003719329834,
+                  1.1188291311264038
+                ],
+                [
+                  -1.3770407438278198,
+                  -0.8449990749359131,
+                  1.1230515241622925
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873900175094604,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577955961227417,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.368320345878601,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3739432096481323,
+                  -0.8449990749359131,
+                  1.1188291311264038
+                ],
+                [
+                  -1.3770407438278198,
+                  -0.8449990749359131,
+                  1.1230515241622925
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006887029946393529,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.08775,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "01d5682ff09b0c0ab9f8bba1ad753e7b9f5246ea6d1ed022314501e0ed6b45db",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Suspension_BL.stl",
+      "sha256": "a0569ebaa1c1e19979516849937dd415d386bccf7d1e879524080012a824979e",
+      "expected_sha256": "a0569ebaa1c1e19979516849937dd415d386bccf7d1e879524080012a824979e",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 7846,
+      "load_seconds": 0.043105,
+      "check_seconds": 0.005995,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.100629,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 50,
+        "unique_triangle_pairs": 50,
+        "classification_counts": {
+          "disjoint": 50
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.0013697788632872083
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2746,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2748,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2773,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2775,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3923,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5066,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5205,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7845,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                2773,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.359481930732727,
+                  -0.8449990749359131,
+                  1.091042399406433
+                ],
+                [
+                  -1.359481930732727,
+                  -0.7350003719329834,
+                  1.091042399406433
+                ],
+                [
+                  -1.3613778352737427,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577958345413208,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.3683205842971802,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.359481930732727,
+                  -0.8449990749359131,
+                  1.091042399406433
+                ],
+                [
+                  -1.3613778352737427,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022388705771379306,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2775,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3613778352737427,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3613778352737427,
+                  -0.7350003719329834,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3634873628616333,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577958345413208,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.3683205842971802,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3613778352737427,
+                  -0.8449990749359131,
+                  1.0959218740463257
+                ],
+                [
+                  -1.3634873628616333,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006823774148510197,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2777,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3634873628616333,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ],
+                [
+                  -1.3634873628616333,
+                  -0.7350003719329834,
+                  1.100714087486267
+                ],
+                [
+                  -1.3658028841018677,
+                  -0.8449990749359131,
+                  1.1054099798202515
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577958345413208,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.3683205842971802,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3634873628616333,
+                  -0.8449990749359131,
+                  1.100714087486267
+                ],
+                [
+                  -1.3658028841018677,
+                  -0.8449990749359131,
+                  1.1054099798202515
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00022814829928219444,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            },
+            {
+              "triangle_indices": [
+                2785,
+                5205
+              ],
+              "triangle_a_mm": [
+                [
+                  -1.3739434480667114,
+                  -0.8449990749359131,
+                  1.1188291311264038
+                ],
+                [
+                  -1.3739434480667114,
+                  -0.7350003719329834,
+                  1.1188291311264038
+                ],
+                [
+                  -1.377040982246399,
+                  -0.8449990749359131,
+                  1.1230515241622925
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -1.3873902559280396,
+                  -0.8449990749359131,
+                  1.1348527669906616
+                ],
+                [
+                  -1.3577958345413208,
+                  -0.8449990749359131,
+                  1.0860847234725952
+                ],
+                [
+                  -1.3683205842971802,
+                  -0.8449990749359131,
+                  1.1100000143051147
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -1.3739434480667114,
+                  -0.8449990749359131,
+                  1.1188291311264038
+                ],
+                [
+                  -1.377040982246399,
+                  -0.8449990749359131,
+                  1.1230515241622925
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006887029946393529,
+              "float32_max_coordinate_spacing_mm": 1.1920928955078125e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.111929,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "a0569ebaa1c1e19979516849937dd415d386bccf7d1e879524080012a824979e",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/90_VCA_ResinDetailCoupon.stl",
+      "sha256": "f0597c224030a60ed5b5cec1f8b89fb16c85c9bdf7ee70957bf037e9680a3bc5",
+      "expected_sha256": "f0597c224030a60ed5b5cec1f8b89fb16c85c9bdf7ee70957bf037e9680a3bc5",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 8204,
+      "load_seconds": 0.046751,
+      "check_seconds": 0.012892,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.088485,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 163,
+        "unique_triangle_pairs": 162,
+        "classification_counts": {
+          "disjoint": 162
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.002087198632539544
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2138,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2140,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4102,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6165,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6190,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6227,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6228,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8130,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8144,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8203,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                2138,
+                6227
+              ],
+              "triangle_a_mm": [
+                [
+                  -10.9072265625,
+                  -2.940896987915039,
+                  1.2799999713897705
+                ],
+                [
+                  -10.9072265625,
+                  -2.940896987915039,
+                  1.2000000476837158
+                ],
+                [
+                  -10.909893035888672,
+                  -2.936906576156616,
+                  1.2799999713897705
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -10.922218322753906,
+                  -2.9222183227539062,
+                  1.2799999713897705
+                ],
+                [
+                  -10.896634101867676,
+                  -2.9623777866363525,
+                  1.2799999713897705
+                ],
+                [
+                  -10.8983736038208,
+                  -2.957904815673828,
+                  1.2799999713897705
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -10.9072265625,
+                  -2.940896987915039,
+                  1.2799999713897705
+                ],
+                [
+                  -10.909893035888672,
+                  -2.936906576156616,
+                  1.2799999713897705
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.002087198632539544,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                2140,
+                6228
+              ],
+              "triangle_a_mm": [
+                [
+                  -10.909893035888672,
+                  -2.936906576156616,
+                  1.2799999713897705
+                ],
+                [
+                  -10.909893035888672,
+                  -2.936906576156616,
+                  1.2000000476837158
+                ],
+                [
+                  -10.912731170654297,
+                  -2.9330363273620605,
+                  1.2799999713897705
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -10.922218322753906,
+                  -2.9222183227539062,
+                  1.2799999713897705
+                ],
+                [
+                  -10.8983736038208,
+                  -2.957904815673828,
+                  1.2799999713897705
+                ],
+                [
+                  -10.90030574798584,
+                  -2.953511953353882,
+                  1.2799999713897705
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -10.909893035888672,
+                  -2.936906576156616,
+                  1.2799999713897705
+                ],
+                [
+                  -10.912731170654297,
+                  -2.9330363273620605,
+                  1.2799999713897705
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.001253226855517039,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                2142,
+                6330
+              ],
+              "triangle_a_mm": [
+                [
+                  -10.912731170654297,
+                  -2.9330363273620605,
+                  1.2799999713897705
+                ],
+                [
+                  -10.912731170654297,
+                  -2.9330363273620605,
+                  1.2000000476837158
+                ],
+                [
+                  -10.915735244750977,
+                  -2.929293394088745,
+                  1.2799999713897705
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -10.922218322753906,
+                  -2.9222183227539062,
+                  1.2799999713897705
+                ],
+                [
+                  -10.90030574798584,
+                  -2.953511953353882,
+                  1.2799999713897705
+                ],
+                [
+                  -10.90473747253418,
+                  -2.944999933242798,
+                  1.2799999713897705
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -10.912731170654297,
+                  -2.9330363273620605,
+                  1.2799999713897705
+                ],
+                [
+                  -10.915735244750977,
+                  -2.929293394088745,
+                  1.2799999713897705
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006275169516257455,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                2144,
+                6330
+              ],
+              "triangle_a_mm": [
+                [
+                  -10.915735244750977,
+                  -2.929293394088745,
+                  1.2799999713897705
+                ],
+                [
+                  -10.915735244750977,
+                  -2.929293394088745,
+                  1.2000000476837158
+                ],
+                [
+                  -10.918899536132812,
+                  -2.925685167312622,
+                  1.2799999713897705
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -10.922218322753906,
+                  -2.9222183227539062,
+                  1.2799999713897705
+                ],
+                [
+                  -10.90030574798584,
+                  -2.953511953353882,
+                  1.2799999713897705
+                ],
+                [
+                  -10.90473747253418,
+                  -2.944999933242798,
+                  1.2799999713897705
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -10.915735244750977,
+                  -2.929293394088745,
+                  1.2799999713897705
+                ],
+                [
+                  -10.918899536132812,
+                  -2.925685167312622,
+                  1.2799999713897705
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00020937541753669313,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.108401,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "f0597c224030a60ed5b5cec1f8b89fb16c85c9bdf7ee70957bf037e9680a3bc5",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Headstock_A.stl",
+      "sha256": "501d2a28c2b63edf99175618c648e6e40ca6525c975b6d50734864ea4f8ac434",
+      "expected_sha256": "501d2a28c2b63edf99175618c648e6e40ca6525c975b6d50734864ea4f8ac434",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 8692,
+      "load_seconds": 0.048523,
+      "check_seconds": 0.003952,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.088169,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 192,
+        "unique_triangle_pairs": 192,
+        "classification_counts": {
+          "disjoint": 192
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.0009129613446133913
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4125,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4127,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4346,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5252,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5469,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7725,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7726,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8251,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8264,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8691,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                5469,
+                8251
+              ],
+              "triangle_a_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.54500961303711,
+                  0.8676189184188843
+                ],
+                [
+                  -0.5499998927116394,
+                  -15.54500961303711,
+                  0.8676189184188843
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.541921615600586,
+                  0.8738797903060913
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.286863327026367,
+                  0.9131368398666382
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.547821044921875,
+                  0.8612293004989624
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.53856372833252,
+                  0.8799995183944702
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.54500961303711,
+                  0.8676189184188843
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.541921615600586,
+                  0.8738797903060913
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00030448358094891677,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5252,
+                8264
+              ],
+              "triangle_a_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.338770866394043,
+                  0.9478210210800171
+                ],
+                [
+                  -0.5499998927116394,
+                  -15.338770866394043,
+                  0.9478210210800171
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.332381248474121,
+                  0.9450095891952515
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.286863327026367,
+                  0.9131368398666382
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.345276832580566,
+                  0.9503511190414429
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.319999694824219,
+                  0.9385637044906616
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.338770866394043,
+                  0.9478210210800171
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.332381248474121,
+                  0.9450095891952515
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0003043671088267993,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5254,
+                8264
+              ],
+              "triangle_a_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.332381248474121,
+                  0.9450095891952515
+                ],
+                [
+                  -0.5499998927116394,
+                  -15.332381248474121,
+                  0.9450095891952515
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.326120376586914,
+                  0.941921591758728
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.286863327026367,
+                  0.9131368398666382
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.345276832580566,
+                  0.9503511190414429
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.319999694824219,
+                  0.9385637044906616
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.332381248474121,
+                  0.9450095891952515
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.326120376586914,
+                  0.941921591758728
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00030406172915826654,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5262,
+                8259
+              ],
+              "triangle_a_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.3082275390625,
+                  0.9310640096664429
+                ],
+                [
+                  -0.5499998927116394,
+                  -15.3082275390625,
+                  0.9310640096664429
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.302597999572754,
+                  0.9269365072250366
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.286863327026367,
+                  0.9131368398666382
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.314031600952148,
+                  0.9349426031112671
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.297154426574707,
+                  0.9225667715072632
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -0.6499983668327332,
+                  -15.3082275390625,
+                  0.9310640096664429
+                ],
+                [
+                  -0.6499983668327332,
+                  -15.302597999572754,
+                  0.9269365072250366
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0003039282795692879,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.218328,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "501d2a28c2b63edf99175618c648e6e40ca6525c975b6d50734864ea4f8ac434",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Headstock_B.stl",
+      "sha256": "2eb28bdc8a49e600ace04e8ff5eb8816b3ee2b2bc2b61c7d9fc321516e56f45e",
+      "expected_sha256": "2eb28bdc8a49e600ace04e8ff5eb8816b3ee2b2bc2b61c7d9fc321516e56f45e",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 8692,
+      "load_seconds": 0.135333,
+      "check_seconds": 0.004184,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.198296,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 192,
+        "unique_triangle_pairs": 192,
+        "classification_counts": {
+          "disjoint": 192
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.0009130973861231164
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4125,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4127,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4346,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5252,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5469,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7725,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7726,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8251,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8264,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 8691,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                5469,
+                8251
+              ],
+              "triangle_a_mm": [
+                [
+                  0.6499983668327332,
+                  -15.54500961303711,
+                  0.7323812246322632
+                ],
+                [
+                  0.5499998927116394,
+                  -15.54500961303711,
+                  0.7323812246322632
+                ],
+                [
+                  0.6499983668327332,
+                  -15.541921615600586,
+                  0.7261203527450562
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  0.6499983668327332,
+                  -15.286863327026367,
+                  0.6868633031845093
+                ],
+                [
+                  0.6499983668327332,
+                  -15.547821044921875,
+                  0.7387708425521851
+                ],
+                [
+                  0.6499983668327332,
+                  -15.53856372833252,
+                  0.7199996709823608
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  0.6499983668327332,
+                  -15.541921615600586,
+                  0.7261203527450562
+                ],
+                [
+                  0.6499983668327332,
+                  -15.54500961303711,
+                  0.7323812246322632
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00030406172915826654,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5252,
+                8264
+              ],
+              "triangle_a_mm": [
+                [
+                  0.6499983668327332,
+                  -15.338770866394043,
+                  0.6521791219711304
+                ],
+                [
+                  0.5499998927116394,
+                  -15.338770866394043,
+                  0.6521791219711304
+                ],
+                [
+                  0.6499983668327332,
+                  -15.332381248474121,
+                  0.654990553855896
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  0.6499983668327332,
+                  -15.286863327026367,
+                  0.6868633031845093
+                ],
+                [
+                  0.6499983668327332,
+                  -15.345276832580566,
+                  0.6496490240097046
+                ],
+                [
+                  0.6499983668327332,
+                  -15.319999694824219,
+                  0.6614354848861694
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  0.6499983668327332,
+                  -15.338770866394043,
+                  0.6521791219711304
+                ],
+                [
+                  0.6499983668327332,
+                  -15.332381248474121,
+                  0.654990553855896
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0003043671088267993,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5254,
+                8264
+              ],
+              "triangle_a_mm": [
+                [
+                  0.6499983668327332,
+                  -15.332381248474121,
+                  0.654990553855896
+                ],
+                [
+                  0.5499998927116394,
+                  -15.332381248474121,
+                  0.654990553855896
+                ],
+                [
+                  0.6499983668327332,
+                  -15.326120376586914,
+                  0.6580785512924194
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  0.6499983668327332,
+                  -15.286863327026367,
+                  0.6868633031845093
+                ],
+                [
+                  0.6499983668327332,
+                  -15.345276832580566,
+                  0.6496490240097046
+                ],
+                [
+                  0.6499983668327332,
+                  -15.319999694824219,
+                  0.6614354848861694
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  0.6499983668327332,
+                  -15.332381248474121,
+                  0.654990553855896
+                ],
+                [
+                  0.6499983668327332,
+                  -15.326120376586914,
+                  0.6580785512924194
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00030320643051539486,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            },
+            {
+              "triangle_indices": [
+                5262,
+                8259
+              ],
+              "triangle_a_mm": [
+                [
+                  0.6499983668327332,
+                  -15.3082275390625,
+                  0.6689351797103882
+                ],
+                [
+                  0.5499998927116394,
+                  -15.3082275390625,
+                  0.6689351797103882
+                ],
+                [
+                  0.6499983668327332,
+                  -15.302597999572754,
+                  0.6730636358261108
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  0.6499983668327332,
+                  -15.286863327026367,
+                  0.6868633031845093
+                ],
+                [
+                  0.6499983668327332,
+                  -15.314031600952148,
+                  0.6650575399398804
+                ],
+                [
+                  0.6499983668327332,
+                  -15.297154426574707,
+                  0.6774324178695679
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  0.6499983668327332,
+                  -15.3082275390625,
+                  0.6689351797103882
+                ],
+                [
+                  0.6499983668327332,
+                  -15.302597999572754,
+                  0.6730636358261108
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00030377396978731547,
+              "float32_max_coordinate_spacing_mm": 9.5367431640625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.208454,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "2eb28bdc8a49e600ace04e8ff5eb8816b3ee2b2bc2b61c7d9fc321516e56f45e",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/fdm/Structural_Floor.stl",
+      "sha256": "b7e591024ad15a033f9dfc3676151f7f297ac78d58528a83b869e5ec08ca11a9",
+      "expected_sha256": "b7e591024ad15a033f9dfc3676151f7f297ac78d58528a83b869e5ec08ca11a9",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 10892,
+      "load_seconds": 0.059027,
+      "check_seconds": 0.086258,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.194593,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Disc_Brakes_A.stl",
+      "sha256": "6c7b2d1af2c5cb7741b5ddfba03ebec1844613a53bc28ca11f5757f441bede1e",
+      "expected_sha256": "6c7b2d1af2c5cb7741b5ddfba03ebec1844613a53bc28ca11f5757f441bede1e",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 10892,
+      "load_seconds": 0.048188,
+      "check_seconds": 0.087813,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.164547,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Disc_Brakes_B.stl",
+      "sha256": "0254d58ed5b83d4da4fb16ad870b5e06b6242bbe2b5a6d6d44e98b40e77a10e9",
+      "expected_sha256": "0254d58ed5b83d4da4fb16ad870b5e06b6242bbe2b5a6d6d44e98b40e77a10e9",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 10892,
+      "load_seconds": 0.072347,
+      "check_seconds": 0.091384,
+      "has_self_intersections": false,
+      "status": "PASS",
+      "worker_seconds": 0.212409,
+      "input_unchanged": true,
+      "raw_api_status": "PASS",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Hydraulic_Buffer_AL.stl",
+      "sha256": "53ee3ffd7fc560e3b401f18ae9269159a9137d4706c082c487c11df219a684b3",
+      "expected_sha256": "53ee3ffd7fc560e3b401f18ae9269159a9137d4706c082c487c11df219a684b3",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 13276,
+      "load_seconds": 0.048844,
+      "check_seconds": 0.015845,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.093228,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 376,
+        "unique_triangle_pairs": 376,
+        "classification_counts": {
+          "disjoint": 376
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.00178646503845618
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2694,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2702,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3422,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3470,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6455,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6495,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6638,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6813,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6843,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 13275,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                3422,
+                6813
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.342585802078247,
+                  1.8315387964248657
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3420441150665283,
+                  1.8279138803482056
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3420441150665283,
+                  1.8279138803482056
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015076160430908,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3431904315948486,
+                  1.8351541757583618
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3415653705596924,
+                  1.8242803812026978
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3420441150665283,
+                  1.8279138803482056
+                ],
+                [
+                  2.5420753955841064,
+                  -1.342585802078247,
+                  1.8315387964248657
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.35198074145623e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3470,
+                6843
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3471558094024658,
+                  1.7443357706069946
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3471558094024658,
+                  1.7443357706069946
+                ],
+                [
+                  2.5420753955841064,
+                  -1.348135232925415,
+                  1.7408033609390259
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015076160430908,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.346238374710083,
+                  1.7478843927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3491756916046143,
+                  1.7372900247573853
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.348135232925415,
+                  1.7408033609390259
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3471558094024658,
+                  1.7443357706069946
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.391239372539134e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3484,
+                6825
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3552916049957275,
+                  1.7200199365615845
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3552916049957275,
+                  1.7200199365615845
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3566944599151611,
+                  1.7166343927383423
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015076160430908,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3539478778839111,
+                  1.7234302759170532
+                ],
+                [
+                  2.5420753955841064,
+                  -1.359675645828247,
+                  1.7099376916885376
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3566944599151611,
+                  1.7166343927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3552916049957275,
+                  1.7200199365615845
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.411584668351241e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3485,
+                6825
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3566944599151611,
+                  1.7166343927383423
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3566944599151611,
+                  1.7166343927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3581554889678955,
+                  1.7132726907730103
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015076160430908,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3539478778839111,
+                  1.7234302759170532
+                ],
+                [
+                  2.5420753955841064,
+                  -1.359675645828247,
+                  1.7099376916885376
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3581554889678955,
+                  1.7132726907730103
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3566944599151611,
+                  1.7166343927383423
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.487134447823174e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.243665,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "53ee3ffd7fc560e3b401f18ae9269159a9137d4706c082c487c11df219a684b3",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Hydraulic_Buffer_AR.stl",
+      "sha256": "6b112f4dc24fe4e780f70f4122eec70dccfb7dfd90e2ce043887311c8ed8d0e0",
+      "expected_sha256": "6b112f4dc24fe4e780f70f4122eec70dccfb7dfd90e2ce043887311c8ed8d0e0",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 13276,
+      "load_seconds": 0.071959,
+      "check_seconds": 0.015948,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.130499,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 376,
+        "unique_triangle_pairs": 376,
+        "classification_counts": {
+          "disjoint": 376
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.00178646503845618
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2694,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 2702,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3422,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 3470,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6455,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6495,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6638,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6813,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6843,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 13275,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                3422,
+                6813
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3425853252410889,
+                  1.8315387964248657
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3420436382293701,
+                  1.8279138803482056
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3420436382293701,
+                  1.8279138803482056
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015071392059326,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3431899547576904,
+                  1.8351541757583618
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3415648937225342,
+                  1.8242803812026978
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3420436382293701,
+                  1.8279138803482056
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3425853252410889,
+                  1.8315387964248657
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.35198074145623e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3470,
+                6843
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3471553325653076,
+                  1.7443357706069946
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3471553325653076,
+                  1.7443357706069946
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3481347560882568,
+                  1.7408033609390259
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015071392059326,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3462378978729248,
+                  1.7478843927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3491761684417725,
+                  1.7372900247573853
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3481347560882568,
+                  1.7408033609390259
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3471553325653076,
+                  1.7443357706069946
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.406696686042029e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3484,
+                6825
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3552911281585693,
+                  1.7200199365615845
+                ],
+                [
+                  2.6620705127716064,
+                  -1.3552911281585693,
+                  1.7200199365615845
+                ],
+                [
+                  2.5420753955841064,
+                  -1.356693983078003,
+                  1.7166343927383423
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015071392059326,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3539483547210693,
+                  1.7234302759170532
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3596751689910889,
+                  1.7099376916885376
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.356693983078003,
+                  1.7166343927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3552911281585693,
+                  1.7200199365615845
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.499687931311174e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                3485,
+                6825
+              ],
+              "triangle_a_mm": [
+                [
+                  2.5420753955841064,
+                  -1.356693983078003,
+                  1.7166343927383423
+                ],
+                [
+                  2.6620705127716064,
+                  -1.356693983078003,
+                  1.7166343927383423
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3581550121307373,
+                  1.7132726907730103
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  2.5420753955841064,
+                  -1.4015071392059326,
+                  1.9471803903579712
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3539483547210693,
+                  1.7234302759170532
+                ],
+                [
+                  2.5420753955841064,
+                  -1.3596751689910889,
+                  1.7099376916885376
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  2.5420753955841064,
+                  -1.3581550121307373,
+                  1.7132726907730103
+                ],
+                [
+                  2.5420753955841064,
+                  -1.356693983078003,
+                  1.7166343927383423
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.487134447823174e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.278489,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "6b112f4dc24fe4e780f70f4122eec70dccfb7dfd90e2ce043887311c8ed8d0e0",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Hydraulic_Buffer_BL.stl",
+      "sha256": "bda922e1ab36fbeef823441e1269af58dda6d677ab1923f8cb825acf572eb37f",
+      "expected_sha256": "bda922e1ab36fbeef823441e1269af58dda6d677ab1923f8cb825acf572eb37f",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 13302,
+      "load_seconds": 0.048234,
+      "check_seconds": 0.016277,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.093897,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 376,
+        "unique_triangle_pairs": 376,
+        "classification_counts": {
+          "disjoint": 376
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.00178646503845618
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4263,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4264,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5274,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5289,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6651,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7523,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7882,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7899,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 13301,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                5274,
+                7899
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7518646717071533,
+                  1.7408033609390259
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.750824213027954,
+                  1.7372900247573853
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.750824213027954,
+                  1.7372900247573853
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015076160430908,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7528440952301025,
+                  1.7443357706069946
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7497217655181885,
+                  1.73379385471344
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.750824213027954,
+                  1.7372900247573853
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7518646717071533,
+                  1.7408033609390259
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.393881541684172e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5289,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7418444156646729,
+                  1.7132726907730103
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.7418444156646729,
+                  1.7132726907730103
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7403242588043213,
+                  1.7099376916885376
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015076160430908,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433063983917236,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336704730987549,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7403242588043213,
+                  1.7099376916885376
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7418444156646729,
+                  1.7132726907730103
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.400972574671739e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5292,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7403242588043213,
+                  1.7099376916885376
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.7387468814849854,
+                  1.7066293954849243
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7387468814849854,
+                  1.7066293954849243
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015076160430908,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433063983917236,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336704730987549,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7387468814849854,
+                  1.7066293954849243
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7403242588043213,
+                  1.7099376916885376
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00019028775883300747,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5294,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7387468814849854,
+                  1.7066293954849243
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.7371113300323486,
+                  1.7033497095108032
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7371113300323486,
+                  1.7033497095108032
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015076160430908,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433063983917236,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336704730987549,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7371113300323486,
+                  1.7033497095108032
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7387468814849854,
+                  1.7066293954849243
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0001910674767710427,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.24828,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "bda922e1ab36fbeef823441e1269af58dda6d677ab1923f8cb825acf572eb37f",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/Hydraulic_Buffer_BR.stl",
+      "sha256": "0867ea9ef511d15583e56166be043ed9781c598c7a075312f3ae08413f930fe0",
+      "expected_sha256": "0867ea9ef511d15583e56166be043ed9781c598c7a075312f3ae08413f930fe0",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 13302,
+      "load_seconds": 0.051985,
+      "check_seconds": 0.016939,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "worker_seconds": 0.104411,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 376,
+        "unique_triangle_pairs": 376,
+        "classification_counts": {
+          "disjoint": 376
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.00178646503845618
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4263,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 4264,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5274,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 5289,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 6651,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7523,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7882,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 7899,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 13301,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                5274,
+                7899
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7518651485443115,
+                  1.7408033609390259
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.750823736190796,
+                  1.7372900247573853
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.750823736190796,
+                  1.7372900247573853
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015071392059326,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7528445720672607,
+                  1.7443357706069946
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7497222423553467,
+                  1.73379385471344
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.750823736190796,
+                  1.7372900247573853
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7518651485443115,
+                  1.7408033609390259
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.248264288328483e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5289,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.741844892501831,
+                  1.7132726907730103
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.741844892501831,
+                  1.7132726907730103
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7403247356414795,
+                  1.7099376916885376
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015071392059326,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433059215545654,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336699962615967,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7403247356414795,
+                  1.7099376916885376
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.741844892501831,
+                  1.7132726907730103
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 6.487750197743071e-05,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5292,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7403247356414795,
+                  1.7099376916885376
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.7387464046478271,
+                  1.7066293954849243
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7387464046478271,
+                  1.7066293954849243
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015071392059326,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433059215545654,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336699962615967,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7387464046478271,
+                  1.7066293954849243
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7403247356414795,
+                  1.7099376916885376
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00019286949828964896,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            },
+            {
+              "triangle_indices": [
+                5294,
+                7882
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7387464046478271,
+                  1.7066293954849243
+                ],
+                [
+                  -2.6620705127716064,
+                  -1.7371118068695068,
+                  1.7033497095108032
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7371118068695068,
+                  1.7033497095108032
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.4015071392059326,
+                  1.650194764137268
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7433059215545654,
+                  1.7166343927383423
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7336699962615967,
+                  1.6968780755996704
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.5420753955841064,
+                  -1.7371118068695068,
+                  1.7033497095108032
+                ],
+                [
+                  -2.5420753955841064,
+                  -1.7387464046478271,
+                  1.7066293954849243
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00019362744170627616,
+              "float32_max_coordinate_spacing_mm": 2.384185791015625e-07
+            }
+          ]
+        },
+        "elapsed_seconds": 0.235265,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "0867ea9ef511d15583e56166be043ed9781c598c7a075312f3ae08413f930fe0",
+        "classifier_sha256": "961175dcf0606b1f74f7f06442c9ff5eb59064f7c46f09349c7385b5d13770ba",
+        "reused_unchanged_sha256": true
+      },
+      "input_unchanged_after_diagnosis": true,
+      "raw_api_status": "FAIL",
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology.",
+      "original_check_source_sha256": "a88d2057f4956fee90596db4891a5b9855da1910f1aab38a56017414db3cd37e",
+      "reused_unchanged_sha256": true,
+      "reused_from_report_started_utc": "2026-11-25T09:00:44Z"
+    },
+    {
+      "file": "exports/resin/91_VCA_BodyJointCoupon.stl",
+      "sha256": "cb4ad235935a5c18ea1eb617963f757b63f37ce280065e1ae921bb9904cb5d60",
+      "expected_sha256": "cb4ad235935a5c18ea1eb617963f757b63f37ce280065e1ae921bb9904cb5d60",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 168248,
+      "load_seconds": 0.24669,
+      "check_seconds": 0.058248,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "raw_api_status": "FAIL",
+      "original_check_source_sha256": "6052d82f1e8512ef2471ead80e697b84f3e448bed4e0f8af2db373e8fd330794",
+      "worker_seconds": 0.388704,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 18315,
+        "unique_triangle_pairs": 18161,
+        "classification_counts": {
+          "disjoint": 18161
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.004562447187508718
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 16505,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 16507,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 57919,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 57921,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 72538,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 72539,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 84124,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 100663,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 168247,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                16505,
+                72539
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.67924427986145,
+                  -17.20800018310547,
+                  0.7047988772392273
+                ],
+                [
+                  -2.6795341968536377,
+                  -17.100000381469727,
+                  0.7093097567558289
+                ],
+                [
+                  -2.6795570850372314,
+                  -17.20800018310547,
+                  0.7095863223075867
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.6817467212677,
+                  -17.20800018310547,
+                  0.7238075137138367
+                ],
+                [
+                  -2.682887315750122,
+                  -17.20800018310547,
+                  0.7284709811210632
+                ],
+                [
+                  -2.6791412830352783,
+                  -17.20800018310547,
+                  0.699999988079071
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.67924427986145,
+                  -17.20800018310547,
+                  0.7047988772392273
+                ],
+                [
+                  -2.6795570850372314,
+                  -17.20800018310547,
+                  0.7095863223075867
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00021010807825259259,
+              "float32_max_coordinate_spacing_mm": 1.9073486328125e-06
+            },
+            {
+              "triangle_indices": [
+                16507,
+                72538
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.6795570850372314,
+                  -17.20800018310547,
+                  0.7095863223075867
+                ],
+                [
+                  -2.6800262928009033,
+                  -17.100000381469727,
+                  0.7139446139335632
+                ],
+                [
+                  -2.680079698562622,
+                  -17.20800018310547,
+                  0.7143585085868835
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.6791412830352783,
+                  -17.20800018310547,
+                  0.699999988079071
+                ],
+                [
+                  -2.682887315750122,
+                  -17.20800018310547,
+                  0.7284709811210632
+                ],
+                [
+                  -2.6817467212677,
+                  -17.20800018310547,
+                  0.6761924624443054
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.6795570850372314,
+                  -17.20800018310547,
+                  0.7095863223075867
+                ],
+                [
+                  -2.680079698562622,
+                  -17.20800018310547,
+                  0.7143585085868835
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0006302523369769809,
+              "float32_max_coordinate_spacing_mm": 1.9073486328125e-06
+            },
+            {
+              "triangle_indices": [
+                16509,
+                72538
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.680079698562622,
+                  -17.20800018310547,
+                  0.7143585085868835
+                ],
+                [
+                  -2.6807167530059814,
+                  -17.100000381469727,
+                  0.7185527682304382
+                ],
+                [
+                  -2.680812120437622,
+                  -17.20800018310547,
+                  0.7191020846366882
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.6791412830352783,
+                  -17.20800018310547,
+                  0.699999988079071
+                ],
+                [
+                  -2.682887315750122,
+                  -17.20800018310547,
+                  0.7284709811210632
+                ],
+                [
+                  -2.6817467212677,
+                  -17.20800018310547,
+                  0.6761924624443054
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.680079698562622,
+                  -17.20800018310547,
+                  0.7143585085868835
+                ],
+                [
+                  -2.680812120437622,
+                  -17.20800018310547,
+                  0.7191020846366882
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.000621248822103414,
+              "float32_max_coordinate_spacing_mm": 1.9073486328125e-06
+            },
+            {
+              "triangle_indices": [
+                16517,
+                72550
+              ],
+              "triangle_a_mm": [
+                [
+                  -2.684230089187622,
+                  -17.20800018310547,
+                  0.7330772280693054
+                ],
+                [
+                  -2.6853973865509033,
+                  -17.100000381469727,
+                  0.7365753054618835
+                ],
+                [
+                  -2.6857750415802,
+                  -17.20800018310547,
+                  0.7376224398612976
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -2.682887315750122,
+                  -17.20800018310547,
+                  0.7284709811210632
+                ],
+                [
+                  -2.6894447803497314,
+                  -17.20800018310547,
+                  0.7464877963066101
+                ],
+                [
+                  -2.682887315750122,
+                  -17.20800018310547,
+                  0.6715289950370789
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -2.684230089187622,
+                  -17.20800018310547,
+                  0.7330772280693054
+                ],
+                [
+                  -2.6857750415802,
+                  -17.20800018310547,
+                  0.7376224398612976
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00021106550706681115,
+              "float32_max_coordinate_spacing_mm": 1.9073486328125e-06
+            }
+          ]
+        },
+        "elapsed_seconds": 1.350054,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "cb4ad235935a5c18ea1eb617963f757b63f37ce280065e1ae921bb9904cb5d60",
+        "classifier_sha256": "9a4913960efda010cf319739b8fced76e000a854d4bb6f666e12d607db9ba969"
+      },
+      "input_unchanged_after_diagnosis": true,
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology."
+    },
+    {
+      "file": "exports/resin/01_VCA_Body.stl",
+      "sha256": "124d64ce8d76eaa08db94dc7449d48fa5517bcb5134768c6788edb147089066a",
+      "expected_sha256": "124d64ce8d76eaa08db94dc7449d48fa5517bcb5134768c6788edb147089066a",
+      "worker_runtime_limit_seconds": 300,
+      "triangles": 1579844,
+      "load_seconds": 1.622989,
+      "check_seconds": 0.453331,
+      "has_self_intersections": true,
+      "status": "PASS",
+      "reason": "Stock FreeCAD Mesh reports a self-intersection; no repair attempted.",
+      "raw_api_status": "FAIL",
+      "original_check_source_sha256": "6052d82f1e8512ef2471ead80e697b84f3e448bed4e0f8af2db373e8fd330794",
+      "worker_seconds": 2.162245,
+      "input_unchanged": true,
+      "pair_diagnosis": {
+        "raw_api_records": 170705,
+        "unique_triangle_pairs": 169895,
+        "classification_counts": {
+          "disjoint": 169895
+        },
+        "magnitude_summary": {
+          "disjoint__max_separation_measure_mm": 0.004644709551598121
+        },
+        "exact_crossings_with_midpoint_clearance_at_most_4_float32_ulps": {},
+        "exact_crossings_above_4_float32_ulps": {},
+        "facet_index_mapping_spot_checks": [
+          {
+            "facet": 0,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 170668,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 170670,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 180093,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 180103,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 423375,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 428109,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 428110,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 789922,
+            "same_vertex_coordinates": true
+          },
+          {
+            "facet": 1579843,
+            "same_vertex_coordinates": true
+          }
+        ],
+        "representatives": {
+          "disjoint": [
+            {
+              "triangle_indices": [
+                180093,
+                428110
+              ],
+              "triangle_a_mm": [
+                [
+                  -67.23131561279297,
+                  -16.75568962097168,
+                  1.037873387336731
+                ],
+                [
+                  -67.15131378173828,
+                  -16.75568962097168,
+                  1.037873387336731
+                ],
+                [
+                  -67.23131561279297,
+                  -16.749698638916016,
+                  1.0366812944412231
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -67.23131561279297,
+                  -16.681005477905273,
+                  0.9989940524101257
+                ],
+                [
+                  -67.23131561279297,
+                  -16.76172637939453,
+                  1.0388022661209106
+                ],
+                [
+                  -67.23131561279297,
+                  -16.743764877319336,
+                  1.0352298021316528
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -67.23131561279297,
+                  -16.75568962097168,
+                  1.037873387336731
+                ],
+                [
+                  -67.23131561279297,
+                  -16.749698638916016,
+                  1.0366812944412231
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0002655786494673003,
+              "float32_max_coordinate_spacing_mm": 7.62939453125e-06
+            },
+            {
+              "triangle_indices": [
+                180103,
+                428109
+              ],
+              "triangle_a_mm": [
+                [
+                  -67.23131561279297,
+                  -16.726425170898438,
+                  1.0293437242507935
+                ],
+                [
+                  -67.15131378173828,
+                  -16.726425170898438,
+                  1.0293437242507935
+                ],
+                [
+                  -67.23131561279297,
+                  -16.72083282470703,
+                  1.0268832445144653
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -67.23131561279297,
+                  -16.681005477905273,
+                  0.9989940524101257
+                ],
+                [
+                  -67.23131561279297,
+                  -16.73211669921875,
+                  1.031556248664856
+                ],
+                [
+                  -67.23131561279297,
+                  -16.715354919433594,
+                  1.02418053150177
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -67.23131561279297,
+                  -16.726425170898438,
+                  1.0293437242507935
+                ],
+                [
+                  -67.23131561279297,
+                  -16.72083282470703,
+                  1.0268832445144653
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.00026690191445235124,
+              "float32_max_coordinate_spacing_mm": 7.62939453125e-06
+            },
+            {
+              "triangle_indices": [
+                180113,
+                428109
+              ],
+              "triangle_a_mm": [
+                [
+                  -67.23131561279297,
+                  -16.69969940185547,
+                  1.0146819353103638
+                ],
+                [
+                  -67.15131378173828,
+                  -16.69969940185547,
+                  1.0146819353103638
+                ],
+                [
+                  -67.23131561279297,
+                  -16.694772720336914,
+                  1.011069416999817
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -67.23131561279297,
+                  -16.681005477905273,
+                  0.9989940524101257
+                ],
+                [
+                  -67.23131561279297,
+                  -16.73211669921875,
+                  1.031556248664856
+                ],
+                [
+                  -67.23131561279297,
+                  -16.715354919433594,
+                  1.02418053150177
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -67.23131561279297,
+                  -16.69969940185547,
+                  1.0146819353103638
+                ],
+                [
+                  -67.23131561279297,
+                  -16.694772720336914,
+                  1.011069416999817
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0015971059981487784,
+              "float32_max_coordinate_spacing_mm": 7.62939453125e-06
+            },
+            {
+              "triangle_indices": [
+                180115,
+                428000
+              ],
+              "triangle_a_mm": [
+                [
+                  -67.23131561279297,
+                  -16.694772720336914,
+                  1.011069416999817
+                ],
+                [
+                  -67.15131378173828,
+                  -16.694772720336914,
+                  1.011069416999817
+                ],
+                [
+                  -67.23131561279297,
+                  -16.69001007080078,
+                  1.0072470903396606
+                ]
+              ],
+              "triangle_b_mm": [
+                [
+                  -67.23131561279297,
+                  -16.681005477905273,
+                  0.9989940524101257
+                ],
+                [
+                  -67.23131561279297,
+                  -16.715354919433594,
+                  1.02418053150177
+                ],
+                [
+                  -67.23131561279297,
+                  -16.709999084472656,
+                  1.0212432146072388
+                ]
+              ],
+              "freecad_reported_segment_mm": [
+                [
+                  -67.23131561279297,
+                  -16.694772720336914,
+                  1.011069416999817
+                ],
+                [
+                  -67.23131561279297,
+                  -16.69001007080078,
+                  1.0072470903396606
+                ]
+              ],
+              "shared_vertices": 0,
+              "classification": "disjoint",
+              "separation_kind": "plane_separation_lower_bound",
+              "separation_measure_mm": 0.0008003915996201496,
+              "float32_max_coordinate_spacing_mm": 7.62939453125e-06
+            }
+          ]
+        },
+        "elapsed_seconds": 15.464907,
+        "diagnosis_status": "ONLY_DISJOINT_OR_SHARED_TOPOLOGY",
+        "input_sha256": "124d64ce8d76eaa08db94dc7449d48fa5517bcb5134768c6788edb147089066a",
+        "classifier_sha256": "9a4913960efda010cf319739b8fced76e000a854d4bb6f666e12d607db9ba969"
+      },
+      "input_unchanged_after_diagnosis": true,
+      "status_basis": "Raw FreeCAD candidates were all exactly disjoint or ordinary shared topology."
+    }
+  ],
+  "finished_utc": "2026-11-25T09:19:13Z",
+  "elapsed_seconds": 2.804965,
+  "summary": {
+    "PASS": 29,
+    "FAIL": 0,
+    "NOT RUN": 0
+  },
+  "raw_api_summary": {
+    "PASS": 16,
+    "FAIL": 13,
+    "NOT RUN": 0
+  },
+  "all_inputs_unchanged": true,
+  "status": "PASS",
+  "pair_diagnosis": {
+    "started_utc": "2026-11-25T09:19:20Z",
+    "source_sha256": "9a4913960efda010cf319739b8fced76e000a854d4bb6f666e12d607db9ba969",
+    "method": "Every unique FreeCAD candidate pair: exact dyadic integer plane signs, rational plane sections and rational coplanar polygon clipping.",
+    "classification_epsilon_mm": 0,
+    "exact_classifier_controls": [
+      {
+        "name": "separated_parallel_planes",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            2.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            2.0,
+            1.0
+          ]
+        ],
+        "expected": "disjoint",
+        "observed": {
+          "shared_vertices": 0,
+          "classification": "disjoint",
+          "separation_kind": "plane_separation_lower_bound",
+          "separation_measure_mm": 1.0
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "separated_coplanar_triangles",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            3.0,
+            0.0,
+            0.0
+          ],
+          [
+            5.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "expected": "disjoint",
+        "observed": {
+          "shared_vertices": 0,
+          "classification": "disjoint",
+          "separation_kind": "coplanar_empty_intersection"
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "proper_crossing",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.5,
+            0.5,
+            -1.0
+          ],
+          [
+            0.5,
+            0.5,
+            1.0
+          ],
+          [
+            1.5,
+            0.5,
+            0.0
+          ]
+        ],
+        "expected": "proper_noncoplanar_crossing",
+        "observed": {
+          "shared_vertices": 0,
+          "intersection_segment_mm": [
+            [
+              0.5,
+              0.5,
+              0.0
+            ],
+            [
+              1.5,
+              0.5,
+              0.0
+            ]
+          ],
+          "intersection_length_mm": 1.0,
+          "interior_clearance_mm": 0.35355339059327373,
+          "classification": "proper_noncoplanar_crossing"
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "coplanar_overlap",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.5,
+            0.5,
+            0.0
+          ],
+          [
+            2.5,
+            0.5,
+            0.0
+          ],
+          [
+            0.5,
+            2.5,
+            0.0
+          ]
+        ],
+        "expected": "coplanar_area_overlap",
+        "observed": {
+          "shared_vertices": 0,
+          "classification": "coplanar_area_overlap",
+          "overlap_area_mm2": 0.5,
+          "intersection_sample_mm": [
+            0.8333333333333334,
+            0.8333333333333334,
+            0.0
+          ],
+          "interior_clearance_mm": 0.2357022603955158
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "shared_edge",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2.0,
+            0.0
+          ]
+        ],
+        "expected": "shared_edge_contact",
+        "observed": {
+          "shared_vertices": 2,
+          "classification": "shared_edge_contact"
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "shared_vertex",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "expected": "shared_vertex_contact",
+        "observed": {
+          "shared_vertices": 1,
+          "classification": "shared_vertex_contact"
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "nonadjacent_edge_contact",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.5,
+            0.0,
+            -1.0
+          ],
+          [
+            0.5,
+            0.0,
+            1.0
+          ],
+          [
+            1.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "expected": "nonadjacent_edge_contact",
+        "observed": {
+          "shared_vertices": 0,
+          "intersection_segment_mm": [
+            [
+              0.5,
+              0.0,
+              0.0
+            ],
+            [
+              1.5,
+              0.0,
+              0.0
+            ]
+          ],
+          "intersection_length_mm": 1.0,
+          "interior_clearance_mm": 0.0,
+          "classification": "nonadjacent_edge_contact"
+        },
+        "status": "PASS"
+      },
+      {
+        "name": "nonadjacent_point_contact",
+        "triangle_a_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "triangle_b_mm": [
+          [
+            0.5,
+            0.5,
+            0.0
+          ],
+          [
+            0.5,
+            0.5,
+            1.0
+          ],
+          [
+            1.5,
+            0.5,
+            1.0
+          ]
+        ],
+        "expected": "nonadjacent_point_contact",
+        "observed": {
+          "shared_vertices": 0,
+          "intersection_segment_mm": [
+            [
+              0.5,
+              0.5,
+              0.0
+            ],
+            [
+              0.5,
+              0.5,
+              0.0
+            ]
+          ],
+          "intersection_length_mm": 0.0,
+          "classification": "nonadjacent_point_contact"
+        },
+        "status": "PASS"
+      }
+    ],
+    "float32_comparison": "Four times the largest binary32 coordinate spacing in the six triangle vertices. Used only to label magnitude; exact crossings remain recorded.",
+    "scope_limit": "Uses FreeCAD candidate enumeration. It is not an independently proven complete broad-phase search.",
+    "separation_metric_note": "A reported separation measure is either a triangle-plane lower bound or a gap along the two plane-section intervals, as labelled in the representative pair. It is not claimed to be the shortest Euclidean distance between triangles.",
+    "per_file_runtime_limit_seconds": 600,
+    "finished_utc": "2026-11-25T09:19:37Z",
+    "file_diagnosis_counts": {
+      "ONLY_DISJOINT_OR_SHARED_TOPOLOGY": 13
+    }
+  },
+  "status_basis": "Stock FreeCAD candidate enumeration, followed by exact classification of every returned pair in flagged files. Raw API results remain recorded separately."
+}

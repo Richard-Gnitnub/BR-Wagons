@@ -1,0 +1,3280 @@
+{
+  "schema": "BBA-R01-targeted-curve-amendment-1",
+  "status": "PASS",
+  "created_utc": "2026-11-27T18:16:25Z",
+  "checked_master": "verification_inputs/curve_checked/BR_BBA_R01_curve_checked.FCStd",
+  "checked_master_sha256": "2114a7acc4cb50824702006d95ecee008730b0c79a5f2162e92ecd7ce922137b",
+  "final_master": "BR_BBA_R01.FCStd",
+  "final_master_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "checked_manifest": "verification_inputs/curve_checked/component_manifest.json",
+  "final_manifest": "records/component_manifest.json",
+  "checked_manifest_sha256": "f64e83c9255e13f146990bbebe857db628135f7853c86d76ac83a0aa80499fb8",
+  "final_manifest_sha256": "f64e83c9255e13f146990bbebe857db628135f7853c86d76ac83a0aa80499fb8",
+  "measured_checkpoint": {
+    "file": "verification_inputs/curve_checked/curve_assessment_checkpoint.json",
+    "sha256": "a85d2513ba8a634424fa45e4719dec21cab5ca8afac8e49b5b00986c3d4bd355",
+    "yaw_states": 35,
+    "coupling_states": 10,
+    "service_probes": 2
+  },
+  "executed_sweep_source": {
+    "file": "verification_inputs/curve_checked/curve_assessment_executed.py",
+    "sha256": "854740e35a7da16970afca87c9c01137b49621829200160c90d256815ecd15e5"
+  },
+  "verification_sources": [
+    {
+      "file": "source/verify_curve_amendment.py",
+      "sha256": "738a4012e3a869463866da581860ce5cd109d995c7c3afc08e92a8e6e2d486f4"
+    },
+    {
+      "file": "source/compare_curve_scope.py",
+      "sha256": "6d27a39de0737a2c29f5549781f669c3fc7864aa24c995a27fbd568ee4964004"
+    }
+  ],
+  "method": "Complete moving/buffer native equivalence, fixed-body scoped equivalence, explicit headstock-removal subset proofs and fresh complete relocated-hose separation from analytically bounded continuous motion. This is not blanket fixed-geometry equivalence or a new 35-state sweep.",
+  "native_read_method": "Saved BREP members extracted one component at a time, with recorded unit-scale LinkTransform=true placement chains applied. BREP/object placement agreement and manifest targets checked. No full FreeCAD document opened, recomputed or saved; final native recompute has its own report.",
+  "envelopes_mm": [
+    [
+      -120,
+      -38,
+      -32,
+      32,
+      -5.2,
+      15.8
+    ],
+    [
+      38,
+      120,
+      -32,
+      32,
+      -5.2,
+      15.8
+    ]
+  ],
+  "compared_parameters": {
+    "BogieCentres": 146.010498687664,
+    "WheelDiameter": 12.5,
+    "BogieWheelbase": 26.246719160105,
+    "PivotSeatZ": 14.8,
+    "BogieYawA": 0.0,
+    "BogieYawB": 0.0,
+    "CouplingYawA": 0.0,
+    "CouplingYawB": 0.0,
+    "FrameLength": 200.0,
+    "BufferProjection": 8.13648293963255,
+    "BufferSpacing": 22.6640419947507,
+    "BufferHeadDiameter": 6.1,
+    "CouplingTop": 8.5,
+    "CouplingFaceOffset": 0.0
+  },
+  "changed_parameters": {},
+  "saved_parameter_cell_contents_unchanged": true,
+  "coupling_pivots_mm": {
+    "A": [
+      -98.2,
+      0.0
+    ],
+    "B": [
+      98.2,
+      0.0
+    ]
+  },
+  "compared_instances": 125,
+  "comparisons": [
+    {
+      "instance": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+      "part": "FBT6_A_DapolWheelsetReference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+      "part": "FBT6_B_DapolWheelsetReference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_Bolster",
+      "part": "FBT6_Bolster",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+      "part": "FBT6_BrakeActuatorAndTransom",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+      "part": "FBT6_HandbrakeCrossShaft",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+      "part": "FBT6_LA_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+      "part": "FBT6_LA_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_MU23Reference",
+      "part": "FBT6_LA_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+      "part": "FBT6_LB_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+      "part": "FBT6_LB_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_MU23Reference",
+      "part": "FBT6_LB_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_BearingCarrier",
+      "part": "FBT6_L_BearingCarrier",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+      "part": "FBT6_L_CarrierScrew_B",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+      "part": "FBT6_L_CarrierScrew_F",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_Handwheel",
+      "part": "FBT6_L_Handwheel",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_Sideframe",
+      "part": "FBT6_L_Sideframe",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+      "part": "FBT6_RA_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+      "part": "FBT6_RA_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_MU23Reference",
+      "part": "FBT6_RA_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+      "part": "FBT6_RB_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+      "part": "FBT6_RB_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_MU23Reference",
+      "part": "FBT6_RB_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_BearingCarrier",
+      "part": "FBT6_R_BearingCarrier",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+      "part": "FBT6_R_CarrierScrew_B",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+      "part": "FBT6_R_CarrierScrew_F",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_Handwheel",
+      "part": "FBT6_R_Handwheel",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_Sideframe",
+      "part": "FBT6_R_Sideframe",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+      "part": "FBT6_A_DapolWheelsetReference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+      "part": "FBT6_B_DapolWheelsetReference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_Bolster",
+      "part": "FBT6_Bolster",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+      "part": "FBT6_BrakeActuatorAndTransom",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+      "part": "FBT6_HandbrakeCrossShaft",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+      "part": "FBT6_LA_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+      "part": "FBT6_LA_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_MU23Reference",
+      "part": "FBT6_LA_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+      "part": "FBT6_LB_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+      "part": "FBT6_LB_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_MU23Reference",
+      "part": "FBT6_LB_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_BearingCarrier",
+      "part": "FBT6_L_BearingCarrier",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+      "part": "FBT6_L_CarrierScrew_B",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+      "part": "FBT6_L_CarrierScrew_F",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_Handwheel",
+      "part": "FBT6_L_Handwheel",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_Sideframe",
+      "part": "FBT6_L_Sideframe",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+      "part": "FBT6_RA_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+      "part": "FBT6_RA_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_MU23Reference",
+      "part": "FBT6_RA_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+      "part": "FBT6_RB_AxleboxAndCoils",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+      "part": "FBT6_RB_DiscAndCalliper",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_MU23Reference",
+      "part": "FBT6_RB_MU23Reference",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_BearingCarrier",
+      "part": "FBT6_R_BearingCarrier",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+      "part": "FBT6_R_CarrierScrew_B",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+      "part": "FBT6_R_CarrierScrew_F",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_Handwheel",
+      "part": "FBT6_R_Handwheel",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_Sideframe",
+      "part": "FBT6_R_Sideframe",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BC01_Buffer_AL",
+      "part": "BC01_Buffer_AL",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BC01_Buffer_AR",
+      "part": "BC01_Buffer_AR",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BC01_Buffer_BL",
+      "part": "BC01_Buffer_BL",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BC01_Buffer_BR",
+      "part": "BC01_Buffer_BR",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK01_Air_Reservoir",
+      "part": "BK01_Air_Reservoir",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK02_Distributor",
+      "part": "BK02_Distributor",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK03_Main_Air_Pipe",
+      "part": "BK03_Main_Air_Pipe",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK04_Reservoir_Pipe",
+      "part": "BK04_Reservoir_Pipe",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK05_End_Cock_A",
+      "part": "BK05_End_Cock_A",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK05_End_Cock_B",
+      "part": "BK05_End_Cock_B",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_BK06_Hung_Air_Hose_A",
+      "part": "BK06_Hung_Air_Hose_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Fresh continuous-angle conservative envelope exclusion for the complete relocated hose.",
+      "old_bounds_mm": [
+        -101.48,
+        -100.52,
+        6.4,
+        9.3,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "final_bounds_mm": [
+        -101.48,
+        -100.52,
+        6.1,
+        9.0,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "minimum_clearance_lower_bound_mm": 2.5927657688169354,
+      "comparisons": [
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 2.5927657688169354
+        },
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 196.042707364041
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.790064791167183
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.80056347883124
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 10.147578601909785
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.62038111910366
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 3.6101201752381007
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 150.35502137658926
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.24853380772091
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.10336796843387
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.432931212329166
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.02709874275072
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.5223737851767
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 158.12999595510038
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.563142356995257
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 181.00870644341268
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.381851116756408
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.98683670515328
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 11.853226901754159
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 184.06517204366455
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.620964107729455
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 190.40427120279966
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 28.742620938638282
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 167.37274914579282
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.802251725507702
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 175.2877527819274
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 15.734421838717568
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.1580772895738
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.40922793722143
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 149.50051056547795
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 38.44668586769358
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.11641433968316
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.17566970932808
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.39234980442043
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 40.663625803567214
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 157.35149726565058
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.45541038520322
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.16372060458522
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.32969977089388
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.4434298999932
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.64945080663809
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 183.39679831023716
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.147866641958682
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.4953799030889
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 31.832086243845414
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.81275041317173
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 24.89733184629937
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 174.75311962630232
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.04352352778522
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.14817025066858
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 5.5826819398360925
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 191.72872454778508
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 32.10742079336231
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 152.0668393854536
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 6.056340697789551
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 178.11791948102635
+        },
+        {
+          "moving": "DriverApproachA",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 26.41863382492963
+        },
+        {
+          "moving": "DriverApproachB",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 172.08679023469725
+        }
+      ]
+    },
+    {
+      "instance": "Inst_Asm_BK06_Hung_Air_Hose_B",
+      "part": "BK06_Hung_Air_Hose_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Fresh continuous-angle conservative envelope exclusion for the complete relocated hose.",
+      "old_bounds_mm": [
+        100.52,
+        101.48,
+        6.4,
+        9.3,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "final_bounds_mm": [
+        100.52,
+        101.48,
+        6.1,
+        9.0,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "minimum_clearance_lower_bound_mm": 2.5927657688169354,
+      "comparisons": [
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 196.042707364041
+        },
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 2.5927657688169354
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.80056347883124
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.790064791167183
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.1580772895738
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 15.73442183871757
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 149.50051056547795
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.409227937221434
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.11641433968316
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 38.44668586769358
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.39234980442043
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.17566970932808
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 157.35149726565058
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 40.663625803567214
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.16372060458522
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.455410385203223
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.4434298999932
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.329699770893882
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 183.39679831023716
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.649450806638093
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.4953799030889
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.14786664195869
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.81275041317173
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 31.832086243845414
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 174.75311962630232
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 24.89733184629937
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.62038111910368
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 10.147578601909771
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 150.35502137658926
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 3.610120175238115
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.10336796843387
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.24853380772091
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.02709874275072
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.432931212329166
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 158.12999595510038
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.5223737851767
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 181.0087064434127
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.563142356995257
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.98683670515328
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.381851116756408
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 184.06517204366455
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 11.853226901754159
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 190.40427120279972
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.620964107729452
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 167.37274914579282
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 28.742620938638282
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 175.2877527819274
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.802251725507702
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.14817025066858
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.04352352778522
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 191.72872454778508
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 5.5826819398360925
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 152.0668393854536
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 32.10742079336231
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 178.11791948102635
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 6.056340697789551
+        },
+        {
+          "moving": "DriverApproachA",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 172.08679023469725
+        },
+        {
+          "moving": "DriverApproachB",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 26.41863382492963
+        }
+      ]
+    },
+    {
+      "instance": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+      "part": "CP01_NEM_Swing_Arm_A",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+      "part": "CP01_NEM_Swing_Arm_B",
+      "status": "PASS",
+      "comparison": "complete moving solid or buffer",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_CP02_Coupling_Hanger_A",
+      "part": "CP02_Coupling_Hanger_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_CP02_Coupling_Hanger_B",
+      "part": "CP02_Coupling_Hanger_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_CP03_Cosmetic_Drawhook_A",
+      "part": "CP03_Cosmetic_Drawhook_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_CP03_Cosmetic_Drawhook_B",
+      "part": "CP03_Cosmetic_Drawhook_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_Deck_Comb_01",
+      "part": "Deck_Comb_01",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_Deck_Comb_02",
+      "part": "Deck_Comb_02",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_Deck_Comb_03",
+      "part": "Deck_Comb_03",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_Deck_Comb_04",
+      "part": "Deck_Comb_04",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_EN01_End_Frame_A",
+      "part": "EN01_End_Frame_A",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Both complete solids remain outside conservative end/swept envelopes."
+    },
+    {
+      "instance": "Inst_Asm_EN01_End_Frame_B",
+      "part": "EN01_End_Frame_B",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Both complete solids remain outside conservative end/swept envelopes."
+    },
+    {
+      "instance": "Inst_Asm_EN02_Handrail_A",
+      "part": "EN02_Handrail_A",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Both complete solids remain outside conservative end/swept envelopes."
+    },
+    {
+      "instance": "Inst_Asm_EN02_Handrail_B",
+      "part": "EN02_Handrail_B",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Both complete solids remain outside conservative end/swept envelopes."
+    },
+    {
+      "instance": "Inst_Asm_EN03_Access_Step_A",
+      "part": "EN03_Access_Step_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 0.0,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Exact native common-volume material equivalence within the stated tolerance."
+    },
+    {
+      "instance": "Inst_Asm_EN03_Access_Step_B",
+      "part": "EN03_Access_Step_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 0.0,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Exact native common-volume material equivalence within the stated tolerance."
+    },
+    {
+      "instance": "Inst_Asm_EN04_Lamp_Bracket_A",
+      "part": "EN04_Lamp_Bracket_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_EN04_Lamp_Bracket_B",
+      "part": "EN04_Lamp_Bracket_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_HW01_Pivot_Washer_A",
+      "part": "HW01_Pivot_Washer_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_HW01_Pivot_Washer_B",
+      "part": "HW01_Pivot_Washer_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_HW02_Pivot_Screw_A",
+      "part": "HW02_Pivot_Screw_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_HW02_Pivot_Screw_B",
+      "part": "HW02_Pivot_Screw_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_REF_Deck_Mesh_01",
+      "part": "REF_Deck_Mesh_01",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_REF_Deck_Mesh_02",
+      "part": "REF_Deck_Mesh_02",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_REF_Deck_Mesh_03",
+      "part": "REF_Deck_Mesh_03",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_REF_Deck_Mesh_04",
+      "part": "REF_Deck_Mesh_04",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L01",
+      "part": "SF01_Stake_Socket_L01",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L02",
+      "part": "SF01_Stake_Socket_L02",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L03",
+      "part": "SF01_Stake_Socket_L03",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L04",
+      "part": "SF01_Stake_Socket_L04",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L05",
+      "part": "SF01_Stake_Socket_L05",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L06",
+      "part": "SF01_Stake_Socket_L06",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L07",
+      "part": "SF01_Stake_Socket_L07",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L08",
+      "part": "SF01_Stake_Socket_L08",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L09",
+      "part": "SF01_Stake_Socket_L09",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_L10",
+      "part": "SF01_Stake_Socket_L10",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R01",
+      "part": "SF01_Stake_Socket_R01",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R02",
+      "part": "SF01_Stake_Socket_R02",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R03",
+      "part": "SF01_Stake_Socket_R03",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R04",
+      "part": "SF01_Stake_Socket_R04",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R05",
+      "part": "SF01_Stake_Socket_R05",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R06",
+      "part": "SF01_Stake_Socket_R06",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R07",
+      "part": "SF01_Stake_Socket_R07",
+      "status": "PASS",
+      "comparison": "outside end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R08",
+      "part": "SF01_Stake_Socket_R08",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R09",
+      "part": "SF01_Stake_Socket_R09",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF01_Stake_Socket_R10",
+      "part": "SF01_Stake_Socket_R10",
+      "status": "PASS",
+      "comparison": "outside swept height",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF02_Lifting_Lug_1_55",
+      "part": "SF02_Lifting_Lug_1_55",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF02_Lifting_Lug_1__55",
+      "part": "SF02_Lifting_Lug_1_-55",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF02_Lifting_Lug__1_55",
+      "part": "SF02_Lifting_Lug_-1_55",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_SF02_Lifting_Lug__1__55",
+      "part": "SF02_Lifting_Lug_-1_-55",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF01_Open_Structural_Core",
+      "part": "UF01_Open_Structural_Core",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF02_Solebar_LA",
+      "part": "UF02_Solebar_LA",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF02_Solebar_LB",
+      "part": "UF02_Solebar_LB",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF02_Solebar_RA",
+      "part": "UF02_Solebar_RA",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF02_Solebar_RB",
+      "part": "UF02_Solebar_RB",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF03_Headstock_A",
+      "part": "UF03_Headstock_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 1.6898823531075635,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Revised fixed headstock is a subset of the measured predecessor; only material was removed within sweep scope."
+    },
+    {
+      "instance": "Inst_Asm_UF03_Headstock_B",
+      "part": "UF03_Headstock_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 1.689882353107592,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Revised fixed headstock is a subset of the measured predecessor; only material was removed within sweep scope."
+    },
+    {
+      "instance": "Inst_Asm_UF04_Pivot_Bush_A",
+      "part": "UF04_Pivot_Bush_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    },
+    {
+      "instance": "Inst_Asm_UF04_Pivot_Bush_B",
+      "part": "UF04_Pivot_Bush_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Complete assembled native BRep bytes identical."
+    }
+  ],
+  "removed_fixed_material": [
+    {
+      "instance": "Inst_Asm_UF03_Headstock_A",
+      "part": "UF03_Headstock_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 1.6898823531075635,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Revised fixed headstock is a subset of the measured predecessor; only material was removed within sweep scope."
+    },
+    {
+      "instance": "Inst_Asm_UF03_Headstock_B",
+      "part": "UF03_Headstock_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "checked_only_volume_mm3": 1.689882353107592,
+      "final_only_volume_mm3": 0.0,
+      "volume_tolerance_mm3": 1e-06,
+      "proof": "Revised fixed headstock is a subset of the measured predecessor; only material was removed within sweep scope."
+    }
+  ],
+  "relocated_hose_checks": [
+    {
+      "instance": "Inst_Asm_BK06_Hung_Air_Hose_A",
+      "part": "BK06_Hung_Air_Hose_A",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Fresh continuous-angle conservative envelope exclusion for the complete relocated hose.",
+      "old_bounds_mm": [
+        -101.48,
+        -100.52,
+        6.4,
+        9.3,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "final_bounds_mm": [
+        -101.48,
+        -100.52,
+        6.1,
+        9.0,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "minimum_clearance_lower_bound_mm": 2.5927657688169354,
+      "comparisons": [
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 2.5927657688169354
+        },
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 196.042707364041
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.790064791167183
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.80056347883124
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 10.147578601909785
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.62038111910366
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 3.6101201752381007
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 150.35502137658926
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.24853380772091
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.10336796843387
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.432931212329166
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.02709874275072
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.5223737851767
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 158.12999595510038
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.563142356995257
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 181.00870644341268
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.381851116756408
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.98683670515328
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 11.853226901754159
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 184.06517204366455
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.620964107729455
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 190.40427120279966
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 28.742620938638282
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 167.37274914579282
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.802251725507702
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 175.2877527819274
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 15.734421838717568
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.1580772895738
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.40922793722143
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 149.50051056547795
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 38.44668586769358
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.11641433968316
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.17566970932808
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.39234980442043
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 40.663625803567214
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 157.35149726565058
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.45541038520322
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.16372060458522
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.32969977089388
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.4434298999932
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.64945080663809
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 183.39679831023716
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.147866641958682
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.4953799030889
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 31.832086243845414
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.81275041317173
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 24.89733184629937
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 174.75311962630232
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.04352352778522
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.14817025066858
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 5.5826819398360925
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 191.72872454778508
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 32.10742079336231
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 152.0668393854536
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 6.056340697789551
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 178.11791948102635
+        },
+        {
+          "moving": "DriverApproachA",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 26.41863382492963
+        },
+        {
+          "moving": "DriverApproachB",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 172.08679023469725
+        }
+      ]
+    },
+    {
+      "instance": "Inst_Asm_BK06_Hung_Air_Hose_B",
+      "part": "BK06_Hung_Air_Hose_B",
+      "status": "PASS",
+      "comparison": "native clipping to conservative end envelopes",
+      "proof": "Fresh continuous-angle conservative envelope exclusion for the complete relocated hose.",
+      "old_bounds_mm": [
+        100.52,
+        101.48,
+        6.4,
+        9.3,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "final_bounds_mm": [
+        100.52,
+        101.48,
+        6.1,
+        9.0,
+        11.280236220472442,
+        16.760236220472443
+      ],
+      "minimum_clearance_lower_bound_mm": 2.5927657688169354,
+      "comparisons": [
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 196.042707364041
+        },
+        {
+          "moving": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+          "envelope_kind": "coupling arm +/-15 degrees",
+          "lower_bound_clearance_mm": 2.5927657688169354
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.80056347883124
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_Bolster",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.790064791167183
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.1580772895738
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 15.73442183871757
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 149.50051056547795
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.409227937221434
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.11641433968316
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 38.44668586769358
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 154.39234980442043
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.17566970932808
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 157.35149726565058
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 40.663625803567214
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.16372060458522
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.455410385203223
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.4434298999932
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 16.329699770893882
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 183.39679831023716
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_LB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.649450806638093
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.4953799030889
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 19.14786664195869
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 166.81275041317173
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 31.832086243845414
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 174.75311962630232
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 24.89733184629937
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 156.62038111910368
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_BearingCarrier",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 10.147578601909771
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 150.35502137658926
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Sideframe",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 3.610120175238115
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.10336796843387
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.24853380772091
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 155.02709874275072
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 34.432931212329166
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 158.12999595510038
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RA_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 37.5223737851767
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 181.0087064434127
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.563142356995257
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 180.98683670515328
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 8.381851116756408
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 184.06517204366455
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_RB_MU23Reference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 11.853226901754159
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 190.40427120279972
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_Handwheel",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.620964107729452
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 167.37274914579282
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 28.742620938638282
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 175.2877527819274
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 20.802251725507702
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 189.14817025066858
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 4.04352352778522
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 191.72872454778508
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 5.5826819398360925
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 152.0668393854536
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 32.10742079336231
+        },
+        {
+          "moving": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 178.11791948102635
+        },
+        {
+          "moving": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+          "envelope_kind": "bogie +/-7 degrees",
+          "lower_bound_clearance_mm": 6.056340697789551
+        },
+        {
+          "moving": "DriverApproachA",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 172.08679023469725
+        },
+        {
+          "moving": "DriverApproachB",
+          "envelope_kind": "screwdriver approach",
+          "lower_bound_clearance_mm": 26.41863382492963
+        }
+      ]
+    }
+  ],
+  "continuous_motion_envelopes": [
+    {
+      "instance": "Inst_Asm_CP01_NEM_Swing_Arm_A",
+      "part": "CP01_NEM_Swing_Arm_A",
+      "kind": "coupling arm +/-15 degrees",
+      "pivot_mm": [
+        -98.2,
+        0.0
+      ],
+      "swept_box_mm": [
+        -108.37711615388213,
+        -95.50556128293852,
+        -4.696787843949133,
+        4.696787843949133,
+        6.15,
+        9.100000000000001
+      ]
+    },
+    {
+      "instance": "Inst_Asm_CP01_NEM_Swing_Arm_B",
+      "part": "CP01_NEM_Swing_Arm_B",
+      "kind": "coupling arm +/-15 degrees",
+      "pivot_mm": [
+        98.2,
+        0.0
+      ],
+      "swept_box_mm": [
+        95.50556128293852,
+        108.37711615388213,
+        -4.696787843949133,
+        4.696787843949133,
+        6.15,
+        9.100000000000001
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_Bolster",
+      "part": "FBT6_Bolster",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -79.72993520883281,
+        -66.28056347883123,
+        -11.774611352770606,
+        11.774611352770606,
+        11.6,
+        14.8
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_Bolster",
+      "part": "FBT6_Bolster",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        66.28056347883123,
+        79.72993520883281,
+        -11.774611352770604,
+        11.774611352770606,
+        11.6,
+        14.8
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_BearingCarrier",
+      "part": "FBT6_L_BearingCarrier",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -90.37242139809021,
+        -55.638077289573815,
+        5.9249190898224064,
+        16.25848739936114,
+        4.0,
+        11.6
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_BearingCarrier",
+      "part": "FBT6_L_BearingCarrier",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        55.63807728957382,
+        90.37242139809022,
+        -16.258487399361137,
+        -5.9249190898224064,
+        4.0,
+        11.6
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_Sideframe",
+      "part": "FBT6_L_Sideframe",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -97.03290840798759,
+        -48.97759027967646,
+        9.934430258808845,
+        17.95611660231231,
+        5.653787308916785,
+        13.050000000000004
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_Sideframe",
+      "part": "FBT6_L_Sideframe",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        48.97759027967646,
+        97.03290840798758,
+        -17.956116602312306,
+        -9.934430258808847,
+        5.653787308916785,
+        13.050000000000004
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_AxleboxAndCoils",
+      "part": "FBT6_LA_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -66.3891035347783,
+        -53.57031505731298,
+        11.555482987765137,
+        18.3697833849661,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_AxleboxAndCoils",
+      "part": "FBT6_LA_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        53.57031505731298,
+        66.3891035347783,
+        -18.369783384966105,
+        -11.55548298776514,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_DiscAndCalliper",
+      "part": "FBT6_LA_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -66.08706878767083,
+        -53.872349804420445,
+        7.914409244205087,
+        14.715643013217047,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_DiscAndCalliper",
+      "part": "FBT6_LA_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        53.872349804420445,
+        66.08706878767083,
+        -14.715643013217049,
+        -7.914409244205091,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LA_MU23Reference",
+      "part": "FBT6_LA_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -63.16860586400943,
+        -56.79081272808185,
+        9.582514205894764,
+        15.628158045794809,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LA_MU23Reference",
+      "part": "FBT6_LA_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        56.79081272808185,
+        63.16860586400943,
+        -15.628158045794809,
+        -9.582514205894768,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_AxleboxAndCoils",
+      "part": "FBT6_LB_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -92.44018363035106,
+        -79.62139515288574,
+        11.555482987765139,
+        18.36978338496611,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_AxleboxAndCoils",
+      "part": "FBT6_LB_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        79.62139515288574,
+        92.44018363035106,
+        -18.369783384966105,
+        -11.555482987765137,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_DiscAndCalliper",
+      "part": "FBT6_LB_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -92.13814888324359,
+        -79.92342989999321,
+        7.914409244205088,
+        14.71564301321705,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_DiscAndCalliper",
+      "part": "FBT6_LB_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        79.92342989999321,
+        92.13814888324359,
+        -14.71564301321705,
+        -7.914409244205088,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_LB_MU23Reference",
+      "part": "FBT6_LB_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -89.2196859595822,
+        -82.8418928236546,
+        9.582514205894764,
+        15.628158045794816,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_LB_MU23Reference",
+      "part": "FBT6_LB_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        82.8418928236546,
+        89.2196859595822,
+        -15.628158045794812,
+        -9.582514205894764,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_Handwheel",
+      "part": "FBT6_L_Handwheel",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -98.21523161212689,
+        -88.933048676058,
+        12.883360518321544,
+        19.22550748727523,
+        5.0,
+        10.3
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_Handwheel",
+      "part": "FBT6_L_Handwheel",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        88.933048676058,
+        98.21523161212689,
+        -19.225507487275227,
+        -12.88336051832154,
+        5.0,
+        10.3
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_CarrierScrew_B",
+      "part": "FBT6_L_CarrierScrew_B",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -71.77737906136171,
+        -66.29275041317175,
+        7.580038604235176,
+        11.675356737606469,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_CarrierScrew_B",
+      "part": "FBT6_L_CarrierScrew_B",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        66.29275041317175,
+        71.77737906136171,
+        -11.675356737606469,
+        -7.580038604235176,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_L_CarrierScrew_F",
+      "part": "FBT6_L_CarrierScrew_F",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -79.7177482744923,
+        -74.23311962630233,
+        7.580038604235172,
+        11.675356737606473,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_L_CarrierScrew_F",
+      "part": "FBT6_L_CarrierScrew_F",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        74.23311962630233,
+        79.7177482744923,
+        -11.675356737606473,
+        -7.580038604235172,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_BearingCarrier",
+      "part": "FBT6_R_BearingCarrier",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -90.37242139809022,
+        -55.63807728957383,
+        -16.258487399361147,
+        -5.924919089822406,
+        4.0,
+        11.6
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_BearingCarrier",
+      "part": "FBT6_R_BearingCarrier",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        55.63807728957382,
+        90.37242139809022,
+        5.9249190898224064,
+        16.258487399361144,
+        4.0,
+        11.6
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_Sideframe",
+      "part": "FBT6_R_Sideframe",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -97.03290840798759,
+        -48.97759027967646,
+        -17.95611660231231,
+        -9.934430258808845,
+        5.653787308916785,
+        13.050000000000004
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_Sideframe",
+      "part": "FBT6_R_Sideframe",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        48.97759027967646,
+        97.03290840798758,
+        9.934430258808847,
+        17.956116602312306,
+        5.653787308916785,
+        13.050000000000004
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_AxleboxAndCoils",
+      "part": "FBT6_RA_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -66.3891035347783,
+        -53.57031505731299,
+        -18.369783384966105,
+        -11.555482987765142,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_AxleboxAndCoils",
+      "part": "FBT6_RA_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        53.57031505731298,
+        66.3891035347783,
+        11.55548298776514,
+        18.369783384966105,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_DiscAndCalliper",
+      "part": "FBT6_RA_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -66.08706878767083,
+        -53.872349804420445,
+        -14.715643013217049,
+        -7.914409244205091,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_DiscAndCalliper",
+      "part": "FBT6_RA_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        53.872349804420445,
+        66.08706878767083,
+        7.914409244205091,
+        14.715643013217049,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RA_MU23Reference",
+      "part": "FBT6_RA_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -63.16860586400943,
+        -56.79081272808185,
+        -15.628158045794812,
+        -9.582514205894768,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RA_MU23Reference",
+      "part": "FBT6_RA_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        56.79081272808185,
+        63.16860586400943,
+        9.582514205894768,
+        15.628158045794809,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_AxleboxAndCoils",
+      "part": "FBT6_RB_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -92.44018363035106,
+        -79.62139515288575,
+        -18.369783384966105,
+        -11.555482987765131,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_AxleboxAndCoils",
+      "part": "FBT6_RB_AxleboxAndCoils",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        79.62139515288574,
+        92.44018363035106,
+        11.555482987765137,
+        18.369783384966105,
+        3.95,
+        10.05
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_DiscAndCalliper",
+      "part": "FBT6_RB_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -92.13814888324359,
+        -79.92342989999321,
+        -14.71564301321705,
+        -7.914409244205085,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_DiscAndCalliper",
+      "part": "FBT6_RB_DiscAndCalliper",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        79.92342989999321,
+        92.13814888324359,
+        7.914409244205088,
+        14.71564301321705,
+        1.6500000000000004,
+        11.649999999999999
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_RB_MU23Reference",
+      "part": "FBT6_RB_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -89.2196859595822,
+        -82.8418928236546,
+        -15.628158045794812,
+        -9.58251420589476,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_RB_MU23Reference",
+      "part": "FBT6_RB_MU23Reference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        82.8418928236546,
+        89.2196859595822,
+        9.582514205894764,
+        15.628158045794812,
+        4.75,
+        7.75
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_Handwheel",
+      "part": "FBT6_R_Handwheel",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -98.2152316121269,
+        -88.93304867605801,
+        -19.225507487275223,
+        -12.883360518321535,
+        5.0,
+        10.3
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_Handwheel",
+      "part": "FBT6_R_Handwheel",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        88.933048676058,
+        98.21523161212689,
+        12.88336051832154,
+        19.225507487275227,
+        5.0,
+        10.3
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_CarrierScrew_B",
+      "part": "FBT6_R_CarrierScrew_B",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -71.77737906136171,
+        -66.29275041317175,
+        -11.675356737606469,
+        -7.580038604235176,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_CarrierScrew_B",
+      "part": "FBT6_R_CarrierScrew_B",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        66.29275041317175,
+        71.77737906136171,
+        7.580038604235176,
+        11.675356737606469,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_R_CarrierScrew_F",
+      "part": "FBT6_R_CarrierScrew_F",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -79.7177482744923,
+        -74.23311962630233,
+        -11.675356737606473,
+        -7.580038604235172,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_R_CarrierScrew_F",
+      "part": "FBT6_R_CarrierScrew_F",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        74.23311962630233,
+        79.7177482744923,
+        7.580038604235172,
+        11.675356737606473,
+        9.299999999999999,
+        13.5
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_BrakeActuatorAndTransom",
+      "part": "FBT6_BrakeActuatorAndTransom",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -96.63764908777107,
+        -88.62479341304072,
+        -17.125518877977697,
+        17.125518877977704,
+        5.699999899999999,
+        10.15
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_BrakeActuatorAndTransom",
+      "part": "FBT6_BrakeActuatorAndTransom",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        88.62479341304072,
+        96.63764908777107,
+        -17.1255188779777,
+        17.1255188779777,
+        5.699999899999999,
+        10.15
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_HandbrakeCrossShaft",
+      "part": "FBT6_HandbrakeCrossShaft",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -95.96676910300828,
+        -91.1815111851766,
+        -18.827233195658476,
+        18.827233195658483,
+        7.25,
+        8.050000000000008
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_HandbrakeCrossShaft",
+      "part": "FBT6_HandbrakeCrossShaft",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        91.1815111851766,
+        95.96676910300828,
+        -18.82723319565848,
+        18.82723319565848,
+        7.25,
+        8.050000000000008
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_A_DapolWheelsetReference",
+      "part": "FBT6_A_DapolWheelsetReference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -68.41257920663769,
+        -51.54683938545361,
+        -15.343333656123352,
+        15.343333656123349,
+        -0.6500000000000004,
+        13.15
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_A_DapolWheelsetReference",
+      "part": "FBT6_A_DapolWheelsetReference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        51.54683938545361,
+        68.41257920663769,
+        -15.34333365612335,
+        15.34333365612335,
+        -0.6500000000000004,
+        13.15
+      ]
+    },
+    {
+      "instance": "Inst_AsmA_FBT6_B_DapolWheelsetReference",
+      "part": "FBT6_B_DapolWheelsetReference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        -73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        -94.46365930221044,
+        -77.59791948102635,
+        -15.343333656123352,
+        15.343333656123356,
+        -0.6500000000000004,
+        13.15
+      ]
+    },
+    {
+      "instance": "Inst_AsmB_FBT6_B_DapolWheelsetReference",
+      "part": "FBT6_B_DapolWheelsetReference",
+      "kind": "bogie +/-7 degrees",
+      "pivot_mm": [
+        73.005249343832,
+        0.0
+      ],
+      "swept_box_mm": [
+        77.59791948102635,
+        94.46365930221044,
+        -15.343333656123356,
+        15.343333656123356,
+        -0.6500000000000004,
+        13.15
+      ]
+    },
+    {
+      "instance": "DriverApproachA",
+      "part": "service tool",
+      "kind": "screwdriver approach",
+      "swept_box_mm": [
+        -74.505249343832,
+        -71.505249343832,
+        -1.5,
+        1.5,
+        -5,
+        11.15
+      ]
+    },
+    {
+      "instance": "DriverApproachB",
+      "part": "service tool",
+      "kind": "screwdriver approach",
+      "swept_box_mm": [
+        71.505249343832,
+        74.505249343832,
+        -1.5,
+        1.5,
+        -5,
+        11.15
+      ]
+    }
+  ],
+  "different_outside_scope": [
+    "Inst_Asm_EN01_End_Frame_A",
+    "Inst_Asm_EN01_End_Frame_B",
+    "Inst_Asm_EN02_Handrail_A",
+    "Inst_Asm_EN02_Handrail_B"
+  ],
+  "retained_measured_minimum_mm": 0.22802182352482375,
+  "limiting_pair_identity": [
+    {
+      "angle_deg": -7.0,
+      "end": "A",
+      "pair": {
+        "moving": "FBT6_BrakeActuatorAndTransom",
+        "fixed": "CP02_Coupling_Hanger_A",
+        "clearance_mm": 0.22802182352482375
+      },
+      "unchanged_pair": "PASS"
+    },
+    {
+      "angle_deg": -7.0,
+      "end": "B",
+      "pair": {
+        "moving": "FBT6_BrakeActuatorAndTransom",
+        "fixed": "CP02_Coupling_Hanger_B",
+        "clearance_mm": 0.2280218235248242
+      },
+      "unchanged_pair": "PASS"
+    },
+    {
+      "angle_deg": 7.0,
+      "end": "A",
+      "pair": {
+        "moving": "FBT6_BrakeActuatorAndTransom",
+        "fixed": "CP02_Coupling_Hanger_A",
+        "clearance_mm": 0.22802182352482414
+      },
+      "unchanged_pair": "PASS"
+    },
+    {
+      "angle_deg": 7.0,
+      "end": "B",
+      "pair": {
+        "moving": "FBT6_BrakeActuatorAndTransom",
+        "fixed": "CP02_Coupling_Hanger_B",
+        "clearance_mm": 0.2280218235248383
+      },
+      "unchanged_pair": "PASS"
+    }
+  ],
+  "source_files_preserved": true,
+  "failures": [],
+  "physical_running": "NOT RUN",
+  "seconds": 23.457186698913574,
+  "scope": "Transfers only the specified finite yaw/coupling/interface/service checks to the corrected final master. Final native validity, static assembly contacts, exports, physical fits and running require their separate checks."
+}

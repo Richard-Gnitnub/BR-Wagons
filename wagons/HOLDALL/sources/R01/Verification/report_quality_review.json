@@ -1,0 +1,109 @@
+{
+  "revision": "R01",
+  "status": "PASS",
+  "reviewed_utc": "2026-11-26T01:23:31.208907+00:00",
+  "scope": "Document rendering, layout, readability and record association only. This review adds no prototype-fidelity, native-geometry, printing, fit or track-running PASS.",
+  "documents": [
+    {
+      "pdf": "reports/Norsk_Hydro_Holdall_R01_Engineering_Guide.pdf",
+      "sha256": "1c4ad83425731825f535854c707611228dfead33a66c86da5b57679dead982e7",
+      "pages": 36,
+      "rendered_pages": 36,
+      "render_dpi": 120,
+      "render_exit_code": 0,
+      "render_warnings": "",
+      "fonts": [
+        "FTYHPZ+Nimbus-Sans-Bold",
+        "SDLPBP+Nimbus-Sans",
+        "TYWIOS+Nimbus-Mono-PS"
+      ],
+      "minimum_font_pt": 7.5,
+      "out_of_safe_margin_spans": 0,
+      "replacement_characters": 0,
+      "bookmark_entries": 44,
+      "html": "reports/Norsk_Hydro_Holdall_R01_Engineering_Guide.html",
+      "html_sha256": "651026ad495c6d88fd0ae662bfd451223c33f6d1cc21ee42520cd7075f877094",
+      "embedded_png_images": 11,
+      "external_image_resources": [],
+      "all_listed_fonts_embedded": true,
+      "pdf_sha_matches_generation_record": true
+    },
+    {
+      "pdf": "reports/Norsk_Hydro_Holdall_R01_Verification_Report.pdf",
+      "sha256": "01edaa5ab3f99faa8ce592b526230e4a4414545c99aaafa62026a6a3b8e66da0",
+      "pages": 14,
+      "rendered_pages": 14,
+      "render_dpi": 120,
+      "render_exit_code": 0,
+      "render_warnings": "",
+      "fonts": [
+        "FTYHPZ+Nimbus-Sans-Bold",
+        "SDLPBP+Nimbus-Sans"
+      ],
+      "minimum_font_pt": 7.5,
+      "out_of_safe_margin_spans": 0,
+      "replacement_characters": 0,
+      "bookmark_entries": 20,
+      "html": "reports/Norsk_Hydro_Holdall_R01_Verification_Report.html",
+      "html_sha256": "da540aa7e59de6c4881a65bb92483c9511ee4cf1e38cc330251b4f844c669861",
+      "embedded_png_images": 0,
+      "external_image_resources": [],
+      "all_listed_fonts_embedded": true,
+      "pdf_sha_matches_generation_record": true
+    }
+  ],
+  "source": {
+    "generator": "source/make_reports.py",
+    "sha256": "7786b3ae01a76923cc1ec4b3a399bdc4afb96332718ebdb6ed9e74ee76514298",
+    "matches_final_regeneration_source_audit": true,
+    "content_relationship": "Each PDF was generated directly from its matching self-contained HTML by WeasyPrint."
+  },
+  "record_association": {
+    "status": "PASS",
+    "changed_input_records_since_generation": [],
+    "association_check_count": 5,
+    "native_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474"
+  },
+  "manual_review": {
+    "status": "PASS",
+    "coverage": "Every final PDF page rendered with Poppler at 120 dpi and visually reviewed through contact sheets. Selected dense / critical pages were additionally inspected at their full rendered size. Final orthographic model-view composite also reviewed.",
+    "all_page_count": 50,
+    "full_resolution_pages": {
+      "engineering_guide": [
+        5,
+        21,
+        22
+      ],
+      "verification_report": [
+        9,
+        12
+      ]
+    },
+    "local_contact_sheets": [
+      "reports/review/guide_layout_1.png",
+      "reports/review/guide_layout_2.png",
+      "reports/review/guide_layout_3.png",
+      "reports/review/verification_layout_1.png",
+      "reports/review/verification_layout_2.png"
+    ],
+    "review_images_delivery_scope": "Temporary contact sheets and page rasters are local review aids excluded from the packaged delivery by package_project.py. This JSON preserves the method, document hashes and results.",
+    "findings": [
+      "No text crosses the page safe-margin check; no missing-glyph replacement characters were detected.",
+      "All 50 pages are populated, with repeated table headers, legible body / table type, clear numeric units and consistent page numbering.",
+      "The earlier single-row spill page was removed by shortening repetitive feature qualifications while preserving their meaning.",
+      "The assembly illustration now uses the actual bogie detail; the bearing coupon remains a separate supplied model view.",
+      "The 259-file export PASS, restrictive curve FAIL cases, historical NOT RUN gates and physical NOT RUN gates remain clearly separated.",
+      "One-side comparative artwork, provisional handrail radius, explicit fit meanings, source conflicts and native / mesh correction history remain visible.",
+      "All fonts listed by pdffonts are embedded; Nimbus Sans, Nimbus Sans Bold and Nimbus Mono PS supply the intended restrained report style."
+    ]
+  },
+  "acceptance_gates_unchanged": {
+    "selected_1988_prototype_acceptance": "NOT RUN",
+    "physical_printing_washing_curing": "NOT RUN",
+    "assembly_fit_and_transfers": "NOT RUN",
+    "track_running": "NOT RUN",
+    "FreeCAD_GUI_appearance": "NOT RUN"
+  },
+  "source_photographs_in_reports": false,
+  "pending_document_layout_checks": []
+}

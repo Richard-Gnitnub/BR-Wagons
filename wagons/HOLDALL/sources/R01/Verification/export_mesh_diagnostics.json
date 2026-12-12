@@ -1,0 +1,448 @@
+{
+  "native_sha256": "4f1b187e521d8399b834b418ae9448b03ccf56244f7c16c721db8490335acdb2",
+  "mesh_repair": "NOT APPLICABLE: no mesh repairs used",
+  "checks": [
+    {
+      "part": "13_Buffer_AL",
+      "native_valid": true,
+      "native_extended_check_return": null,
+      "initial_mesh_file": "exports/assembly_meshes/13_Buffer_AL.stl",
+      "initial_mesh_sha256": "231cbf069622c9c61abd6ebdcc48c5e55dd3866ae7a455eec942263300eb30a5",
+      "initial_mesh_triangles": 9114,
+      "initial_self_intersection_pairs": 60,
+      "fresh_tessellation_trials": [
+        {
+          "linear_mm": 0.005,
+          "angle_degrees": 2,
+          "triangles": 9114,
+          "solid": true,
+          "self_intersection_pairs": 60,
+          "cleaned_volume_delta_mm3": 0.0,
+          "native_two_way_difference_mm3": 0.0
+        },
+        {
+          "linear_mm": 0.005,
+          "angle_degrees": 5,
+          "triangles": 3696,
+          "solid": true,
+          "self_intersection_pairs": 0,
+          "cleaned_volume_delta_mm3": 0.0,
+          "native_two_way_difference_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "part": "13_Buffer_BL",
+      "native_valid": true,
+      "native_extended_check_return": null,
+      "initial_mesh_file": "exports/assembly_meshes/13_Buffer_BL.stl",
+      "initial_mesh_sha256": "b9f9e1d7eed55bb639bf72e3657a6d1b65c5c88a6fecc8cc3134199b7493d176",
+      "initial_mesh_triangles": 9128,
+      "initial_self_intersection_pairs": 50,
+      "fresh_tessellation_trials": [
+        {
+          "linear_mm": 0.005,
+          "angle_degrees": 2,
+          "triangles": 9128,
+          "solid": true,
+          "self_intersection_pairs": 50,
+          "cleaned_volume_delta_mm3": 0.0,
+          "native_two_way_difference_mm3": 0.0
+        },
+        {
+          "linear_mm": 0.005,
+          "angle_degrees": 5,
+          "triangles": 3704,
+          "solid": true,
+          "self_intersection_pairs": 0,
+          "cleaned_volume_delta_mm3": 0.0,
+          "native_two_way_difference_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "part": "16_Handbrake_L",
+      "native_valid": true,
+      "native_extended_check_return": null,
+      "initial_mesh_file": "exports/assembly_meshes/16_Handbrake_L.stl",
+      "initial_mesh_sha256": "b2f5e5f1888e9862e93033adce578b53ad970a4dd1d1c02aeacfc02917574d71",
+      "initial_mesh_triangles": 56048,
+      "initial_self_intersection_pairs": 3,
+      "fresh_tessellation_trials": [
+        {
+          "linear_mm": 0.01,
+          "angle_degrees": 5,
+          "triangles": 56050,
+          "solid": true,
+          "self_intersection_pairs": 0,
+          "cleaned_volume_delta_mm3": 0.0,
+          "native_two_way_difference_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "small_fitting_volume_diagnosis": {
+    "part": "Upper_Guide_A_L",
+    "native_volume_mm3": 1.4223285413235585,
+    "mesh_api_volume_mm3": 1.44921875,
+    "centred_double_precision_volume_mm3": 1.422333454266586,
+    "resolution": "Use double-precision signed tetrahedron summation after centring coordinates, without changing decoded vertices; original Mesh.Volume suffers cancellation far from datum. The0.5percent volume tolerance remains unchanged."
+  },
+  "solebar_tangency": {
+    "part": "12_Solebar_L_A",
+    "defect": "Two0.80mmbores atZ10.6/11.4 exactly tangent; four mesh faces shared edge X\u221277.433067,Y\u221217.779003..\u221217.229002,Z11.0. Native isValid alone did not detect this manufacturing defect.",
+    "resolution": "Move bores and matching pegs toZ13.4/14.6 after solebartransition revision;0.40mm material betweenbores, hangerextends15mm. Retessellate native geometry, no meshrepair."
+  },
+  "export_links": {
+    "defect": "Initial assembly STEP had35 instead59 solids; printable assembly32 instead44. Individual STEP files passed.",
+    "resolution": "Root replaces unsupported headless linked-definition assembly export with temporary evaluated Part::Feature instances using the single native solid. All original instanceplacements retained; final actual STEP files rechecked."
+  },
+  "final_chassis_corrections": [
+    {
+      "object": "SolebarLA",
+      "native_extended_check": "PASS",
+      "native_valid": true,
+      "solids": 1,
+      "triangles": 1324,
+      "solid_mesh": true,
+      "nonmanifold": false,
+      "self_intersection_pairs": 0
+    },
+    {
+      "object": "SideHandbrakeWheel",
+      "native_extended_check": "PASS",
+      "native_valid": true,
+      "solids": 1,
+      "triangles": 2866,
+      "solid_mesh": true,
+      "nonmanifold": false,
+      "self_intersection_pairs": 0
+    }
+  ],
+  "final_handbrake_native_resolution": {
+    "defect": "Outboardhanger Boolean exposed InvalidCurveOnSurface on cylindrical spoke face in extended check; torus/cylinder joins also produced mesh crossing facets.",
+    "resolution": "Native0.30\u00d70.30mm square-section annular rim and three square spokes; same5.5mmoutside diameter and0.30mmaxial wheel envelope. Unsupported circular cross-section withdrawn; this is explicit manufacturinginterpretation.",
+    "result": "Extended native BRep PASS; one solid;2866triangles;no nonmanifold edges or self-intersections. No mesh repair."
+  },
+  "historical_pending_note": "Final whole-project native regeneration and actual delivered export readback after all corrections.",
+  "diagnostic_history_scope": "Initial failed exports and display saves are retained in records/development. They are superseded by final root-level verification reports when those complete.",
+  "guide_rail_resolution": {
+    "status": "PASS: final delivered files verified",
+    "rejected_setting": {
+      "linear_mm": 0.01,
+      "angular_degrees": 5,
+      "SideL_Guide_Rail_B_volume_error_percent": 0.6146045348534853
+    },
+    "accepted_setting": {
+      "linear_mm": 0.005,
+      "angular_degrees": 4,
+      "relative": false,
+      "fresh_native_tessellation": true
+    },
+    "targeted_results": [
+      {
+        "part": "SideL_Guide_Rail_A",
+        "volume_error_percent": 0.048764908396070464,
+        "self_intersection_pairs": 0
+      },
+      {
+        "part": "SideL_Guide_Rail_B",
+        "volume_error_percent": 0.05507736626992528,
+        "self_intersection_pairs": 0
+      }
+    ],
+    "unchanged_tolerance_percent": 0.5,
+    "resolution": "Regenerate both long thin guide meshes at the documented finer angular setting. Native geometry unchanged; no mesh healing.",
+    "final_actual_mesh_files": [
+      {
+        "file": "exports/assembly_meshes/SideL_Guide_Rail_A.stl",
+        "sha256": "89333c50d4fb6d65b6abe7d23d9e09a6748cafa0e99be9ea9bfd45596b8e6381",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 2.503082072280449e-06,
+        "relative_volume_delta": 0.0004876490839605839
+      },
+      {
+        "file": "exports/resin/SideL_Guide_Rail_A.stl",
+        "sha256": "8fe72f3010d35afc21502b0af76a1b95e0ed54c05604374e3637df38113a38aa",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 5.486757430617217e-07,
+        "relative_volume_delta": 0.0004875307143548584
+      },
+      {
+        "file": "exports/3mf_parts/SideL_Guide_Rail_A.3mf",
+        "sha256": "4812e8679fc192882c0239e1c82c03c903e2864699f181c989a2c511de278baf",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 5.486757430617217e-07,
+        "relative_volume_delta": 0.0004875307993454117
+      },
+      {
+        "file": "exports/assembly_meshes/SideL_Guide_Rail_B.stl",
+        "sha256": "d415345bd4f203ef7ea274fae80cd7f4f0684cbef27c5213f3d6addfbf3a6c28",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 2.503082072280449e-06,
+        "relative_volume_delta": 0.0005507736626988905
+      },
+      {
+        "file": "exports/resin/SideL_Guide_Rail_B.stl",
+        "sha256": "d2cde604bd93a419f9f7d0ec751290ac04aa612ddfcacccf87df63c6a91cd3cd",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 5.486757430617217e-07,
+        "relative_volume_delta": 0.0005506077530550991
+      },
+      {
+        "file": "exports/3mf_parts/SideL_Guide_Rail_B.3mf",
+        "sha256": "48d3da8c00d29a81076926dc1fa3d44daf9054244230d0f0e80ad100ccae01bf",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 5.486757430617217e-07,
+        "relative_volume_delta": 0.0005506078380458939
+      }
+    ]
+  },
+  "handrail_resolution": {
+    "status": "PASS: final delivered files verified",
+    "rejected_construction": "Three intersecting straight cylinders at each sharp bend. Original native BRep was valid, but final-size OCC tessellation produced crossing facets at these joints. Finer settings and origin/scale conditioning did not give an acceptable final-size mesh.",
+    "accepted_construction": "Three tangent straight cylinders with two native 90-degree torus elbows, using live EndHandrailBendRadius=0.60 mm and wire diameter0.45 mm. The centreline bend radius is a provisional formed-wire choice.",
+    "preserved": "End points, socket locations and overall outer envelope; all other native components unchanged.",
+    "targeted_trial": {
+      "method": "Native cylinders and full-section quarter tori, exactly tangent at shared circular interfaces; no healing or mesh repair. Tests use actual assembled positions.",
+      "runtime": "['1', '0', '0', '', 'https://code.launchpad.net/~vcs-imports/freecad/trunk', '2026/08/25 11:49:11']",
+      "occ": "7.8.1",
+      "parts": [
+        {
+          "id": "L",
+          "object": "RoundedHandrailBL",
+          "native_type": "Part::MultiFuse",
+          "valid": true,
+          "solids": 1,
+          "extended_check": "None",
+          "extended_error": null,
+          "bounds_mm": [
+            127.43398950131245,
+            -16.025000100000003,
+            14.775,
+            130.55898960131245,
+            -15.574999900000002,
+            33.225
+          ],
+          "volume_mm3": 3.7033121747659243,
+          "surfaces": [
+            "Cylinder",
+            "Plane",
+            "Toroid"
+          ],
+          "mesh": [
+            {
+              "linear_mm": 0.01,
+              "angular_degrees": 5,
+              "file": "/tmp/norsk_holdall/rounded_handrail_trial/RoundedHandrailL_0.01_5deg.stl",
+              "topology": {
+                "vertices": 10944,
+                "triangles": 21884,
+                "edge_connected_components": 1,
+                "invalid_indices": 0,
+                "nonfinite_vertices": 0,
+                "degenerate_faces": 0,
+                "duplicate_faces": 0,
+                "boundary_edges": 0,
+                "nonmanifold_edges": 0,
+                "inconsistently_oriented_edges": 0,
+                "status": "PASS"
+              },
+              "native_mesh_checks": {
+                "solid": true,
+                "components": 1,
+                "invalid_points": false,
+                "invalid_neighbourhood": false,
+                "nonmanifolds": false,
+                "self_intersections": false
+              },
+              "stable_volume_mm3": 3.7020285014987624,
+              "relative_volume_delta": 0.0003466284251996881,
+              "max_bound_delta_mm": 1.5258789076710855e-06,
+              "status": "PASS"
+            },
+            {
+              "linear_mm": 0.005,
+              "angular_degrees": 5,
+              "file": "/tmp/norsk_holdall/rounded_handrail_trial/RoundedHandrailL_0.005_5deg.stl",
+              "topology": {
+                "vertices": 10944,
+                "triangles": 21884,
+                "edge_connected_components": 1,
+                "invalid_indices": 0,
+                "nonfinite_vertices": 0,
+                "degenerate_faces": 0,
+                "duplicate_faces": 0,
+                "boundary_edges": 0,
+                "nonmanifold_edges": 0,
+                "inconsistently_oriented_edges": 0,
+                "status": "PASS"
+              },
+              "native_mesh_checks": {
+                "solid": true,
+                "components": 1,
+                "invalid_points": false,
+                "invalid_neighbourhood": false,
+                "nonmanifolds": false,
+                "self_intersections": false
+              },
+              "stable_volume_mm3": 3.7020285014987624,
+              "relative_volume_delta": 0.0003466284251996881,
+              "max_bound_delta_mm": 1.5258789076710855e-06,
+              "status": "PASS"
+            }
+          ]
+        },
+        {
+          "id": "R",
+          "object": "RoundedHandrailBR",
+          "native_type": "Part::MultiFuse",
+          "valid": true,
+          "solids": 1,
+          "extended_check": "None",
+          "extended_error": null,
+          "bounds_mm": [
+            127.43398950131245,
+            15.574999900000002,
+            14.775,
+            130.55898960131245,
+            16.025000100000003,
+            33.225
+          ],
+          "volume_mm3": 3.703312174765925,
+          "surfaces": [
+            "Cylinder",
+            "Plane",
+            "Toroid"
+          ],
+          "mesh": [
+            {
+              "linear_mm": 0.01,
+              "angular_degrees": 5,
+              "file": "/tmp/norsk_holdall/rounded_handrail_trial/RoundedHandrailR_0.01_5deg.stl",
+              "topology": {
+                "vertices": 10944,
+                "triangles": 21884,
+                "edge_connected_components": 1,
+                "invalid_indices": 0,
+                "nonfinite_vertices": 0,
+                "degenerate_faces": 0,
+                "duplicate_faces": 0,
+                "boundary_edges": 0,
+                "nonmanifold_edges": 0,
+                "inconsistently_oriented_edges": 0,
+                "status": "PASS"
+              },
+              "native_mesh_checks": {
+                "solid": true,
+                "components": 1,
+                "invalid_points": false,
+                "invalid_neighbourhood": false,
+                "nonmanifolds": false,
+                "self_intersections": false
+              },
+              "stable_volume_mm3": 3.7020285017023236,
+              "relative_volume_delta": 0.00034662837023248185,
+              "max_bound_delta_mm": 1.5258789076710855e-06,
+              "status": "PASS"
+            },
+            {
+              "linear_mm": 0.005,
+              "angular_degrees": 5,
+              "file": "/tmp/norsk_holdall/rounded_handrail_trial/RoundedHandrailR_0.005_5deg.stl",
+              "topology": {
+                "vertices": 10944,
+                "triangles": 21884,
+                "edge_connected_components": 1,
+                "invalid_indices": 0,
+                "nonfinite_vertices": 0,
+                "degenerate_faces": 0,
+                "duplicate_faces": 0,
+                "boundary_edges": 0,
+                "nonmanifold_edges": 0,
+                "inconsistently_oriented_edges": 0,
+                "status": "PASS"
+              },
+              "native_mesh_checks": {
+                "solid": true,
+                "components": 1,
+                "invalid_points": false,
+                "invalid_neighbourhood": false,
+                "nonmanifolds": false,
+                "self_intersections": false
+              },
+              "stable_volume_mm3": 3.7020285017023236,
+              "relative_volume_delta": 0.00034662837023248185,
+              "max_bound_delta_mm": 1.5258789076710855e-06,
+              "status": "PASS"
+            }
+          ]
+        }
+      ],
+      "status": "PASS"
+    },
+    "source_file": "source/holdall_details.py",
+    "source_sha256": "06c04c156415242a42e92ea00e24f4e358bd61a560b32925f4041288e393ae09",
+    "accepted_export_setting": {
+      "linear_mm": 0.01,
+      "angular_degrees": 5,
+      "relative": false
+    },
+    "mesh_repair": "NONE",
+    "final_actual_mesh_files": [
+      {
+        "file": "exports/assembly_meshes/REF_EndB_Handrail_L.stl",
+        "sha256": "9099881c73d50a4e0598b18c08758c0caef7a8a5c9d7c6803c0bb79f525f18c9",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 1.5258789076710855e-06,
+        "relative_volume_delta": 0.0003452193450340375
+      },
+      {
+        "file": "exports/assembly_meshes/REF_EndB_Handrail_R.stl",
+        "sha256": "4968b5b222285c658674f6a5edef18148b4cc5e4fa19e354d83131a5e39d3316",
+        "status": "PASS",
+        "solid": true,
+        "self_intersections": false,
+        "components": 1,
+        "maximum_bound_delta_mm": 1.5258789076710855e-06,
+        "relative_volume_delta": 0.0003452172475514617
+      }
+    ]
+  },
+  "current_stage": "PASS: all259 actual delivered export files read back successfully after the recorded native and tessellation corrections; no mesh repairs were used.",
+  "final_acceptance": {
+    "report": "records/export_verification.json",
+    "status": "PASS",
+    "native_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+    "native_unchanged": true,
+    "verified_files": 259,
+    "failures": [],
+    "unverified_files": [],
+    "console_review": {
+      "status": "PASS",
+      "unexpected_lines": [],
+      "scope": "Actual final export readback console; expected GUI/OpenGL notices are recorded separately in view configuration."
+    }
+  }
+}

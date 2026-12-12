@@ -1,0 +1,1049 @@
+{
+  "native_file": "work/oba_candidate91b/BR_OBA_R01.FCStd",
+  "native_sha256": "65cb01f30dd5f08d39841e7e200702d8c03424e5b91807a2e654cbe42605a0fa",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "method": "Exact Boolean tests at listed sampled relative translations; no authoring module imported.",
+  "assumptions": [
+    "Fasteners removed before moving the corresponding parts.",
+    "Bought hardware envelopes are provisional and are included in collision checks.",
+    "Deck and six bolsters lift together before carrier screws are accessed from above.",
+    "The wagon is supported clear of the track for downward wheelset removal."
+  ],
+  "trajectories": [
+    {
+      "name": "Deck with six bolsters lifts vertically",
+      "status": "PASS",
+      "moving_ids": [
+        "Interior_Deck",
+        "Bolster_1",
+        "Bolster_2",
+        "Bolster_3",
+        "Bolster_4",
+        "Bolster_5",
+        "Bolster_6"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 21,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.25
+          ],
+          "exact_pairs": 21,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "exact_pairs": 21,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1
+          ],
+          "exact_pairs": 18,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2
+          ],
+          "exact_pairs": 16,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4
+          ],
+          "exact_pairs": 16,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8
+          ],
+          "exact_pairs": 22,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            12
+          ],
+          "exact_pairs": 22,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            18
+          ],
+          "exact_pairs": 2,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            25
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 1 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_1"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_1",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014156767857696987,
+              "intersection_bbox_mm": [
+                -47.735743504683704,
+                -15.133044619422572,
+                16.717887139105645,
+                -47.264256495316296,
+                15.133044619422574,
+                16.90288713910838
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_1",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.018753178398421513,
+              "intersection_bbox_mm": [
+                -47.74,
+                -15.133044619422572,
+                16.745387139106764,
+                -47.26,
+                15.133044619422574,
+                16.902887139107797
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 2 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_2"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_2",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014165572526705403,
+              "intersection_bbox_mm": [
+                -28.735743504682862,
+                -15.133044619422572,
+                16.71788713910724,
+                -28.264256495317138,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_2",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.0204631783907078,
+              "intersection_bbox_mm": [
+                -28.74,
+                -15.133044619422572,
+                16.745387139107333,
+                -28.26,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 3 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_3"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_3",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014165572527403471,
+              "intersection_bbox_mm": [
+                -9.735743504682565,
+                -15.133044619422572,
+                16.717887139107567,
+                -9.264256495317435,
+                15.133044619422574,
+                16.902887139107698
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_3",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.020463178389964472,
+              "intersection_bbox_mm": [
+                -9.74,
+                -15.133044619422572,
+                16.7453871391076,
+                -9.26,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 4 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_4"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_4",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014165572527403305,
+              "intersection_bbox_mm": [
+                9.264256495317435,
+                -15.133044619422572,
+                16.717887139107567,
+                9.735743504682565,
+                15.133044619422574,
+                16.902887139107698
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_4",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.020463178389975408,
+              "intersection_bbox_mm": [
+                9.26,
+                -15.133044619422572,
+                16.7453871391076,
+                9.74,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 5 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_5"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_5",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014165572526829026,
+              "intersection_bbox_mm": [
+                28.264256495317138,
+                -15.133044619422572,
+                16.71788713910724,
+                28.735743504682862,
+                15.133044619422574,
+                16.902887139107698
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_5",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.020463178391080836,
+              "intersection_bbox_mm": [
+                28.26,
+                -15.133044619422572,
+                16.745387139107333,
+                28.74,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Bolster 6 lifts from its recess",
+      "status": "FAIL",
+      "moving_ids": [
+        "Bolster_6"
+      ],
+      "omitted_ids": [],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_6",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.014156767857480445,
+              "intersection_bbox_mm": [
+                47.264256495316296,
+                -15.133044619422572,
+                16.717887139105645,
+                47.735743504683704,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "exact_pairs": 1,
+          "clashes": [
+            {
+              "moving": "Bolster_6",
+              "fixed": "Interior_Deck",
+              "volume_mm3": 0.01875317839030077,
+              "intersection_bbox_mm": [
+                47.26,
+                -15.133044619422572,
+                16.745387139106764,
+                47.74,
+                15.133044619422574,
+                16.902887139107612
+              ]
+            }
+          ],
+          "status": "FAIL"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "exact_pairs": 1,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Axle A and carriers lower together",
+      "status": "PASS",
+      "moving_ids": [
+        "HW_Wheelset_A",
+        "RG_Carrier_AL",
+        "RG_Carrier_AR",
+        "HW_Bearing_AL",
+        "HW_Bearing_AR"
+      ],
+      "omitted_ids": [
+        "Interior_Deck",
+        "Bolster_1",
+        "Bolster_2",
+        "Bolster_3",
+        "Bolster_4",
+        "Bolster_5",
+        "Bolster_6"
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.1
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.25
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -1
+          ],
+          "exact_pairs": 7,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -2
+          ],
+          "exact_pairs": 7,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -4
+          ],
+          "exact_pairs": 3,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -8
+          ],
+          "exact_pairs": 2,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -16
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    },
+    {
+      "name": "Axle B and carriers lower together",
+      "status": "PASS",
+      "moving_ids": [
+        "HW_Wheelset_B",
+        "RG_Carrier_BL",
+        "RG_Carrier_BR",
+        "HW_Bearing_BL",
+        "HW_Bearing_BR"
+      ],
+      "omitted_ids": [
+        "Interior_Deck",
+        "Bolster_1",
+        "Bolster_2",
+        "Bolster_3",
+        "Bolster_4",
+        "Bolster_5",
+        "Bolster_6"
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "poses": [
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.1
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.25
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "exact_pairs": 8,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -1
+          ],
+          "exact_pairs": 7,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -2
+          ],
+          "exact_pairs": 7,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -4
+          ],
+          "exact_pairs": 3,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -8
+          ],
+          "exact_pairs": 2,
+          "clashes": [],
+          "status": "PASS"
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            -16
+          ],
+          "exact_pairs": 0,
+          "clashes": [],
+          "status": "PASS"
+        }
+      ],
+      "scope": "Only listed sampled translations checked with exact positive-volume intersections. This is not a continuous swept-volume certificate."
+    }
+  ],
+  "physical_access_and_assembly": "NOT RUN",
+  "continuous_swept_path": "NOT RUN",
+  "native_preserved": true,
+  "seconds": 17.98757815361023,
+  "status": "FAIL"
+}

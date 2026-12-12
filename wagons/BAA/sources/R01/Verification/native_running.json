@@ -1,0 +1,4427 @@
+{
+  "schema": "BR-BAA-R01-native-running-1",
+  "execution": "PASS",
+  "status": "PASS",
+  "native_master": "BR_BAA_R01.FCStd",
+  "native_master_sha256": "958a3f0dc5a43e277e0065cab4537003a6103d636f80868f4f08672a17d09bac",
+  "configuration_sha256": "23972bdb11765e32243e4339d9860832891ede63dd6bff4be0c771c77d8305d3",
+  "source_sha256": "dbda23b6f544520c50dbe5bbf25381cca25254bc78d4cf6bd227c53b77b42be9",
+  "manifest_sha256": "fd24952458819e5dc521b34d89d0b963a5a43fc95d2d802fc82d4086d1025bf8",
+  "freecad_version": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "native_common_volume_limit_mm3": 1e-06,
+  "physical_running": "NOT RUN",
+  "method": "Reopened saved solids; copy and rotate about declared native datums; test exact solid common volume after bounding-box screening. Closest separation omits named seating contacts but continues to test them for positive-volume overlap. Angular samples are finite.",
+  "sweeps": [
+    {
+      "end": "A",
+      "bogie_pivot_mm": [
+        -52.49343832021,
+        0.0,
+        13.9
+      ],
+      "coupler_pivot_mm": [
+        -76.5,
+        0.0,
+        8.5
+      ],
+      "excluded_intended_contact_pairs": [],
+      "designed_seating_pairs": [
+        {
+          "pair": [
+            "Assembled_fbt6_bolster_1",
+            "Assembled_ladder_core_1"
+          ],
+          "reason": "Central bogie support shoulder sits against ladder seating plane. Positive common volume remains a failure."
+        }
+      ],
+      "bogie_sweep": [
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999483
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999494
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999538
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999407
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999205
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999666
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999993
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.020375515723872,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999751
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999534
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999712
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999972
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999566
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -3.344089785523638,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999952
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999434
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.50732718091927,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999565
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999441
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.10000000000000007
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999584
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999964
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 10
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999965
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999723
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999604
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999701
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 10
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999586
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999976
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999443
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 2.50732718091927,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999951
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999594
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.344089785523638,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999445
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999615
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.10000000000000142
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999745
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999538
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.020375515723872,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999726
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999961
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999569
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999921
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999781
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999654
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.09999999999999525
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_1",
+              "Assembled_pivot_shoulder_a_1"
+            ],
+            "separation_mm": 0.0999999999999957
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        }
+      ],
+      "coupling_arm_sweep": [
+        {
+          "angle_deg": -30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_a_1",
+              "Assembled_coupler_screw_a_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        }
+      ],
+      "combined_bogie_arm_sweep": [
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028177
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032689
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.45572723150946104
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.14623568956665892
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028188
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032691
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6256880635378816
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.15520762331025575
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028213
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032686
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6841527485463128
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.15488818669964893
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.15488818669964516
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6841527485463116
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032715
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028296
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.1552076233102692
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6256880635378811
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032714
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028296
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.14623568956667354
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.4557272315094578
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.6805622553032714
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_1",
+              "Assembled_swing_arm_a_1"
+            ],
+            "separation_mm": 0.13852583273028296
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        }
+      ]
+    },
+    {
+      "end": "B",
+      "bogie_pivot_mm": [
+        52.49343832021,
+        0.0,
+        13.9
+      ],
+      "coupler_pivot_mm": [
+        76.5,
+        0.0,
+        8.5
+      ],
+      "excluded_intended_contact_pairs": [],
+      "designed_seating_pairs": [
+        {
+          "pair": [
+            "Assembled_fbt6_bolster_2",
+            "Assembled_ladder_core_1"
+          ],
+          "reason": "Central bogie support shoulder sits against ladder seating plane. Positive common volume remains a failure."
+        }
+      ],
+      "bogie_sweep": [
+        {
+          "angle_deg": -8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.10000000000000005
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999738
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999372
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999505
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999204
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999447
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999731
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.020375515723872,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999783
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999533
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999937
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.0999999999999977
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999479
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -3.344089785523638,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999637
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999737
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.50732718091927,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999547
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999443
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999734
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": -1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999475
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": -1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999529
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 10
+        },
+        {
+          "angle_deg": -0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999634
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.0999999999999954
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 0.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999523
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 8
+        },
+        {
+          "angle_deg": 1.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999559
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 10
+        },
+        {
+          "angle_deg": 1.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999586
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 2.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999443
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999441
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 2.50732718091927,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.0999999999999966
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.0999999999999981
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.344089785523638,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999845
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 3.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999318
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 4.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.10000000000000041
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 13
+        },
+        {
+          "angle_deg": 4.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999706
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999534
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.020375515723872,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.1000000000000006
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999887
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999556
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 6.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999208
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 6.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999468
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 7.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.0999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.099999999999995
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        },
+        {
+          "angle_deg": 8.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_bolster_2",
+              "Assembled_pivot_shoulder_b_1"
+            ],
+            "separation_mm": 0.09999999999999575
+          },
+          "clashes": [],
+          "solid_pairs": 5221,
+          "exact_boolean_count": 12
+        }
+      ],
+      "coupling_arm_sweep": [
+        {
+          "angle_deg": -30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": -2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 0.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 2.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 5.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 7.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 10.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 12.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 15.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 17.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 20.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 22.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 25.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 27.5,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        },
+        {
+          "angle_deg": 30.0,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_swing_arm_b_1",
+              "Assembled_coupler_screw_b_1"
+            ],
+            "separation_mm": 0.02999999999999936
+          },
+          "clashes": [],
+          "solid_pairs": 249,
+          "exact_boolean_count": 1
+        }
+      ],
+      "combined_bogie_arm_sweep": [
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.1385258327302825
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6805622553032703
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.4557272315094594
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -30.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.14623568956665883
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.13852583273028235
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.68056225530327
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6256880635378814
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -20.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.15520762331025617
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.1385258327302825
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6805622553032702
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.684152748546313
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": -12.5,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.15488818669964705
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.15488818669964705
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6841527485463131
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6805622553032703
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 12.5,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.1385258327302827
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.15520762331025628
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6256880635378814
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6805622553032702
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 20.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.1385258327302826
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.14623568956665883
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": -5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.4557272315094594
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 5.968548814177222,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.6805622553032706
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        },
+        {
+          "coupler_deg": 30.0,
+          "bogie_deg": 8,
+          "status": "PASS",
+          "nearest": {
+            "pair": [
+              "Assembled_fbt6_brake_transom_and_actuator_2",
+              "Assembled_swing_arm_b_1"
+            ],
+            "separation_mm": 0.1385258327302827
+          },
+          "clashes": [],
+          "solid_pairs": 23,
+          "exact_boolean_count": 2
+        }
+      ]
+    }
+  ],
+  "clearance_checks": [
+    {
+      "pair": [
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_l_inner_disc_and_caliper_1"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999956,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_r_inner_disc_and_caliper_1"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999948,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_l_outer_disc_and_caliper_1"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999953,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_r_outer_disc_and_caliper_1"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999847,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_l_inner_disc_and_caliper_2"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999954,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_r_inner_disc_and_caliper_2"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999957,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_l_outer_disc_and_caliper_2"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.549999999999995,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_r_outer_disc_and_caliper_2"
+      ],
+      "minimum_mm": 0.55,
+      "item": "Axle-to-disc-hole minimum. Nominal axial wheel-face gap 0.65 mm.",
+      "status": "PASS",
+      "clearance_mm": 0.5499999999999923,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_1",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_2",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_3",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_4",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_5",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_6",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_7",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_8",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_9",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_10",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_11",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_12",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_13",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_14",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_15",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_16",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_17",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_18",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_19",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_20",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_21",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_22",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_23",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_24",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_25",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_26",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_27",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_28",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_29",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_30",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_31",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_32",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_33",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_34",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_35",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_36",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_37",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_38",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_39",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_40",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_41",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_42",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_43",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Assembled_etched_deck_mesh_44",
+        "Assembled_ladder_core_1"
+      ],
+      "minimum_mm": 0.5,
+      "item": "Clearance beneath bought mesh tile to the ladder core; ledges provide separate intended contact.",
+      "status": "PASS",
+      "clearance_mm": 1.1999999999999993,
+      "common_volume_mm3": 0.0
+    }
+  ],
+  "service_tool_checks": [
+    {
+      "name": "pivot_screw_a_access",
+      "start": [
+        -52.49343832021,
+        0,
+        -2.0
+      ],
+      "end": [
+        -52.49343832021,
+        0,
+        9.690000000000001
+      ],
+      "diameter_mm": 3.0,
+      "surrounding_objects": [
+        "Assembled_solebar_left_1",
+        "Assembled_solebar_right_1",
+        "Assembled_ladder_core_1",
+        "Assembled_headstock_a_1",
+        "Assembled_load_end_a_1",
+        "Assembled_headstock_b_1",
+        "Assembled_load_end_b_1",
+        "Assembled_buffer_aright_1",
+        "Assembled_buffer_aleft_1",
+        "Assembled_buffer_bright_1",
+        "Assembled_buffer_bleft_1",
+        "Assembled_deck_rib_1",
+        "Assembled_deck_rib_2",
+        "Assembled_deck_rib_3",
+        "Assembled_deck_rib_4",
+        "Assembled_deck_rib_5",
+        "Assembled_deck_rib_6",
+        "Assembled_deck_rib_7",
+        "Assembled_deck_rib_8",
+        "Assembled_deck_rib_9",
+        "Assembled_deck_rib_10",
+        "Assembled_deck_rib_11",
+        "Assembled_deck_rib_12",
+        "Assembled_deck_rib_13",
+        "Assembled_deck_rib_14",
+        "Assembled_deck_rib_15",
+        "Assembled_deck_rib_16",
+        "Assembled_deck_rib_17",
+        "Assembled_deck_rib_18",
+        "Assembled_deck_rib_19",
+        "Assembled_deck_rib_20",
+        "Assembled_deck_rib_21",
+        "Assembled_deck_rib_22",
+        "Assembled_deck_rib_23",
+        "Assembled_deck_rib_24",
+        "Assembled_deck_rib_25",
+        "Assembled_deck_rib_26",
+        "Assembled_deck_rib_27",
+        "Assembled_deck_rib_28",
+        "Assembled_deck_rib_29",
+        "Assembled_deck_rib_30",
+        "Assembled_deck_rib_31",
+        "Assembled_deck_rib_32",
+        "Assembled_deck_rib_33",
+        "Assembled_deck_rib_34",
+        "Assembled_deck_rib_35",
+        "Assembled_deck_rib_36",
+        "Assembled_deck_rib_37",
+        "Assembled_deck_rib_38",
+        "Assembled_deck_rib_39",
+        "Assembled_deck_rib_40",
+        "Assembled_deck_rib_41",
+        "Assembled_deck_rib_42",
+        "Assembled_deck_rib_43",
+        "Assembled_deck_rib_44",
+        "Assembled_deck_rib_45",
+        "Assembled_etched_deck_mesh_1",
+        "Assembled_etched_deck_mesh_2",
+        "Assembled_etched_deck_mesh_3",
+        "Assembled_etched_deck_mesh_4",
+        "Assembled_etched_deck_mesh_5",
+        "Assembled_etched_deck_mesh_6",
+        "Assembled_etched_deck_mesh_7",
+        "Assembled_etched_deck_mesh_8",
+        "Assembled_etched_deck_mesh_9",
+        "Assembled_etched_deck_mesh_10",
+        "Assembled_etched_deck_mesh_11",
+        "Assembled_etched_deck_mesh_12",
+        "Assembled_etched_deck_mesh_13",
+        "Assembled_etched_deck_mesh_14",
+        "Assembled_etched_deck_mesh_15",
+        "Assembled_etched_deck_mesh_16",
+        "Assembled_etched_deck_mesh_17",
+        "Assembled_etched_deck_mesh_18",
+        "Assembled_etched_deck_mesh_19",
+        "Assembled_etched_deck_mesh_20",
+        "Assembled_etched_deck_mesh_21",
+        "Assembled_etched_deck_mesh_22",
+        "Assembled_etched_deck_mesh_23",
+        "Assembled_etched_deck_mesh_24",
+        "Assembled_etched_deck_mesh_25",
+        "Assembled_etched_deck_mesh_26",
+        "Assembled_etched_deck_mesh_27",
+        "Assembled_etched_deck_mesh_28",
+        "Assembled_etched_deck_mesh_29",
+        "Assembled_etched_deck_mesh_30",
+        "Assembled_etched_deck_mesh_31",
+        "Assembled_etched_deck_mesh_32",
+        "Assembled_etched_deck_mesh_33",
+        "Assembled_etched_deck_mesh_34",
+        "Assembled_etched_deck_mesh_35",
+        "Assembled_etched_deck_mesh_36",
+        "Assembled_etched_deck_mesh_37",
+        "Assembled_etched_deck_mesh_38",
+        "Assembled_etched_deck_mesh_39",
+        "Assembled_etched_deck_mesh_40",
+        "Assembled_etched_deck_mesh_41",
+        "Assembled_etched_deck_mesh_42",
+        "Assembled_etched_deck_mesh_43",
+        "Assembled_etched_deck_mesh_44",
+        "Assembled_end_landing_a_1",
+        "Assembled_end_landing_b_1",
+        "Assembled_mesh_seat_right_1",
+        "Assembled_mesh_seat_right_2",
+        "Assembled_mesh_seat_right_3",
+        "Assembled_mesh_seat_right_4",
+        "Assembled_mesh_seat_right_5",
+        "Assembled_mesh_seat_right_6",
+        "Assembled_mesh_seat_right_7",
+        "Assembled_mesh_seat_right_8",
+        "Assembled_mesh_seat_right_9",
+        "Assembled_mesh_seat_right_10",
+        "Assembled_mesh_seat_right_11",
+        "Assembled_mesh_seat_right_12",
+        "Assembled_mesh_seat_right_13",
+        "Assembled_mesh_seat_right_14",
+        "Assembled_mesh_seat_right_15",
+        "Assembled_mesh_seat_right_16",
+        "Assembled_mesh_seat_right_17",
+        "Assembled_mesh_seat_right_18",
+        "Assembled_mesh_seat_right_19",
+        "Assembled_mesh_seat_right_20",
+        "Assembled_mesh_seat_right_21",
+        "Assembled_mesh_seat_right_22",
+        "Assembled_mesh_seat_right_23",
+        "Assembled_mesh_seat_right_24",
+        "Assembled_mesh_seat_right_25",
+        "Assembled_mesh_seat_right_26",
+        "Assembled_mesh_seat_right_27",
+        "Assembled_mesh_seat_right_28",
+        "Assembled_mesh_seat_right_29",
+        "Assembled_mesh_seat_right_30",
+        "Assembled_mesh_seat_right_31",
+        "Assembled_mesh_seat_right_32",
+        "Assembled_mesh_seat_right_33",
+        "Assembled_mesh_seat_right_34",
+        "Assembled_mesh_seat_right_35",
+        "Assembled_mesh_seat_right_36",
+        "Assembled_mesh_seat_right_37",
+        "Assembled_mesh_seat_right_38",
+        "Assembled_mesh_seat_right_39",
+        "Assembled_mesh_seat_right_40",
+        "Assembled_mesh_seat_right_41",
+        "Assembled_mesh_seat_right_42",
+        "Assembled_mesh_seat_right_43",
+        "Assembled_mesh_seat_right_44",
+        "Assembled_mesh_seat_left_1",
+        "Assembled_mesh_seat_left_2",
+        "Assembled_mesh_seat_left_3",
+        "Assembled_mesh_seat_left_4",
+        "Assembled_mesh_seat_left_5",
+        "Assembled_mesh_seat_left_6",
+        "Assembled_mesh_seat_left_7",
+        "Assembled_mesh_seat_left_8",
+        "Assembled_mesh_seat_left_9",
+        "Assembled_mesh_seat_left_10",
+        "Assembled_mesh_seat_left_11",
+        "Assembled_mesh_seat_left_12",
+        "Assembled_mesh_seat_left_13",
+        "Assembled_mesh_seat_left_14",
+        "Assembled_mesh_seat_left_15",
+        "Assembled_mesh_seat_left_16",
+        "Assembled_mesh_seat_left_17",
+        "Assembled_mesh_seat_left_18",
+        "Assembled_mesh_seat_left_19",
+        "Assembled_mesh_seat_left_20",
+        "Assembled_mesh_seat_left_21",
+        "Assembled_mesh_seat_left_22",
+        "Assembled_mesh_seat_left_23",
+        "Assembled_mesh_seat_left_24",
+        "Assembled_mesh_seat_left_25",
+        "Assembled_mesh_seat_left_26",
+        "Assembled_mesh_seat_left_27",
+        "Assembled_mesh_seat_left_28",
+        "Assembled_mesh_seat_left_29",
+        "Assembled_mesh_seat_left_30",
+        "Assembled_mesh_seat_left_31",
+        "Assembled_mesh_seat_left_32",
+        "Assembled_mesh_seat_left_33",
+        "Assembled_mesh_seat_left_34",
+        "Assembled_mesh_seat_left_35",
+        "Assembled_mesh_seat_left_36",
+        "Assembled_mesh_seat_left_37",
+        "Assembled_mesh_seat_left_38",
+        "Assembled_mesh_seat_left_39",
+        "Assembled_mesh_seat_left_40",
+        "Assembled_mesh_seat_left_41",
+        "Assembled_mesh_seat_left_42",
+        "Assembled_mesh_seat_left_43",
+        "Assembled_mesh_seat_left_44",
+        "Assembled_stake_socket_right_1",
+        "Assembled_stake_socket_right_2",
+        "Assembled_stake_socket_right_3",
+        "Assembled_stake_socket_right_4",
+        "Assembled_stake_socket_right_5",
+        "Assembled_stake_socket_right_6",
+        "Assembled_stake_socket_right_7",
+        "Assembled_stake_socket_right_8",
+        "Assembled_register_panel_right_1",
+        "Assembled_stake_socket_left_1",
+        "Assembled_stake_socket_left_2",
+        "Assembled_stake_socket_left_3",
+        "Assembled_stake_socket_left_4",
+        "Assembled_stake_socket_left_5",
+        "Assembled_stake_socket_left_6",
+        "Assembled_stake_socket_left_7",
+        "Assembled_stake_socket_left_8",
+        "Assembled_register_panel_left_1",
+        "Assembled_air_reservoir_1",
+        "Assembled_air_distributor_1",
+        "Assembled_train_pipe_wire_1",
+        "Assembled_reservoir_pipe_wire_1",
+        "Assembled_end_air_hose_a_1",
+        "Assembled_drawgear_plate_a_1",
+        "Assembled_screw_coupling_hook_a_1",
+        "Assembled_coupler_hanger_a_1",
+        "Assembled_swing_arm_a_1",
+        "Assembled_coupler_screw_a_1",
+        "Assembled_pivot_shoulder_a_1",
+        "Assembled_end_air_hose_b_1",
+        "Assembled_drawgear_plate_b_1",
+        "Assembled_screw_coupling_hook_b_1",
+        "Assembled_coupler_hanger_b_1",
+        "Assembled_swing_arm_b_1",
+        "Assembled_coupler_screw_b_1",
+        "Assembled_pivot_shoulder_b_1",
+        "Assembled_pivot_screw_b_1",
+        "Assembled_fbt6_bolster_1",
+        "Assembled_fbt6_bolster_2",
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_l_inner_mu23_cup_1",
+        "Assembled_fbt6_l_inner_mu23_cup_2",
+        "Assembled_fbt6_l_inner_disc_and_caliper_1",
+        "Assembled_fbt6_l_inner_disc_and_caliper_2",
+        "Assembled_fbt6_l_outer_mu23_cup_1",
+        "Assembled_fbt6_l_outer_mu23_cup_2",
+        "Assembled_fbt6_l_outer_disc_and_caliper_1",
+        "Assembled_fbt6_l_outer_disc_and_caliper_2",
+        "Assembled_fbt6_l_carrier_screw_1_1",
+        "Assembled_fbt6_l_carrier_screw_1_2",
+        "Assembled_fbt6_l_carrier_screw_2_1",
+        "Assembled_fbt6_l_carrier_screw_2_2",
+        "Assembled_fbt6_l_bearing_carrier_1",
+        "Assembled_fbt6_l_bearing_carrier_2",
+        "Assembled_fbt6_l_sideframe_1",
+        "Assembled_fbt6_l_sideframe_2",
+        "Assembled_fbt6_l_handwheel_1",
+        "Assembled_fbt6_r_inner_mu23_cup_1",
+        "Assembled_fbt6_r_inner_mu23_cup_2",
+        "Assembled_fbt6_r_inner_disc_and_caliper_1",
+        "Assembled_fbt6_r_inner_disc_and_caliper_2",
+        "Assembled_fbt6_r_outer_mu23_cup_1",
+        "Assembled_fbt6_r_outer_mu23_cup_2",
+        "Assembled_fbt6_r_outer_disc_and_caliper_1",
+        "Assembled_fbt6_r_outer_disc_and_caliper_2",
+        "Assembled_fbt6_r_carrier_screw_1_1",
+        "Assembled_fbt6_r_carrier_screw_1_2",
+        "Assembled_fbt6_r_carrier_screw_2_1",
+        "Assembled_fbt6_r_carrier_screw_2_2",
+        "Assembled_fbt6_r_bearing_carrier_1",
+        "Assembled_fbt6_r_bearing_carrier_2",
+        "Assembled_fbt6_r_sideframe_1",
+        "Assembled_fbt6_r_sideframe_2",
+        "Assembled_fbt6_r_handwheel_1",
+        "Assembled_fbt6_r_handwheel_2",
+        "Assembled_fbt6_handbrake_cross_shaft_1",
+        "Assembled_fbt6_handbrake_cross_shaft_2",
+        "Assembled_fbt6_brake_transom_and_actuator_1",
+        "Assembled_fbt6_brake_transom_and_actuator_2",
+        "Assembled_fbt6_l_three_spoke_handwheel_2"
+      ],
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "pivot_screw_a_access",
+          "Assembled_pivot_shoulder_a_1"
+        ],
+        "separation_mm": 0.9100000000000001
+      },
+      "clashes": [],
+      "solid_pairs": 273,
+      "exact_boolean_count": 0
+    },
+    {
+      "name": "coupler_screw_a_access",
+      "start": [
+        -76.5,
+        0,
+        -2.0
+      ],
+      "end": [
+        -76.5,
+        0,
+        8.64
+      ],
+      "diameter_mm": 3.0,
+      "surrounding_objects": [
+        "Assembled_solebar_left_1",
+        "Assembled_solebar_right_1",
+        "Assembled_ladder_core_1",
+        "Assembled_headstock_a_1",
+        "Assembled_load_end_a_1",
+        "Assembled_headstock_b_1",
+        "Assembled_load_end_b_1",
+        "Assembled_buffer_aright_1",
+        "Assembled_buffer_aleft_1",
+        "Assembled_buffer_bright_1",
+        "Assembled_buffer_bleft_1",
+        "Assembled_deck_rib_1",
+        "Assembled_deck_rib_2",
+        "Assembled_deck_rib_3",
+        "Assembled_deck_rib_4",
+        "Assembled_deck_rib_5",
+        "Assembled_deck_rib_6",
+        "Assembled_deck_rib_7",
+        "Assembled_deck_rib_8",
+        "Assembled_deck_rib_9",
+        "Assembled_deck_rib_10",
+        "Assembled_deck_rib_11",
+        "Assembled_deck_rib_12",
+        "Assembled_deck_rib_13",
+        "Assembled_deck_rib_14",
+        "Assembled_deck_rib_15",
+        "Assembled_deck_rib_16",
+        "Assembled_deck_rib_17",
+        "Assembled_deck_rib_18",
+        "Assembled_deck_rib_19",
+        "Assembled_deck_rib_20",
+        "Assembled_deck_rib_21",
+        "Assembled_deck_rib_22",
+        "Assembled_deck_rib_23",
+        "Assembled_deck_rib_24",
+        "Assembled_deck_rib_25",
+        "Assembled_deck_rib_26",
+        "Assembled_deck_rib_27",
+        "Assembled_deck_rib_28",
+        "Assembled_deck_rib_29",
+        "Assembled_deck_rib_30",
+        "Assembled_deck_rib_31",
+        "Assembled_deck_rib_32",
+        "Assembled_deck_rib_33",
+        "Assembled_deck_rib_34",
+        "Assembled_deck_rib_35",
+        "Assembled_deck_rib_36",
+        "Assembled_deck_rib_37",
+        "Assembled_deck_rib_38",
+        "Assembled_deck_rib_39",
+        "Assembled_deck_rib_40",
+        "Assembled_deck_rib_41",
+        "Assembled_deck_rib_42",
+        "Assembled_deck_rib_43",
+        "Assembled_deck_rib_44",
+        "Assembled_deck_rib_45",
+        "Assembled_etched_deck_mesh_1",
+        "Assembled_etched_deck_mesh_2",
+        "Assembled_etched_deck_mesh_3",
+        "Assembled_etched_deck_mesh_4",
+        "Assembled_etched_deck_mesh_5",
+        "Assembled_etched_deck_mesh_6",
+        "Assembled_etched_deck_mesh_7",
+        "Assembled_etched_deck_mesh_8",
+        "Assembled_etched_deck_mesh_9",
+        "Assembled_etched_deck_mesh_10",
+        "Assembled_etched_deck_mesh_11",
+        "Assembled_etched_deck_mesh_12",
+        "Assembled_etched_deck_mesh_13",
+        "Assembled_etched_deck_mesh_14",
+        "Assembled_etched_deck_mesh_15",
+        "Assembled_etched_deck_mesh_16",
+        "Assembled_etched_deck_mesh_17",
+        "Assembled_etched_deck_mesh_18",
+        "Assembled_etched_deck_mesh_19",
+        "Assembled_etched_deck_mesh_20",
+        "Assembled_etched_deck_mesh_21",
+        "Assembled_etched_deck_mesh_22",
+        "Assembled_etched_deck_mesh_23",
+        "Assembled_etched_deck_mesh_24",
+        "Assembled_etched_deck_mesh_25",
+        "Assembled_etched_deck_mesh_26",
+        "Assembled_etched_deck_mesh_27",
+        "Assembled_etched_deck_mesh_28",
+        "Assembled_etched_deck_mesh_29",
+        "Assembled_etched_deck_mesh_30",
+        "Assembled_etched_deck_mesh_31",
+        "Assembled_etched_deck_mesh_32",
+        "Assembled_etched_deck_mesh_33",
+        "Assembled_etched_deck_mesh_34",
+        "Assembled_etched_deck_mesh_35",
+        "Assembled_etched_deck_mesh_36",
+        "Assembled_etched_deck_mesh_37",
+        "Assembled_etched_deck_mesh_38",
+        "Assembled_etched_deck_mesh_39",
+        "Assembled_etched_deck_mesh_40",
+        "Assembled_etched_deck_mesh_41",
+        "Assembled_etched_deck_mesh_42",
+        "Assembled_etched_deck_mesh_43",
+        "Assembled_etched_deck_mesh_44",
+        "Assembled_end_landing_a_1",
+        "Assembled_end_landing_b_1",
+        "Assembled_mesh_seat_right_1",
+        "Assembled_mesh_seat_right_2",
+        "Assembled_mesh_seat_right_3",
+        "Assembled_mesh_seat_right_4",
+        "Assembled_mesh_seat_right_5",
+        "Assembled_mesh_seat_right_6",
+        "Assembled_mesh_seat_right_7",
+        "Assembled_mesh_seat_right_8",
+        "Assembled_mesh_seat_right_9",
+        "Assembled_mesh_seat_right_10",
+        "Assembled_mesh_seat_right_11",
+        "Assembled_mesh_seat_right_12",
+        "Assembled_mesh_seat_right_13",
+        "Assembled_mesh_seat_right_14",
+        "Assembled_mesh_seat_right_15",
+        "Assembled_mesh_seat_right_16",
+        "Assembled_mesh_seat_right_17",
+        "Assembled_mesh_seat_right_18",
+        "Assembled_mesh_seat_right_19",
+        "Assembled_mesh_seat_right_20",
+        "Assembled_mesh_seat_right_21",
+        "Assembled_mesh_seat_right_22",
+        "Assembled_mesh_seat_right_23",
+        "Assembled_mesh_seat_right_24",
+        "Assembled_mesh_seat_right_25",
+        "Assembled_mesh_seat_right_26",
+        "Assembled_mesh_seat_right_27",
+        "Assembled_mesh_seat_right_28",
+        "Assembled_mesh_seat_right_29",
+        "Assembled_mesh_seat_right_30",
+        "Assembled_mesh_seat_right_31",
+        "Assembled_mesh_seat_right_32",
+        "Assembled_mesh_seat_right_33",
+        "Assembled_mesh_seat_right_34",
+        "Assembled_mesh_seat_right_35",
+        "Assembled_mesh_seat_right_36",
+        "Assembled_mesh_seat_right_37",
+        "Assembled_mesh_seat_right_38",
+        "Assembled_mesh_seat_right_39",
+        "Assembled_mesh_seat_right_40",
+        "Assembled_mesh_seat_right_41",
+        "Assembled_mesh_seat_right_42",
+        "Assembled_mesh_seat_right_43",
+        "Assembled_mesh_seat_right_44",
+        "Assembled_mesh_seat_left_1",
+        "Assembled_mesh_seat_left_2",
+        "Assembled_mesh_seat_left_3",
+        "Assembled_mesh_seat_left_4",
+        "Assembled_mesh_seat_left_5",
+        "Assembled_mesh_seat_left_6",
+        "Assembled_mesh_seat_left_7",
+        "Assembled_mesh_seat_left_8",
+        "Assembled_mesh_seat_left_9",
+        "Assembled_mesh_seat_left_10",
+        "Assembled_mesh_seat_left_11",
+        "Assembled_mesh_seat_left_12",
+        "Assembled_mesh_seat_left_13",
+        "Assembled_mesh_seat_left_14",
+        "Assembled_mesh_seat_left_15",
+        "Assembled_mesh_seat_left_16",
+        "Assembled_mesh_seat_left_17",
+        "Assembled_mesh_seat_left_18",
+        "Assembled_mesh_seat_left_19",
+        "Assembled_mesh_seat_left_20",
+        "Assembled_mesh_seat_left_21",
+        "Assembled_mesh_seat_left_22",
+        "Assembled_mesh_seat_left_23",
+        "Assembled_mesh_seat_left_24",
+        "Assembled_mesh_seat_left_25",
+        "Assembled_mesh_seat_left_26",
+        "Assembled_mesh_seat_left_27",
+        "Assembled_mesh_seat_left_28",
+        "Assembled_mesh_seat_left_29",
+        "Assembled_mesh_seat_left_30",
+        "Assembled_mesh_seat_left_31",
+        "Assembled_mesh_seat_left_32",
+        "Assembled_mesh_seat_left_33",
+        "Assembled_mesh_seat_left_34",
+        "Assembled_mesh_seat_left_35",
+        "Assembled_mesh_seat_left_36",
+        "Assembled_mesh_seat_left_37",
+        "Assembled_mesh_seat_left_38",
+        "Assembled_mesh_seat_left_39",
+        "Assembled_mesh_seat_left_40",
+        "Assembled_mesh_seat_left_41",
+        "Assembled_mesh_seat_left_42",
+        "Assembled_mesh_seat_left_43",
+        "Assembled_mesh_seat_left_44",
+        "Assembled_stake_socket_right_1",
+        "Assembled_stake_socket_right_2",
+        "Assembled_stake_socket_right_3",
+        "Assembled_stake_socket_right_4",
+        "Assembled_stake_socket_right_5",
+        "Assembled_stake_socket_right_6",
+        "Assembled_stake_socket_right_7",
+        "Assembled_stake_socket_right_8",
+        "Assembled_register_panel_right_1",
+        "Assembled_stake_socket_left_1",
+        "Assembled_stake_socket_left_2",
+        "Assembled_stake_socket_left_3",
+        "Assembled_stake_socket_left_4",
+        "Assembled_stake_socket_left_5",
+        "Assembled_stake_socket_left_6",
+        "Assembled_stake_socket_left_7",
+        "Assembled_stake_socket_left_8",
+        "Assembled_register_panel_left_1",
+        "Assembled_air_reservoir_1",
+        "Assembled_air_distributor_1",
+        "Assembled_train_pipe_wire_1",
+        "Assembled_reservoir_pipe_wire_1",
+        "Assembled_end_air_hose_a_1",
+        "Assembled_drawgear_plate_a_1",
+        "Assembled_screw_coupling_hook_a_1",
+        "Assembled_coupler_hanger_a_1",
+        "Assembled_swing_arm_a_1",
+        "Assembled_pivot_shoulder_a_1",
+        "Assembled_pivot_screw_a_1",
+        "Assembled_end_air_hose_b_1",
+        "Assembled_drawgear_plate_b_1",
+        "Assembled_screw_coupling_hook_b_1",
+        "Assembled_coupler_hanger_b_1",
+        "Assembled_swing_arm_b_1",
+        "Assembled_coupler_screw_b_1",
+        "Assembled_pivot_shoulder_b_1",
+        "Assembled_pivot_screw_b_1",
+        "Assembled_fbt6_bolster_1",
+        "Assembled_fbt6_bolster_2",
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_l_inner_mu23_cup_1",
+        "Assembled_fbt6_l_inner_mu23_cup_2",
+        "Assembled_fbt6_l_inner_disc_and_caliper_1",
+        "Assembled_fbt6_l_inner_disc_and_caliper_2",
+        "Assembled_fbt6_l_outer_mu23_cup_1",
+        "Assembled_fbt6_l_outer_mu23_cup_2",
+        "Assembled_fbt6_l_outer_disc_and_caliper_1",
+        "Assembled_fbt6_l_outer_disc_and_caliper_2",
+        "Assembled_fbt6_l_carrier_screw_1_1",
+        "Assembled_fbt6_l_carrier_screw_1_2",
+        "Assembled_fbt6_l_carrier_screw_2_1",
+        "Assembled_fbt6_l_carrier_screw_2_2",
+        "Assembled_fbt6_l_bearing_carrier_1",
+        "Assembled_fbt6_l_bearing_carrier_2",
+        "Assembled_fbt6_l_sideframe_1",
+        "Assembled_fbt6_l_sideframe_2",
+        "Assembled_fbt6_l_handwheel_1",
+        "Assembled_fbt6_r_inner_mu23_cup_1",
+        "Assembled_fbt6_r_inner_mu23_cup_2",
+        "Assembled_fbt6_r_inner_disc_and_caliper_1",
+        "Assembled_fbt6_r_inner_disc_and_caliper_2",
+        "Assembled_fbt6_r_outer_mu23_cup_1",
+        "Assembled_fbt6_r_outer_mu23_cup_2",
+        "Assembled_fbt6_r_outer_disc_and_caliper_1",
+        "Assembled_fbt6_r_outer_disc_and_caliper_2",
+        "Assembled_fbt6_r_carrier_screw_1_1",
+        "Assembled_fbt6_r_carrier_screw_1_2",
+        "Assembled_fbt6_r_carrier_screw_2_1",
+        "Assembled_fbt6_r_carrier_screw_2_2",
+        "Assembled_fbt6_r_bearing_carrier_1",
+        "Assembled_fbt6_r_bearing_carrier_2",
+        "Assembled_fbt6_r_sideframe_1",
+        "Assembled_fbt6_r_sideframe_2",
+        "Assembled_fbt6_r_handwheel_1",
+        "Assembled_fbt6_r_handwheel_2",
+        "Assembled_fbt6_handbrake_cross_shaft_1",
+        "Assembled_fbt6_handbrake_cross_shaft_2",
+        "Assembled_fbt6_brake_transom_and_actuator_1",
+        "Assembled_fbt6_brake_transom_and_actuator_2",
+        "Assembled_fbt6_l_three_spoke_handwheel_2"
+      ],
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "coupler_screw_a_access",
+          "Assembled_swing_arm_a_1"
+        ],
+        "separation_mm": 0.1199999999996393
+      },
+      "clashes": [],
+      "solid_pairs": 273,
+      "exact_boolean_count": 1
+    },
+    {
+      "name": "pivot_screw_b_access",
+      "start": [
+        52.49343832021,
+        0,
+        -2.0
+      ],
+      "end": [
+        52.49343832021,
+        0,
+        9.690000000000001
+      ],
+      "diameter_mm": 3.0,
+      "surrounding_objects": [
+        "Assembled_solebar_left_1",
+        "Assembled_solebar_right_1",
+        "Assembled_ladder_core_1",
+        "Assembled_headstock_a_1",
+        "Assembled_load_end_a_1",
+        "Assembled_headstock_b_1",
+        "Assembled_load_end_b_1",
+        "Assembled_buffer_aright_1",
+        "Assembled_buffer_aleft_1",
+        "Assembled_buffer_bright_1",
+        "Assembled_buffer_bleft_1",
+        "Assembled_deck_rib_1",
+        "Assembled_deck_rib_2",
+        "Assembled_deck_rib_3",
+        "Assembled_deck_rib_4",
+        "Assembled_deck_rib_5",
+        "Assembled_deck_rib_6",
+        "Assembled_deck_rib_7",
+        "Assembled_deck_rib_8",
+        "Assembled_deck_rib_9",
+        "Assembled_deck_rib_10",
+        "Assembled_deck_rib_11",
+        "Assembled_deck_rib_12",
+        "Assembled_deck_rib_13",
+        "Assembled_deck_rib_14",
+        "Assembled_deck_rib_15",
+        "Assembled_deck_rib_16",
+        "Assembled_deck_rib_17",
+        "Assembled_deck_rib_18",
+        "Assembled_deck_rib_19",
+        "Assembled_deck_rib_20",
+        "Assembled_deck_rib_21",
+        "Assembled_deck_rib_22",
+        "Assembled_deck_rib_23",
+        "Assembled_deck_rib_24",
+        "Assembled_deck_rib_25",
+        "Assembled_deck_rib_26",
+        "Assembled_deck_rib_27",
+        "Assembled_deck_rib_28",
+        "Assembled_deck_rib_29",
+        "Assembled_deck_rib_30",
+        "Assembled_deck_rib_31",
+        "Assembled_deck_rib_32",
+        "Assembled_deck_rib_33",
+        "Assembled_deck_rib_34",
+        "Assembled_deck_rib_35",
+        "Assembled_deck_rib_36",
+        "Assembled_deck_rib_37",
+        "Assembled_deck_rib_38",
+        "Assembled_deck_rib_39",
+        "Assembled_deck_rib_40",
+        "Assembled_deck_rib_41",
+        "Assembled_deck_rib_42",
+        "Assembled_deck_rib_43",
+        "Assembled_deck_rib_44",
+        "Assembled_deck_rib_45",
+        "Assembled_etched_deck_mesh_1",
+        "Assembled_etched_deck_mesh_2",
+        "Assembled_etched_deck_mesh_3",
+        "Assembled_etched_deck_mesh_4",
+        "Assembled_etched_deck_mesh_5",
+        "Assembled_etched_deck_mesh_6",
+        "Assembled_etched_deck_mesh_7",
+        "Assembled_etched_deck_mesh_8",
+        "Assembled_etched_deck_mesh_9",
+        "Assembled_etched_deck_mesh_10",
+        "Assembled_etched_deck_mesh_11",
+        "Assembled_etched_deck_mesh_12",
+        "Assembled_etched_deck_mesh_13",
+        "Assembled_etched_deck_mesh_14",
+        "Assembled_etched_deck_mesh_15",
+        "Assembled_etched_deck_mesh_16",
+        "Assembled_etched_deck_mesh_17",
+        "Assembled_etched_deck_mesh_18",
+        "Assembled_etched_deck_mesh_19",
+        "Assembled_etched_deck_mesh_20",
+        "Assembled_etched_deck_mesh_21",
+        "Assembled_etched_deck_mesh_22",
+        "Assembled_etched_deck_mesh_23",
+        "Assembled_etched_deck_mesh_24",
+        "Assembled_etched_deck_mesh_25",
+        "Assembled_etched_deck_mesh_26",
+        "Assembled_etched_deck_mesh_27",
+        "Assembled_etched_deck_mesh_28",
+        "Assembled_etched_deck_mesh_29",
+        "Assembled_etched_deck_mesh_30",
+        "Assembled_etched_deck_mesh_31",
+        "Assembled_etched_deck_mesh_32",
+        "Assembled_etched_deck_mesh_33",
+        "Assembled_etched_deck_mesh_34",
+        "Assembled_etched_deck_mesh_35",
+        "Assembled_etched_deck_mesh_36",
+        "Assembled_etched_deck_mesh_37",
+        "Assembled_etched_deck_mesh_38",
+        "Assembled_etched_deck_mesh_39",
+        "Assembled_etched_deck_mesh_40",
+        "Assembled_etched_deck_mesh_41",
+        "Assembled_etched_deck_mesh_42",
+        "Assembled_etched_deck_mesh_43",
+        "Assembled_etched_deck_mesh_44",
+        "Assembled_end_landing_a_1",
+        "Assembled_end_landing_b_1",
+        "Assembled_mesh_seat_right_1",
+        "Assembled_mesh_seat_right_2",
+        "Assembled_mesh_seat_right_3",
+        "Assembled_mesh_seat_right_4",
+        "Assembled_mesh_seat_right_5",
+        "Assembled_mesh_seat_right_6",
+        "Assembled_mesh_seat_right_7",
+        "Assembled_mesh_seat_right_8",
+        "Assembled_mesh_seat_right_9",
+        "Assembled_mesh_seat_right_10",
+        "Assembled_mesh_seat_right_11",
+        "Assembled_mesh_seat_right_12",
+        "Assembled_mesh_seat_right_13",
+        "Assembled_mesh_seat_right_14",
+        "Assembled_mesh_seat_right_15",
+        "Assembled_mesh_seat_right_16",
+        "Assembled_mesh_seat_right_17",
+        "Assembled_mesh_seat_right_18",
+        "Assembled_mesh_seat_right_19",
+        "Assembled_mesh_seat_right_20",
+        "Assembled_mesh_seat_right_21",
+        "Assembled_mesh_seat_right_22",
+        "Assembled_mesh_seat_right_23",
+        "Assembled_mesh_seat_right_24",
+        "Assembled_mesh_seat_right_25",
+        "Assembled_mesh_seat_right_26",
+        "Assembled_mesh_seat_right_27",
+        "Assembled_mesh_seat_right_28",
+        "Assembled_mesh_seat_right_29",
+        "Assembled_mesh_seat_right_30",
+        "Assembled_mesh_seat_right_31",
+        "Assembled_mesh_seat_right_32",
+        "Assembled_mesh_seat_right_33",
+        "Assembled_mesh_seat_right_34",
+        "Assembled_mesh_seat_right_35",
+        "Assembled_mesh_seat_right_36",
+        "Assembled_mesh_seat_right_37",
+        "Assembled_mesh_seat_right_38",
+        "Assembled_mesh_seat_right_39",
+        "Assembled_mesh_seat_right_40",
+        "Assembled_mesh_seat_right_41",
+        "Assembled_mesh_seat_right_42",
+        "Assembled_mesh_seat_right_43",
+        "Assembled_mesh_seat_right_44",
+        "Assembled_mesh_seat_left_1",
+        "Assembled_mesh_seat_left_2",
+        "Assembled_mesh_seat_left_3",
+        "Assembled_mesh_seat_left_4",
+        "Assembled_mesh_seat_left_5",
+        "Assembled_mesh_seat_left_6",
+        "Assembled_mesh_seat_left_7",
+        "Assembled_mesh_seat_left_8",
+        "Assembled_mesh_seat_left_9",
+        "Assembled_mesh_seat_left_10",
+        "Assembled_mesh_seat_left_11",
+        "Assembled_mesh_seat_left_12",
+        "Assembled_mesh_seat_left_13",
+        "Assembled_mesh_seat_left_14",
+        "Assembled_mesh_seat_left_15",
+        "Assembled_mesh_seat_left_16",
+        "Assembled_mesh_seat_left_17",
+        "Assembled_mesh_seat_left_18",
+        "Assembled_mesh_seat_left_19",
+        "Assembled_mesh_seat_left_20",
+        "Assembled_mesh_seat_left_21",
+        "Assembled_mesh_seat_left_22",
+        "Assembled_mesh_seat_left_23",
+        "Assembled_mesh_seat_left_24",
+        "Assembled_mesh_seat_left_25",
+        "Assembled_mesh_seat_left_26",
+        "Assembled_mesh_seat_left_27",
+        "Assembled_mesh_seat_left_28",
+        "Assembled_mesh_seat_left_29",
+        "Assembled_mesh_seat_left_30",
+        "Assembled_mesh_seat_left_31",
+        "Assembled_mesh_seat_left_32",
+        "Assembled_mesh_seat_left_33",
+        "Assembled_mesh_seat_left_34",
+        "Assembled_mesh_seat_left_35",
+        "Assembled_mesh_seat_left_36",
+        "Assembled_mesh_seat_left_37",
+        "Assembled_mesh_seat_left_38",
+        "Assembled_mesh_seat_left_39",
+        "Assembled_mesh_seat_left_40",
+        "Assembled_mesh_seat_left_41",
+        "Assembled_mesh_seat_left_42",
+        "Assembled_mesh_seat_left_43",
+        "Assembled_mesh_seat_left_44",
+        "Assembled_stake_socket_right_1",
+        "Assembled_stake_socket_right_2",
+        "Assembled_stake_socket_right_3",
+        "Assembled_stake_socket_right_4",
+        "Assembled_stake_socket_right_5",
+        "Assembled_stake_socket_right_6",
+        "Assembled_stake_socket_right_7",
+        "Assembled_stake_socket_right_8",
+        "Assembled_register_panel_right_1",
+        "Assembled_stake_socket_left_1",
+        "Assembled_stake_socket_left_2",
+        "Assembled_stake_socket_left_3",
+        "Assembled_stake_socket_left_4",
+        "Assembled_stake_socket_left_5",
+        "Assembled_stake_socket_left_6",
+        "Assembled_stake_socket_left_7",
+        "Assembled_stake_socket_left_8",
+        "Assembled_register_panel_left_1",
+        "Assembled_air_reservoir_1",
+        "Assembled_air_distributor_1",
+        "Assembled_train_pipe_wire_1",
+        "Assembled_reservoir_pipe_wire_1",
+        "Assembled_end_air_hose_a_1",
+        "Assembled_drawgear_plate_a_1",
+        "Assembled_screw_coupling_hook_a_1",
+        "Assembled_coupler_hanger_a_1",
+        "Assembled_swing_arm_a_1",
+        "Assembled_coupler_screw_a_1",
+        "Assembled_pivot_shoulder_a_1",
+        "Assembled_pivot_screw_a_1",
+        "Assembled_end_air_hose_b_1",
+        "Assembled_drawgear_plate_b_1",
+        "Assembled_screw_coupling_hook_b_1",
+        "Assembled_coupler_hanger_b_1",
+        "Assembled_swing_arm_b_1",
+        "Assembled_coupler_screw_b_1",
+        "Assembled_pivot_shoulder_b_1",
+        "Assembled_fbt6_bolster_1",
+        "Assembled_fbt6_bolster_2",
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_l_inner_mu23_cup_1",
+        "Assembled_fbt6_l_inner_mu23_cup_2",
+        "Assembled_fbt6_l_inner_disc_and_caliper_1",
+        "Assembled_fbt6_l_inner_disc_and_caliper_2",
+        "Assembled_fbt6_l_outer_mu23_cup_1",
+        "Assembled_fbt6_l_outer_mu23_cup_2",
+        "Assembled_fbt6_l_outer_disc_and_caliper_1",
+        "Assembled_fbt6_l_outer_disc_and_caliper_2",
+        "Assembled_fbt6_l_carrier_screw_1_1",
+        "Assembled_fbt6_l_carrier_screw_1_2",
+        "Assembled_fbt6_l_carrier_screw_2_1",
+        "Assembled_fbt6_l_carrier_screw_2_2",
+        "Assembled_fbt6_l_bearing_carrier_1",
+        "Assembled_fbt6_l_bearing_carrier_2",
+        "Assembled_fbt6_l_sideframe_1",
+        "Assembled_fbt6_l_sideframe_2",
+        "Assembled_fbt6_l_handwheel_1",
+        "Assembled_fbt6_r_inner_mu23_cup_1",
+        "Assembled_fbt6_r_inner_mu23_cup_2",
+        "Assembled_fbt6_r_inner_disc_and_caliper_1",
+        "Assembled_fbt6_r_inner_disc_and_caliper_2",
+        "Assembled_fbt6_r_outer_mu23_cup_1",
+        "Assembled_fbt6_r_outer_mu23_cup_2",
+        "Assembled_fbt6_r_outer_disc_and_caliper_1",
+        "Assembled_fbt6_r_outer_disc_and_caliper_2",
+        "Assembled_fbt6_r_carrier_screw_1_1",
+        "Assembled_fbt6_r_carrier_screw_1_2",
+        "Assembled_fbt6_r_carrier_screw_2_1",
+        "Assembled_fbt6_r_carrier_screw_2_2",
+        "Assembled_fbt6_r_bearing_carrier_1",
+        "Assembled_fbt6_r_bearing_carrier_2",
+        "Assembled_fbt6_r_sideframe_1",
+        "Assembled_fbt6_r_sideframe_2",
+        "Assembled_fbt6_r_handwheel_1",
+        "Assembled_fbt6_r_handwheel_2",
+        "Assembled_fbt6_handbrake_cross_shaft_1",
+        "Assembled_fbt6_handbrake_cross_shaft_2",
+        "Assembled_fbt6_brake_transom_and_actuator_1",
+        "Assembled_fbt6_brake_transom_and_actuator_2",
+        "Assembled_fbt6_l_three_spoke_handwheel_2"
+      ],
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "pivot_screw_b_access",
+          "Assembled_pivot_shoulder_b_1"
+        ],
+        "separation_mm": 0.9100000000000001
+      },
+      "clashes": [],
+      "solid_pairs": 273,
+      "exact_boolean_count": 0
+    },
+    {
+      "name": "coupler_screw_b_access",
+      "start": [
+        76.5,
+        0,
+        -2.0
+      ],
+      "end": [
+        76.5,
+        0,
+        8.64
+      ],
+      "diameter_mm": 3.0,
+      "surrounding_objects": [
+        "Assembled_solebar_left_1",
+        "Assembled_solebar_right_1",
+        "Assembled_ladder_core_1",
+        "Assembled_headstock_a_1",
+        "Assembled_load_end_a_1",
+        "Assembled_headstock_b_1",
+        "Assembled_load_end_b_1",
+        "Assembled_buffer_aright_1",
+        "Assembled_buffer_aleft_1",
+        "Assembled_buffer_bright_1",
+        "Assembled_buffer_bleft_1",
+        "Assembled_deck_rib_1",
+        "Assembled_deck_rib_2",
+        "Assembled_deck_rib_3",
+        "Assembled_deck_rib_4",
+        "Assembled_deck_rib_5",
+        "Assembled_deck_rib_6",
+        "Assembled_deck_rib_7",
+        "Assembled_deck_rib_8",
+        "Assembled_deck_rib_9",
+        "Assembled_deck_rib_10",
+        "Assembled_deck_rib_11",
+        "Assembled_deck_rib_12",
+        "Assembled_deck_rib_13",
+        "Assembled_deck_rib_14",
+        "Assembled_deck_rib_15",
+        "Assembled_deck_rib_16",
+        "Assembled_deck_rib_17",
+        "Assembled_deck_rib_18",
+        "Assembled_deck_rib_19",
+        "Assembled_deck_rib_20",
+        "Assembled_deck_rib_21",
+        "Assembled_deck_rib_22",
+        "Assembled_deck_rib_23",
+        "Assembled_deck_rib_24",
+        "Assembled_deck_rib_25",
+        "Assembled_deck_rib_26",
+        "Assembled_deck_rib_27",
+        "Assembled_deck_rib_28",
+        "Assembled_deck_rib_29",
+        "Assembled_deck_rib_30",
+        "Assembled_deck_rib_31",
+        "Assembled_deck_rib_32",
+        "Assembled_deck_rib_33",
+        "Assembled_deck_rib_34",
+        "Assembled_deck_rib_35",
+        "Assembled_deck_rib_36",
+        "Assembled_deck_rib_37",
+        "Assembled_deck_rib_38",
+        "Assembled_deck_rib_39",
+        "Assembled_deck_rib_40",
+        "Assembled_deck_rib_41",
+        "Assembled_deck_rib_42",
+        "Assembled_deck_rib_43",
+        "Assembled_deck_rib_44",
+        "Assembled_deck_rib_45",
+        "Assembled_etched_deck_mesh_1",
+        "Assembled_etched_deck_mesh_2",
+        "Assembled_etched_deck_mesh_3",
+        "Assembled_etched_deck_mesh_4",
+        "Assembled_etched_deck_mesh_5",
+        "Assembled_etched_deck_mesh_6",
+        "Assembled_etched_deck_mesh_7",
+        "Assembled_etched_deck_mesh_8",
+        "Assembled_etched_deck_mesh_9",
+        "Assembled_etched_deck_mesh_10",
+        "Assembled_etched_deck_mesh_11",
+        "Assembled_etched_deck_mesh_12",
+        "Assembled_etched_deck_mesh_13",
+        "Assembled_etched_deck_mesh_14",
+        "Assembled_etched_deck_mesh_15",
+        "Assembled_etched_deck_mesh_16",
+        "Assembled_etched_deck_mesh_17",
+        "Assembled_etched_deck_mesh_18",
+        "Assembled_etched_deck_mesh_19",
+        "Assembled_etched_deck_mesh_20",
+        "Assembled_etched_deck_mesh_21",
+        "Assembled_etched_deck_mesh_22",
+        "Assembled_etched_deck_mesh_23",
+        "Assembled_etched_deck_mesh_24",
+        "Assembled_etched_deck_mesh_25",
+        "Assembled_etched_deck_mesh_26",
+        "Assembled_etched_deck_mesh_27",
+        "Assembled_etched_deck_mesh_28",
+        "Assembled_etched_deck_mesh_29",
+        "Assembled_etched_deck_mesh_30",
+        "Assembled_etched_deck_mesh_31",
+        "Assembled_etched_deck_mesh_32",
+        "Assembled_etched_deck_mesh_33",
+        "Assembled_etched_deck_mesh_34",
+        "Assembled_etched_deck_mesh_35",
+        "Assembled_etched_deck_mesh_36",
+        "Assembled_etched_deck_mesh_37",
+        "Assembled_etched_deck_mesh_38",
+        "Assembled_etched_deck_mesh_39",
+        "Assembled_etched_deck_mesh_40",
+        "Assembled_etched_deck_mesh_41",
+        "Assembled_etched_deck_mesh_42",
+        "Assembled_etched_deck_mesh_43",
+        "Assembled_etched_deck_mesh_44",
+        "Assembled_end_landing_a_1",
+        "Assembled_end_landing_b_1",
+        "Assembled_mesh_seat_right_1",
+        "Assembled_mesh_seat_right_2",
+        "Assembled_mesh_seat_right_3",
+        "Assembled_mesh_seat_right_4",
+        "Assembled_mesh_seat_right_5",
+        "Assembled_mesh_seat_right_6",
+        "Assembled_mesh_seat_right_7",
+        "Assembled_mesh_seat_right_8",
+        "Assembled_mesh_seat_right_9",
+        "Assembled_mesh_seat_right_10",
+        "Assembled_mesh_seat_right_11",
+        "Assembled_mesh_seat_right_12",
+        "Assembled_mesh_seat_right_13",
+        "Assembled_mesh_seat_right_14",
+        "Assembled_mesh_seat_right_15",
+        "Assembled_mesh_seat_right_16",
+        "Assembled_mesh_seat_right_17",
+        "Assembled_mesh_seat_right_18",
+        "Assembled_mesh_seat_right_19",
+        "Assembled_mesh_seat_right_20",
+        "Assembled_mesh_seat_right_21",
+        "Assembled_mesh_seat_right_22",
+        "Assembled_mesh_seat_right_23",
+        "Assembled_mesh_seat_right_24",
+        "Assembled_mesh_seat_right_25",
+        "Assembled_mesh_seat_right_26",
+        "Assembled_mesh_seat_right_27",
+        "Assembled_mesh_seat_right_28",
+        "Assembled_mesh_seat_right_29",
+        "Assembled_mesh_seat_right_30",
+        "Assembled_mesh_seat_right_31",
+        "Assembled_mesh_seat_right_32",
+        "Assembled_mesh_seat_right_33",
+        "Assembled_mesh_seat_right_34",
+        "Assembled_mesh_seat_right_35",
+        "Assembled_mesh_seat_right_36",
+        "Assembled_mesh_seat_right_37",
+        "Assembled_mesh_seat_right_38",
+        "Assembled_mesh_seat_right_39",
+        "Assembled_mesh_seat_right_40",
+        "Assembled_mesh_seat_right_41",
+        "Assembled_mesh_seat_right_42",
+        "Assembled_mesh_seat_right_43",
+        "Assembled_mesh_seat_right_44",
+        "Assembled_mesh_seat_left_1",
+        "Assembled_mesh_seat_left_2",
+        "Assembled_mesh_seat_left_3",
+        "Assembled_mesh_seat_left_4",
+        "Assembled_mesh_seat_left_5",
+        "Assembled_mesh_seat_left_6",
+        "Assembled_mesh_seat_left_7",
+        "Assembled_mesh_seat_left_8",
+        "Assembled_mesh_seat_left_9",
+        "Assembled_mesh_seat_left_10",
+        "Assembled_mesh_seat_left_11",
+        "Assembled_mesh_seat_left_12",
+        "Assembled_mesh_seat_left_13",
+        "Assembled_mesh_seat_left_14",
+        "Assembled_mesh_seat_left_15",
+        "Assembled_mesh_seat_left_16",
+        "Assembled_mesh_seat_left_17",
+        "Assembled_mesh_seat_left_18",
+        "Assembled_mesh_seat_left_19",
+        "Assembled_mesh_seat_left_20",
+        "Assembled_mesh_seat_left_21",
+        "Assembled_mesh_seat_left_22",
+        "Assembled_mesh_seat_left_23",
+        "Assembled_mesh_seat_left_24",
+        "Assembled_mesh_seat_left_25",
+        "Assembled_mesh_seat_left_26",
+        "Assembled_mesh_seat_left_27",
+        "Assembled_mesh_seat_left_28",
+        "Assembled_mesh_seat_left_29",
+        "Assembled_mesh_seat_left_30",
+        "Assembled_mesh_seat_left_31",
+        "Assembled_mesh_seat_left_32",
+        "Assembled_mesh_seat_left_33",
+        "Assembled_mesh_seat_left_34",
+        "Assembled_mesh_seat_left_35",
+        "Assembled_mesh_seat_left_36",
+        "Assembled_mesh_seat_left_37",
+        "Assembled_mesh_seat_left_38",
+        "Assembled_mesh_seat_left_39",
+        "Assembled_mesh_seat_left_40",
+        "Assembled_mesh_seat_left_41",
+        "Assembled_mesh_seat_left_42",
+        "Assembled_mesh_seat_left_43",
+        "Assembled_mesh_seat_left_44",
+        "Assembled_stake_socket_right_1",
+        "Assembled_stake_socket_right_2",
+        "Assembled_stake_socket_right_3",
+        "Assembled_stake_socket_right_4",
+        "Assembled_stake_socket_right_5",
+        "Assembled_stake_socket_right_6",
+        "Assembled_stake_socket_right_7",
+        "Assembled_stake_socket_right_8",
+        "Assembled_register_panel_right_1",
+        "Assembled_stake_socket_left_1",
+        "Assembled_stake_socket_left_2",
+        "Assembled_stake_socket_left_3",
+        "Assembled_stake_socket_left_4",
+        "Assembled_stake_socket_left_5",
+        "Assembled_stake_socket_left_6",
+        "Assembled_stake_socket_left_7",
+        "Assembled_stake_socket_left_8",
+        "Assembled_register_panel_left_1",
+        "Assembled_air_reservoir_1",
+        "Assembled_air_distributor_1",
+        "Assembled_train_pipe_wire_1",
+        "Assembled_reservoir_pipe_wire_1",
+        "Assembled_end_air_hose_a_1",
+        "Assembled_drawgear_plate_a_1",
+        "Assembled_screw_coupling_hook_a_1",
+        "Assembled_coupler_hanger_a_1",
+        "Assembled_swing_arm_a_1",
+        "Assembled_coupler_screw_a_1",
+        "Assembled_pivot_shoulder_a_1",
+        "Assembled_pivot_screw_a_1",
+        "Assembled_end_air_hose_b_1",
+        "Assembled_drawgear_plate_b_1",
+        "Assembled_screw_coupling_hook_b_1",
+        "Assembled_coupler_hanger_b_1",
+        "Assembled_swing_arm_b_1",
+        "Assembled_pivot_shoulder_b_1",
+        "Assembled_pivot_screw_b_1",
+        "Assembled_fbt6_bolster_1",
+        "Assembled_fbt6_bolster_2",
+        "Assembled_fbt6_inner_dapol_wheelset_1",
+        "Assembled_fbt6_inner_dapol_wheelset_2",
+        "Assembled_fbt6_outer_dapol_wheelset_1",
+        "Assembled_fbt6_outer_dapol_wheelset_2",
+        "Assembled_fbt6_l_inner_mu23_cup_1",
+        "Assembled_fbt6_l_inner_mu23_cup_2",
+        "Assembled_fbt6_l_inner_disc_and_caliper_1",
+        "Assembled_fbt6_l_inner_disc_and_caliper_2",
+        "Assembled_fbt6_l_outer_mu23_cup_1",
+        "Assembled_fbt6_l_outer_mu23_cup_2",
+        "Assembled_fbt6_l_outer_disc_and_caliper_1",
+        "Assembled_fbt6_l_outer_disc_and_caliper_2",
+        "Assembled_fbt6_l_carrier_screw_1_1",
+        "Assembled_fbt6_l_carrier_screw_1_2",
+        "Assembled_fbt6_l_carrier_screw_2_1",
+        "Assembled_fbt6_l_carrier_screw_2_2",
+        "Assembled_fbt6_l_bearing_carrier_1",
+        "Assembled_fbt6_l_bearing_carrier_2",
+        "Assembled_fbt6_l_sideframe_1",
+        "Assembled_fbt6_l_sideframe_2",
+        "Assembled_fbt6_l_handwheel_1",
+        "Assembled_fbt6_r_inner_mu23_cup_1",
+        "Assembled_fbt6_r_inner_mu23_cup_2",
+        "Assembled_fbt6_r_inner_disc_and_caliper_1",
+        "Assembled_fbt6_r_inner_disc_and_caliper_2",
+        "Assembled_fbt6_r_outer_mu23_cup_1",
+        "Assembled_fbt6_r_outer_mu23_cup_2",
+        "Assembled_fbt6_r_outer_disc_and_caliper_1",
+        "Assembled_fbt6_r_outer_disc_and_caliper_2",
+        "Assembled_fbt6_r_carrier_screw_1_1",
+        "Assembled_fbt6_r_carrier_screw_1_2",
+        "Assembled_fbt6_r_carrier_screw_2_1",
+        "Assembled_fbt6_r_carrier_screw_2_2",
+        "Assembled_fbt6_r_bearing_carrier_1",
+        "Assembled_fbt6_r_bearing_carrier_2",
+        "Assembled_fbt6_r_sideframe_1",
+        "Assembled_fbt6_r_sideframe_2",
+        "Assembled_fbt6_r_handwheel_1",
+        "Assembled_fbt6_r_handwheel_2",
+        "Assembled_fbt6_handbrake_cross_shaft_1",
+        "Assembled_fbt6_handbrake_cross_shaft_2",
+        "Assembled_fbt6_brake_transom_and_actuator_1",
+        "Assembled_fbt6_brake_transom_and_actuator_2",
+        "Assembled_fbt6_l_three_spoke_handwheel_2"
+      ],
+      "status": "PASS",
+      "nearest": {
+        "pair": [
+          "coupler_screw_b_access",
+          "Assembled_swing_arm_b_1"
+        ],
+        "separation_mm": 0.11999999999963935
+      },
+      "clashes": [],
+      "solid_pairs": 273,
+      "exact_boolean_count": 1
+    }
+  ]
+}

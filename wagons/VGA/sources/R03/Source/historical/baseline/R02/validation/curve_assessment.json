@@ -1,0 +1,47 @@
+{
+  "method": "Planar circular-track chord construction with actual model wheelbase and buffer-face span. Rail Z=0; no cant, transition or reverse curve.",
+  "wheelset_basis": {
+    "tread_diameter_mm": 11.999999999999993,
+    "axle_length_mm": 26.0,
+    "back_to_back_assumption_mm": 14.5,
+    "wheel_width_assumption_mm": 2.4,
+    "flange_depth_assumption_mm": 0.65
+  },
+  "coupling_basis": "Native pivot/socket at model datums; equal adjacent wagons; articulation estimate uses buffer-face station as ideal joint. Actual coupling-head projection, clip and swing envelope are unmeasured, so this cannot establish coupled minimum radius.",
+  "results": [
+    {
+      "track_centreline_radius_mm": 571.5,
+      "axle_yaw_to_local_rail_tangent_degrees": 5.931163150400099,
+      "body_centre_inward_throw_mm": 3.0593759899051065,
+      "buffer_centre_end_outward_throw_mm": 4.37857858232303,
+      "equal_wagon_articulation_estimate_degrees": 9.218653246464537,
+      "available_each_way_drawbar_sweep_degrees": 15.0,
+      "articulation_estimate_inside_tested_sweep": true
+    },
+    {
+      "track_centreline_radius_mm": 590.5511811023622,
+      "axle_yaw_to_local_rail_tangent_degrees": 5.739170477266786,
+      "body_centre_inward_throw_mm": 2.96017493703539,
+      "buffer_centre_end_outward_throw_mm": 4.238348707462023,
+      "equal_wagon_articulation_estimate_degrees": 8.923118793324287,
+      "available_each_way_drawbar_sweep_degrees": 15.0,
+      "articulation_estimate_inside_tested_sweep": true
+    },
+    {
+      "track_centreline_radius_mm": 721.7847769028871,
+      "axle_yaw_to_local_rail_tangent_degrees": 4.693082555025616,
+      "body_centre_inward_throw_mm": 2.4199479087691316,
+      "buffer_centre_end_outward_throw_mm": 3.4718338486090943,
+      "equal_wagon_articulation_estimate_degrees": 7.308185360006368,
+      "available_each_way_drawbar_sweep_degrees": 15.0,
+      "articulation_estimate_inside_tested_sweep": true
+    }
+  ],
+  "proven_minimum_model_radius_mm": null,
+  "physical_running_tested": false,
+  "limits": [
+    "Rigid two-axle model, no functional compensation.",
+    "CAD interference sweeps are separate in independent_native_final.json.",
+    "Wheel/rail contact, flange rubbing, buffer locking, coupling-head collision and reverse-curve behaviour require physical tests with selected hardware."
+  ]
+}

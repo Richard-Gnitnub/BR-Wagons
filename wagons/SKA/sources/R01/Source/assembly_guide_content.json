@@ -1,0 +1,55 @@
+{
+  "cover_figure": {
+    "file": "renders/BR_SKA_R01_Empty.png",
+    "height_mm": 86,
+    "caption": "<b>Figure 1.</b> SKA 460659 in the empty display state. Render of the FreeCAD assembly."
+  },
+  "prototype": "Paul Bartlett photographed SKA 460659 empty at Brierley Hill on 29 March 1989. The wagon shows two longitudinal timber runs, repeated dark openings, faded red-brown paint and pale marks on the near side. British Rail diagram SK003A Issue 1 identifies the coil cradles and gives 11,490 mm over buffers and a 6,320 mm wheelbase.",
+  "evidence_limits": "The model reconstructs the cradle section, repeated deck bays and small legends. A 2007 photograph of SPA 460250 supports the fore-and-aft coil eyes. The ten-coil load in two groups is representative. Count, packing and restraints for 460659 remain open. Low ties connect the coils for model handling.",
+  "assembly_figure": {
+    "file": "renders/BR_SKA_R01_Exploded.png",
+    "height_mm": 77,
+    "crop": [0, 0.10, 1, 0.90],
+    "caption": "<b>Figure 2.</b> Rod-coil load, deck fittings, body and running gear. Use the exploded view to orient the parts during dry assembly."
+  },
+  "print_files": "Use the oriented parts in <b>stl/</b> or the prepared layouts in <b>3mf/</b>. Set process, material and supports in the slicer. Lengths use model millimetres.",
+  "process": [
+    ["Resin", "Print the body, fixed ends, visible running gear, curb rails, saddles and load. Support concealed faces. Keep supports off keys, pins and coil texture. Check the long parts for bow after curing."],
+    ["Bambu X1C", "Print the split bearing carriers, coupling mounts and swing arms. The diagnostic uses PETG HF, a 0.2 mm nozzle and 0.08 mm layers. Check the bearing and pocket coupons after cooling."],
+    ["Purchased parts", "Two OO pinpoint wheelsets, four brass cups and two compatible coupling heads. Trial wheels near Ø12.49 mm tread, 26.00 mm point span and 14.50 mm back-to-back. The Ø2.12 mm seat takes a nominal Ø2.00 mm brass cup."]
+  ],
+  "assembly": [
+    ["Print the coupons.", "Use the same print process, orientation and cure as the production parts. Keep paint and adhesive out of the fits."],
+    ["Fit the running gear.", "Seat the bearings in the split carriers. Pilot-drill the deck for the M1.6 carrier screws. Spin both wheelsets before and after fitting the visible brake parts. Fit M1.4 coupling pivots with 3&nbsp;mm washers. Check free swing both ways."],
+    ["Square the body.", "Join each fixed end and headstock to the deck. Check both buffer pairs on straight, level track before securing the body."],
+    ["Fit the curb rails and timber saddles.", "Dry-fit each timber rail's three keys. Check that both rails sit flat and parallel, then secure the fixed pieces. Keep the locator bores clear."],
+    ["Lower the load vertically.", "Align the two diagonal pins with the holes in the curved saddle faces. Check for rocking. Lift both ends together to return the wagon to empty service."]
+  ],
+  "interface_figure": {
+    "file": "renders/BR_SKA_R01_Deck.png",
+    "height_mm": 78,
+    "caption": "<b>Figure 3.</b> Continuous timber saddles (128.50 × 4.90 × 2.85 mm each), steel curbs and open deck bays. The deck fittings stay on the wagon when the load lifts out."
+  },
+  "coupons": [
+    ["Saddle seat", "The 2.20 × 2.90 mm rectangular key seats 0.72 mm. Allow 0.22 mm total clearance on each axis. Check that the saddle sits flush without rocking."],
+    ["Load locators", "The Ø0.95 mm pin enters a Ø1.19 mm seat to 0.72 mm. Both seat types add 0.12 mm below the key or pin. Check that the load lifts vertically without binding."]
+  ],
+  "edits": [
+    "Open <b>cad/BR_SKA_R01.FCStd</b> in FreeCAD and save a working copy. X runs along the wagon, Y across it and Z up from rail. The origin lies midway between the axles. Show <b>Optional load</b> for the loaded state. Hide the assembled parts and load before showing <b>Exploded</b>.",
+    "Use <b>SKA conversion dimensions</b> to adjust the fittings. <b>SaddleLength</b> controls timber length, <b>BayPitch</b> controls the repeated deck apertures and <b>CoilPitch</b> sets coil spacing. <b>KeyClear</b> and <b>LocatorClear</b> control the print fits. Recompute and check seating and lift-out before exporting parts."
+  ],
+  "datums": "SK003A gives 150.787 mm over buffers, 137.139 mm over headstocks, 82.940 mm wheelbase and 13.911 mm buffer axis height in OO. The drawing gives 136.982 mm inside. The retained 0.90 mm resin end sheets leave 135.339 mm at deck height. The inherited coupling pocket is 3.35 × 1.72 mm. Check the reach and ±15° swing with the heads fitted.",
+  "running_limits": "Candidate marks a digital geometry pass. At 3.25 mm reach beyond each buffer plane, the first candidate radii are 505 mm steady and 900 mm reverse for all three pairs. Buffer registration governs the tighter reversals. At 1.25 mm reach, all three pairs first clear both routes at 1,200 mm. The drawing gives prototype limits of 50 m close coupled and 41 m singly.",
+  "trials": [
+    "Measure the wheelsets and endfloat. Gauge both buffer pairs and coupling travel on straight track. Seat and remove the load several times.",
+    "Run the empty wagon on straight track first. Test each pair in both directions under pull and light propulsion. Repeat with the load where the geometry screen clears the case.",
+    "Start immediate reversals at 1,200 mm. Stop if a wheel lifts, the buffers start to override, a coupling reaches its stop or the load moves."
+  ],
+  "sources": [
+    ["Paul Bartlett, SKA 460659 at Brierley Hill, 29 March 1989", "https://paulbartlett.zenfolio.com/brsparevenueconvert/h28db6587"],
+    ["The same photograph in LTSV Profile 31", "https://www.ltsv.com/images/P1036S.jpg"],
+    ["LTSV Profile 31, SPA Plate Wagons and dated 460659 caption", "https://www.ltsv.com/rd/profile_detail.php?id=31"],
+    ["Martyn Read, SPA 460250 carrying rod coils, Tees Yard, 5 October 2007", "https://www.ltsv.com/images/P2038S.jpg"],
+    ["British Rail SK003A Issue 1, Vehicle Diagram Book 320, Part 4, PDF page 12", "https://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf#page=12"]
+  ]
+}

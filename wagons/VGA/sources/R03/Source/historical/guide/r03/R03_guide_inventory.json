@@ -1,0 +1,844 @@
+{
+  "guide_file": "guide/VGA_R03_Resin_Candidate_Guide.pdf",
+  "guide_sha256": "46c4b70c315af8918650d3a47e34da9916c7b0a4f7d5d25f2f525d508b3b8e87",
+  "draft": false,
+  "builder_file": "source/build_resin_guide.py",
+  "builder_sha256": "4dfd69e22f13d5d52c52f69362922746b3af117416877d4723bfbfb39aa72907",
+  "input_file": "guide/r03/R03_resin_guide_inputs.json",
+  "input_sha256": "0bf572924414ea89097b4d35649e3f0fce310f2d662f01f12e57267eb27b8524",
+  "page_count": 6,
+  "word_count": 2068,
+  "paragraph_count": 46,
+  "heading_count": 5,
+  "table_count": 6,
+  "figure_count": 8,
+  "missing_figure_count": 0,
+  "fonts": [
+    "Nimbus Sans Regular",
+    "Nimbus Sans Bold",
+    "Nimbus Sans Italic"
+  ],
+  "font_note": "Installed URW Nimbus Sans Type 1 font programmes embedded. Rail Alphabet is not installed and is not claimed.",
+  "identity_mode": "British Rail Corporate Modern Image",
+  "working_colours": {
+    "Rail Blue": "#005A7C",
+    "Flame Red accent": "#E33F24",
+    "Rail Grey": "#E9EDF0",
+    "ink": "#17212A"
+  },
+  "colour_note": "Document working RGB values, not physical paint matches. The imported logo retains its original SVG colour.",
+  "logo": {
+    "file": "reference/r02/BR_Flame_Red_logo.svg",
+    "sha256": "9ecfe1c9148ec333a52baf4020a6e348da2483d462d3acd164cc604f5dde23b8",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Rail_-_Flame_Red_logo.svg",
+    "creator": "Tobyclifton, redrawn from British Rail Corporate Identity Manual; SVG cleanup VulcanSphere",
+    "licence": "Commons public-domain UK Government attribution; trade-mark status retained in source record."
+  },
+  "figure_inputs": [
+    "previews/assembled_overview.png",
+    "previews/baseline_detail_ribs.png",
+    "previews/baseline_detail_suspension.png",
+    "previews/detail_ribs.png",
+    "previews/detail_suspension.png",
+    "previews/exploded_overview.png",
+    "previews/resin_coupon.png",
+    "validation/resin_geometry/rib_head_grid_phases.png"
+  ],
+  "layout_inventory": [
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "R03 / Form Studio 1 candidate",
+      "box_pt": [
+        45.0,
+        701,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "This supplement develops the accepted R02 VGA for a finer resin process. It retains the verified OO envelope, native FreeCAD construction and component interfaces. The changed fine detail is a manufacturing candidate for practical comparison, not a qualified Formlabs print.",
+      "box_pt": [
+        45.0,
+        654.1,
+        505.28,
+        36.9
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "figure",
+      "text": "R03 assembled mesh inspection render",
+      "box_pt": [
+        93.79,
+        424.1,
+        407.69,
+        218.0
+      ],
+      "source_file": "previews/assembled_overview.png",
+      "crop_pixels": [
+        180,
+        150,
+        1620,
+        920
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "Figure 1. R03 exported meshes in an assembled inspection render. Colours identify components. Wheelsets and metal fittings are reference parts; their appearance does not prove a purchased interface or physical fit.",
+      "box_pt": [
+        45.0,
+        394.9,
+        505.28,
+        20.2
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "The chosen process",
+      "box_pt": [
+        45.0,
+        364.9,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "table",
+      "text": "[[\"Item\", \"R03 basis and limit\"], [\"Printer envelope\", \"Form Studio 1: 200 x 125 x 235 mm. Allow additional space for supports and the raft. [F1]\"], [\"Detail material\", \"Alpha Model Resin V1. Begin at 50 microns; compare the coupon at 30 microns using the actual available PreForm profile. [F2]\"], [\"Resolution\", \"The published 35-micron XY pixel size is not a fit tolerance or a proven minimum feature. [F1]\"], [\"Model structure\", \"Body/roof walls remain 1.4 mm and the chassis deck 1.8 mm. Clearances remain editable; they require cured fit trials.\"], [\"Preparation status\", \"PreForm is the required preparation software. No actual R03 PreForm job or Form Studio 1 print is supplied. [F5]\"]]",
+      "box_pt": [
+        45.0,
+        200.4,
+        505.28,
+        154.5
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "Prototype and evidence continuity",
+      "box_pt": [
+        45.0,
+        170.4,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "text": "The model remains an unnumbered production VGA, diagram VG001C, with closed sliding panels and clasp brakes. The late-1980s presentation is a modelling choice. R02 traces of 210550 and 210633 remain the evidence for visible forms; they do not establish a specific late-1980s vehicle or VKA conversion. The R02 audit and report are retained in baseline/R02; shared source images remain in reference/.",
+      "box_pt": [
+        45.0,
+        113.2,
+        505.28,
+        49.2
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "heading",
+      "text": "01  Finer visible detail",
+      "box_pt": [
+        45.0,
+        759,
+        505.28,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "The principal surfaces retain their native sketches and circular shoulder curves. R03 reduces selected FDM allowances while retaining the photo-derived layout. Matched views below use the delivered exported meshes.",
+      "box_pt": [
+        45.0,
+        715.4,
+        505.28,
+        24.6
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "R02 exported mesh",
+      "box_pt": [
+        45.0,
+        692.9,
+        245.14,
+        10.5
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "R03 exported mesh",
+      "box_pt": [
+        305.14,
+        692.9,
+        245.14,
+        10.5
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "figure",
+      "text": "R02 panel fixings",
+      "box_pt": [
+        58.14,
+        539.4,
+        218.87,
+        147.0
+      ],
+      "source_file": "previews/baseline_detail_ribs.png",
+      "crop_pixels": [
+        365,
+        60,
+        1035,
+        510
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "figure",
+      "text": "R03 panel fixings",
+      "box_pt": [
+        318.27,
+        539.4,
+        218.87,
+        147.0
+      ],
+      "source_file": "previews/detail_ribs.png",
+      "crop_pixels": [
+        365,
+        60,
+        1035,
+        510
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "Figure 2. R02 and R03 panel fixings with the same view and lighting. The source photograph suggested heads of roughly 0.10-0.20 mm in OO; that estimate remains approximate [P1].",
+      "box_pt": [
+        45.0,
+        513.2,
+        505.28,
+        20.2
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "table",
+      "text": "[[\"Feature\", \"R02 mm\", \"R03 mm\", \"Decision\"], [\"Panel heads: diameter / relief\", \"0.30 / 0.12\", \"0.20 / 0.10\", \"Smaller native heads; the photo estimate remains separate from this candidate.\"], [\"Seal bead width / shoulder height\", \"0.24 / 0.18\", \"0.18 / 0.15\", \"Reduces raised seal detail; retains the panel and roof relationship.\"], [\"Runner face height / step centres\", \"0.24 / 0.32\", \"0.20 / 0.35\", \"Shallow recess height/depth: 0.08/0.12 to 0.15/0.10. It is not a through-gap.\"], [\"End flange / web / channel wall\", \"0.30 / 0.55 / 0.25\", \"0.25 / 0.45 / 0.20\", \"Retains traced face widths and levels; reduces candidate section thicknesses.\"], [\"Axlebox heads: diameter / relief\", \"0.32 / 0.13\", \"0.24 / 0.10\", \"Smaller cover detail with a new native relief control.\"]]",
+      "box_pt": [
+        45.0,
+        316.2,
+        505.28,
+        186.0
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "R02 exported mesh",
+      "box_pt": [
+        45.0,
+        291.7,
+        245.14,
+        10.5
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "R03 exported mesh",
+      "box_pt": [
+        305.14,
+        291.7,
+        245.14,
+        10.5
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "figure",
+      "text": "R02 suspension detail",
+      "box_pt": [
+        45.0,
+        155.55,
+        245.14,
+        129.65
+      ],
+      "source_file": "previews/baseline_detail_suspension.png",
+      "crop_pixels": [
+        115,
+        230,
+        1240,
+        825
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "figure",
+      "text": "R03 suspension detail",
+      "box_pt": [
+        305.14,
+        155.55,
+        245.14,
+        129.65
+      ],
+      "source_file": "previews/detail_suspension.png",
+      "crop_pixels": [
+        115,
+        230,
+        1240,
+        825
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "Figure 3. The cosmetic suspension stays rigid. Native springs, links and axlebox detail remain independent of the retained bearing seats and axle datums.",
+      "box_pt": [
+        45.0,
+        114.0,
+        505.28,
+        20.2
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "text": "The nominal leaf step changes 0.32 to 0.28 (native radial section 0.31 including 0.03 overlap). Shallow seams become 0.15 wide by 0.18 deep; long-link straps 0.35; reservoir-band relief 0.12. These are connected, supported representations; the bearing and coupling geometry stays separate. These sizes are process allowances. Wire rods/grabrails remain 0.50 mm metal with 0.60 mm mounting bores; trial-fit and ream after cure.",
+      "box_pt": [
+        45.0,
+        62.0,
+        505.28,
+        42.0
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "heading",
+      "text": "02  Compare before committing",
+      "box_pt": [
+        45.0,
+        759,
+        505.28,
+        27
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "text": "Two new native comparison pieces sample fastener heads and recessed/raised channel detail. The dimensions below are deliberate process trials, including values smaller than the selected R03 baseline. Retained fit coupons remain available for joints and running interfaces.",
+      "box_pt": [
+        45.0,
+        703.1,
+        505.28,
+        36.9
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "figure",
+      "text": "Resin comparison coupon exported mesh",
+      "box_pt": [
+        104.78,
+        466.1,
+        385.71,
+        225.0
+      ],
+      "source_file": "previews/resin_coupon.png",
+      "crop_pixels": null
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "text": "Figure 4. Actual R03 native coupon exports: fasteners at left, grooves/channels at right. Each trial feature is a candidate; the smallest visible CAD feature is not automatically the best printable choice.",
+      "box_pt": [
+        45.0,
+        438.9,
+        505.28,
+        20.2
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "table",
+      "text": "[[\"Comparison\", \"What to record after washing, curing and primer\"], [\"Fastener matrix\", \"With the square corner cut-out lower-left: columns left-to-right = diameters 0.15 / 0.20 / 0.25 / 0.30; rows bottom-to-top = reliefs 0.06 / 0.08 / 0.10 / 0.12. Wagon candidate: column 2, row 3.\"], [\"Groove / channel rows\", \"Square cut-out lower-left; grooves left and paired channel walls right. Rows bottom-to-top: groove widths 0.08 / 0.12 / 0.15 / 0.20; wall thicknesses 0.15 / 0.20 / 0.25 / 0.30. Groove depth 0.15; channel projection 0.70.\"], [\"Map and acceptance\", \"One-to-four shallow edge notches index rows/columns. Compare after wash, cure and primer. Select the smallest robust, legible feature; a visible green print alone is insufficient.\"]]",
+      "box_pt": [
+        45.0,
+        304.9,
+        505.28,
+        124.0
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "figure",
+      "text": "Independent geometric diagnostic",
+      "box_pt": [
+        45.0,
+        143.23,
+        505.28,
+        147.67
+      ],
+      "source_file": "validation/resin_geometry/rib_head_grid_phases.png",
+      "crop_pixels": null
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "text": "Figure 5. Independent geometric diagnostic from the delivered mesh. This is not a PreForm layer preview, exposure calculation or Form Studio 1 job.",
+      "box_pt": [
+        45.0,
+        118.7,
+        505.28,
+        20.2
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "text": "Blue lines show a section through the actual exported rib-head geometry. Black points mark occupied samples on four phases of a 0.035 mm grid. The comparison reveals dependence on grid alignment; it does not simulate anti-aliasing, resin exposure, support forces or cured dimensions.",
+      "box_pt": [
+        45.0,
+        78.2,
+        505.28,
+        31.5
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "heading",
+      "text": "03  First print trial",
+      "box_pt": [
+        45.0,
+        759,
+        505.28,
+        27
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Use the exact Form Studio 1 / Alpha Model V1 profile in current PreForm. Import individual parts at 1:1 in millimetres, verify an envelope dimension and inspect supports, islands, cups and the complete build envelope. Geometry-only 3MF files contain no exposure or support prescription [F5].",
+      "box_pt": [
+        45.0,
+        703.1,
+        505.28,
+        36.9
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "table",
+      "text": "[[\"Part / trial orientation\", \"Support and inspection priority\"], [\"Panels: 25 degrees\", \"Outer face upwards; long axis tilted 25 degrees. Put contacts on the inside and concealed edges; protect the broad outer skin, rib faces and runner grooves.\"], [\"Roof: 30 degrees\", \"Crown upwards; long axis tilted 30 degrees. Support concealed inner/end margins and check drainage, first crown/eave layers and key access.\"], [\"Ends / buffers: 25 degrees\", \"Exposed face upwards at a 25-degree face tilt. Support concealed back faces; keep bores, heads and fine channels clear.\"], [\"Suspension: 20 degrees\", \"Axlebox detail upwards, length tilted 20 degrees. Support the inboard structure and keep bearing seats, straps and slots accessible.\"], [\"Chassis / ballast / couplings\", \"Start at 25 degrees. Chassis detail faces upwards; the hidden deck top takes supports. The ballast well is an open-through ring, with a separate cover. Preserve socket and fixing access.\"]]",
+      "box_pt": [
+        45.0,
+        516.6,
+        505.28,
+        175.5
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Native PrintRotation supplies these trial orientations. Geometry-only layouts reserve 5 mm laterally and 6 mm below parts as planning allowances. Actual supports, rafts and removal access need PreForm review and may change the arrangement. No qualified .form job is supplied.",
+      "box_pt": [
+        45.0,
+        475.1,
+        505.28,
+        31.5
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Wash, dry, cure and compare",
+      "box_pt": [
+        45.0,
+        444.1,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "For Alpha Model V1, current instructions give a 5-minute wash or until clean, using over 90% IPA or Resin Washing Solution; dry for 30 minutes at room temperature or with compressed air; then cure for 5 minutes in Studio Wash+Cure. Other curing hardware has different settings. Confirm the current resin and device instructions when printing [F3, F4].",
+      "box_pt": [
+        45.0,
+        386.9,
+        505.28,
+        49.2
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Print the two resin coupons, the relevant retained fit coupons and one suspension module first. Then test one complete panel. Compare straightness after wash, drying, cure and a light primer coat. Record profile version, resin lot, orientation, supports and processing times so a 30/50-micron comparison is meaningful.",
+      "box_pt": [
+        45.0,
+        340.0,
+        505.28,
+        36.9
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Assembly order and bought parts",
+      "box_pt": [
+        45.0,
+        309.0,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "Clean and dry-fit the chassis, ends and roof. Trial the bearings and selected wheelsets, then check free rotation and brake clearance. Secure ballast with access preserved; fit the coupling hardware and panels; add wire fittings after the main structure. Use the R03 parts list and retained R02 assembly record for quantities and datums. No resin selection has qualified a functional bearing, coupling or spring.",
+      "box_pt": [
+        45.0,
+        251.8,
+        505.28,
+        49.2
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "text": "This release contains 22 printable assembly parts, 9 coupons and 8 metal reference parts. The running interfaces remain editable until actual wheelsets, bearings and couplings are measured.",
+      "box_pt": [
+        45.0,
+        218.8,
+        505.28,
+        21.0
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "heading",
+      "text": "04  Editing and verification",
+      "box_pt": [
+        45.0,
+        759,
+        505.28,
+        27
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "paragraph",
+      "text": "Open the saved FCStd, select the named control group, change its Data property and recompute. Routine edits use native features in the file. Rebuild scripts are only needed to construct a fresh document. Assembled and exploded links reference the same component definitions; print placements remain separate.",
+      "box_pt": [
+        45.0,
+        703.1,
+        505.28,
+        36.9
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "paragraph",
+      "text": "The checked document contains 1,685 objects and 4,848 expressions, with no FeaturePython or static Part::Feature geometry.",
+      "box_pt": [
+        45.0,
+        684.6,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "table",
+      "text": "[[\"Control\", \"Use\"], [\"D / Fit\", \"Body envelope, axle and buffer datums; walls, joints and running interfaces.\"], [\"BodyDetails\", \"FastenerDiameter/Relief, seal beads, runners and end-section allowances.\"], [\"UFrame\", \"Cover head radius and exposed relief, leaf/seam detail, link straps and reservoir bands.\"], [\"ResinCouponControls\", \"Independent HeadDiameter columns, HeadRelief rows, GrooveWidth/ChannelWall trials and shared layout.\"], [\"AssemblyControls\", \"Shared assembled/exploded arrangement and coupling display angles.\"]]",
+      "box_pt": [
+        45.0,
+        540.1,
+        505.28,
+        133.5
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "figure",
+      "text": "R03 exploded mesh inspection render",
+      "box_pt": [
+        173.4,
+        343.1,
+        248.48,
+        185.0
+      ],
+      "source_file": "previews/exploded_overview.png",
+      "crop_pixels": [
+        220,
+        100,
+        1590,
+        1120
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "paragraph",
+      "text": "Figure 6. R03 exploded arrangement from the same component definitions. This illustration is not a supported print layout.",
+      "box_pt": [
+        45.0,
+        326.0,
+        505.28,
+        10.1
+      ]
+    },
+    {
+      "page": 5,
+      "kind": "table",
+      "text": "[[\"Check\", \"Result\", \"Evidence scope\"], [\"Native solids / datums\", \"PASS\", \"31 closed single solids; 64 shared-link checks; no positive assembly/nominal-wheel clash.\"], [\"Edit, restore and reopen\", \"PASS\", \"6 whole-wagon trial families restored; extra detail/coupon controls passed. Fresh-process reopening and both native views checked.\"], [\"Mesh / STEP reimport\", \"PASS\", \"31 STL/STEP part round-trips and 3 geometry-only 3MF layouts passed. Native source stayed unchanged.\"], [\"Geometry / slicer import\", \"PASS\", \"12,650 sections; 15 windows at 4 grid phases. Prusa --info imported 31 manifold objects from 3 plates. Import only.\"], [\"Actual PreForm preparation\", \"NOT RUN\", \"No saved .form job or manufacturer layer/support preview.\"], [\"Print, cured fit and running\", \"NOT RUN\", \"No hardware, purchased-interface or running trial completed.\"]]",
+      "box_pt": [
+        45.0,
+        108.5,
+        505.28,
+        206.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "heading",
+      "text": "05  Release record",
+      "box_pt": [
+        45.0,
+        759,
+        505.28,
+        27
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "FreeCAD: 1.0.0; OCCT 7.8.1. Display: View Deviation 0.01% and Angular Deflection 5 degrees. Export: 0.01 mm absolute / 5 degrees on panels, roof, ends, structure and detail/comparison coupons; 0.005 mm / 2 degrees on the four buffers, four suspension modules and bearing/buffer-bore coupon. Relative deviation is disabled and angular export values are explicitly converted to radians. These are requested meshing tolerances; actual surface deviation is not claimed measured.",
+      "box_pt": [
+        45.0,
+        678.5,
+        505.28,
+        61.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "Mesh record: 614,138 triangles across one complete set of 31 printables: 437,534 on 22 standard-setting parts and 176,604 on 9 fine-setting parts. Three geometry-only 3MF plates use these meshes. Per-part counts and hashes are in parts_manifest.json.",
+      "box_pt": [
+        45.0,
+        647.5,
+        505.28,
+        21.0
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "An optional all-fine export was terminated during the first panel before producing a mesh (exit 137, consistent with resource exhaustion; peak memory was not recorded). The bounded standard panel probe completed. Delivered per-part settings and round-trip results govern the release.",
+      "box_pt": [
+        45.0,
+        607.0,
+        505.28,
+        31.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "What remains to be established",
+      "box_pt": [
+        45.0,
+        575.0,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "PreForm preparation, cured dimensional fits and running remain untested. Actual wheelsets, axle ends, bearings and coupling hardware still require measurement. The smallest analysed track-centreline radius is 571.5 mm, using nominal 12 mm wheels, 26 mm axles and assumed 14.5 mm back-to-back; this is not a proven coupled minimum radius. Hidden details, section depths and opposite-side differences retain the R02 evidence limits. No numbered vehicle is identified.",
+      "box_pt": [
+        45.0,
+        505.5,
+        505.28,
+        61.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "No dedicated Studio 1 / Alpha Model minimum-feature validation was identified. The linked Form 4 design guide was tested with Grey V5 at 50 microns, so its numeric minima do not qualify this model [F6]. The Alpha Model TDS describes 100-micron mechanical-test specimens, while the current material table lists 30/50-micron profiles. The latter governs this trial plan; no bulk-strength qualification is inferred [F2, F3].",
+      "box_pt": [
+        45.0,
+        453.5,
+        505.28,
+        42.0
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "Primary sources checked 23 November 2026",
+      "box_pt": [
+        45.0,
+        421.5,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F1] Form Studio 1 specifications. Build envelope and XY pixel size; material-specific accuracy is not inferred.",
+      "box_pt": [
+        45.0,
+        404.0,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F2] Choosing the right resin. Alpha Model V1: Form Studio 1, 30/50-micron profiles.",
+      "box_pt": [
+        45.0,
+        386.5,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F3] Alpha Model V1 technical data sheet. Revision 28 September 2026; material/device-specific processing.",
+      "box_pt": [
+        45.0,
+        369.0,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F4] Studio Wash+Cure time settings. Current Alpha Model wash and cure table.",
+      "box_pt": [
+        45.0,
+        351.5,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F5] Form Studio 1 FAQ. PreForm requirement; third-party slicers are not compatible.",
+      "box_pt": [
+        45.0,
+        334.0,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[F6] Form 4 generation design guide. Different printer, material and test scope.",
+      "box_pt": [
+        45.0,
+        316.5,
+        505.28,
+        10.5
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "[P1] R02 prototype trace evidence. VGA 210550, Hugh Llewelyn, 1 May 2010, CC BY-SA 2.0. R02 records source pixels and uncertainties.",
+      "box_pt": [
+        45.0,
+        288.5,
+        505.28,
+        21.0
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "Reproduction and traceability",
+      "box_pt": [
+        45.0,
+        256.5,
+        505.28,
+        14
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "source/RESIN_REPRODUCTION.txt records the proposed resin workflow. reference/r03/form_studio_1_sources.json records sources and disagreements. The body_resin_changes and underframe_resin_changes CSV files in guide/r03 retain the complete measured change audit. This guide is generated by source/build_resin_guide.py from guide/r03/R03_resin_guide_inputs.json. The inventory identifies figure inputs and the exact reviewed PDF hash. Original and accepted R02 evidence remain preserved.",
+      "box_pt": [
+        45.0,
+        206.5,
+        505.28,
+        42.0
+      ]
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "text": "Report identity uses the supplied BR Double Arrow and installed Nimbus Sans, a documented substitute. Rail Blue/grey/red are working document RGB colours, not paint standards. Rail Alphabet is not installed and is not claimed.",
+      "box_pt": [
+        45.0,
+        176.3,
+        505.28,
+        20.2
+      ]
+    }
+  ],
+  "figure_sha256": {
+    "previews/assembled_overview.png": "c2a42c291068e9bb52ad5e5c119cbec6dc5188de0406afccb7365c100f4ec6b1",
+    "previews/baseline_detail_ribs.png": "2d66f2265afbe793d15e304f71101ba8f887a3e50150cb37c44b7402144dba8e",
+    "previews/baseline_detail_suspension.png": "e0b10fd626a8dbfddc4a9f52e7f62ab075e1e8c54b5456e820d50391288bcb0c",
+    "previews/detail_ribs.png": "d6033e4484b1b76697332d2a50ea1a050c8cc4da618f1bd3a7868c3fe0246e3f",
+    "previews/detail_suspension.png": "f4cdb091a24a6eb921b66fc0cda1f2a2637b30fb63bdd529ace732d1a5aab73d",
+    "previews/exploded_overview.png": "062eb8bd9d284245154e03656237e45b4b93880dd7ef9a7e0c822fa0fb7e52fc",
+    "previews/resin_coupon.png": "d3c29e97d0f776b6b2eba0ec01776b40714fb564791fd919bc28d5ddb0b613c7",
+    "validation/resin_geometry/rib_head_grid_phases.png": "9323a85941bf2ff0bbbdbf8da28b058feea33b566ee6f3a647702450db677c6d"
+  },
+  "evidence_sha256": {
+    "validation/independent_native_final.json": "f1a1fd7f4538de163420ebe0969b33de1251e26f037ec29a4220e9ab8b7736ca",
+    "validation/resin_detail_controls.json": "ce02cff9926fd7f63672a979f1a0d7dc184586c1767cc0941ee58f0199593575",
+    "validation/r03_underframe/underframe_validation.json": "456e7346e8c6255083217503da14c15df1e10536bbeb03a4c75e64aa8f7b21ff",
+    "validation/native_display.json": "598883af645e04febe46dfe9f8886ec5a2fdcfc946520c86d8e3903c15f15175",
+    "validation/dimensional_measurements.json": "7bab3abf409c2d0190851dd11301692afc1cb1182d451c193a670b7f8c710fc3",
+    "validation/wall_samples.json": "c758fc94caf9348769c1ebeb094bb50aa31fe13f804106500744246763dca60d",
+    "validation/curve_assessment.json": "7a2bc7cea9cf4d00e0838354addd4e7a92570a613a07827155fd647b719e109a",
+    "validation/meshing_policy.json": "b2ac9695cad3ffa876e1eba2c4bd70f02623aa03d7f011545f366a403063afb5",
+    "guide/r03/body_resin_changes.csv": "080a942fa884ced556490b9c57dec2edff76e33c146f40465b93835009022cb9",
+    "guide/r03/underframe_resin_changes.csv": "a1169acdf5ee5a78945904a3dcfc9d476ed9695351d7ea1aa92268c59d797da9",
+    "reference/r03/form_studio_1_sources.json": "be741505d1142bc5c29a5039c8994389d73fc8e7c3a0c1c21039d2ff44314bfa",
+    "parts_manifest.json": "46783477f0329ea25010c4a3611cde0c918c9d0e6282e901f658c94e435bf9d2",
+    "validation/export_roundtrip.json": "529dc4f80b0e7d94d93aae8f4a6a64b9166a0bce1fe91b137f47ebaef7ed7886",
+    "guide/parts_list.csv": "7991bc7187136d06d156ab0787789c3df0faf02bb74096cbad2ff952d13351d8",
+    "validation/resin_geometry/resin_geometry_summary.json": "d64ca0d2a83eb96057403791141c4d63fa2dcf1bed78333b8003810c2380c813",
+    "validation/3mf_slicer_import.json": "5482903c89e6533c50323e3413c62d052ccebab406173caac57e906bc97b2230",
+    "validation/release_integrity.json": "d34a14262b416e2d909b83a339846b8c4a89c388c86ccb979deb93837331fb97",
+    "validation/mesh_visual_review.json": "1416b6b8254f2771725d9de342bcd68f5cebc81b9724ba4c16fc1edafc26f80d"
+  },
+  "figure_encoding": "Inspection-render previews use JPEG quality 95 in the PDF only. Delivered PNG sources are unchanged; source traces and slicer plots are embedded losslessly.",
+  "content_integrity": "New R03 supplement. Accepted R02 report and original references are preserved. The guide distinguishes native CAD checks, geometric diagnostics and unperformed PreForm/physical qualification.",
+  "visual_review": "PASS: all six rendered pages of this exact PDF hash inspected; see guide/r03/R03_guide_review.json.",
+  "review_file": "guide/r03/R03_guide_review.json"
+}

@@ -1,0 +1,230 @@
+{
+  "task": "Visible detail review against first model preview; no builder modification",
+  "scale": "OO 1:76.2; all projected dimensional values in model millimetres",
+  "reviewed_model": "inspection/first_previews/HAA_R01_side.png",
+  "sources": [
+    {
+      "identity": "NWPG HAA 350002 owner photograph",
+      "local_thumbnail": "research/nwpg_350002_view.jpg",
+      "pixel_dimensions": [
+        1800,
+        1200
+      ],
+      "url": "https://static.wixstatic.com/media/f78080_886bf571d00842ae8e212ffd35638374~mv2.jpg",
+      "role": "Calibrated dimensional trace"
+    },
+    {
+      "identity": "NWPG HAA 351500 owner photograph",
+      "local_image": "research/nwpg_351500.jpg",
+      "url": "https://static.wixstatic.com/media/f78080_552cc8d871614e29ab9af557acb88b2b~mv2.jpg",
+      "role": "Independent visual confirmation of stay attachment near lower part of upper end panel"
+    },
+    {
+      "identity": "NWPG HAA 354966 owner photograph",
+      "local_thumbnail": "research/nwpg_354966_view.jpg",
+      "url": "https://static.wixstatic.com/media/f78080_52df5800399f4330bfeafa4abc7f538b.jpg",
+      "role": "Independent visual check of three lower discharge sections and prominent brake lever"
+    }
+  ],
+  "calibration": {
+    "script": "research/trace_photo2.py",
+    "wheelbase_model_mm": 73,
+    "axle_cap_centres_pixels": [
+      [
+        490,
+        789
+      ],
+      [
+        1391,
+        724
+      ]
+    ],
+    "axle_height_assumption_model_mm": 7,
+    "camera_calibration_limitations": "Single photograph, assumed principal point and no lens-distortion correction. Axle-cap plane and component depth inferred. Model nominal axle height 6.25 differs by 0.75 mm; no claim of survey accuracy.",
+    "stay_plane_inference": "Y=6.5 mm behind the axle-cap plane is a central estimate for the nearer end stay, approximately 8 mm inward of the near sidewall. Bracketed at Y=3 to9.5 mm.",
+    "brake_lever_plane_inference": "Visible lever lies outside the frame; central estimate Y=-3 mm relative to axle-cap plane, bracketed -4.5 to0 mm."
+  },
+  "landmarks": {
+    "left_near_stay_foot": {
+      "pixels": [
+        246,
+        626
+      ],
+      "pixel_pick_uncertainty": 8,
+      "depth_plane_samples_relative_to_axle_cap_mm": [
+        {
+          "Y": 3.0,
+          "projected_XYZ_mm": [
+            -50.7993,
+            3.0,
+            17.8791
+          ]
+        },
+        {
+          "Y": 6.5,
+          "projected_XYZ_mm": [
+            -51.0759,
+            6.5,
+            17.5928
+          ]
+        },
+        {
+          "Y": 9.5,
+          "projected_XYZ_mm": [
+            -51.313,
+            9.5,
+            17.3473
+          ]
+        }
+      ]
+    },
+    "left_near_stay_upper_join": {
+      "pixels": [
+        346,
+        444
+      ],
+      "pixel_pick_uncertainty": 10,
+      "depth_plane_samples_relative_to_axle_cap_mm": [
+        {
+          "Y": 3.0,
+          "projected_XYZ_mm": [
+            -44.6568,
+            3.0,
+            29.3601
+          ]
+        },
+        {
+          "Y": 6.5,
+          "projected_XYZ_mm": [
+            -44.707,
+            6.5,
+            29.4969
+          ]
+        },
+        {
+          "Y": 9.5,
+          "projected_XYZ_mm": [
+            -44.7501,
+            9.5,
+            29.6142
+          ]
+        }
+      ]
+    },
+    "right_visible_brake_lever_inner_point": {
+      "pixels": [
+        1318,
+        713
+      ],
+      "pixel_pick_uncertainty": 8,
+      "depth_plane_samples_relative_to_axle_cap_mm": [
+        {
+          "Y": -4.5,
+          "projected_XYZ_mm": [
+            25.456,
+            -4.5,
+            9.1991
+          ]
+        },
+        {
+          "Y": -3.0,
+          "projected_XYZ_mm": [
+            26.6353,
+            -3.0,
+            8.917
+          ]
+        },
+        {
+          "Y": 0.0,
+          "projected_XYZ_mm": [
+            28.9938,
+            0.0,
+            8.3527
+          ]
+        }
+      ]
+    },
+    "right_visible_brake_lever_outer_point": {
+      "pixels": [
+        1501,
+        637
+      ],
+      "pixel_pick_uncertainty": 8,
+      "depth_plane_samples_relative_to_axle_cap_mm": [
+        {
+          "Y": -4.5,
+          "projected_XYZ_mm": [
+            43.696,
+            -4.5,
+            14.5252
+          ]
+        },
+        {
+          "Y": -3.0,
+          "projected_XYZ_mm": [
+            45.1882,
+            -3.0,
+            14.3344
+          ]
+        },
+        {
+          "Y": 0.0,
+          "projected_XYZ_mm": [
+            48.1724,
+            0.0,
+            13.9529
+          ]
+        }
+      ]
+    }
+  },
+  "end_stay_findings": {
+    "current_model": {
+      "foot_abs_X": 48,
+      "foot_Z": 16,
+      "attachment_abs_X": 45.43,
+      "attachment_Z": 34.58
+    },
+    "photo_central_projection": {
+      "foot_abs_X": 51.076,
+      "foot_Z": 17.593,
+      "attachment_abs_X": 44.707,
+      "attachment_Z": 29.497
+    },
+    "photo_coordinate_working_uncertainty_mm": {
+      "X": 2,
+      "Z": 1.5
+    },
+    "robust_observation": "The upper stay attachment is approximately 3.5 mm above the belt, considerably lower than the model attachment 8.58 mm above the belt. The foot lies close to the headstock.",
+    "recommended_model_change": {
+      "foot_abs_X": 51,
+      "foot_Z": "retain selected chassis datum 16, with approximately 1.6 mm photo discrepancy recorded",
+      "attachment_Z": 29.5,
+      "attachment_abs_X": "constrain to selected 60-degree end-channel geometry; plane intersection at29.5 gives42.495 mm before external channel projection"
+    },
+    "reconciliation": "The projected photograph join is around2.2 mm farther outward than the adopted ideal end plane. Channel projection, perspective/depth uncertainty and approximate end slope prevent a precise independent X constraint. Prefer preserving a continuous joined structural channel and record this residual.",
+    "status": "Strong qualitative improvement; numerical attachment remains approximate."
+  },
+  "brake_lever_findings": {
+    "current_preview": "No prominent long diagonal side brake lever visible in the rendered near side.",
+    "photo_visible_segment_at_Y_minus3_mm": {
+      "inner_X": 26.636,
+      "inner_Z": 8.917,
+      "outer_X": 45.188,
+      "outer_Z": 14.335
+    },
+    "working_uncertainty_mm": 2,
+    "limitations": "The inner continuation and pivot on350002 are obscured by people. These are two visible points, not certified complete lever endpoints. Photograph354966 confirms a prominent longer dogleg lever beneath the same side. Do not infer complete rigging solely from the short350002 segment.",
+    "recommendation": "Add a visible approximate brake lever consistent with the photographs if absent; label unmeasured pivots and exact rigging as provisional."
+  },
+  "major_hopper_form_review": {
+    "result": "No additional gross side-silhouette mismatch identified after correcting the end stays.",
+    "observed_agreements": [
+      "Long top rim with60-degree nominal end slope",
+      "Large folded corner cheeks terminating at the belt",
+      "Three lower discharge sections"
+    ],
+    "limits": "This is a qualitative side-form review. It does not certify underside door arrangement, transverse shell width, exact corner-fold geometry or individual wagon condition. Component detailing and running gear remain partly provisional."
+  },
+  "copyright": "Photographs remain internal research references. Deliver derived outline/coordinate records and source links; do not redistribute complete photographs without permission."
+}

@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "scope": "Six exact delivered FDM STL files sliced and selected toolpath layers inspected; generic diagnostic, not machine-qualified G-code.",
+  "freecad_scope": "This report is independent of CAD validity and actual bearing/fastener fit.",
+  "slicer": "PrusaSlicer 2.9.2",
+  "date_utc": "2026-11-24T20:49:10.893152+00:00",
+  "checker_sha256": "2e2251920ce591d230fb96d292f0332c2cbe7a90ee2de4c047508b25b5c14c9b",
+  "settings": {
+    "printer_envelope_mm": [
+      256,
+      256,
+      256
+    ],
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.12,
+    "material": "Generic PLA; not a calibrated Bambu material preset",
+    "temperature_c": 210,
+    "bed_c": 60,
+    "perimeters": 4,
+    "supports": false,
+    "xy_compensation_mm": 0,
+    "elephant_foot_compensation_mm": 0
+  },
+  "parts": [
+    {
+      "name": "Structural_Floor",
+      "status": "PASS",
+      "input_sha256": "df2c0041e70346a925b3762199bd59a9b410788e189027126e1f8ba2d98743a0",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 25,
+      "brim_mm": 0.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Structural_Floor_slice.json",
+      "layer_preview": "Structural_Floor_layers.png"
+    },
+    {
+      "name": "Bearing_Block_AL",
+      "status": "PASS",
+      "input_sha256": "88b7c0b1fd1c203f9b947a0ea768ffcb7161b3db3131768790933f974865b511",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_AL_slice.json",
+      "layer_preview": "Bearing_Block_AL_layers.png"
+    },
+    {
+      "name": "Bearing_Block_AR",
+      "status": "PASS",
+      "input_sha256": "215a38e4c3cafdf1eb3aaf0e236f52bdaa03de02acdfed16764dd2677ce34619",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_AR_slice.json",
+      "layer_preview": "Bearing_Block_AR_layers.png"
+    },
+    {
+      "name": "Bearing_Block_BL",
+      "status": "PASS",
+      "input_sha256": "6394e2c6e0bae60a3a27d21e080463c848f1554eacb4e4a7c008ed088b4a8e00",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_BL_slice.json",
+      "layer_preview": "Bearing_Block_BL_layers.png"
+    },
+    {
+      "name": "Bearing_Block_BR",
+      "status": "PASS",
+      "input_sha256": "3477ac404504dce6309814fb7fa5eee27c567ded9e4190e8be92fc81dd8e5a31",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_BR_slice.json",
+      "layer_preview": "Bearing_Block_BR_layers.png"
+    },
+    {
+      "name": "Bearing_Fit_Coupon",
+      "status": "PASS",
+      "input_sha256": "80c155de9fd2fd8be956d6ae76511fa4c9b25eb976cee4bcb9a429eb6820722e",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 33,
+      "brim_mm": 0.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Fit_Coupon_slice.json",
+      "layer_preview": "Bearing_Fit_Coupon_layers.png"
+    }
+  ],
+  "warning_resolution": "The initial four bearing-block runs without a brim warned Low bed adhesion. A 3 mm brim removed those warnings; original warning logs are retained. Floor and coupon needed no brim in this diagnostic.",
+  "visual_review": "Selected bearing/coupon toolpath sections retain the intended bores and perimeters. Floor sections at Z0.12/1.08/2.04 mm show the plate holes, enlarged underside counterbores and wire-seat sections. Bridge/overhang toolpaths exist at the horizontal bearing fixing pilots and wire seats; physical bridging quality is untested.",
+  "visual_review_scope": "Representative images inspected: Bearing_Block_AL, Bearing_Fit_Coupon and Structural_Floor. All four blocks also received exact-mesh slicing and numeric layer/path checks.",
+  "not_run": [
+    "Bambu Studio machine-qualified slicing",
+    "Resin slicing/supports/drainage/layer review in PreForm",
+    "Physical print, dimensional calibration, tapped screw fit, bearing fit, axle endplay and track running"
+  ],
+  "gcode_delivery": "Diagnostic G-code kept outside deliverable folder; no machine toolpath is delivered."
+}

@@ -1,0 +1,110 @@
+Alias,Baseline_value_or_expression,Evidence_class,Meaning_and_limits,Saved_native_behaviour,Effective_native_reference_count
+Scale,76.2,JOB,OO; model millimetres. Converted nominal values stored explicitly,RECORD_ONLY,0
+FrameLength,134.002624671916,D - BR VA001D,Over headstocks; VAA sourced independently,GEOMETRY,243
+Wheelbase,83.00524934383202,D - BR VA001D,Between axle centres,GEOMETRY,393
+FloorHeight,15.669291338582676,D - BR VA001D,Top of floor above rail,GEOMETRY,582
+FloorThickness,1.5,MANUFACTURING,Hidden removable FDM floor;1.3-1.8mm trialrange,GEOMETRY,364
+BufferHeight,13.832020997375327,D - BR VA001D,"Above rail, independently fixed despite selected model wheels",GEOMETRY,92
+BufferSpacing,22.49343832020997,D - BR VA001D,Between buffer centres,GEOMETRY,52
+BufferProjection,6.824146981627297,D - BR VA001D,Headstock face to front of convex buffer head,GEOMETRY,16
+BufferHeadDia,5.997375328083989,D - BR VA001D,Hydraulic buffer head diameter,GEOMETRY,28
+WheelDiameter,12.5,M - NOMINAL CANDIDATE,"952/76.2=12.4934 mm; 12.5 mm nominal model envelope, not measured hardware",GEOMETRY,370
+AxleLength,26,M - NOMINAL INTERFACE,Retained VBB26 mm candidate; wheelset supplier and actual points must be checked,GEOMETRY,4
+AxleDiameter,2.0,BOUGHT CANDIDATE,Nominal shaft; actual point cone not measured,GEOMETRY,14
+BearingDiameter,2.15,TRIAL,Retained bore method; actual Gibson4M63 dimensions not published,GEOMETRY,7
+BearingDepth,2.8,TRIAL,Blind cup depth; coupon and actual bearing measurement required,GEOMETRY,247
+BearingFlangeDia,3.2,TRIAL,Bought bearing flange recess,GEOMETRY,7
+BearingFlangeDepth,0.4,TRIAL,Flange seat depth,GEOMETRY,7
+BearingMouthSpacing,22,M - RETAINED TRIAL,VBB26mm axle / cup convention; actual seating and endplay UNPROVEN,GEOMETRY,264
+JointClearance,0.15,MANUFACTURING,PER SIDE; not diametral; no global shrink scale applied,GEOMETRY,138
+WireDiameter,0.35,MANUFACTURING,Nominal wire alternative forfine handles,RECORD_ONLY,0
+BodyMountX,54,REUSED INTERFACE,"Four M1.6 removable-floor fixings, X+/-54",GEOMETRY,20
+BodyMountY,12.6,REUSED INTERFACE,"Four M1.6 removable-floor fixings, Y+/-12.6",GEOMETRY,22
+BodyMountClearance,1.8,REUSED TRIAL,Throughhole forM1.6; actualhardware fit not tested,GEOMETRY,8
+BodyMountHeadDiameter,3.4,REUSED TRIAL,Underfloor counterbore; screwhead protrusion allowed,GEOMETRY,4
+BodyMountBossHeight,3.0,REUSED METHOD,Internal resin nutfeet above floor,GEOMETRY,12
+BodyMountNutAF,3.2,BOUGHT NOMINAL,M1.6DIN934 nutAF; plus2xJointClearance for pocket,GEOMETRY,4
+Explode,1,PRESENTATION,Dimensionless linked exploded view multiplier,PRESENTATION,180
+BodyWidth,34.2,inferred exterior,34.0-34.5 mm; inferred beneath 35.328 mm roof envelope,GEOMETRY,212
+WallThickness,0.9,manufacturing,0.8-1.2 mm inward wall; not prototype plywood thickness,GEOMETRY,22
+DoorSpan,128.16272965879264,D datum / I closed-leaf span,Closed door run anchored to 9766 mm inside length; NOT a working clear doorway,GEOMETRY,200
+DoorHeight,26.16797900262467,D - BR VA001D,Nominal doorway height; doors remain closed; interior is not a scale lining,GEOMETRY,50
+RoofWidth,35.32808398950131,D - BR VA001D,Maximum overall width of roof,GEOMETRY,30
+RoofCrown,49.16010498687664,D - BR VA001D,Crown above rail; controls body end profile too,GEOMETRY,25
+RoofRise,5.8,E - VA001D diagram trace,"5.8 +/-0.5 mm from scaled end outline; circular fitted approximation, not a dimensioned radius",GEOMETRY,27
+RoofHemDrop,1.6,E - VA001D end outline,1.6 +/-0.4 mm vertical skirt; profile not a measured works section,GEOMETRY,6
+RoofHemThickness,0.25,manufacturing,Thin supported eaves hem; coupon required,GEOMETRY,5
+RoofThickness,0.8,manufacturing,0.7-1.1 mm radial roof wall,GEOMETRY,11
+RoofOverhang,0.25,inferred,Per end; beyond end panel,GEOMETRY,11
+RoofRadius,=(RoofWidth*RoofWidth/4+RoofRise*RoofRise)/(2*RoofRise),derived,Circular roof section,DERIVED,22
+RoofCentreZ,=RoofCrown-RoofRadius,derived,Shared roof/end cylinder centre,DERIVED,11
+RibHeight,0.18,manufacturing,Visible horizontal strip height 0.14-0.25,GEOMETRY,56
+DetailRelief,0.18,manufacturing,Raised surface relief 0.12-0.25,GEOMETRY,66
+RecessWidth,3.8,E/I - VAA coarse photo + family,Three latch wells/door; approximate +/-0.4 mm,GEOMETRY,132
+RecessHeight,6.2,E/I - VAA coarse photo + family,Approximate +/-0.4 mm,GEOMETRY,12
+RecessDepth,0.42,manufacturing,0.3-0.5; must leave >=0.35 mm wall,GEOMETRY,44
+RecessBottom,6.8,E/I - VAA coarse photo + family,Above floor; approximately +/-0.4 mm,GEOMETRY,126
+LatchShaftInset,0.45,I - donor-derived construction,"Shaft axis inside right edge of well, viewed from outside; selected VAA photograph does not resolve inset or crank geometry",GEOMETRY,126
+LatchPivotDiameter,0.7,E/I - VAA coarse photo + family,"Supported visible latch boss; plausible 0.6-0.8 mm, not a measured fastener",GEOMETRY,6
+RivetDiameter,0.22,manufacturing,Supported resin relief; test coupon before production,RECORD_ONLY,0
+RivetRelief,0.1,manufacturing,"Raised fixing heads, not full spherical rivets",RECORD_ONLY,0
+HorizontalFixingPitch,1.0,RECORD ONLY - omitted fixing fields,Inactive donor record only. Dense fixing fields omitted from VAA; pitch and fixing count unverified.,RECORD_ONLY,0
+VerticalFixingPitch,1.05,RECORD ONLY - omitted fixing fields,Inactive donor record only. Dense fixing fields omitted from VAA; pitch and fixing count unverified.,RECORD_ONLY,0
+EndPostFixingDiameter,0.32,RECORD ONLY - omitted fixing fields,Inactive donor nominal diameter; selected VAA corner fixing size/count unresolved,RECORD_ONLY,0
+RoofEndFixingDiameter,0.32,RECORD ONLY - omitted fixing fields,Inactive donor nominal diameter; VAA roof-fascia fixing groups/count unresolved,RECORD_ONLY,0
+DoorStopBottom,14.0,I - family method,"Above floor; retained provisional family-method stop, selected VAA position unresolved",GEOMETRY,6
+DoorStopHeight,1.6,E/I - VAA coarse photo + family,Upper and lower stop flanges; exact section is inferred,GEOMETRY,4
+LampBracketOffset,6.1,I - family method,"Off centre, opposite transverse side to the high door stop; +/-0.4 mm",GEOMETRY,6
+VentWidth,13.0,E - selected thumbnail,"13 +/-4 mm, coarse projected-end estimate only",GEOMETRY,16
+VentHeight,5.0,E - selected thumbnail,5 +/-2 mm; small source limits precision,GEOMETRY,24
+VentProjection,1.8,I - trial geometry,Projection not measurable; inferred working envelope 1.4-2.4 mm,GEOMETRY,16
+VentTopZ,45.5,E - selected thumbnail,"Top above rail, +/-2 mm",GEOMETRY,40
+VentWall,0.45,M - resin trial,"Inward thickened hood/cheeks;0.40-0.60 mm trial, actual vent coupon required",GEOMETRY,20
+VentBacking,0.35,M - resin trial,Closed backing for glue/support; prototype visible backing unresolved,GEOMETRY,8
+VentPegDiameter,0.8,M - locating interface,Two blind locating pegs per hood; print-fit unproven,GEOMETRY,8
+VentPegDepth,0.55,M - locating interface,"Into0.65mm-deep blind pockets,0.25mm substrate remains at baseline",GEOMETRY,8
+VentEndAOffsetY,0.0,I - selected near end,Centred working estimate; identify EndA as photographed end convention,GEOMETRY,6
+VentEndBOffsetY,0.0,I - unseen end,"Independently editable; symmetry assumption, not photographic verification",GEOMETRY,6
+RailfreightBandBottom,34.38,E - selected photo,"Approximate +/-1.1mm; divides coplanar paint faces only, leaves solid volume/envelope unchanged",PAINT_FACE_ONLY,1
+HeadstockThickness,1.2,MANUFACTURING,Native mounting architecture; resin web 1.0–1.6 mm.,GEOMETRY,53
+HeadstockBottom,10.6,INFERRED,Provisional lower end-beam datum retained from construction method; not measured from selected-wagon photograph.,GEOMETRY,16
+SolebarDepth,3.4,DRAWING TRACE,VA001D raised axle bays and straight centre; estimated depth ±0.4 mm.,GEOMETRY,164
+SolebarWeb,0.55,MANUFACTURING,Visible resin channel web; not prototype steel thickness.,GEOMETRY,11
+SolebarFlange,0.3,MANUFACTURING,Supported flange and stiffener thickness; coupon required.,GEOMETRY,66
+SolebarFlangeInset,1.8,MANUFACTURING,Inboard reach from body face; reduced from donor2.35 to clear26mm-axle double-link plates by0.15mm.,GEOMETRY,52
+AxleBayRise,1.2,DRAWING TRACE,"Shallow lower-flange rise over each axle; diagram silhouette, ±0.3 mm.",GEOMETRY,48
+AxleBayHalfLength,10.5,DRAWING TRACE,Half raised axle-bay region; silhouette estimate ±1 mm.,GEOMETRY,96
+BearingBackWall,0.6,REUSED TRIAL,VBB material behind bearing socket; hardware unmeasured.,GEOMETRY,240
+BearingMountPilot,1.25,REUSED TRIAL,M1.6 hand-tapped pilot in FDM; measure actual screw.,GEOMETRY,4
+BearingMountClearance,1.9,REUSED TRIAL,Floor M1.6 clearance hole; actual fit NOT RUN.,GEOMETRY,4
+BearingMountOffset,3.25,REUSED INTERFACE,Fixing axis ahead of axle avoids the bearing cup.,GEOMETRY,12
+SpringSpan,18.0,SAME-LOT INFERENCE,Same-family VBB envelope; ventilated VAA span unmeasured. Trial estimate ±2 mm.,GEOMETRY,472
+SpringSag,0.6,INFERRED,"Circular laminated-pack approximation, estimated ±0.2 mm.",GEOMETRY,240
+SpringRise,5.0,INFERRED,Top-leaf ends above nominal axle axis; estimated ±0.6 mm.,GEOMETRY,240
+SpringLeafThickness,0.18,MANUFACTURING,"Ten illustrative bands: BR 1/248 same-lot analogue, not directly verified on VAA 200116.",GEOMETRY,160
+SpringLeafGap,0.08,MANUFACTURING,"Supported relief spacing, not a validated cured opening.",GEOMETRY,120
+SpringDepth,1.45,INFERRED,Transverse pack depth; no works section obtained.,GEOMETRY,146
+SuspensionClearance,0.15,MANUFACTURING,Per-side space outside hidden bearing carriers.,GEOMETRY,216
+SuspensionWeb,0.55,MANUFACTURING,Rigid cosmetic double-shackle strap; no working suspension.,GEOMETRY,24
+DoubleLinkTopPinProjection,0.6,MANUFACTURING,Short upper pin projection leaves 0.15 mm to inward solebar flange; lower visible pins retain inferred relief.,GEOMETRY,8
+AxleboxDomeRise,0.35,INFERRED - donor-derived form,Provisional rounded roller-box cap; selected 1988 housing contour and maker unverified.,GEOMETRY,14
+BufferBarrelDiameter,2.5,INFERRED - donor-derived form,Retained provisional hydraulic barrel; diameter and maker not established for selected 1988 wagon.,GEOMETRY,4
+BufferCollarDiameter,2.7,INFERRED - donor-derived form,Retained provisional collar; diameter and shape unverified on selected 1988 wagon.,GEOMETRY,4
+HeadstockRivetDiameter,0.32,MANUFACTURING,Supported fixing relief; exact end-beam count/type unresolved.,RECORD_ONLY,0
+AirPipeDiameter,0.55,MANUFACTURING,Bought formed-wire/flexible-hose reference only; no vacuum pipe.,GEOMETRY,25
+DiscDiameter,9.2,INFERRED,Wheel-face cosmetic rotor; no dimensioned brake works drawing found.,GEOMETRY,22
+DiscThickness,0.2,MANUFACTURING,Stationary cosmetic rotor with running-wheel clearance.,GEOMETRY,56
+DiscBearingClearance,0.15,MANUFACTURING,Axial gap between stationary resin disc and FDM bearing-carrier mouth.,GEOMETRY,20
+AirDiscCrossbeamClearance,0.15,MANUFACTURING,Hidden cosmetic brake crossbeam passes below inferred air route by this vertical gap.,GEOMETRY,10
+DiscCentreY,=(BearingMouthSpacing-DiscThickness)/2-DiscBearingClearance,DERIVED INTERFACE,Outboard disc leaves explicit axial bearing gap; wheel face clearance checked separately.,DERIVED,20
+DiscAxleClearance,0.7,MANUFACTURING,Radial allowance gives 3.4 mm shaft/flange entry opening.,GEOMETRY,12
+HandbrakePivotL,12.0,INFERRED,Provisional outside-view local u; selected 1988 position unmeasured; ±4 mm.,GEOMETRY,15
+HandbrakeGuideL,37.0,INFERRED,Provisional compact guide position; selected 1988 detail unresolved; ±4 mm.,GEOMETRY,18
+HandbrakeLengthL,29.0,INFERRED,Provisional pivot-to-grip; not copied as VAA photographic evidence; ±5 mm.,GEOMETRY,4
+HandbrakePivotR,12.0,INFERRED,"Independent opposite-side control, rotational counterpart not directly proven.",GEOMETRY,15
+HandbrakeGuideR,37.0,INFERRED,Independent opposite-side guide; two-side condition unresolved.,GEOMETRY,18
+HandbrakeLengthR,29.0,INFERRED,Independent opposite-side length; two-side condition unresolved.,GEOMETRY,4
+HandbrakePivotHeight,10.3,INFERRED,Provisional operating pose; selected 1988 handbrake height unresolved.,GEOMETRY,22
+HandbrakeLowHeight,9.1,INFERRED,Lever crank low point; approximate ±0.6 mm.,GEOMETRY,8
+HandbrakePeakHeight,11.6,INFERRED,Raised crank before guide; approximate ±0.6 mm.,GEOMETRY,8
+HandbrakeGripHeight,11.0,INFERRED,Grip end after guide; approximate ±0.6 mm.,GEOMETRY,8

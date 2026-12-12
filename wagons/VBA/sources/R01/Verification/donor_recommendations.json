@@ -1,0 +1,130 @@
+{
+  "schema": "VBA-R01-donor-audit-1",
+  "scope": "Compatibility recommendations from actual donor inspection; final VBA classifications require comparison against the delivered native model.",
+  "selected_prototype": {
+    "number": "200586",
+    "date": "1988-04 (newer catalogue 10 April; original article 12 April)",
+    "location": "Stewarts Lane",
+    "lot": "3840",
+    "original_diagram": "1/286",
+    "design": "VB003F",
+    "suspension": "LONG LINK",
+    "braking": "AIR DISC & HAND LEVER",
+    "source": "research/VB003F_diagram.png",
+    "date_status": "CAPTION DISCREPANCY - retain both source dates",
+    "initial_coding": "OPEN: lot catalogue records VAA; original painted code and recoding date of200586 lack primary confirmation. No ex-VBB origin established.",
+    "build_date": "1974-1975 batch, with 1974 nominal lot year; exact 200586 completion date unverified.",
+    "documented_condition": "VBA in the selected April1988 photograph; applicable VB003F issue3 equipment."
+  },
+  "recommended_primary_donor": "VBB_R02",
+  "unchanged_geometry_candidates": [
+    {
+      "id": "Bearing_Block_AL",
+      "object_name": "BearingBlockAL",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Bearing_Block_AR",
+      "object_name": "BearingBlockAR",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Bearing_Block_BL",
+      "object_name": "BearingBlockBL",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Bearing_Block_BR",
+      "object_name": "BearingBlockBR",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Hydraulic_Buffer_AL",
+      "object_name": "HydraulicBufferAL",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Hydraulic_Buffer_AR",
+      "object_name": "HydraulicBufferAR",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Hydraulic_Buffer_BL",
+      "object_name": "HydraulicBufferBL",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Hydraulic_Buffer_BR",
+      "object_name": "HydraulicBufferBR",
+      "donor": "VBB_R02"
+    },
+    {
+      "id": "Bearing_Fit_Coupon",
+      "object_name": "BearingTrialCoupon",
+      "donor": "VBB_R02"
+    }
+  ],
+  "retained_interface_candidates": {
+    "AxleLength": 26,
+    "AxleDiameter": 2,
+    "BearingDiameter": 2.15,
+    "BearingDepth": 2.8,
+    "BearingFlangeDia": 3.2,
+    "BearingFlangeDepth": 0.4,
+    "BearingMouthSpacing": 22,
+    "BearingBackWall": 0.6,
+    "BearingMountPilot": 1.25,
+    "BearingMountClearance": 1.9,
+    "BearingMountOffset": 3.25,
+    "BodyMountX": 54,
+    "BodyMountY": 12.6,
+    "BodyMountClearance": 1.8,
+    "BodyMountHeadDiameter": 3.4,
+    "BodyMountBossHeight": 3,
+    "BodyMountNutAF": 3.2,
+    "JointClearance": 0.15
+  },
+  "variant_methods": [
+    {
+      "part": "Body and roof",
+      "donor": "VBB_R02",
+      "reason": "Two full-length leaves, seven ribs, three recessed left-leaf operating wells, right-leaf pull; plain ends; hidden roof locators. Adapt selected photo and exact fixing/roof evidence."
+    },
+    {
+      "part": "Long-link suspension",
+      "donor": "VCA_R01 (VDA method)",
+      "reason": "VB003F confirms LONG LINK. VAA double links incompatible; VDA wheel/carrier datums differ."
+    },
+    {
+      "part": "Floor/solebars/headstocks",
+      "donor": "VBB_R02 through VCA/VAA",
+      "reason": "Compatible frame datums/interfaces; air-only variant, no through-vacuum seats or unsupported VBB lower V-bracket."
+    },
+    {
+      "part": "Disc brake packs",
+      "donor": "VDA/VCA method + VAA clearance fixes",
+      "reason": "VB003F AIR DISC. Retain upward service slots and explicit bearing/wheel/air-route gaps; omit unverified radial sockets."
+    },
+    {
+      "part": "Handbrakes",
+      "donor": "VBB/VCA native outline method",
+      "reason": "Independent selected-photo position and pose required; unrelated donor lever lengths not transferable evidence."
+    }
+  ],
+  "not_applicable_donor_features": [
+    "VBB tread-block brake assemblies",
+    "VBB through-vacuum pipe and seats",
+    "VAA ventilators",
+    "VAA double-link straps",
+    "VCA four operating recesses",
+    "VDA six-leaf doors and external end framing",
+    "VDA 24.5mm axle/11.5mm wheel/bearing datum values"
+  ],
+  "native_method_sha256": "30fe0c6fba1f64f6c70120869aae17ab9db787329538a42f65008f0b77a647da",
+  "native_method_bytes_same_all_four": true,
+  "physical_status": "NOT RUN",
+  "donor_file_preservation": "donor_archive_preservation.json",
+  "native_snapshot_inspection": "native_donor_inspection.json",
+  "detailed_report": "VBA_Donor_Compatibility_Audit.txt",
+  "final_vba_shape_reuse_check": "REQUIRED - no final VBA comparisons claimed by this audit"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "VAA-standard-application-1",
+  "standard": "BR 3D Modelling Reference Pack R01, 22 November 2026; core plus Fine-Detail Railway Models profile",
+  "precedence": "Current user resin/FDM brief controls process choices; no donor acceptance claim automatically transfers.",
+  "requirements": [
+    {
+      "section": "01 Evidence and baseline",
+      "status": "PASS",
+      "application": "Selected 200116 / 25 September 1988 identified. Actual donor/native/source/report inventory read; primary BR datums, coarse photo tracing and conflicts recorded. Missing original works detail remains explicit.",
+      "evidence": "prototype_evidence_register.json;source_register.csv;donor_audit.json"
+    },
+    {
+      "section": "02 Coherent native parent geometry",
+      "status": "PASS",
+      "application": "Stock native sketches/primitives/extrusions/booleans. VAA roof/ends/doors/vents and running gear inspected in orthographic/detail actual-mesh views. No generic louvre substitution.",
+      "evidence": "build_manifest.json;native_verification.json;../views/render_provenance.json"
+    },
+    {
+      "section": "03 Saved native editability",
+      "status": "PASS",
+      "application": "50 fully constrained sketches; no proxy/builder dependency. Five real edit/recompute/measure/restore/save/reopen trials; nine inactive aliases explicitly documented.",
+      "evidence": "native_verification.json;parameter_behaviour_record.json"
+    },
+    {
+      "section": "04 Manufacture and assembly design",
+      "status": "PASS",
+      "application": "Separate resin/detail and functional FDM processes; trial material/nozzle/layer/allowances, coupons and actual-part tests, serviceable roof/floor/carriers. Physical qualification NOT RUN.",
+      "evidence": "manufacturing_record.json;assembly_servicing_record.json;bought_in_components.csv"
+    },
+    {
+      "section": "05 Linked presentations",
+      "status": "PASS",
+      "application": "60 links / 30 definitions. Assembled and exploded arrangements follow edits; Explode affects only presentation.",
+      "evidence": "native_verification.json;view_configuration.json"
+    },
+    {
+      "section": "06 Display and export separation",
+      "status": "PASS",
+      "application": "Display 0.01 percent / 5 degrees. Absolute 0.01 mm / 5 degrees with selective 0.005 mm / 2 degrees meshes; Relative=False/radian conversion. Reimported STL/STEP/3MF checked independently.",
+      "evidence": "independent_exports.json;mesh_self_intersection_check.json;gui_inspection.json"
+    },
+    {
+      "section": "07 Recorded digital verification",
+      "status": "PASS",
+      "application": "96 native checks, 351 pair screening, nominal hardware / service paths, warnings resolved with complete exact pair evidence. Actual GUI vs headless distinguished.",
+      "evidence": "native_verification.json;fastener_provision.json;mesh_pair_evidence_validation.json"
+    },
+    {
+      "section": "07 Slicing/support approval",
+      "status": "NOT RUN",
+      "application": "No PreForm/Bambu material job or supports/layer approval performed. 3MF is geometry-only.",
+      "evidence": "manufacturing_record.json"
+    },
+    {
+      "section": "07 Physical manufacture/fit/running",
+      "status": "NOT RUN",
+      "application": "No printing, wash/cure, cured fit, bearing fit, bench assembly or running performed. Actual hardware unmeasured.",
+      "evidence": "manufacturing_record.json"
+    },
+    {
+      "section": "08 Deliver/reproduce/preserve",
+      "status": "PASS",
+      "application": "Native, source, STEP, individual STL, 3MF, views, guides, BOM, livery and records supplied.533 donor files unchanged. Completeness and checksums audited.",
+      "evidence": "release_audit.json;donor_preservation_final.json;../SHA256SUMS.txt"
+    },
+    {
+      "section": "09 Fine-Detail Railway profile",
+      "status": "PASS",
+      "application": "OO 1:76.2, model mm. Standard display/export settings used. Visible parts resin; functional X1C 0.4 / 0.12 PLA trial replaces profile 0.2 / 0.08 fine FDM, with reason recorded.",
+      "evidence": "manufacturing_record.json"
+    }
+  ],
+  "release_limits": "Digital deliverable complete from available evidence. Prototype detail omissions/inference and physical NOT RUN checks remain open."
+}

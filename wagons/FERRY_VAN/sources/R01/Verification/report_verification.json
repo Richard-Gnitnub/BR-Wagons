@@ -1,0 +1,276 @@
+{
+  "project": "BR Ferry Van R01",
+  "overall_status": "DIGITAL DELIVERY WITH QUALIFICATIONS",
+  "digital_status": "PASS",
+  "runtime": "FreeCAD1.0.0 / OCCT7.8.1; lib3mf2.5.0; Blender4.3.2",
+  "generated_utc": "2026-11-25T22:58:14.770194+00:00",
+  "checks": [
+    {
+      "name": "Native validity, dimensions, ordinary recompute and restore/reopen",
+      "status": "PASS",
+      "method": "Independent validator opens copies, force-recomputes native objects, measures final geometry and runs six parameter trials.",
+      "result": "141 of 141 checks passed; 0 failed.",
+      "evidence": "records/native_validation.json; records/native_validation_summary.txt",
+      "limitations": "Local inspection coverage and trial ranges only; no general proof for every possible edit."
+    },
+    {
+      "name": "Measured principal geometry",
+      "status": "PASS",
+      "method": "Direct sections, cylindrical axes and analytic BRep bounds on final definitions; comparisons use recorded drawing dimensions divided by76.2.",
+      "result": "{\"headstock_face_length_mm\": 167.664041995, \"over_buffer_faces_mm\": 183.937007874, \"wheelbase_from_bearing_axes_mm\": 104.98687664, \"roof_crown_away_from_seams_mm\": 49.68503937, \"roof_final_maximum_including_seams_mm\": 49.72503937, \"floor_upper_datum_mm\": 16.312335958, \"buffer_axis_height_mm\": 13.75328084, \"buffer_spacing_mm\": 22.834645669, \"both_doorways_width_height_mm\": [54.00262467191601, 26.496062992126]}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Roof seams add0.04mm above the published plain crown. Body width and roof section remain inferences, not published dimensions."
+    },
+    {
+      "name": "Six meaningful edits and restoration",
+      "status": "PASS",
+      "method": "Change one native spreadsheet alias, ordinary recompute, measure physical or link geometry, reverse the edit, save, close and reopen each restored copy.",
+      "result": "[{\"alias\": \"FrameLength\", \"original_cell\": \"=167.664041994751 mm\", \"edited_value\": 169.664041994751, \"measured_delta_or_position_mm\": 2.0000000000000284, \"expected_delta_or_position_mm\": 2.0}, {\"alias\": \"DoorOpening\", \"original_cell\": \"=54.002624671916 mm\", \"edited_value\": 55.002624671916, \"measured_delta_or_position_mm\": 1.0, \"expected_delta_or_position_mm\": 1.0}, {\"alias\": \"Wall\", \"original_cell\": \"=1 mm\", \"edited_value\": 1.15, \"measured_delta_or_position_mm\": 0.15000000000000036, \"expected_delta_or_position_mm\": 0.1499999999999999}, {\"alias\": \"JointClearance\", \"original_cell\": \"=0.15 mm\", \"edited_value\": 0.2, \"measured_delta_or_position_mm\": 0.049999999999998934, \"expected_delta_or_position_mm\": 0.05000000000000002}, {\"alias\": \"BearingDiameter\", \"original_cell\": \"=2.15 mm\", \"edited_value\": 2.25, \"measured_delta_or_position_mm\": 0.10000000000000009, \"expected_delta_or_position_mm\": 0.10000000000000009}, {\"alias\": \"Explode\", \"original_cell\": \"1\", \"edited_value\": 0.5, \"measured_delta_or_position_mm\": 25.0, \"expected_delta_or_position_mm\": 25.0}]",
+      "evidence": "records/native_validation.json; records/testing/",
+      "limitations": "Explode is presentation only. Other tested aliases change physical definitions; all values restored to delivery configuration."
+    },
+    {
+      "name": "Selected wall and interface sections",
+      "status": "PASS",
+      "method": "Intersect specified native solids with section rays and inspect analytic faces.",
+      "result": "{\"side_wall_L_mm\": 1.0, \"side_wall_R_mm\": 1.0, \"end_wall_samples_mm\": [1.0, 1.0], \"floor_plate_sample_mm\": 1.5999999999999996, \"roof_radial_crown_sample_mm\": 0.8499999999999943, \"door_plain_sample_mm\": 0.6499999999999986, \"carrier_back_wall_sample_mm\": 0.6399999999999988}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Selected two sidewalls, both end-wall centre sections, one floor section, one plain door section, crown roof thickness, one blind bearing back wall, solebar web and flange and one leaf-pack analytic radial thickness. Not a global minimum-wall certification; physically printing delicate sections remains NOT RUN."
+    },
+    {
+      "name": "Roof retains true analytic inner and outer cylindrical faces",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"radii_mm\": [32.492857, 33.342857, 33.382857]}",
+      "evidence": "records/native_validation.json",
+      "limitations": ""
+    },
+    {
+      "name": "All four oval buffer heads retain analytic ellipse edges",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"inspected_edges\": [{\"part\": \"24_Buffer_AL\", \"major_radius_mm\": 4.002624671916011, \"minor_radius_mm\": 2.335958005249344, \"centre_mm\": [-91.41850393700804, -11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_AR\", \"major_radius_mm\": 4.002624671916011, \"minor_radius_mm\": 2.335958005249344, \"centre_mm\": [-91.41850393700804, 11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BL\", \"major_radius_mm\": 4.002624671916011, \"minor_radius_mm\": 2.335958005249344, \"centre_mm\": [91.41850393700804, -11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BR\", \"major_radius_mm\": 4.002624671916011, \"minor_radius_mm\": 2.335958005249344, \"centre_mm\": [91.41850393700804, 11.41732283464565, 13.753280839895]}]}",
+      "evidence": "records/native_validation.json",
+      "limitations": "True rear oval boundary retained; intersection of the convex face with the oval edge need not itself be an ellipse."
+    },
+    {
+      "name": "All four buffer contact faces retain true analytic spherical curvature",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"measured_surfaces\": [{\"part\": \"24_Buffer_AL\", \"radius_mm\": 25.0, \"centre_mm\": [-66.96850393700805, -11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_AR\", \"radius_mm\": 25.0, \"centre_mm\": [-66.96850393700805, 11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BL\", \"radius_mm\": 25.0, \"centre_mm\": [66.96850393700805, -11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BL\", \"radius_mm\": 25.0, \"centre_mm\": [66.96850393700805, -11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BR\", \"radius_mm\": 25.0, \"centre_mm\": [66.96850393700805, 11.41732283464565, 13.753280839895]}, {\"part\": \"24_Buffer_BR\", \"radius_mm\": 25.0, \"centre_mm\": [66.96850393700805, 11.41732283464565, 13.753280839895]}], \"expected_radius_mm\": 25.0}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Verification of the chosen inferred surface, not a published prototype radius."
+    },
+    {
+      "name": "Selected spring leaf radial material from analytic faces",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"measured_mm\": 0.18000000000000682, \"expected_mm\": 0.18, \"tolerance_mm\": 1e-06, \"delta_mm\": 6.827871601444713e-15, \"coverage\": \"One complete cosmetic spring pack; separated leaf bands are locally supported by the centre clip and rear bridges.\"}",
+      "evidence": "records/native_validation.json",
+      "limitations": ""
+    },
+    {
+      "name": "Model fitted width stays within published extreme-width envelope",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"measured_mm\": 34.93999999999999, \"published_limit_mm\": 35.0}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Envelope ceiling only; no claim that an unmeasured projection exactly fills the published maximum."
+    },
+    {
+      "name": "Distinct physical printable components have no finite-volume interference",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"pair_count\": 351, \"volume_threshold_mm3\": 1e-06, \"interferences\": []}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Touching glue/contact faces allowed; no positive overlap has been automatically excused as intentional."
+    },
+    {
+      "name": "Nominal wheel and shaft envelopes clear printed components",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"interferences\": [], \"volume_threshold_mm3\": 1e-06}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Only the recorded nominal envelopes; actual wheel profile, bearings, points and wheel/rail contact untested."
+    },
+    {
+      "name": "Roof upward removal sampled path",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"samples\": [{\"travel_mm\": 0, \"interferences\": []}, {\"travel_mm\": 0.25, \"interferences\": []}, {\"travel_mm\": 0.5, \"interferences\": []}, {\"travel_mm\": 1, \"interferences\": []}, {\"travel_mm\": 2, \"interferences\": []}, {\"travel_mm\": 4, \"interferences\": []}, {\"travel_mm\": 8, \"interferences\": []}, {\"travel_mm\": 16, \"interferences\": []}, {\"travel_mm\": 32, \"interferences\": []}]}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Sampled translations after releasing retaining hardware. No continuous collision-free-path proof or physical fit claim."
+    },
+    {
+      "name": "Wheelset A and carrier downward removal sampled path",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"samples\": [{\"travel_mm\": 0, \"interferences\": []}, {\"travel_mm\": 0.25, \"interferences\": []}, {\"travel_mm\": 0.5, \"interferences\": []}, {\"travel_mm\": 1, \"interferences\": []}, {\"travel_mm\": 2, \"interferences\": []}, {\"travel_mm\": 4, \"interferences\": []}, {\"travel_mm\": 8, \"interferences\": []}, {\"travel_mm\": 16, \"interferences\": []}]}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Sampled translations after releasing retaining hardware. No continuous collision-free-path proof or physical fit claim."
+    },
+    {
+      "name": "Wheelset B and carrier downward removal sampled path",
+      "status": "PASS",
+      "method": "Final B-rep intersection, surface or sampled translation checks.",
+      "result": "{\"samples\": [{\"travel_mm\": 0, \"interferences\": []}, {\"travel_mm\": 0.25, \"interferences\": []}, {\"travel_mm\": 0.5, \"interferences\": []}, {\"travel_mm\": 1, \"interferences\": []}, {\"travel_mm\": 2, \"interferences\": []}, {\"travel_mm\": 4, \"interferences\": []}, {\"travel_mm\": 8, \"interferences\": []}, {\"travel_mm\": 16, \"interferences\": []}]}",
+      "evidence": "records/native_validation.json",
+      "limitations": "Sampled translations after releasing retaining hardware. No continuous collision-free-path proof or physical fit claim."
+    },
+    {
+      "name": "Delivered STL readback",
+      "status": "PASS",
+      "method": "Open each actual STL using FreeCAD Mesh; check solid/manifold/orientation/connectivity, dimensions, volume and Z0. Independently intersect every conservatively flagged triangle pair as planar OCCT faces.",
+      "result": "31 print STLs, 31 assembly-datum physical/coupon STLs and 10 reference meshes read back. Maximum print bounding-box discrepancy 0.00123281mm; maximum volume discrepancy 0.11104%. Refined 9776 flagged pairs; confirmed contacts 0.",
+      "evidence": "records/export_validation.json; source/mesh_intersections.py",
+      "limitations": "STL is unitless; dimensions are explicitly millimetres. Reference meshes have separate scope. Requested tessellation is not a measured global surface-error bound. Raw conservative intersection flags are retained with the refined results."
+    },
+    {
+      "name": "Delivered individual and assembled STEP readback",
+      "status": "PASS",
+      "method": "Open actual STEP with OCCT; compare solids, validity, bounds and volume to native definitions.",
+      "result": "31 individual files; assembly has 27 physical solids.",
+      "evidence": "records/export_validation.json",
+      "limitations": "STEP keeps the assembly rail datums. Bought envelopes and coupons are excluded from the assembly STEP."
+    },
+    {
+      "name": "Delivered 3MF independent readback",
+      "status": "PASS",
+      "method": "Read actual files with lib3mf; check units, objects, build items, manifold/oriented topology and object dimensions.",
+      "result": "[{\"file\": \"exports/3mf/BR_Ferry_Van_R01_resin_geometry.3mf\", \"objects\": 25, \"build_items\": 25, \"units\": \"millimeter\", \"warnings\": 0, \"status\": \"PASS\"}, {\"file\": \"exports/3mf/BR_Ferry_Van_R01_fdm_geometry.3mf\", \"objects\": 6, \"build_items\": 6, \"units\": \"millimeter\", \"warnings\": 0, \"status\": \"PASS\"}]",
+      "evidence": "records/3mf_validation.json",
+      "limitations": "Geometry-only multiple-part layouts, not prepared slicer jobs or single printer plates."
+    },
+    {
+      "name": "Clean supplied-source native regeneration",
+      "status": "PASS",
+      "method": "Copy four build modules to a fresh directory, execute the recorded command and compare every definition using symmetric differences, volume and bounds.",
+      "result": "{\"definitions\": 41, \"passed\": 41, \"maximum_bbox_difference_mm\": 0.0, \"maximum_volume_difference_mm3\": 0.0, \"maximum_symmetric_difference_mm3\": 0.0}",
+      "evidence": "records/regeneration_validation.json; records/regeneration_build.log",
+      "limitations": "Geometric regeneration, not byte-identical FCStd metadata or automatic reproduction of every report/preview."
+    },
+    {
+      "name": "Saved FreeCAD display controls and camera",
+      "status": "PASS",
+      "method": "Set GUI view-provider properties; read saved GuiDocument.xml; reopen native file after configuration.",
+      "result": "0.01% View Deviation; 5-degree Angular Deflection; geometry unchanged after view setup.",
+      "evidence": "records/view_configuration.json",
+      "limitations": "Offscreen runtime has no working OpenGL display. Native opening-view visual inspection is NOT RUN; actual mesh previews are checked separately."
+    },
+    {
+      "name": "Native FreeCAD opening-view visual inspection",
+      "status": "NOT RUN",
+      "method": "The offscreen environment cannot create an OpenGL context.",
+      "result": "Saved properties, link visibility and camera are checked separately; final actual-mesh renders are visually inspected.",
+      "evidence": "records/view_configuration.json; records/visual_review.json",
+      "limitations": "A rendered mesh preview is not a screen inspection of the FreeCAD GUI."
+    },
+    {
+      "name": "Observed-side artwork construction",
+      "status": "PASS",
+      "method": "Parse SVG, verify physical size/outlined lettering/arrow proportions, render PNG and inspect proof.",
+      "result": "Observed-side artwork only; exact unreadable small stencils and reverse markings omitted.",
+      "evidence": "records/livery_verification.json; livery/",
+      "limitations": "Typeface and colours approximate the photograph. No transfer-application trial."
+    },
+    {
+      "name": "Selected delicate details and convex buffer rims",
+      "status": "PASS",
+      "method": "Read final native solids; section all four heads at both signs of0.999major radius; compare with analytic spherical limit. Inspect supported fastener cylinder faces.",
+      "result": "Eight buffer-rim sections measure 0.228148669\u20130.228148669mm axial thickness; analytic extreme-edge limit 0.227499787mm. Selected web/flange/leaf sections0.55/0.30/0.18mm.180 exposed fastener cylinder faces: diameter0.26mm, projection0.12mm.",
+      "evidence": "records/detail_thickness_audit.json; source/audit_detail_thickness.py",
+      "limitations": "Selected coverage only. Global minimum-wall analysis, print strength, detail reproduction and handling durability are NOT RUN."
+    },
+    {
+      "name": "Actual-mesh views and illustrated comparison",
+      "status": "PASS",
+      "method": "Inspect delivered views generated from the final exported component meshes.",
+      "result": "See visual review record.",
+      "evidence": "records/visual_review.json; views/render_provenance.json",
+      "limitations": "Approximate photographic camera angle, not a calibrated overlay. Native FreeCAD OpenGL appearance is a separate unrun check."
+    },
+    {
+      "name": "Original and later drawing inspection",
+      "status": "PASS",
+      "method": "Read the actual rendered BR scans listed by source/page.",
+      "result": "Original1/227, E468 revisions2/6 and VJ002A issue1 directly inspected.",
+      "evidence": "records/prototype_dimensions_and_equipment.txt",
+      "limitations": "DN31002 GA and Annual1985 pp18\u201329 not located; VJ002A applicability to individual wagon inferred from lot/classification."
+    },
+    {
+      "name": "Confirmed revenue operation and complete dated equipment",
+      "status": "NOT RUN",
+      "method": "Search dated photograph, design and secondary vehicle records.",
+      "result": "B787148 VJX red/grey at Willesden28June1986 is evidenced; active revenue availability/duty and all hidden equipment are not independently established.",
+      "evidence": "records/prototype_dimensions_and_equipment.txt; records/feature_inventory.csv",
+      "limitations": "The preferred1987\u201389 range is not met. No departmental candidate was silently substituted."
+    },
+    {
+      "name": "Exact UIC number cross-reference and unreadable markings",
+      "status": "NOT RUN",
+      "method": "No individual renumbering record found.",
+      "result": "No inferred UIC number/check digit or unreadable tiny stencil printed on the model.",
+      "evidence": "records/prototype_dimensions_and_equipment.txt; livery/",
+      "limitations": "LaterDB787148/ZRX record is not backdated."
+    },
+    {
+      "name": "Printer supported-volume calculation",
+      "status": "PASS",
+      "method": "Rotate final body/roof bounding boxes25degrees aboutY and reserve5mm each horizontal edge,8mm below and5mm above.",
+      "result": "See actual final dimensions in orientation_volume_assessment.json.",
+      "evidence": "records/orientation_volume_assessment.json",
+      "limitations": "Numerical reservation only: actual supports, suction/cupping, material and sliced build not validated."
+    },
+    {
+      "name": "Minimum model radius and coupling function",
+      "status": "NOT RUN",
+      "method": "Rigid-wheelbase curve geometry calculated forR600/660/900/1200; no physical or complete wheel/rail dynamic trial.",
+      "result": "R600 gives about5.02degrees axle attack and2.30mm centre throw.",
+      "evidence": "records/curve_clearance_assessment.json",
+      "limitations": "Scaled prototype minimumR660 is not a model-running guarantee. Actual bearings, flange shape, pointwork and bought coupling articulation unconfirmed."
+    },
+    {
+      "name": "Physical coupons, printing, wash/cure and dimensional shrinkage",
+      "status": "NOT RUN",
+      "method": "No physical prints available in this session.",
+      "result": "Provisional resin/FDM materials, settings and fit allowances documented.",
+      "evidence": "records/manufacturing_brief.txt",
+      "limitations": "Test coupons before committing long visible parts."
+    },
+    {
+      "name": "Assembly fit, bearing endplay, screw/magnet/coupling retention",
+      "status": "NOT RUN",
+      "method": "Nominal interface geometry only.",
+      "result": "Bought parts not measured or installed.",
+      "evidence": "records/manufacturing_brief.txt",
+      "limitations": "Sampled digital removal checks do not establish physical fit."
+    },
+    {
+      "name": "Painting, transfers and track running",
+      "status": "NOT RUN",
+      "method": "No physical finishing or running completed.",
+      "result": "No success claim.",
+      "evidence": "records/manufacturing_brief.txt",
+      "limitations": "Includes curves, reverse curves, points and buffer/coupling interaction."
+    },
+    {
+      "name": "Motor/bogie interface",
+      "status": "NOT APPLICABLE",
+      "method": "Unpowered two-axle ferry van.",
+      "result": "No motor or bogie interface in this model.",
+      "evidence": "records/manufacturing_brief.txt",
+      "limitations": ""
+    }
+  ],
+  "outstanding": [
+    "Native FreeCAD opening-view visual inspection",
+    "Confirmed revenue operation and complete dated equipment",
+    "Exact UIC number cross-reference and unreadable markings",
+    "Minimum model radius and coupling function",
+    "Physical coupons, printing, wash/cure and dimensional shrinkage",
+    "Assembly fit, bearing endplay, screw/magnet/coupling retention",
+    "Painting, transfers and track running"
+  ],
+  "failed_checks": [],
+  "acceptance_scope": "Digital build/export tests do not certify a complete independently documented1986 operating condition or physical manufacture. Preferred1987\u201389 and proven revenue operation remain unmet research aims."
+}

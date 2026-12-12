@@ -1,0 +1,2015 @@
+{
+  "blender_version": "4.3.2",
+  "source_manifest": "../render_scene.json",
+  "source_manifest_sha256": "8aad619f569029fb3959e411579dbcf215f2f5a54a29c5e5dd4d3283e5619ce4",
+  "source_coordinates": "Model millimetres in assembled global coordinates",
+  "renderer": "Cycles CPU",
+  "samples": 48,
+  "denoising": false,
+  "mesh_policy": "Unmodified STL triangles with flat face normals; no remesh, smoothing, bevel or subdivision.",
+  "paint_policy": "Existing-triangle material indices define yellow/white regions. An optional object-coordinate Z shader applies the continuous lower dark-paint boundary. Neither method changes vertices, creates geometry or splits triangles.",
+  "display_only": [
+    "Neutral backdrop plane",
+    "Cameras",
+    "Lighting"
+  ],
+  "assembled_bounds_mm": {
+    "min": [
+      -75.3936996459961,
+      -17.25,
+      -0.6000000238418579
+    ],
+    "max": [
+      75.3936996459961,
+      17.25,
+      28.9107608795166
+    ]
+  },
+  "objects": [
+    {
+      "name": "MainFrame",
+      "mesh_file": "render_meshes/MainFrame.stl",
+      "sha256": "37fa031495821d78214abadafab7abed8e264a7d0c2b29f86462f067efc03ae9",
+      "triangle_count": 12608,
+      "vertex_count": 6278,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "FixedCarrier",
+      "mesh_file": "render_meshes/FixedCarrier.stl",
+      "sha256": "b458e99463730deb9877919478ed514a43627d4159614db1012d988be7c32c91",
+      "triangle_count": 3922,
+      "vertex_count": 1951,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "RockingCarrier",
+      "mesh_file": "render_meshes/RockingCarrier.stl",
+      "sha256": "e865d92bc99593eef9aca019e370379688a8cba682c952f0cd4b3bcbed753370",
+      "triangle_count": 3278,
+      "vertex_count": 1631,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "FixedLeftBearingHolder",
+      "mesh_file": "render_meshes/FixedLeftBearingHolder.stl",
+      "sha256": "74d86bebbd1d958624de1a6fd7fc9c9100d851e715425e7fcfa3ce02c1eda514",
+      "triangle_count": 18864,
+      "vertex_count": 9386,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow axlebox lid",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_abs_bounds_mm": {
+              "y": [
+                14.519,
+                null
+              ]
+            },
+            "radial_mm": {
+              "axes": [
+                "x",
+                "z"
+              ],
+              "centre": [
+                -41.46981627296588,
+                6.0
+              ],
+              "radius": [
+                0,
+                1.101
+              ]
+            }
+          },
+          "matched_faces": 430,
+          "final_assigned_faces": 430
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "FixedRightBearingHolder",
+      "mesh_file": "render_meshes/FixedRightBearingHolder.stl",
+      "sha256": "3dc36a24e83b16cc848e9e5f49e743fe3e818e56b6635c6a7b9a8285b4d99fcc",
+      "triangle_count": 18864,
+      "vertex_count": 9386,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow axlebox lid",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_abs_bounds_mm": {
+              "y": [
+                14.519,
+                null
+              ]
+            },
+            "radial_mm": {
+              "axes": [
+                "x",
+                "z"
+              ],
+              "centre": [
+                -41.46981627296588,
+                6.0
+              ],
+              "radius": [
+                0,
+                1.101
+              ]
+            }
+          },
+          "matched_faces": 430,
+          "final_assigned_faces": 430
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "RockerLeftBearingHolder",
+      "mesh_file": "render_meshes/RockerLeftBearingHolder.stl",
+      "sha256": "6f059f6cdcc55842a76d69600712c9978dbb6be97eb6bed9e8e948aea86c3e86",
+      "triangle_count": 18864,
+      "vertex_count": 9386,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow axlebox lid",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_abs_bounds_mm": {
+              "y": [
+                14.519,
+                null
+              ]
+            },
+            "radial_mm": {
+              "axes": [
+                "x",
+                "z"
+              ],
+              "centre": [
+                41.46981627296588,
+                6.0
+              ],
+              "radius": [
+                0,
+                1.101
+              ]
+            }
+          },
+          "matched_faces": 430,
+          "final_assigned_faces": 430
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "RockerRightBearingHolder",
+      "mesh_file": "render_meshes/RockerRightBearingHolder.stl",
+      "sha256": "d4239c48ddd3134024a1be7ddea183f5da0ef418099baae1cdb505efabc02411",
+      "triangle_count": 18864,
+      "vertex_count": 9386,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow axlebox lid",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_abs_bounds_mm": {
+              "y": [
+                14.519,
+                null
+              ]
+            },
+            "radial_mm": {
+              "axes": [
+                "x",
+                "z"
+              ],
+              "centre": [
+                41.46981627296588,
+                6.0
+              ],
+              "radius": [
+                0,
+                1.101
+              ]
+            }
+          },
+          "matched_faces": 430,
+          "final_assigned_faces": 430
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "SolebarLeft",
+      "mesh_file": "render_meshes/SolebarLeft.stl",
+      "sha256": "5468c902e899558c91adbb18476b22e1d616eb6692162024222de3a39abe15cf",
+      "triangle_count": 6366,
+      "vertex_count": 3173,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SolebarRight",
+      "mesh_file": "render_meshes/SolebarRight.stl",
+      "sha256": "bd1a4f207bcf981553e4366990f6c9013379c66f4379f1743258404f4791374f",
+      "triangle_count": 6366,
+      "vertex_count": 3173,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "BodyDoorLeftA",
+      "mesh_file": "render_meshes/BodyDoorLeftA.stl",
+      "sha256": "2695f383616761d73eaa3dbb5e9590c495e60ad1b59205a60c4194327f22c44d",
+      "triangle_count": 767024,
+      "vertex_count": 383502,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 259694,
+          "final_assigned_faces": 259694
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyDoorLeftB",
+      "mesh_file": "render_meshes/BodyDoorLeftB.stl",
+      "sha256": "274bb8f6c5b4bf6c84b332348312cf81bb33739a0ceb2abdc2f61d04e9802b6a",
+      "triangle_count": 726130,
+      "vertex_count": 363055,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 234180,
+          "final_assigned_faces": 234180
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyDoorLeftC",
+      "mesh_file": "render_meshes/BodyDoorLeftC.stl",
+      "sha256": "24f80fce92662bb37f250782c6c4e7928c8b1688f4b0a1363c627b04910127e6",
+      "triangle_count": 767024,
+      "vertex_count": 383502,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 259694,
+          "final_assigned_faces": 259694
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyDoorRightA",
+      "mesh_file": "render_meshes/BodyDoorRightA.stl",
+      "sha256": "d0fdbe5bce2fe17adc9e7e3bdafe5b41600d8f405b2b076d8b43a92e500374a6",
+      "triangle_count": 767024,
+      "vertex_count": 383502,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 259694,
+          "final_assigned_faces": 259694
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyDoorRightB",
+      "mesh_file": "render_meshes/BodyDoorRightB.stl",
+      "sha256": "f183ea110fcb74376c5990a7e83d8247f68f511fcabfe99966a3a449d49220ee",
+      "triangle_count": 726130,
+      "vertex_count": 363055,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 234180,
+          "final_assigned_faces": 234180
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyDoorRightC",
+      "mesh_file": "render_meshes/BodyDoorRightC.stl",
+      "sha256": "c9ecffad53e7afdd8dad75405fbc0c944f9737239141d7f8f7325c2a41a67e9e",
+      "triangle_count": 767024,
+      "vertex_count": 383502,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                27.31,
+                null
+              ]
+            }
+          },
+          "matched_faces": 259694,
+          "final_assigned_faces": 259694
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyStanchionLeftA",
+      "mesh_file": "render_meshes/BodyStanchionLeftA.stl",
+      "sha256": "1c3b1a97f686f997d47dcae9df86186b3652b8935c53466a34e7daff8d640a83",
+      "triangle_count": 2844,
+      "vertex_count": 1424,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyStanchionLeftB",
+      "mesh_file": "render_meshes/BodyStanchionLeftB.stl",
+      "sha256": "d2e63bcbadcb2de6da8e9324eb1cea0f9d12b58ebf098e904b4fa5821d65a0ac",
+      "triangle_count": 2844,
+      "vertex_count": 1424,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyStanchionRightA",
+      "mesh_file": "render_meshes/BodyStanchionRightA.stl",
+      "sha256": "bd47fac70a0e6ebfa8da2acdccaf8c59b2a2ea4ae7b77531af5f5f648171b2a9",
+      "triangle_count": 2844,
+      "vertex_count": 1424,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyStanchionRightB",
+      "mesh_file": "render_meshes/BodyStanchionRightB.stl",
+      "sha256": "7440f9650d9cab1aec7837a586df005500bae93b94b3e8406ebe85927c1de818",
+      "triangle_count": 2844,
+      "vertex_count": 1424,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        10.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyEndA",
+      "mesh_file": "render_meshes/BodyEndA.stl",
+      "sha256": "43f5418bea00862ca6a8f5da553bf32dd1f96a62fc25399d40737ea3ebc4ae97",
+      "triangle_count": 1980,
+      "vertex_count": 988,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow end top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                28.2,
+                null
+              ]
+            }
+          },
+          "matched_faces": 62,
+          "final_assigned_faces": 62
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "BodyEndB",
+      "mesh_file": "render_meshes/BodyEndB.stl",
+      "sha256": "35b7a66826f53ace98a651669011229173d4a87c815c317fc3134ad863ac6389",
+      "triangle_count": 1980,
+      "vertex_count": 988,
+      "color_srgb": [
+        0.55,
+        0.57,
+        0.57
+      ],
+      "kind": "body",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "Yellow end top rail",
+            "color": [
+              0.95,
+              0.75,
+              0.08
+            ],
+            "centroid_bounds_mm": {
+              "z": [
+                28.2,
+                null
+              ]
+            }
+          },
+          "matched_faces": 62,
+          "final_assigned_faces": 62
+        }
+      ],
+      "height_colour": {
+        "rule": {
+          "name": "Dark fittings below floor",
+          "below_z_mm": 17.034120734908136,
+          "color": [
+            0.13,
+            0.15,
+            0.16
+          ]
+        },
+        "method": "Object-coordinate Z shader; exact horizontal paint boundary; no geometry change"
+      }
+    },
+    {
+      "name": "TimberFloorInsertBody",
+      "mesh_file": "render_meshes/TimberFloorInsertBody.stl",
+      "sha256": "0a55ead28c4326a38795e6e08fbd18dd58d2c10c2c1bb8e96015f49898ccb71f",
+      "triangle_count": 796,
+      "vertex_count": 400,
+      "color_srgb": [
+        0.42,
+        0.37,
+        0.29
+      ],
+      "kind": "floor",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        38.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HydraulicBufferBR",
+      "mesh_file": "render_meshes/HydraulicBufferBR.stl",
+      "sha256": "fd3c7b3fb199a1e61e7a42505237cf67bc1374f4a6eb597802dc1b8e78d55174",
+      "triangle_count": 16206,
+      "vertex_count": 8105,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HydraulicBufferBL",
+      "mesh_file": "render_meshes/HydraulicBufferBL.stl",
+      "sha256": "5e9a7fad88ca3b929ae855f9b0b5b2ea515ad28e263fee9803ca3ef4f4da616f",
+      "triangle_count": 16206,
+      "vertex_count": 8105,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HydraulicBufferAR",
+      "mesh_file": "render_meshes/HydraulicBufferAR.stl",
+      "sha256": "21c1ab03e78e020743c9f7df82acab666116772c87fa18186c1105a7f9bfe4e7",
+      "triangle_count": 16206,
+      "vertex_count": 8105,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HydraulicBufferAL",
+      "mesh_file": "render_meshes/HydraulicBufferAL.stl",
+      "sha256": "80cbf47c6b8fff9672387735ad2ff9b11736f383af723daae96b50a150dceff1",
+      "triangle_count": 16206,
+      "vertex_count": 8105,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HandbrakeAssemblyRight",
+      "mesh_file": "render_meshes/HandbrakeAssemblyRight.stl",
+      "sha256": "07c6901996c96c0bcedc0a9404f0bbc8127fc3afb50b25bfffb4493865a6ca28",
+      "triangle_count": 15350,
+      "vertex_count": 7657,
+      "color_srgb": [
+        0.15,
+        0.17,
+        0.18
+      ],
+      "kind": "detail",
+      "exploded_offset_mm": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "White guard and grips",
+            "color": [
+              0.9,
+              0.91,
+              0.87
+            ],
+            "centroid_bounds_mm": {
+              "x": [
+                null,
+                -8.39
+              ],
+              "z": [
+                null,
+                15.05
+              ]
+            },
+            "centroid_abs_bounds_mm": {
+              "y": [
+                16.7,
+                null
+              ]
+            }
+          },
+          "matched_faces": 11961,
+          "final_assigned_faces": 11961
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "HandbrakeAssemblyLeft",
+      "mesh_file": "render_meshes/HandbrakeAssemblyLeft.stl",
+      "sha256": "8ea55d8b2c6eeb9164fc8cdabfa7f2e290b76724fcb1ddf5fb0c0109a2def922",
+      "triangle_count": 15350,
+      "vertex_count": 7657,
+      "color_srgb": [
+        0.15,
+        0.17,
+        0.18
+      ],
+      "kind": "detail",
+      "exploded_offset_mm": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "face_colour_rule_results": [
+        {
+          "rule": {
+            "name": "White guard and grips",
+            "color": [
+              0.9,
+              0.91,
+              0.87
+            ],
+            "centroid_bounds_mm": {
+              "x": [
+                8.39,
+                null
+              ],
+              "z": [
+                null,
+                15.05
+              ]
+            },
+            "centroid_abs_bounds_mm": {
+              "y": [
+                16.7,
+                null
+              ]
+            }
+          },
+          "matched_faces": 11961,
+          "final_assigned_faces": 11961
+        }
+      ],
+      "height_colour": null
+    },
+    {
+      "name": "DummyDrawhookB",
+      "mesh_file": "render_meshes/DummyDrawhookB.stl",
+      "sha256": "88ab2e08fe4a35dc6b6e657f887b956d96757781ad5d2fabd30288ef80125e63",
+      "triangle_count": 48,
+      "vertex_count": 26,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "DummyDrawhookA",
+      "mesh_file": "render_meshes/DummyDrawhookA.stl",
+      "sha256": "618b8c46d3393da80a29c139301d1d250f2ef416279ea54cc25462ecb9024104",
+      "triangle_count": 48,
+      "vertex_count": 26,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "AirReservoirAssembly",
+      "mesh_file": "render_meshes/AirReservoirAssembly.stl",
+      "sha256": "b736fc30ee0e35bbc769978435b5776b748e956bb93b320980e460ca4e7baef7",
+      "triangle_count": 9836,
+      "vertex_count": 4920,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "AirHoseB",
+      "mesh_file": "render_meshes/AirHoseB.stl",
+      "sha256": "cb062875257948b577fb64d135a7b2d0dd2fc096d586dd13132b8bee821e2a9a",
+      "triangle_count": 155062,
+      "vertex_count": 77533,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "AirHoseA",
+      "mesh_file": "render_meshes/AirHoseA.stl",
+      "sha256": "ec32ef430859c2f7ccecef376235fcf129325346223976266f9a68dbd731f7d6",
+      "triangle_count": 155062,
+      "vertex_count": 77533,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "DistributorAssembly",
+      "mesh_file": "render_meshes/DistributorAssembly.stl",
+      "sha256": "61793a408560e96b6b8dfdaf55c1e9e5b30f377e3c9c87a6ff7b7cc0f86f6ba4",
+      "triangle_count": 4348,
+      "vertex_count": 2176,
+      "color_srgb": [
+        0.13,
+        0.15,
+        0.16
+      ],
+      "kind": "frame",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WheelsetReferenceA",
+      "mesh_file": "render_meshes/WheelsetReferenceA.stl",
+      "sha256": "422650a1678e95c2137fd3737978885c32e6c91778e201479b59a53c0bf37120",
+      "triangle_count": 4028,
+      "vertex_count": 2016,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WheelsetReferenceB",
+      "mesh_file": "render_meshes/WheelsetReferenceB.stl",
+      "sha256": "2d732de20bb93bf3a767304f16a28074153ad31122f830ffd6c152af465a6a8d",
+      "triangle_count": 4028,
+      "vertex_count": 2016,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "RockerPinReference",
+      "mesh_file": "render_meshes/RockerPinReference.stl",
+      "sha256": "114d6d1e40da23b074ea3be903717e89599c826a6a5e1a6937c6d3cbc1b72e15",
+      "triangle_count": 572,
+      "vertex_count": 288,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderBoltReferenceAL1",
+      "mesh_file": "render_meshes/HolderBoltReferenceAL1.stl",
+      "sha256": "3fcfd1e56656fc3fbd29fffc12734f25d74e25299fa96a4bb6cc6e6b43331b1e",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderNutReferenceAL1",
+      "mesh_file": "render_meshes/HolderNutReferenceAL1.stl",
+      "sha256": "011085aad4eca72af977a8fee670adfb2360fcd5fa81d47b608f65e5bd28caa7",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderBoltReferenceAR1",
+      "mesh_file": "render_meshes/HolderBoltReferenceAR1.stl",
+      "sha256": "3cb9491036b5c7c61acdf8dc2e76a3f3f4bc63c5906af371bbece374e0b8e601",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderNutReferenceAR1",
+      "mesh_file": "render_meshes/HolderNutReferenceAR1.stl",
+      "sha256": "a15850f9c46819bf98e2032486df312e7dd2086f91e3c476303092a77e5fd541",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderBoltReferenceBL1",
+      "mesh_file": "render_meshes/HolderBoltReferenceBL1.stl",
+      "sha256": "8083aca2825efead320b248d33b207f4af4523302fb750c6cd2feca53d74bc0b",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderNutReferenceBL1",
+      "mesh_file": "render_meshes/HolderNutReferenceBL1.stl",
+      "sha256": "2eb7c0e0e4c215e66f24c014a945820f8d528b5b3f60553d77ec8d4868c9ef50",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderBoltReferenceBR1",
+      "mesh_file": "render_meshes/HolderBoltReferenceBR1.stl",
+      "sha256": "a56bc65faa6deb994d74773ea4905b12642d9460902fb97fcc3d0241b3d3f74a",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "HolderNutReferenceBR1",
+      "mesh_file": "render_meshes/HolderNutReferenceBR1.stl",
+      "sha256": "3105ae9de60a0b0af11ecd55c406e339559aea99db10d15adec4bf07f8ef488a",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "FixedBoltReferenceL",
+      "mesh_file": "render_meshes/FixedBoltReferenceL.stl",
+      "sha256": "eac60cf2d183eab180103d27c19e169c2dc9d28208245091dc65dd09e266d68a",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "FixedBoltReferenceR",
+      "mesh_file": "render_meshes/FixedBoltReferenceR.stl",
+      "sha256": "c83bf06b5cb4fa07e32ffa9afc97d67941fd75af97f6d2b507c4d0bffa6987cc",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeBoltReferenceAL",
+      "mesh_file": "render_meshes/SideframeBoltReferenceAL.stl",
+      "sha256": "dd57ba67feeb000434910c492baa59400e28e671d26b9311fa0f8393cf84396f",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeNutReferenceAL",
+      "mesh_file": "render_meshes/SideframeNutReferenceAL.stl",
+      "sha256": "2f925d655094030bb4163e2ad2b9ee1a28df890d4f948541206adc76b9a9ec8d",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeBoltReferenceAR",
+      "mesh_file": "render_meshes/SideframeBoltReferenceAR.stl",
+      "sha256": "9a83726ccd2dde18de64cd0c8d47f4d656687fe8cab041fdc503f98d631d9580",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeNutReferenceAR",
+      "mesh_file": "render_meshes/SideframeNutReferenceAR.stl",
+      "sha256": "0795b03f5352649d60eca79d50f4470c0227c8f7e3d87cdcfe4c6b8a896c2a86",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeBoltReferenceBL",
+      "mesh_file": "render_meshes/SideframeBoltReferenceBL.stl",
+      "sha256": "86d82fdbcbd7736037d8701f5043b5aeb31a43a42f2582d1d48da53e8f92130c",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeNutReferenceBL",
+      "mesh_file": "render_meshes/SideframeNutReferenceBL.stl",
+      "sha256": "f375450f185d74b29247ee7ded4682f00e8a96390410db8b97e14a992f2474b1",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeBoltReferenceBR",
+      "mesh_file": "render_meshes/SideframeBoltReferenceBR.stl",
+      "sha256": "c6133b2711080031bc16997a4e6a631a7636cefd1bc0a655e9fb719518e39bce",
+      "triangle_count": 1444,
+      "vertex_count": 724,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "SideframeNutReferenceBR",
+      "mesh_file": "render_meshes/SideframeNutReferenceBR.stl",
+      "sha256": "4513795b2a0e0218aec78a61cea8b2211dda133a7959bd773719ec0672049cc3",
+      "triangle_count": 600,
+      "vertex_count": 300,
+      "color_srgb": [
+        0.33,
+        0.37,
+        0.38
+      ],
+      "kind": "metal",
+      "exploded_offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WireGrabAHorizontal",
+      "mesh_file": "render_meshes/WireGrabAHorizontal.stl",
+      "sha256": "222155442a637c7a327426c8a754a5d64ecf7af2288d15b465fadc04581fe13b",
+      "triangle_count": 1500,
+      "vertex_count": 752,
+      "color_srgb": [
+        0.9,
+        0.91,
+        0.87
+      ],
+      "kind": "wire",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WireGrabAVertical",
+      "mesh_file": "render_meshes/WireGrabAVertical.stl",
+      "sha256": "f74ad6ceaa14c8916c101a672634f57cc083082052fbaea1c8829517701eb447",
+      "triangle_count": 1502,
+      "vertex_count": 753,
+      "color_srgb": [
+        0.9,
+        0.91,
+        0.87
+      ],
+      "kind": "wire",
+      "exploded_offset_mm": [
+        -24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WireGrabBHorizontal",
+      "mesh_file": "render_meshes/WireGrabBHorizontal.stl",
+      "sha256": "b03494d61320a1a4b1a598b1342b3e18744a37535a23daba15cacf1ab6a54a1d",
+      "triangle_count": 1500,
+      "vertex_count": 752,
+      "color_srgb": [
+        0.9,
+        0.91,
+        0.87
+      ],
+      "kind": "wire",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    },
+    {
+      "name": "WireGrabBVertical",
+      "mesh_file": "render_meshes/WireGrabBVertical.stl",
+      "sha256": "00793bacecbd761bca42c795669da854d0213cd49d6be82b2ea82100f920b9a4",
+      "triangle_count": 1502,
+      "vertex_count": 753,
+      "color_srgb": [
+        0.9,
+        0.91,
+        0.87
+      ],
+      "kind": "wire",
+      "exploded_offset_mm": [
+        24.0,
+        0.0,
+        7.0
+      ],
+      "face_colour_rule_results": [],
+      "height_colour": null
+    }
+  ],
+  "views": {
+    "detail": {
+      "target_mm": [
+        -4.999999046325684,
+        -15.00000286102295,
+        16.5
+      ],
+      "camera_mm": [
+        29.466800689697266,
+        -359.66796875,
+        71.6468734741211
+      ],
+      "back_direction": [
+        0.09826616942882538,
+        -0.9826616644859314,
+        0.1572258621454239
+      ],
+      "ortho_scale_mm": 68.9560775756836,
+      "projected_span_mm": [
+        62.6873437166214,
+        31.173735588788986,
+        20.47866865992546
+      ],
+      "frame_span_mm": [
+        68.9560775756836,
+        41.37364818945116
+      ],
+      "projection_contains_focus_bounds": true,
+      "focus_bounds_mm": [
+        [
+          -36,
+          -20,
+          2
+        ],
+        [
+          26,
+          -10,
+          31
+        ]
+      ],
+      "framing_scope": "Specified detail bounds; the rest of the wagon remains present and may be cropped.",
+      "file": "render_detail.png",
+      "width_px": 1600,
+      "height_px": 960,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 55.049,
+      "status": "PASS"
+    },
+    "side": {
+      "target_mm": [
+        0.0,
+        0.0,
+        14.155380249023438
+      ],
+      "camera_mm": [
+        0.0,
+        -703.1495971679688,
+        14.155380249023438
+      ],
+      "back_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "ortho_scale_mm": 165.8661346435547,
+      "projected_span_mm": [
+        150.7873992919922,
+        29.51076090335846,
+        34.5
+      ],
+      "frame_span_mm": [
+        165.8661346435547,
+        51.00383719380443
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_side.png",
+      "width_px": 1600,
+      "height_px": 492,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 12.198,
+      "status": "PASS"
+    },
+    "isometric": {
+      "target_mm": [
+        0.13903164863586426,
+        -0.365872859954834,
+        16.04515838623047
+      ],
+      "camera_mm": [
+        228.3934326171875,
+        -601.0353393554688,
+        304.36651611328125
+      ],
+      "back_direction": [
+        0.3240886628627777,
+        -0.8528649210929871,
+        0.4093751609325409
+      ],
+      "ortho_scale_mm": 166.1814422607422,
+      "projected_span_mm": [
+        151.07404232025146,
+        57.01543188095093,
+        83.85335522890091
+      ],
+      "frame_span_mm": [
+        166.1814422607422,
+        99.70886931851965
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_isometric.png",
+      "width_px": 1600,
+      "height_px": 960,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 45.073,
+      "status": "PASS"
+    },
+    "end": {
+      "target_mm": [
+        0.0,
+        0.0,
+        14.155380249023438
+      ],
+      "camera_mm": [
+        703.1495971679688,
+        0.0,
+        14.155380249023438
+      ],
+      "back_direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "ortho_scale_mm": 37.95000076293945,
+      "projected_span_mm": [
+        34.5,
+        29.51076090335846,
+        150.7873992919922
+      ],
+      "frame_span_mm": [
+        37.95000076293945,
+        37.95000076293945
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_end.png",
+      "width_px": 960,
+      "height_px": 960,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 25.773,
+      "status": "PASS"
+    },
+    "interior": {
+      "target_mm": [
+        -0.1382124423980713,
+        0.3317093849182129,
+        16.117612838745117
+      ],
+      "camera_mm": [
+        124.17604064941406,
+        -298.02252197265625,
+        637.6888427734375
+      ],
+      "back_direction": [
+        0.17744335532188416,
+        -0.425864040851593,
+        0.8872167468070984
+      ],
+      "ortho_scale_mm": 165.16102600097656,
+      "projected_span_mm": [
+        150.1463918685913,
+        86.45264542102814,
+        62.18087339401245
+      ],
+      "frame_span_mm": [
+        165.16102600097656,
+        99.09661953833165
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_interior.png",
+      "width_px": 1600,
+      "height_px": 960,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 50.262,
+      "status": "PASS"
+    },
+    "underside": {
+      "target_mm": [
+        0.11369824409484863,
+        -0.2202892303466797,
+        16.279434204101562
+      ],
+      "camera_mm": [
+        180.73265075683594,
+        -350.1695251464844,
+        -548.1548461914062
+      ],
+      "back_direction": [
+        0.2624361515045166,
+        -0.5084700584411621,
+        -0.8201130032539368
+      ],
+      "ortho_scale_mm": 200.56884765625,
+      "projected_span_mm": [
+        147.059907913208,
+        91.16766119003296,
+        74.80862247943878
+      ],
+      "frame_span_mm": [
+        200.56884765625,
+        100.284423828125
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_underside.png",
+      "width_px": 1600,
+      "height_px": 800,
+      "exploded": false,
+      "floor_visible": false,
+      "render_seconds": 14.193,
+      "status": "PASS"
+    },
+    "exploded": {
+      "target_mm": [
+        0.5934128761291504,
+        -1.4835319519042969,
+        29.532302856445312
+      ],
+      "camera_mm": [
+        272.4828186035156,
+        -681.20703125,
+        518.9332275390625
+      ],
+      "back_direction": [
+        0.30875375866889954,
+        -0.7718843817710876,
+        0.5557567477226257
+      ],
+      "ortho_scale_mm": 220.52027893066406,
+      "projected_span_mm": [
+        195.15069580078125,
+        88.38294231891632,
+        113.09562492370605
+      ],
+      "frame_span_mm": [
+        220.52027893066406,
+        132.3121726160116
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_exploded.png",
+      "width_px": 1600,
+      "height_px": 960,
+      "exploded": true,
+      "floor_visible": true,
+      "render_seconds": 41.288,
+      "status": "PASS"
+    },
+    "side_other": {
+      "target_mm": [
+        0.0,
+        0.0,
+        14.155380249023438
+      ],
+      "camera_mm": [
+        0.0,
+        703.1495971679688,
+        14.155380249023438
+      ],
+      "back_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "ortho_scale_mm": 165.8661346435547,
+      "projected_span_mm": [
+        150.7873992919922,
+        29.51076090335846,
+        34.5
+      ],
+      "frame_span_mm": [
+        165.8661346435547,
+        51.00383719380443
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_side_other.png",
+      "width_px": 1600,
+      "height_px": 492,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 11.663,
+      "status": "PASS"
+    },
+    "end_other": {
+      "target_mm": [
+        0.0,
+        0.0,
+        14.155380249023438
+      ],
+      "camera_mm": [
+        -703.1495971679688,
+        0.0,
+        14.155380249023438
+      ],
+      "back_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "ortho_scale_mm": 37.95000076293945,
+      "projected_span_mm": [
+        34.5,
+        29.51076090335846,
+        150.7873992919922
+      ],
+      "frame_span_mm": [
+        37.95000076293945,
+        37.95000076293945
+      ],
+      "projection_contains_geometry": true,
+      "file": "render_end_other.png",
+      "width_px": 960,
+      "height_px": 960,
+      "exploded": false,
+      "floor_visible": true,
+      "render_seconds": 19.355,
+      "status": "PASS"
+    }
+  },
+  "blend_file": "Bass_ZDA_R02_Presentation.blend"
+}

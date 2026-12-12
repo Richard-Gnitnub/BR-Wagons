@@ -1,0 +1,51 @@
+{
+  "status": "CALCULATED GEOMETRY ONLY; physical track running NOT RUN",
+  "scale": 76.2,
+  "wheelbase_mm": 82.93963254593176,
+  "length_over_buffers_mm": 147.63779527559055,
+  "buffer_spacing_mm": 22.834645669291337,
+  "formulae": {
+    "a": "W/2",
+    "h": "L/2",
+    "d": "sqrt(R^2-a^2)",
+    "centre_inward": "R-d",
+    "buffer_station_outward": "sqrt(d^2+h^2)-R",
+    "axle_attack": "asin(a/R)",
+    "beta": "atan(h/d)",
+    "relative_yaw": "2*beta",
+    "inner_buffer_allowance": "S*sin(beta)"
+  },
+  "assumptions": [
+    "Ideal circular track centreline; rigid two-axle chassis with axle centres on this circle.",
+    "Adjacent identical wagons whose centreline buffer-plane endpoints coincide; symmetric tangent/chord approximation.",
+    "The inner-buffer allowance is a geometric flat-face approach relative to coincident centreline planes, not a purchased coupling specification.",
+    "No flange, back-to-back, suspension, sideplay, transition curve, reverse curve, turnout or vertical-curve model.",
+    "No actual coupling pivot, drawbar travel, spring force, buffer convex contact or physical load stability validation."
+  ],
+  "results": [
+    {
+      "radius_mm": 600,
+      "centre_inward_throw_mm": 1.4348370158129455,
+      "buffer_station_outward_throw_mm": 3.0998955287140006,
+      "axle_attack_degrees": 3.963235473856565,
+      "adjacent_relative_yaw_degrees": 14.061166059879604,
+      "inner_buffer_longitudinal_allowance_mm": 2.7949405790876787
+    },
+    {
+      "radius_mm": 900,
+      "centre_inward_throw_mm": 0.9559219157903271,
+      "buffer_station_outward_throw_mm": 2.069556069123678,
+      "axle_attack_degrees": 2.640985593958597,
+      "adjacent_relative_yaw_degrees": 9.387848424519447,
+      "inner_buffer_longitudinal_allowance_mm": 1.8686235001678475
+    },
+    {
+      "radius_mm": 1200,
+      "centre_inward_throw_mm": 0.7167747615719691,
+      "buffer_station_outward_throw_mm": 1.5529468095633092,
+      "axle_attack_degrees": 1.9804322025628063,
+      "adjacent_relative_yaw_degrees": 7.04451098281824,
+      "inner_buffer_longitudinal_allowance_mm": 1.4028748177369343
+    }
+  ]
+}

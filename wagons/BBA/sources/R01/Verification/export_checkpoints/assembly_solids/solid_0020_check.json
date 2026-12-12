@@ -1,0 +1,57 @@
+{
+  "index": 20,
+  "status": "PASS",
+  "binding": {
+    "signature": {
+      "schema": "BBA-R01-export-readback-staged-1",
+      "native_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+      "export_manifest_sha256": "bbf458964bd6dbb80c12916bb8e087568fa57b68b2f255e9a8515b3f9b9e0a8e",
+      "verifier_sha256": "69ae02f2de7b0a103e94a4a12aed8293889d6e555ca5f58740fd06f14b7d45d3",
+      "runtime": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ]
+    },
+    "extension": {
+      "file": "source/verify_exports.py",
+      "sha256": "071887ad9e71bec1aaa1552d81ad6bf38bb4a39862f656259dac4aadf707a260",
+      "core_file": "source/verify_exports_core.py",
+      "core_sha256": "69ae02f2de7b0a103e94a4a12aed8293889d6e555ca5f58740fd06f14b7d45d3",
+      "method": "Actual assembled STEP read once; each readback solid exported without healing to BREP and checked in a fresh process; compound contains only verified solids",
+      "planar_validity_reuse_in_assembly": false
+    },
+    "source_step_sha256": "f4d5932466d488461a33f9216823648b43e118a3ccc18e5724247b274bcae5ee",
+    "brep_sha256": "1d2df3bcb831062cfce2c89e1a66f9c5ab31c2cdc536bd5f94a7ab5c86cf59e3",
+    "extraction_manifest_sha256": "be91d7246a79572412ae6b724aa42f392851e7a8e8400af5ee98511a931dbe0e"
+  },
+  "file": "records/export_checkpoints/assembly_solids/solid_0020.brep",
+  "valid": true,
+  "non_null": true,
+  "metrics": {
+    "bounds_mm": [
+      -103.15,
+      12.5,
+      9.073490813648,
+      -99.85,
+      15.5,
+      12.073490813648
+    ],
+    "volume_mm3": 3.5260327840337236,
+    "faces": 21,
+    "edges": 55,
+    "vertices": 36,
+    "solids": 1,
+    "shells": 1,
+    "shape_type": "Solid"
+  },
+  "source_readback_topology_counts_equal": true,
+  "volume_difference_mm3": 4.884981308350689e-15,
+  "maximum_bound_difference_mm": 0.0,
+  "method": "OpenCascade isValid on this exact extracted STEP readback solid; fresh process; no validity reuse, healing or repair",
+  "seconds": 0.008215665817260742,
+  "peak_process_rss_kib": 72428
+}

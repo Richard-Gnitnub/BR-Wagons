@@ -9,3 +9,9 @@ wagons/*/sources/** -text
 *.pdf binary
 *.png binary
 *.sh text eol=lf
+
+# Historical source files are byte-preserved
+wagons/*/sources/** whitespace=-trailing-space,-space-before-tab
+
+# Preserve recorded engineering log output
+*.log -text whitespace=-blank-at-eof,-trailing-space

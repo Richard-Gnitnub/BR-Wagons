@@ -1,0 +1,145 @@
+{
+  "schema": "VCA_R01_NATIVE_GUI_INSPECTION_1",
+  "status": "COMPLETED WITH RECORDED SCOPE",
+  "started_record_utc": "2026-11-25T09:47:49.358649+00:00",
+  "completed_utc": "2026-11-25T09:59:04.212771+00:00",
+  "native_application": "FreeCAD 1.0.0",
+  "platform": "Native Linux desktop via CUA/Sky",
+  "master": "../VCA_R01.FCStd",
+  "master_sha256_before": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "master_sha256_after": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "master_unchanged": true,
+  "method": "Launched the installed FreeCAD desktop application. Opened the saved native document using its file dialog without running build source. Inspected actual OpenGL-rendered geometry through desktop screenshots and existing tree groups. Closed the document and explicitly chose Discard.",
+  "build_script_run_for_opening": false,
+  "explicit_GUI_recompute_invoked": false,
+  "document_saved": false,
+  "views_inspected": [
+    "Assembled axonometric",
+    "Front side",
+    "Rear side",
+    "Right end",
+    "Left end",
+    "Roof plan",
+    "Underframe plan",
+    "Enlarged central door mechanisms",
+    "Isolated linked exploded arrangement",
+    "Restored assembled arrangement"
+  ],
+  "actions": [
+    "Opened the saved final FCStd through File > Open.",
+    "Used native standard-view controls for both sides, both ends, roof and underside.",
+    "Zoomed the side view to inspect the four recesses, operating shafts, handles, ribs and divisions.",
+    "Temporarily hid Assembled and Bought hardware reference groups and showed the existing Exploded group.",
+    "Inspected separated shell, roof, floor, solebar/suspension, buffers and brake representations.",
+    "Restored Assembled and Bought hardware references; hid Exploded.",
+    "Closed the document; clicked Discard on the save-changes prompt."
+  ],
+  "observations": [
+    "The saved native document loaded and rendered model geometry in FreeCAD 1.0.0. Initial loading remained at 82% for a period, then completed.",
+    "Two central leaves, four operating recesses per shown side, eight intermediate ribs, fine vertical strips, plain ends and arched roof were visible.",
+    "The native linked exploded arrangement displayed separated component geometry without requiring the build script.",
+    "The underframe showed the representative reservoir, actuator, pipe and running-gear arrangement; complete hidden brake routing remains unresolved.",
+    "The source and physical-fit qualifications recorded in the feature inventory remain unchanged."
+  ],
+  "colour_limitation": "Native face colours and default GUI lighting appear pale/white with simplified red patches; this inspection verifies geometry/display and linked arrangements, not a correct painted livery. Use the qualified placement sheet and explicitly labelled CPU colour studies for paint positions. GUI screenshots are not substituted for those colour studies.",
+  "scope_limits": [
+    "No GUI parameter-change trial or explicit recompute command was run in this bounded read-only inspection; separate headless numerical verification covers those checks.",
+    "End views were inspected at the displayed general scale; detailed head counts/types remain governed by the evidence inventory.",
+    "Bought-in hardware reference envelopes were visible in assembled views and hidden when isolating the exploded structural group.",
+    "No slicing, physical printing, cured fit, actual bearing fit or running trial was performed."
+  ],
+  "screenshot_method": "Genuine desktop screenshots returned by Sky get_screenshot; JPEG capture bytes hashed in the CUA runtime. SHA-256 implementation self-checked against the standard abc digest before use.",
+  "screenshots": [
+    {
+      "view": "assembled_axonometric",
+      "remote_filepath": "/tmp/15_1795600096108329920.jpg",
+      "bytes": 146464,
+      "sha256": "d5e0e23b48f35c7e2f254882b43487b8ddec9bcfbf8d18cb70839e900f05e3c6",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "side_front",
+      "remote_filepath": "/tmp/15_1795600169869486970.jpg",
+      "bytes": 152381,
+      "sha256": "178be9d2562a97bde7abfab800452ee9ccca1c26dc381d1b64de6f4e11226cd4",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "side_rear",
+      "remote_filepath": "/tmp/15_1795600225800994675.jpg",
+      "bytes": 152126,
+      "sha256": "a7709528436364094e75dbcfccd942dae94571179ba5777f732fa676df81ae3f",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "end_right",
+      "remote_filepath": "/tmp/15_1795600245689946735.jpg",
+      "bytes": 116234,
+      "sha256": "3a89dc9878cb5d2afac4c99306fb51093fe810d2d31458d2f0083cc749fb7d1a",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "end_left",
+      "remote_filepath": "/tmp/15_1795600259512477426.jpg",
+      "bytes": 115938,
+      "sha256": "ce91d2aa5279a9eed82536858c41deb2f599d7202b8cbba2063468efdf85dd0a",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "roof",
+      "remote_filepath": "/tmp/15_1795600277427880059.jpg",
+      "bytes": 114421,
+      "sha256": "68d72bd8d84ccb1f27b693335a1814e81d0ea562751b43c657acfa0039c6d4a4",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "underframe",
+      "remote_filepath": "/tmp/15_1795600282191652677.jpg",
+      "bytes": 128188,
+      "sha256": "1f11d422d44ba03f49d75071239009e954bbe419b8337b3e3953682bd9b6abbe",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "door_detail",
+      "remote_filepath": "/tmp/15_1795600294529669708.jpg",
+      "bytes": 207966,
+      "sha256": "6eda332a1b52301439249cedfadc1da6890ffc7332d02e6d4c954b20817be58e",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "exploded_isolated",
+      "remote_filepath": "/tmp/15_1795600382751647588.jpg",
+      "bytes": 148976,
+      "sha256": "0474394c347d4f597743c00dffdc41022b6967b387444520bc6ab316acca6078",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "assembled_restored",
+      "remote_filepath": "/tmp/15_1795600436846598680.jpg",
+      "bytes": 147066,
+      "sha256": "329bee33947fe7ea325bae237d38380fe421b31bf00d689ba5de1f14a50029a3",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "close_without_save_prompt",
+      "remote_filepath": "/tmp/15_1795600441818514272.jpg",
+      "bytes": 147772,
+      "sha256": "54a18a40c328461adf0a296374492cca66887110350c6104753937ed618e5ac5",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    },
+    {
+      "view": "document_closed",
+      "remote_filepath": "/tmp/15_1795600460831848871.jpg",
+      "bytes": 122061,
+      "sha256": "9a2c3a59c430a2eefa6f72306b177be2b4afdbb78147f78e4c117a627e1adde9",
+      "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+    }
+  ],
+  "screenshot_transfer": {
+    "status": "NOT AVAILABLE IN PACK",
+    "reason": "The CUA screenshot /tmp paths do not exist in the command container. One bounded native file-manager copy attempt failed because input remained routed to a FreeCAD X11 window whose AT-SPI provider was unavailable. No document reopening or repeated transfer attempts were made.",
+    "session_evidence": "Screenshots were emitted and visually inspected in the conversation; remote paths and byte hashes are retained above.",
+    "warning": "Delivered CPU PNGs remain labelled as CPU renders; they are not claimed as GUI captures."
+  },
+  "offscreen_scope": "This successful native desktop check is separate from the earlier offscreen configuration pass, which could not create its OpenGL context. view_configuration.json retains that narrower result."
+}

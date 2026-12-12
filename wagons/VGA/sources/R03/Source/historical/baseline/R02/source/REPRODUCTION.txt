@@ -1,0 +1,161 @@
+VGA R02 - construction, export and verification
+==============================================
+
+Tested CAD environment: FreeCAD 1.0.0, Open CASCADE 7.8.1, system Python 3.13.5.
+Plotting/slicing analysis used Python 3.12.14.
+The FCStd uses native Sketcher/Part features, expressions, parameters and
+App::Links. It has no FeaturePython construction dependency. No third-party
+FreeCAD workbench is required. Standard recompute (F5) handles routine editing.
+
+GUI reproduction
+----------------
+Use a second extracted copy of the complete project. Keep source/, CAD/,
+originals/, exports/ and validation/ beside each other. In FreeCAD, choose
+Macro > Macros, browse to the source folder and execute Rebuild_VGA_R02.FCMacro.
+Save and close an already open VGA document first. The macro creates a timestamped
+backup of an existing master and then rebuilds from source defaults. It applies
+native GUI appearance without Qt/PySide or headless-display setup code.
+
+Export_VGA_R02.FCMacro exports the active VGA document after saving it. It checks
+the expected component groups and recompute errors, then reads PrintedComponents
+and FitCoupons. Assembly display offsets do not affect these print definitions.
+These macros depend only on FreeCAD's supplied Python modules and the standard
+library. Keep the macro beside its Python source files so __file__ resolves the
+correct project directory.
+
+Core dependencies
+-----------------
+FreeCAD, FreeCADGui (GUI macros only), Part, Sketcher, Mesh and MeshPart are
+provided by FreeCAD. They are not packages to install with pip. Python 3.11 or
+later is required by the tested export/validation scripts. No external builder
+is needed after the FCStd has been created.
+
+Optional original-source inspection: trimesh, numpy and matplotlib.
+Optional diagnostic slicing: Python 3.11+, numpy, matplotlib, and an installed
+PrusaSlicer 2.9.2 command-line executable. Slicer binaries are not bundled.
+The supplied ini is a custom geometry diagnostic for PLA and the X1C envelope,
+not a Bambu Studio stock machine/process profile. See SLICE_VGA_README.txt.
+
+Optional illustrated-guide generation uses ReportLab and Pillow. The Blender
+rendering script requires Blender's Python environment. Neither is required
+to edit, export or print the model. Existing previews and guide are included.
+
+Command-line construction and export
+------------------------------------
+Run from the project root with a Python interpreter that can import FreeCAD.
+Linux distribution packages may expose the modules through
+/usr/lib/freecad/lib; the scripts include that fallback. Other installations
+should use their FreeCAD Python environment or the GUI macros.
+
+  python3 source/build_model.py
+  python3 source/export_model.py --model CAD/VGA_Native_R02.FCStd --root .
+
+Headless construction creates the same native geometry. Use the GUI macros or
+gui_appearance.apply_appearance(doc) in a real GUI session to save its display
+properties. The prepare_display.py/save_display.py scripts reproduce the
+special offscreen validation environment used during this project; they are
+not required on a normal Linux Mint desktop.
+
+The builder writes CAD/VGA_Native_R02.FCStd, source/component_map.json and
+validation/build_report.json. Unlike the GUI rebuild macro, direct CLI build
+does not make its own timestamped backup. Run it in a working copy.
+
+Native validation
+-----------------
+The independent validator does not import the construction helpers. Run:
+
+  python3 source/validate_native.py --model CAD/VGA_Native_R02.FCStd \
+    --mapping source/component_map.json --out validation/native_recheck.json \
+    --work validation/recheck_work
+
+The input FCStd is read-only. The script edits test copies, measures resulting
+bounds/volumes/datums, restores values, checks linked arrangements and clashes,
+sweeps coupling positions, and saves/closes/reopens a copy in a fresh process.
+Keep the work folder separate from the native master. A full run can take
+several minutes. --baseline-only omits parameter mutations; --trials selects
+named families (see --help and the source). The native graph and numerical
+control fingerprints make appearance-only final-file comparisons possible.
+
+R01 evidence is preserved separately under baseline/R01. It is historical
+comparison evidence, not a claim about the revised R02 geometry. The current
+independent_native_final.json records R02 baseline validity, clashes, linked
+views, coupling sweeps and the selected principal/detail parameter mutations.
+The final focused matrix uses these twelve --trials names:
+body_width panel_wall wheelbase panel_split_negative detail_fastener_diameter
+detail_end_channel_wall detail_seal_roof_clearance detail_spring_seam
+detail_link_span detail_crossmember_web detail_brake_keeper_slot
+detail_brake_pivot_height
+The delivered twelve-family evidence combines nine completed trials from an
+interrupted process with the remaining three completed in a fresh process.
+Both sessions used identical native bytes and identical measured baseline
+geometry. The interrupted attempt is excluded; r02_sessions retains the records.
+merge_native_validation.py enforces those identities before consolidating them.
+The delivered_native_reopen.json report compares the GUI-saved final file with
+that tested native geometry. Ordinary edits require renewed affected checks.
+
+test_underframe.py is an additional subsystem development test. It writes its
+test FCStd/report below the project validation folder, not over the master.
+The final integrated validator is the governing whole-wagon check.
+
+Export verification
+-------------------
+export_model.py meshes native solids with Relative=False and radians explicitly.
+It saves individual assembly/print STLs and STEP, the assembled STEP, and
+geometry-only 3MF plates. It actually rereads the STL/STEP files, rereads the
+3MF mesh arrays, and records solid/manifold checks, counts, bounds, volumes and
+file hashes in parts_manifest.json and validation/export_roundtrip.json.
+Deflection values are requested tolerances, not a measured maximum error bound.
+
+Physical qualification
+----------------------
+CAD validity, digital fit, slicer processing and actual print/fit/running tests
+are separate evidence. The delivered project establishes only the first three
+within their stated scope. Measure actual bought-in parts, print coupons, select
+the X1C machine/material profile in Bambu Studio, inspect layers/supports, then
+prove the assembled wagon physically before relying on fit or running claims.
+
+Evidence paths and identity
+---------------------------
+Recorded absolute paths in logs and manifests identify the original validation
+environment. They are not external dependencies of the saved FCStd. Export
+paths in the parts manifest and source commands resolve within the extracted
+project. File hashes identify which native document, mesh or slice was checked.
+A final re-export may change STL byte ordering or floating-point serialization;
+therefore delivery checks compare exact hashes and refresh affected slices.
+
+Release order and exact-file evidence
+------------------------------------
+Complete native geometry first. Validate it on a copy, apply/save GUI appearance,
+then close and reopen the final file. Export once from that delivered native
+file. Use those exact export bytes for all renders and actual slices. Do not
+re-export after slicing without repeating affected slices and evidence checks.
+
+Run source/check_release.py after export and slicing. It compares each current
+STL/STEP/3MF file against the manifest, the native file against its recorded
+source/reopen hash, and every slice input/profile against the actual bytes.
+Re-run an exact-current 3MF slicer import with source/check_3mf_import.py and
+an installed PrusaSlicer executable. These checks do not establish physical
+printability or Bambu Studio hardware/profile qualification.
+
+R02 detail audit and release packaging
+-------------------------------------
+measure_detail.py reads the final native R02 and preserved R01 files without
+construction helpers. It records actual faces, bounds, axes and section chords
+in guide/r02/detail_dimensional_audit.csv and the separate nominal wire list.
+It does not treat a parameter setting as an independent measured dimension.
+The scaled-photo/BR drawing trace can be regenerated with
+reference/r02/build_trace_evidence.py; its inputs and uncertainty are recorded.
+
+The final detail guide uses source/build_detail_guide.py and
+guide/R02_detail_guide_inputs.json. The latter must be marked release_ready
+only when the current validation evidence and render assets are complete.
+R01 guide sources are historical references below baseline/R01/source/.
+
+After all final reports and the guide are ready, package_release.py performs
+read-only exact-file gates, writes SHA256SUMS.txt, then creates and rereads
+complete/print archives. Example, from an extracted project root:
+
+  python3 source/package_release.py --output ../VGA_R02_delivery
+
+This does not re-export meshes or replace any CAD geometry. The diagnostic
+G-code and transient FreeCAD backups are excluded from archives.

@@ -1,0 +1,606 @@
+{
+  "project": "BR_Plasmor_OBA_R01",
+  "revision": "R01",
+  "date": "2026-11-27",
+  "pages": [
+    {
+      "title": "BR Plasmor OBA R01",
+      "cover": true,
+      "subtitle": "Construction and verification",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "110535 · Cricklewood Depot · 15 April 1989<br/>OO gauge, 1:76.2 · Shildon-built wooden-door conversion"
+        },
+        {
+          "kind": "image",
+          "path": "views/assembled.png",
+          "caption": "The complete empty-wagon arrangement. The extended ends, doors, deck, stanchions and running gear remain separate native components.",
+          "height_mm": 103
+        },
+        {
+          "kind": "paragraph",
+          "text": "A multipart, editable model of the early Plasmor conversion, with removable block-load interpretations and a separate static unloading study. The original OBA chassis supports the body and load independently."
+        },
+        {
+          "kind": "note",
+          "text": "The selected appearance is evidenced at the Railfreight 89 exhibition. The empty floor, exact extension dimensions and hidden load construction remain qualified interpretations. Printing, assembly and track trials are NOT RUN."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Revision R01 | 27 November 2026<br/>Native model and reproducible source supplied with individual manufacturing exports."
+        }
+      ]
+    },
+    {
+      "title": "Scope, status and navigation",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This guide connects the dated prototype evidence, inherited OBA construction, new conversion parts and proposed workshop process. It uses the BR 3D Modelling Reference Pack R01 and its Fine-Detail Railway Models profile. Read the uncertainty record alongside the geometry."
+        },
+        {
+          "kind": "table",
+          "name": "acceptance"
+        },
+        {
+          "kind": "table",
+          "name": "contents"
+        },
+        {
+          "kind": "note",
+          "text": "{{count_summary}} All counts come from the current build manifest. Bought hardware and wire references are not printable parts; optional poses are not extra parts fitted to the empty wagon."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Open BR_Plasmor_OBA_R01.FCStd first. Use the assembled arrangement for inspection; choose the exploded or load groups when required. The source tree is a recovery route, not a requirement for ordinary FreeCAD editing."
+        }
+      ]
+    },
+    {
+      "title": "The individual wagon and dated condition",
+      "blocks": [
+        {
+          "kind": "image_pair",
+          "paths": [
+            "views/side_L.png",
+            "views/side_R.png"
+          ],
+          "captions": [
+            "Side L: assigned to the photographed side in the project convention.",
+            "Side R: structural interpretation; unobserved lettering remains unassigned."
+          ],
+          "height_mm": 36
+        },
+        {
+          "kind": "paragraph",
+          "text": "Thomas Young photographed 110535 at Cricklewood Depot on 15 April 1989. The caption and contemporary image establish the wooden doors, raised end additions and visible grey block load. The Railfreight 89 exhibition context is explicit. This does not establish a 1988 appearance or a usual revenue-service loading pattern. [P01, P06]"
+        },
+        {
+          "kind": "table",
+          "name": "identity"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The photo database labels the wagon OBA-M, design OB001E. The actual BR OB001E Issue 1 sheet instead states OBA-N. Plain OBA is used for the project title; the suffix conflict remains open. Original OB001C is a batch attribution, distinct from the conversion-related photo metadata. [P01-P04]"
+        },
+        {
+          "kind": "subhead",
+          "text": "Keep the variants separate"
+        },
+        {
+          "kind": "paragraph",
+          "text": "An unmodified production OBA, the Ashford batch and prototype 110000 are different construction references. Later PLAS-numbered PNA vehicles, mesh-door rebuilds, POA block wagons and OTA timber conversions are excluded unless a retained detail has its own continuity evidence. The later identity PLAS4687 is not applied to the 1989 model. [P04-P08]"
+        },
+        {
+          "kind": "note",
+          "text": "No stronger dated 1988-89 ordinary-service individual was established from the accessible evidence. This release therefore retains 110535 and its dated exhibition condition rather than inventing an earlier state."
+        }
+      ]
+    },
+    {
+      "title": "Dimensions and coordinate datums",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/orthographic.png",
+          "caption": "Orthographic views from the delivered model. The conversion height is an inferred addition to the published original OBA datum.",
+          "height_mm": 80
+        },
+        {
+          "kind": "table",
+          "name": "dimensions"
+        },
+        {
+          "kind": "paragraph",
+          "text": "X runs along the wagon; Y is transverse; Z rises from rail level. The origin is at the vehicle centre. End A is negative X and Side L is negative Y. Published metric dimensions govern the model. The nominal 20 ft 9 in wheelbase is 6,324.6 mm, compared with the sheet's 6,320 mm; 34 ft 3.75 in over headstocks is 10,458.45 mm, compared with 10,450 mm. The OO differences are 0.060 and 0.111 mm. [P02, P03]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "BodyWidth is an inherited 2,540 mm face estimate, not the 2,674 mm maximum envelope including fittings. FloorWidth is also inferred. The clear door apertures 2,405 / 2,445 / 2,445 / 2,405 mm do not mean four unequal door panels: corner and intermediate posts occupy different widths. Keep published geometry, photographic estimates and resin allowances separate."
+        },
+        {
+          "kind": "note",
+          "text": "Scale is informational in the separate Metadata sheet. The already converted millimetre controls in Parameters drive native geometry; changing the Scale value alone does not resize the model."
+        }
+      ]
+    },
+    {
+      "title": "The extended ends",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/end_comparison_guide.png",
+          "caption": "Actual saved CAD projection against the rectified photographic interpretation. Agreement with the adopted trace is not independent historical proof.",
+          "height_mm": 62
+        },
+        {
+          "kind": "image_pair",
+          "paths": [
+            "views/extension_detail.png",
+            "views/extension_inner.png"
+          ],
+          "captions": [
+            "Outer face: narrow extension over retained shoulders, with four inferred channel sections.",
+            "Inner face and concealed joint: manufacturing interpretation; full-size attachment remains unresolved."
+          ],
+          "height_mm": 43
+        },
+        {
+          "kind": "table",
+          "name": "end_geometry"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The original rounded shoulders remain beneath a narrower, flat-topped addition. Four upper channel positions follow the visible near end; the outer pair overlaps farther below the junction. The original strong end ribs remain. Sections, weld details, inner face and opposite-end detail are inferred. No later PNA end has been substituted. [P01]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The original ends gain concealed socket pads. Separate extensions locate on two 0.8 mm pegs. These hidden joints are manufacturing additions, not claims about the full-size attachment. The source retains the manual pixel points, homography and separate face-width datum."
+        },
+        {
+          "kind": "note",
+          "text": "The actual OB001E sheet was inspected, but it depicts an ordinary-height end. It supplies no Plasmor extension dimensions. General arrangement F-S-16931 and the OBA drawing in Rolling Stock Recognition 2 were not inspected. [P02, P12, P13]"
+        }
+      ]
+    },
+    {
+      "title": "The empty interior",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/interior.png",
+          "caption": "The empty wagon remains independently usable. Floor, turnover bolsters and restraint-loop positions are explicitly provisional.",
+          "height_mm": 77
+        },
+        {
+          "kind": "image",
+          "path": "views/deck_plan.png",
+          "caption": "Removable deck showing the interpreted six stowed turnover bolsters, load-location features and eight wire-loop positions.",
+          "height_mm": 40
+        },
+        {
+          "kind": "paragraph",
+          "text": "The dated photograph hides the floor. The production OBA had six turnover bolsters, but no retrieved conversion specification proves whether 110535 retained, altered or lost them. R01 retains six separate stowed pieces as a continuity assumption. Their stations, pivots and recess details remain inherited estimates. [P01, P05]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "OB001E explicitly specifies securing loops for Spanset straps. It does not show their count or positions. Eight 0.25 mm brass-wire loops, in four pairs near door centres, form a replaceable interpretation. They are not a transcription of an observed 110535 floor. [P02]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Four load feet per bank transfer weight to the deck, away from the fragile doors and stanchions. The deck itself fixes to the rigid chassis. Open bolster seats, independent wire loops and a removable floor allow a future interior correction without rebuilding the complete wagon."
+        },
+        {
+          "kind": "note",
+          "text": "Keep all six inner stanchions and their wire hoops removable. Their enlarged heads obstruct the deck's upward path if left fitted. Do not use load modules to conceal an unexamined floor assumption."
+        }
+      ]
+    },
+    {
+      "title": "Underframe, suspension and hardware",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/underframe.png",
+          "caption": "Underframe inspection view. The reservoir, cylinder, distributor, handbrake components and functional interfaces remain separate.",
+          "height_mm": 69
+        },
+        {
+          "kind": "image_pair",
+          "paths": [
+            "views/underframe_plan.png",
+            "views/suspension_detail.png"
+          ],
+          "captions": [
+            "Plan of the underside; hidden pipe routing remains qualified.",
+            "Suspension and removable carrier; small section sizes remain unmeasured."
+          ],
+          "height_mm": 46
+        },
+        {
+          "kind": "table",
+          "name": "hardware"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The BR sheet specifies air-disc brakes, a hand lever, BR friction-link suspension, self-contained buffers and BR screw couplings. The donor represents the Shildon parabolic-spring family. Hidden routes and fine suspension sections retain the donor's uncertainty; geometrical reuse does not resolve them. [P02, P03, P05]"
+        },
+        {
+          "kind": "note",
+          "text": "The nominal 12 mm bought wheel is a deliberate allowance against the 952 mm prototype diameter, which scales to 12.493 mm. Measure actual tread, flange, back-to-back, axle tips, bearing cup and coupling head before accepting the running interfaces. [H01-H03]"
+        }
+      ]
+    },
+    {
+      "title": "Donor provenance and compatibility",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The recovered BR_OBA_R01.FCStd matches the standalone original and complete-pack copy by SHA-256. It was opened, recomputed and inspected before construction. The donor file, source and accepted records are preserved in the separate baseline. The new project does not require an external donor document at ordinary recompute."
+        },
+        {
+          "kind": "table",
+          "name": "donor_summary"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Compatibility uses actual component definitions and placed-solid comparisons, not wheelbase alone. Reused geometry still needs historical suitability for the selected conversion. Manufacturing methods can be retained even where prototype geometry is new. The component register records the source object and scope of each classification."
+        },
+        {
+          "kind": "table",
+          "name": "compatibility_groups"
+        },
+        {
+          "kind": "subhead",
+          "text": "Inherited questions remain open"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fine spring sections, unobserved brake routes, floor construction and turnover-bolster positions, reverse-side markings and unmeasured bought hardware remain assumptions. The new end joints, load locators, floor loops and unloading supports need their own validation. No inherited OBA acceptance automatically covers them."
+        },
+        {
+          "kind": "note",
+          "text": "The verification summary separates donor preservation, geometric reuse, historical compatibility and physical fit. A matching solid only establishes that the compared geometry is unchanged."
+        }
+      ]
+    },
+    {
+      "title": "Native editing and arrangements",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Save a working copy of the FCStd. Open Parameters, change a relevant driving value and run ordinary recompute. Inspect the dependent parts, then restore the baseline, recompute, save, close and reopen. No external builder or custom Python proxy is required for the saved native construction. Recorded build runtime: {{runtime_summary}}."
+        },
+        {
+          "kind": "table",
+          "name": "controls"
+        },
+        {
+          "kind": "subhead",
+          "text": "Choose one presentation at a time"
+        },
+        {
+          "kind": "paragraph",
+          "text": "ComponentDefinitions contains the authoritative parts, with logical groups for structure, ends, doors, deck, running gear and conversion additions. Assembled, Exploded, RaisedStanchions, StaticLoading, ExhibitionLoad and RepresentativeLowLoad link to those definitions. Select a group and use the space bar to toggle visibility. Hide the other presentation groups so overlapping copies do not look like additional fitted components."
+        },
+        {
+          "kind": "paragraph",
+          "text": "BoughtHardware and wire references are distinguishable from printed components. Coupons and OptionalParts are separate. Topology remains four doors per side, six intermediate posts and six provisional bolsters. Changing the number of components requires a documented source revision."
+        },
+        {
+          "kind": "note",
+          "text": "The end-height cell is an expression, initially OverallHeight + 5.4 mm. Its evidence note marks photographic inference. Inspect each parameter's role: driving dimensions, derived expressions, presentation placements and informational metadata have different purposes."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Digital edit/reopen checks: {{edit_summary}}. The detailed report records measured downstream changes; the presence of a spreadsheet alone is not proof of editability."
+        },
+        {
+          "kind": "paragraph",
+          "text": "JointClearance used an isolated 0.03 mm per-side change. Its final persistence check combines measured floor/recess clearances, complete geometry inventories and validity checks across all 112 components with save/close/reopen and restoration. The two interrupted coincident-Boolean attempts remain NOT RUN in the diagnostic records; the completed check records its bounded method explicitly."
+        }
+      ]
+    },
+    {
+      "title": "Removable block-load options",
+      "blocks": [
+        {
+          "kind": "image_pair",
+          "paths": [
+            "views/loaded.png",
+            "views/lower_load.png"
+          ],
+          "captions": [
+            "Exhibition-load interpretation: two elevated banks and the visible central gap.",
+            "Representative lower load: class-level block traffic, not an observed 110535 consignment."
+          ],
+          "height_mm": 63
+        },
+        {
+          "kind": "table",
+          "name": "loads"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The selected photograph shows grey packs above the wooden doors, with two elevated groups separated by a lower gap. Their hidden lower layers, full pack count, pallet use, spacer arrangement, band paths and exact block dimensions cannot be recovered reliably. The model follows the exposed silhouette while leaving the pack controls editable. [P01, L01, L02]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A secondary modelling text describes packs about 1,200 mm high x 1,200 mm long x 750 mm wide. It supplies no primary 1989 pack drawing and does not verify the selected load. R01 uses two transverse visual stations within each bank; the exact pack count, orientation and model pack width remain provisional, editable interpretations. [L04]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Each bank is an open-bottom shell with four feet and short locating pins. It bears on the removable deck. Open undersides allow washing and curing access; they do not prove complete cleaning or support removal in a chosen orientation. Inspect and weigh cured loads before placing them on the wagon."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Independent section probes measured 0.705 mm at the scored negative-Y load side, 0.725 mm at the positive-Y side, and 0.700 mm at roof seams. R01 retains the 0.020 mm side difference as a declared digital design deviation for the provisional shell. The original failed nominal/symmetry probe remains in the records. These local measurements do not establish whole-model minimum thickness or physical strength."
+        },
+        {
+          "kind": "note",
+          "text": "Lifting the load modules vertically must not require force through a door or post. Painting, cured fit, module weight, distortion and load-bearing durability are NOT RUN."
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing profiles and exports",
+      "blocks": [
+        {
+          "kind": "table",
+          "name": "manufacturing"
+        },
+        {
+          "kind": "table",
+          "name": "layout_allowances"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The geometry-layout allowances above are read from the actual export manifest. They reserve space around already oriented parts; they are not generated supports. The earlier recovered 5 mm lateral starting allowance has been superseded by these project-specific reservations. STL and STEP lengths use millimetres; 3MF explicitly declares millimetres."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The recovered Form Studio 1 record is a manufacturing candidate. Alpha Model Resin V1, SKU RS-C2-APMD-01 and material code FLAPMD01, is the identified material. Start with 50 micrometre coupons and compare 30 micrometre detail coupons. No global shrinkage correction has been established for this wagon. [M01-M03]"
+        },
+        {
+          "kind": "subhead",
+          "text": "Orientation, support and access"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Use the supplied proposed orientation record as a starting point. Place contacts on concealed faces and removable margins; support long thin ends, doors and stanchions against warp. Inspect islands, minimum sections, resin traps, wash access and support removal in actual PreForm. The underside of each load shell remains open. A bounding-box fit is not a completed slicer job."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For Alpha Model Resin, the recovered guidance specifies a 5-minute wash or until clean with greater than 90% IPA or Resin Washing Solution, followed by 30 minutes drying at room temperature or compressed air. Form Studio Wash + Cure lists a 5-minute cure. Do not substitute a different Form Cure device's settings. Confirm the actual resin/device profile before use. [M02-M04]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The Bambu X1C retains concealed structural and functional parts. Recovered trial settings use unfilled PLA, a 0.4 mm nozzle and 0.12 mm layers; the reference pack's 0.2 mm nozzle / 0.08 mm alternative is not assumed fitted. Record filament, orientation and cooled coupon dimensions."
+        },
+        {
+          "kind": "note",
+          "text": "{{export_summary}} All 3MF files are geometry-only layouts. They contain no supports, raft, exposure settings, toolpaths or prepared PreForm/Bambu Studio job."
+        }
+      ]
+    },
+    {
+      "title": "Clearances, coupons and materials",
+      "blocks": [
+        {
+          "kind": "table",
+          "name": "fits"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Per-side, radial, diametral and total allowances are different quantities. A 0.15 mm radial peg clearance adds 0.30 mm to socket diameter. Measure the actual hole and hardware after cure or cooling, rather than compensating by eye."
+        },
+        {
+          "kind": "table",
+          "name": "coupons"
+        },
+        {
+          "kind": "subhead",
+          "text": "Workshop materials"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Allow for two wheelsets, four brass bearings, two coupling heads, four carrier fixings, four deck fixings and two coupling-pivot fixings. Choose screw lengths and head forms from measured access. The ballast recess is 50 x 18 x 0.65 mm; secure a measured strip reversibly and weigh the complete wagon. No certified target mass has been established."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Use the wire templates and cut list for 0.35 mm lifting hoops/handles, 0.25 mm provisional floor loops and 0.55 mm air-main/hose references. Bend on a jig and check springback. Full paths and material allowances appear in artwork/wire_cut_list.csv and the hardware/materials register. The matching 1:1 wire-template PDF and SVG contain a 50 mm check bar; measure it before using the printed template."
+        },
+        {
+          "kind": "note",
+          "text": "Printing, cleaning, cured dimensions, handling durability, primer and adhesive compatibility remain NOT RUN. The whole-model minimum wall is not established merely by a single nominal thickness control."
+        }
+      ]
+    },
+    {
+      "title": "Assembly sequence",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/exploded.png",
+          "caption": "The exploded arrangement uses the same authoritative part definitions. It is an assembly illustration, not a supported print layout.",
+          "height_mm": 72
+        },
+        {
+          "kind": "table",
+          "name": "assembly"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dry-fit each stage before paint or adhesive. Protect bearing seats, coupling pivots, locating pins and sliding/removable interfaces from primer build-up. Use temporary restraints for fragile parts while measuring alignment. Do not use an extension or a door as a handle."
+        },
+        {
+          "kind": "note",
+          "text": "Retain access: inner posts with hoops, loaded banks, deck with its bolsters and floor loops, bearing carriers and coupling cassettes must remain removable. A seated fit does not prove the full removal path; follow the independent service report and test the sequence physically."
+        }
+      ]
+    },
+    {
+      "title": "Servicing and static unloading",
+      "blocks": [
+        {
+          "kind": "image",
+          "path": "views/loading.png",
+          "caption": "Provisional static unloading/servicing study. The alternate L2 door and separate trestle require physical support; this is not an observed 110535 operating scene.",
+          "height_mm": 66
+        },
+        {
+          "kind": "subhead",
+          "text": "Deck and wheelset removal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Remove both block banks first. Withdraw all six inner stanchions with their attached wire hoops. Remove the four deck fixings, then lift the deck, bolsters and Spanset-loop wires as one supported subassembly. The carrier fixings become accessible from above. Support the wagon clear of the track and lower the selected axle with its two carriers and bearings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Remove a coupling cassette through its documented path after releasing its pivot fixing. Retain spacers and nuts in order. The exact complete bought coupling-head envelope remains unmeasured. Validate screwdriver approach and hand clearance as well as the geometric path, especially after painting."
+        },
+        {
+          "kind": "table",
+          "name": "service"
+        },
+        {
+          "kind": "subhead",
+          "text": "The separate display pose"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The StaticLoading arrangement uses the retained door interface, a separate tongue-free L2 door at the selected angle and a support trestle. Raised-post arrangements illustrate static positions, not miniature operating telescopes. No dated photograph established the precise wooden-door 110535 unloading sequence."
+        },
+        {
+          "kind": "note",
+          "text": "No working hinge, telescopic stanchion, lifting capability or load-handling mechanism is claimed. Keep the static support in place and remove load banks before handling the display."
+        }
+      ]
+    },
+    {
+      "title": "Livery, lettering and transfer use",
+      "blocks": [
+        {
+          "kind": "image_pair",
+          "paths": [
+            "views/end_A.png",
+            "views/end_B.png"
+          ],
+          "captions": [
+            "Near end A: orange, with the observed flash represented separately.",
+            "End B: retained construction inference; unobserved lettering remains unassigned."
+          ],
+          "height_mm": 47
+        },
+        {
+          "kind": "paragraph",
+          "text": "The selected image supports orange upper body and ends, olive-green lower visible sides, and a narrow pale separator with short near-end corner returns. Poor indoor illumination prevents a calibrated paint match. Document and CAD RGB colours are working approximations. Preserve the plank joints and fine hardware beneath paint. [P01, P06]"
+        },
+        {
+          "kind": "table",
+          "name": "livery"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The central near-end electrification flash is visible on a pale rectangle, but its small wording is unreadable. The artwork supplies a simplified inferred flash and omits unreadable text. The number 110535 and plain OBA are identity spares with no invented painted position. OBA-M is database metadata, not a legible transcription of a painted suffix."
+        },
+        {
+          "kind": "paragraph",
+          "text": "No Plasmor/Blockfreight logo, capacity/tare panel, PLAS number, PNA code or donor 110678 lettering has been invented. Design-sheet tare 14,850 kg and capacity 31,000 kg are research data, not proof of their exact inscriptions on this wagon."
+        },
+        {
+          "kind": "note",
+          "text": "Print the dedicated 1:1 decal SVG or matching PDF at 100%, with page fitting disabled, and measure the 50.00 mm check bar. White lettering needs white printing or an opaque white base. This report's illustrations are scaled to fit and are not transfer templates. Printing and application are NOT RUN."
+        }
+      ]
+    },
+    {
+      "title": "Digital verification and curve assessment",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Final status below comes from explicitly selected verification records. Missing records remain NOT RUN. Candidate results do not become release acceptance automatically. Historical fidelity and physical manufacturing acceptance are separate from native-solid and export checks."
+        },
+        {
+          "kind": "table",
+          "name": "verification"
+        },
+        {
+          "kind": "note",
+          "text": "{{verification_qualification}}"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Some checks were executed on a saved snapshot and then explicitly adopted after matching the final BRep geometry, parameter values and native controls. Final wrappers identify the tested snapshot, proof chain and delivered checksum. Edit testing reports direct and adopted trial counts separately."
+        },
+        {
+          "kind": "table",
+          "name": "curves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The curve report uses actual model datums at 505, 600, 900 and 1,200 mm radius. The end-axis figure includes the actual fixed body/end extrema, separately from the published headstock length. Centre inward sweep is R - sqrt(R² - (WB/2)²). Coupler yaw is per vehicle; the buffer-edge gap is a conservative planar estimate. These calculations do not simulate wheel/rail contact, flange climb, track twist or suspension dynamics."
+        },
+        {
+          "kind": "note",
+          "text": "{{curve_summary}} Physical running remains NOT RUN. Test both directions, propelling, transitions, reverse curves, points and mixed adjacent stock, empty and with the intended load."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The full reports retain warnings, failures and scoped exclusions. Export readback must refer to the actual delivered STEP, STL and 3MF bytes; a successful in-memory model alone cannot certify those files."
+        }
+      ]
+    },
+    {
+      "title": "Physical trials and delivery record",
+      "blocks": [
+        {
+          "kind": "table",
+          "name": "physical"
+        },
+        {
+          "kind": "subhead",
+          "text": "Record evidence before acceptance"
+        },
+        {
+          "kind": "paragraph",
+          "text": "For each coupon or full part, record printer, material and batch, profile version, orientation, supports, layer setting, wash/dry/cure sequence, nominal size, measured result and any revision. Repeat affected digital checks after changing a fit, body datum or service interface. Retain the successful coupon with the project."
+        },
+        {
+          "kind": "table",
+          "name": "delivery"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The complete package contains the native model, assembly and individual STEP files, manufacturing STLs, geometry-only 3MF layouts, views, source, independent scripts/reports, parameter and provenance registers, artwork, wire templates and physical schedule. SHA256SUMS identifies package contents. Preserve the baseline and work on a new copy for a later revision."
+        },
+        {
+          "kind": "note",
+          "text": "This guide records {{guide_status}}. Its source and input hashes are in reports/guide_build_record.json. A regenerated guide must be rendered and reviewed again if its figures, tables or conclusions change."
+        }
+      ]
+    },
+    {
+      "title": "Sources and report production",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Primary photographs and design sheets define the evidence. References to later vehicles or family histories have a stated scope; they do not silently fill individual 1989 gaps. Public photographs are linked rather than reproduced in the package. Full source and uncertainty registers accompany this guide."
+        },
+        {
+          "kind": "references"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Report identity: restrained British Rail corporate graphic discipline with a sector-era subject. Installed Nimbus Sans Regular and Bold are embedded; Rail Alphabet was unavailable and is not claimed. Working colours are #004667, #C34638, #E9EDED and #22282B, not paint specifications. No substitute Double Arrow has been fabricated."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Editable master: reports/guide_source.json. Build source: source/make_guide.py. Every page uses 10 pt body text and 9 pt table text; captions and references use 8.5 and 8 pt respectively. The build record preserves input checksums and content counts."
+        }
+      ]
+    }
+  ]
+}

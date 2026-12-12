@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "id": "Native record matches returned component count",
+      "status": "PASS",
+      "method": "Compare the build manifest with the native validity record",
+      "measured": {
+        "manifest_components": 76,
+        "native_verified_components": 76
+      },
+      "notes": "A count match is an association check, not an independent geometry test."
+    },
+    {
+      "id": "Regeneration record matches component identities",
+      "status": "PASS",
+      "method": "Compare exact returned identifiers in the current manifest and regeneration result",
+      "measured": {
+        "current_components": 76,
+        "regenerated_components": 76,
+        "missing_from_regeneration": [],
+        "unexpected_in_regeneration": []
+      }
+    },
+    {
+      "id": "Export readback refers to the delivered native file",
+      "status": "PASS",
+      "method": "Compare native SHA-256 values; where applicable, follow the verified display-only save with unchanged native BRep members",
+      "measured": {
+        "recorded_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "current_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "identical_file_hash": true,
+        "verified_display_only_save_chain": false
+      },
+      "notes": "A changed ZIP hash can be accounted for by the exact source / output hashes and unchanged BRep members in view_configuration.json. An unaccounted mismatch remains FAIL."
+    },
+    {
+      "id": "Curve assessment refers to the delivered native file",
+      "status": "PASS",
+      "method": "Compare native SHA-256 values; where applicable, follow the verified display-only save with unchanged native BRep members",
+      "measured": {
+        "recorded_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "current_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "identical_file_hash": true,
+        "verified_display_only_save_chain": false
+      },
+      "notes": "A changed ZIP hash can be accounted for by the exact source / output hashes and unchanged BRep members in view_configuration.json. An unaccounted mismatch remains FAIL."
+    },
+    {
+      "id": "Saved display configuration refers to the delivered native file",
+      "status": "PASS",
+      "method": "Compare native SHA-256 values; where applicable, follow the verified display-only save with unchanged native BRep members",
+      "measured": {
+        "recorded_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "current_sha256": "350ef7f0fffc349b20aaf91acf3b35a79f5fbda2b84e20a2a58ead6c7784d474",
+        "identical_file_hash": true,
+        "verified_display_only_save_chain": false
+      },
+      "notes": "A changed ZIP hash can be accounted for by the exact source / output hashes and unchanged BRep members in view_configuration.json. An unaccounted mismatch remains FAIL."
+    }
+  ],
+  "scope": "Report input association only; does not repeat native geometry tests."
+}

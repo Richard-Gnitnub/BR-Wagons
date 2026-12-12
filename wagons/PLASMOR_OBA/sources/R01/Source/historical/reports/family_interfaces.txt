@@ -1,0 +1,205 @@
+BR PLASMOR OBA R01 — OBA FAMILY INTERFACE SPECIFICATION
+Revision: OBA_UF_R01 retained, plus OBA_PLASMOR_END_R01 and OBA_PLASMOR_DECK_R01.
+Units: model millimetres. Scale: 1:76.2. Selected condition: 110535, 15 April 1989.
+
+AUTHORITY AND SCOPE
+The delivered native component definitions and Parameters sheet govern geometry.
+This document records compatible donor interfaces and explicit conversion changes.
+It does not amend or accept the preserved BR OBA R01 release. Exact reuse concerns
+geometry only; the component register states the separate historical evidence.
+Delivered-to-tested geometry identity: PASS: metadata_relocation_adoption.json -> independent_snapshot_adoption.json binds delivered geometry and remaining native controls to tested snapshot; declared metadata relocation is separate.
+Sources: records/build_manifest.json; actual native XML; source/body.py,
+source/runninggear.py and source/conversion.py; independent service records.
+
+DATUMS AND PUBLISHED VALUES
+X is longitudinal; Y transverse; Z above rail top. Origin is vehicle centre at
+rail top. End A is negative X and photographed Side L is assigned negative Y.
+FrameLength 137.139108; Wheelbase 82.939633;
+DeckHeight 16.902887; BufferHeight 13.779528.
+These use BR metric design values 10450, 6320, 1288 and 1050 mm respectively.
+Nominal imperial captions are separate rounded descriptions, not replacements
+for those metric dimensions. Original top 34.330709 above rail comes
+from 2616 mm; extended top 39.730709 is photographic inference.
+BodyWidth 33.333333 is an inherited body-face estimate. The published
+2674 mm maximum overall width includes fittings and is informational metadata.
+InsideLength 136.351706; FloorLength 136.051706;
+FloorWidth 31.286089; EndPosition +/-68.925853.
+The preserved resin end thickness places the outside panel faces approximately
+0.356299 mm beyond each headstock face; original external framing adds 0.65 mm.
+This is a model-thickness allowance preserving internal length, not a prototype
+increase. No global shrinkage correction has been applied.
+
+OBA_UF_R01 — STRUCTURE AND BEARINGS, RETAINED
+The rigid chassis carries running and load forces without relying on doors,
+extended ends or block loads. Cosmetic suspension is a separate module.
+Axle stations X = +/-Wheelbase/2; axle centre Z = WheelDiameter/2 = 6.000000.
+Model wheel diameter 12.000000 is the unmeasured bought-hardware
+candidate. Prototype 952 mm scales to 12.493438 mm. Body/buffer datums remain
+independent of the chosen model wheel diameter.
+Four carrier axes: X = axle station + 3.300000; Y = +/-12.800000.
+Bearing mouth separation 22.400000 TOTAL across the wagon.
+WPY54 nominal body diameter 2.000000, depth 2.250000;
+flange diameter 3.150000, thickness 0.250000.
+Body allowance 0.050000 DIAMETRAL, giving bore
+2.050000 diameter and half that
+allowance radially. Flange allowance 0.100000 DIAMETRAL,
+giving counterbore 3.250000 diameter.
+Counterbore depth relief 0.050000 TOTAL AXIAL.
+Reference-cone axle end float 0.150000 TOTAL, not per bearing.
+Actual bearing cones, axle tips and fitted span remain unmeasured.
+Carrier pilot diameter 1.350000; frame clearance diameter
+1.800000 for nominal M1.6. Screw length/head geometry must
+be selected from measured hardware. Carrier, cups and wheelset lower together
+after deck access and fastener removal; clear the wagon from the rails first.
+
+OBA_UF_R01 — BODY, DOORS AND STANCHIONS, RETAINED
+Deck fastening axes X = +/-29.000000, Y = +/-8.000000.
+General JointClearance 0.150000 PER SIDE; PostFitClearance
+0.150000 PER SIDE. A symmetrical slot is larger than its tongue
+by twice the stated per-side allowance in the relevant axis.
+Two end tongues per end: width 3.000000, depth 1.500000,
+insertion 2.800000; transverse centres +/-8.000000.
+Lower end tongues, frame sockets and original end height are unchanged by the
+conversion. Small inner root blocks are model strengthening, not proved steelwork.
+Closed-door concealed tongues are 1.15 x 0.65 mm in 1.45 x 0.95 mm slots:
+0.15 mm PER SIDE in both horizontal axes. DoorHeight 11.550000,
+DoorPanelWidth 32.550000, DoorPitch 34.350000.
+These are separate paintable doors. Hinges, catches and square stops are static.
+Per-door hinge/stop offsets were traced from donor wagon 110678; they are not
+individually verified for 110535. Opposite-side fittings remain conditional.
+Six replaceable inner posts have width 0.640000; caps
+2.050000 x 1.050000. Their two nominal
+0.450000 holes have 0.10 mm DIAMETRAL relief over
+0.350000 wire, equivalent to 0.05 mm RADIAL relief. The enlarged
+caps obstruct deck removal when fitted. Keep all six inner posts removable.
+Stowed turnover timbers retain the donor open-top pivot seats (0.68 mm slot
+width, 0.85 mm axial seat extent). Six-bolster retention, stations and recesses
+are provisional for this conversion. BolsterLift is a removal offset only.
+
+OBA_PLASMOR_END_R01 — NEW UPPER END INTERFACE
+The original rounded end is retained below a separate flat-topped extension.
+Width 28.000000; extended top 39.730709 above rail;
+increase over original top 5.400000.
+The photographed outline, four channel positions and unequal overlaps support
+the interpretation. Steel gauges, hidden faces, welds and exact attachments
+remain unresolved. End B uses the same master as End A by continuity inference.
+Each extension has two concealed vertical pegs, diameter
+0.800000, at local X = -0.90 and Y = +/-EndTabY.
+The new socket bosses sit on the inner face of the original end. These are
+model joints, not claimed prototype attachment hardware.
+Socket diameter = peg diameter + 2 x ExtensionJointClearance:
+1.100000 diameter.
+Clearance 0.150000 RADIAL =
+0.300000 DIAMETRAL.
+Peg insertion below old top 1.500000; effective socket
+depth below old top 1.800000;
+bottom allowance 0.300000 TOTAL AXIAL.
+The boolean drill tool overruns the old top by 0.20 mm; that overrun is not
+extra usable socket depth. The panel joint gap is 0.100000
+TOTAL VERTICAL. Locate and dry-fit before glue; coupon acceptance is NOT RUN.
+Original end-to-chassis tongues, door interfaces and overall original-end
+datum remain unchanged. End fit does not certify added extension durability.
+
+OBA_PLASMOR_DECK_R01 — FLOOR LOOPS AND LOAD LOCATION
+The deck remains an independent removable part with all original frame mounts.
+Added floor equipment uses eight separate brass loop references, four each side:
+X = (-1.5, -0.5, 0.5, 1.5) x DoorPitch; Y = +/-13.600000.
+OB001E explicitly mentions Spanset floor securing loops but does not establish
+their number, stations, gauge, loop form or attachment. This layout is provisional.
+Each loop has two legs: SIXTEEN wire holes in total. Wire diameter
+0.250000; hole diameter 0.350000;
+0.10 mm DIAMETRAL = 0.05 mm RADIAL relief. Leg centres
+1.750000; outside width 2.000000.
+Crown centre is 0.350000 above floor, outer crown
+0.475000 above floor. Leg insertion
+0.450000; bore bottom is 0.10 mm lower, a TOTAL AXIAL relief.
+Sharp CAD elbows show a nominal envelope; form smooth real bends with springback.
+Loops and the six stowed bolsters remain with the deck during removal.
+
+Eight separate model-only load sockets support two load banks. Per bank, four
+feet/pins use X = bank centre +/-20.000000, Y = +/-8.000000.
+Bank centres X = +/-40.000000. Thus socket X stations are
+-60, -20, +20 and +60 mm at this release, each with two Y positions.
+Pin diameter 1.200000; socket diameter
+1.500000; clearance
+0.150000 RADIAL = 0.300000 DIAMETRAL.
+Pin insertion 0.600000; usable socket depth below floor
+0.700000; bottom allowance 0.10 mm TOTAL AXIAL.
+The boolean tool overruns the floor by 0.05 mm; this does not increase usable
+depth. The nominal local deck residual below a load socket is
+0.550000 before other local cuts.
+Each shell has four connected support feet contacting the rigid deck. The
+block load does not rest on doors, stanchions, delicate end detail or wire loops.
+The open underside permits cleaning/drainage access; supports and curing still
+require actual PreForm preparation. High and low banks share these locators.
+Pack sizes, block arrangement, bands and hidden supports remain provisional.
+
+COUPLINGS AND BUFFERS, RETAINED
+Buffer centres 22.493438 apart, height 13.779528; nominal
+head diameter 5.997375. Peg diameter 1.800000
+and 2.10 mm mating hole give 0.15 mm RADIAL / 0.30 mm DIAMETRAL clearance.
+NEM aperture roof 8.500000 above rail, width
+3.200000, height 1.750000, length
+7.100000. Roof, aperture centre and knuckle centre are different
+datums. Pivot setback 10.000000, pocket-front setback
+0.700000; pivot gap 0.150000 TOTAL VERTICAL.
+The round fixed spacer nominally clears the pocket rear by 0.10 mm RADIAL.
+Kadee reach 11.680000 is a separate curve-analysis input;
+it does not substitute for measuring the complete bought coupling envelope.
+
+REQUIRED SERVICE SEQUENCE AND DIGITAL LIMITS
+Remove block banks vertically. Remove all six inner stanchions with their
+lifting hoops. Undo deck fasteners and lift deck, bolsters and floor loops as
+one module. Ends and extensions can remain fitted in the tested sequence.
+The deck-first sequence with inner posts fitted deliberately fails the recorded
+diagnostic; do not conceal this clash by gluing posts or forcing the floor.
+Remove carrier fixings through the opened deck, then lower each axle's wheelset,
+two cups and two carriers together. Coupling modules withdraw downward after
+pivot fastener removal. The wagon must be supported clear of the rails.
+Independent service checks use exact native intersections at recorded sampled
+positions and pass the documented sequences. Continuous swept-volume proof,
+screwdriver/finger access and physical servicing are NOT RUN. Inspect the
+per-path reports for sample spacing and omitted components.
+
+FINE SECTIONS AND MANUFACTURING ACCEPTANCE
+There is no unconditional global minimum-wall claim. In particular, the new
+extension channel caps/top capping are 0.25 mm, upper and overlap webs 0.32 mm,
+and panel web 0.750000. Inherited original end caps are
+0.28 mm; solebar flanges 0.300000; suspension leaves
+0.400000 at 0.460000 pitch leave only
+0.060000 nominal visual separation.
+These are supported fine features and unqualified thin-section candidates.
+Door web 0.750000, scored grooves 0.075000; floor
+web 1.250000 leaves 0.400000
+nominal material below a bolster recess. Local intersections, holes and joints
+must be assessed separately from these nominal sections.
+Load shell 0.800000 minus scored depth 0.075000 leaves
+0.725000 by nominal arithmetic. Actual independent
+section probes measured 0.705 mm at the negative-Y scored side, 0.725 mm at
+the positive-Y side and 0.700 mm at roof seams. R01 retains the 0.020 mm side
+difference as accepted digital design deviation PLAS-ENG-001. The original
+equal-side nominal/symmetry expectations remain FAIL; they were not relabelled.
+See records/load_shell_actual_sections.json and
+records/load_shell_section_disposition.json. The original failed suite is
+records/development_history/load_shell_sections_candidate02.json.
+These local samples are not a global wall-thickness or cured-strength proof.
+Use all fourteen fit/detail coupons, including four new conversion coupons.
+Form Studio 1 / Alpha Model V1 starts with 50-micrometre trials and a
+30-micrometre coupon comparison. Printing, supports, cleaning, cure, fit,
+paint, transfer application, durability and running remain NOT RUN.
+
+CONFIGURATIONS AND EXPORT IDENTITY
+Assembled and Exploded use identical same-document definitions. RaisedStanchions
+and StaticLoading are static studies; the latter substitutes one tongue-free
+L2 door and adds a separate trestle with soft packing. No working mechanism or
+specific unloading scene is claimed. ExhibitionLoad and RepresentativeLowLoad
+reuse the same empty-wagon definitions and their respective load-bank masters.
+Export source definitions once per part ID. References are not resin print jobs.
+3MF files are geometry layouts with reserved support space, not prepared slicer
+jobs. The part and assembly indices record actual exported files and IDs.
+
+OPEN HISTORICAL ITEMS
+Do not use later PNA/PLAS, mesh-door or POA parts to fill these gaps. Retention of
+six bolsters, precise floor loop stations, hidden brake routing, door-fitting
+offsets, far-end construction and unreadable markings remain separately logged.
+Method reuse and digital fit do not close those historical questions.

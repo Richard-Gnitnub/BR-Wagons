@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "runtime": "FreeCAD 1.0.0 Linux desktop",
+  "reviewed_file": "audit/gui_review.fcstd",
+  "source_master": "VBA_R01.FCStd",
+  "source_sha256": "36488bac283ceacd5d988916b6e699c667cdf2bb8650aef1bcd82364e145686a",
+  "method": "Opened an isolated byte-identical copy in actual desktop FreeCAD; visually inspected initial assembled display, changed group visibility to inspect linked exploded arrangement, then restored assembled visibility. No model geometry edits or master saves.",
+  "observations": [
+    "Saved opening view shows one complete assembled van, correct red/grey face colouring and dark roof.",
+    "Native feature-history, component-definition, assembled, exploded, bought-hardware and coupon groups are clearly separated.",
+    "Roof and rounded buffers appear smooth at saved tessellation settings.",
+    "Exploded arrangement shows same roof, hollow body, floor, running gear, carriers and buffer component definitions.",
+    "Native per-face paint split can appear as a coplanar edge in Flat Lines display; it is not a raised panel line. Model-mesh render suppresses coplanar edges.",
+    "Lettering belongs to separate flat livery artwork and rendered previews, not native embossed geometry."
+  ],
+  "not_run": [
+    "Physical print",
+    "Cured fit",
+    "Track running"
+  ],
+  "screenshots": "Used internally only; no desktop screenshots included in deliverables."
+}

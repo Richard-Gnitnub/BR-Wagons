@@ -1,0 +1,269 @@
+{
+  "status": "SOURCE_FIXED_MINIMAL_ROUNDTRIP_AND_FINAL_TARGETED_TESTS_PASS",
+  "tested_runtime": "FreeCAD1.0.0 / OCC7.8.1",
+  "pre_repair_native_sha256": "9577d139b18cdff84af41dab8029a62d215d572ce9653887dd5a59e2ccc42b3e",
+  "release_unchanged_during_probe": true,
+  "method": "File copy; capture stored intermediate shapes, enforce only73 AL suspension dependency objects, repeat a second time. No master save.",
+  "source_expression_before": "((1.55 mm)^2 + Parameters.AxleboxDomeRise^2)/(2*Parameters.AxleboxDomeRise)",
+  "serialised_expression_before": "(1.55 mm ^ 2 + Parameters.AxleboxDomeRise ^ 2)/(2*Parameters.AxleboxDomeRise)",
+  "diagnosis": "The literal coefficient is not squared after the unit-power form is parsed on reopen: 1.55 mm^2 rather than2.4025 mm^2. This changes the sphere radius and its expression-driven centre. The cap Boolean itself is stable after its inputs settle.",
+  "source_expression_after": "(1.55 mm * 1.55 mm + Parameters.AxleboxDomeRise * Parameters.AxleboxDomeRise)/(2*Parameters.AxleboxDomeRise)",
+  "affected_properties": [
+    "Radius",
+    "Placement.Base.y"
+  ],
+  "affected_features": [
+    "AxleboxDomeSphereAL",
+    "AxleboxDomeSphereAR",
+    "AxleboxDomeSphereBL",
+    "AxleboxDomeSphereBR"
+  ],
+  "radius_mm_before_reopen": 3.607142857142858,
+  "radius_mm_after_old_expression_recompute": 2.3892857142857147,
+  "cap_volume_mm3_stored": 1.343292625392387,
+  "cap_volume_mm3_old_expression_recomputed": 0.8746062729595245,
+  "suspension_AL_volume_mm3_stored": 87.33367080977794,
+  "suspension_AL_volume_mm3_old_expression_recomputed": 86.91869615533338,
+  "second_enforced_recompute_delta_mm3": 0,
+  "minimal_fixed_expression_roundtrip": {
+    "status": "PASS",
+    "radius_mm_before_and_after": 3.607142857142858,
+    "centre_y_mm_before_and_after": -13.072857142857146,
+    "full_sphere_volume_mm3_before_and_after": 196.59779230965864,
+    "comparison_tolerance": 1e-09
+  },
+  "all_saved_expressions_scanned": "The unsafe numeric literal mm^power pattern occurred only in these eight sphere-property expressions.",
+  "changed_intermediate_features": [
+    {
+      "object": "AxleboxDomeSphereAL",
+      "first_volume_delta": -139.464024093874,
+      "second_volume_delta": 0.0,
+      "first_bbox_delta_max": 2.435714285714287,
+      "stored": {
+        "volume": 196.5977923096587,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -45.10976752905887,
+          -16.680000000000003,
+          2.642857142857142,
+          -37.89548181477315,
+          -9.465714285714288,
+          9.857142857142858
+        ],
+        "placement": [
+          -41.50262467191601,
+          -13.072857142857146,
+          6.25
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid",
+        "Radius": 3.607142857142858,
+        "Angle1": -90.0,
+        "Angle2": 90.0,
+        "Angle3": 360.0
+      },
+      "first": {
+        "volume": 57.1337682157847,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -43.891910386201715,
+          -16.680000000000003,
+          3.8607142857142853,
+          -39.11333895763029,
+          -11.901428571428575,
+          8.639285714285714
+        ],
+        "placement": [
+          -41.502624671916,
+          -14.290714285714289,
+          6.25
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid",
+        "Radius": 2.3892857142857147,
+        "Angle1": -90.0,
+        "Angle2": 90.0,
+        "Angle3": 360.0
+      },
+      "second": {
+        "volume": 57.1337682157847,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -43.891910386201715,
+          -16.680000000000003,
+          3.8607142857142853,
+          -39.11333895763029,
+          -11.901428571428575,
+          8.639285714285714
+        ],
+        "placement": [
+          -41.502624671916,
+          -14.290714285714289,
+          6.25
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid",
+        "Radius": 2.3892857142857147,
+        "Angle1": -90.0,
+        "Angle2": 90.0,
+        "Angle3": 360.0
+      }
+    },
+    {
+      "object": "AxleboxDomedLidAL",
+      "first_volume_delta": -0.4686863524328624,
+      "second_volume_delta": 0.0,
+      "first_bbox_delta_max": 0.3050100402011324,
+      "stored": {
+        "volume": 1.343292625392387,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -43.052624671916014,
+          -16.680000000000003,
+          4.699999999999996,
+          -39.952624671916006,
+          -16.330000000000002,
+          7.800000000000004
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      },
+      "first": {
+        "volume": 0.8746062729595245,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -42.74761463171488,
+          -16.680000000000003,
+          5.005010040201124,
+          -40.257634712117124,
+          -16.330000000000002,
+          7.494989959798876
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      },
+      "second": {
+        "volume": 0.8746062729595245,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -42.74761463171488,
+          -16.680000000000003,
+          5.005010040201124,
+          -40.257634712117124,
+          -16.330000000000002,
+          7.494989959798876
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      }
+    },
+    {
+      "object": "SuspensionDetailAL",
+      "first_volume_delta": -0.4149746544445634,
+      "second_volume_delta": 0.0,
+      "first_bbox_delta_max": 2.4868995751603507e-14,
+      "stored": {
+        "volume": 87.33367080977794,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -53.50262467191601,
+          -16.770000000000003,
+          2.75,
+          -29.50262467191601,
+          -13.999999999999998,
+          14.169291338582676
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      },
+      "first": {
+        "volume": 86.91869615533338,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -53.502624671916,
+          -16.770000000000003,
+          2.75,
+          -29.502624671916003,
+          -13.999999999999996,
+          14.1692913385827
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      },
+      "second": {
+        "volume": 86.91869615533338,
+        "solids": 1,
+        "valid": true,
+        "bbox": [
+          -53.502624671916,
+          -16.770000000000003,
+          2.75,
+          -29.502624671916003,
+          -13.999999999999996,
+          14.1692913385827
+        ],
+        "placement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "state": [
+          "Up-to-date"
+        ],
+        "status": "Valid"
+      }
+    }
+  ],
+  "full_release_retest": "Final targeted saved-file edits pass; full enforced core/STEP checks are recorded separately.",
+  "targeted_native_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "targeted_report_sha256": "edb850522cf23133b22adb4c13e64cf2e18c3ef6eebc28bd0fc749b63b442891"
+}

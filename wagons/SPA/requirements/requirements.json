@@ -1,0 +1,240 @@
+{
+  "model": "SPA",
+  "requirements": [
+    {
+      "acceptance_criteria": "Nominal carrier bore 2.12 mm. Use separate fit coupons to establish final allowance.",
+      "approval": "candidate",
+      "change_history": [
+        "Transcribed during historical migration. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CarrierAL.stl",
+        "Manufacture/FDM/CarrierAR.stl",
+        "Manufacture/FDM/CarrierBL.stl",
+        "Manufacture/FDM/CarrierBR.stl"
+      ],
+      "dependencies": [],
+      "description": "Four pinpoint bearing seats retain their bores through manufacture.",
+      "evidence": {
+        "requirements/evidence/SPA_R01_X1C_trial/fresh-slice.json": "347c1758c0bc9214b5b1783170c4fd762e1f02b62f43d3a5623961c3ddded809",
+        "requirements/evidence/static_interfaces.json": "1b89065828aef6f42ddac514273ce53dadfa4893f6e6a53cdc577193c4b6bd1d"
+      },
+      "id": "SPA-R01-001",
+      "manufacturing_routes": [
+        "FDM"
+      ],
+      "physical_validation_requirements": [
+        "Print and confirm assembly, fit, function and running."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/FDM/CarrierAL.stl",
+            "Manufacture/FDM/CarrierAR.stl",
+            "Manufacture/FDM/CarrierBL.stl",
+            "Manufacture/FDM/CarrierBR.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-INTERFACES"
+          ],
+          "files": [
+            "Native/BR_SPA_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Trial pending."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SPA_R01_Fdm_01.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Historical slice evidence established separately."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-STL",
+        "MFG-FEATURES",
+        "MFG-3MF"
+      ],
+      "verification_method": "Independent FreeCAD, STL and actual 3MF geometry interrogation."
+    },
+    {
+      "acceptance_criteria": "Use the historical OO interface and route envelopes recorded for SPA 460770.",
+      "approval": "candidate",
+      "change_history": [
+        "Transcribed during historical migration. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CouplerMountA.stl",
+        "Manufacture/FDM/CouplerMountB.stl",
+        "Manufacture/Resin/BrakeCarrierA.stl",
+        "Manufacture/Resin/BrakeCarrierB.stl"
+      ],
+      "dependencies": [],
+      "description": "Wheelsets, brakes and couplings maintain their running interfaces.",
+      "evidence": {
+        "requirements/evidence/running_verification.json": "f157819a62683f22abfc75c107d9d5b7422fd32f54f561dd0564ca9b8dc383b5"
+      },
+      "id": "SPA-R01-002",
+      "manufacturing_routes": [
+        "FDM",
+        "resin"
+      ],
+      "physical_validation_requirements": [
+        "Print and confirm assembly, fit, function and running."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/FDM/CouplerMountA.stl",
+            "Manufacture/FDM/CouplerMountB.stl",
+            "Manufacture/Resin/BrakeCarrierA.stl",
+            "Manufacture/Resin/BrakeCarrierB.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-INTERFACES",
+            "CAD-SWEEP",
+            "CAD-RUNNING-SCREEN"
+          ],
+          "files": [
+            "Native/BR_SPA_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Trial pending."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SPA_R01_Fdm_01.3mf",
+            "Manufacture/3MF/BR_SPA_R01_Resin_02.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Historical slice evidence established separately."
+        }
+      },
+      "test_identifiers": [
+        "CAD-INVENTORY",
+        "CAD-DIMENSIONS",
+        "CAD-INTERFACES",
+        "CAD-SWEEP",
+        "MFG-STL",
+        "MFG-FEATURES",
+        "MFG-3MF",
+        "CAD-RUNNING-SCREEN"
+      ],
+      "verification_method": "Independent FreeCAD, STL and actual 3MF geometry interrogation."
+    },
+    {
+      "acceptance_criteria": "Use the R01 output correspondence, interface probes and recorded part placement.",
+      "approval": "candidate",
+      "change_history": [
+        "Transcribed during historical migration. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/PlateLoad.stl"
+      ],
+      "dependencies": [],
+      "description": "Resin body, deck and optional load retain locating geometry.",
+      "evidence": {
+        "requirements/evidence/export_manifest.json": "9c1b619b8244e412e14d5822c31e15c5ef791daace4c5bb18778fa6debb84255"
+      },
+      "id": "SPA-R01-003",
+      "manufacturing_routes": [
+        "resin"
+      ],
+      "physical_validation_requirements": [
+        "Print and confirm assembly, fit, function and running."
+      ],
+      "revision_introduced": "R01",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/PlateLoad.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_SPA_R01.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Trial pending."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_SPA_R01_Resin_01.3mf",
+            "Manufacture/3MF/BR_SPA_R01_Optional_Load_01.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Historical slice evidence established separately."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "CAD-VIEWS",
+        "MFG-STL",
+        "MFG-FEATURES",
+        "MFG-3MF"
+      ],
+      "verification_method": "Independent FreeCAD, STL and actual 3MF geometry interrogation."
+    }
+  ],
+  "schema": 1
+}

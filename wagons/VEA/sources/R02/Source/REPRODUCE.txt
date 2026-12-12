@@ -1,0 +1,66 @@
+VEA R02 - REPRODUCE THE DELIVERED MODEL
+
+Normal editing needs only the native FCStd file in a compatible FreeCAD.
+No external Python proxy, builder or Blender installation is required to edit it.
+
+Tested construction environment:
+FreeCAD 1.0.0, OCCT 7.8.1, /usr/bin/python3 3.13.5.
+FreeCAD modules: /usr/lib/freecad-python3/lib.
+Build scripts use native Part, Sketcher, Spreadsheet and App::Link features.
+
+From the extracted pack directory on a matching Linux installation:
+
+VEA_OUTPUT="$(pwd)/rebuilt" /usr/bin/python3 source/build_vea.py
+QT_QPA_PLATFORM=offscreen VEA_OUTPUT="$(pwd)/rebuilt" /usr/bin/python3 source/set_gui.py
+VEA_OUTPUT="$(pwd)/rebuilt" /usr/bin/python3 source/validate_vea.py
+
+The builder imports build_running_gear.py and build_frame_details.py from its own
+source directory. It writes the seven STLs and component STEP. The validator
+writes both STEP files after native geometry/parameter checks and reads both
+STEP files and all delivered STLs back. STL units are millimetres.
+The GUI helper saves view properties and exits the batch process; do not execute
+it inside an interactive FreeCAD session.
+
+To reproduce only the STEP exchange files and their verification:
+/usr/bin/python3 source/export_step.py --root /absolute/path/VEA_Vanwide_R02
+
+The shared STEP helper retains native surface p-curves and aligns the parameter
+poles of the two complete reservoir spheres in an export copy before fusing the
+unchanged inputs again. This avoids two OCCT transfer defects; the sphere
+boundaries and native master remain unchanged. The helper restores the stored
+export preference, reimports the actual files, compares every solid's bounds
+and volume, and requires both native/STEP tray differences to contain no solids.
+See evidence/step_export_verification.json for the recorded errors and remedy.
+
+The build uses 0.005 mm absolute linear deflection, 2 degrees converted to radians,
+and Relative=False. Swept-handle bounding boxes use native optimalBoundingBox:
+ordinary conservative boxes overestimate the toroidal elbows by about 0.035 mm.
+
+Actual geometry render reproduction (requires Blender 4.3.2 / CPU Cycles):
+python3 source/render_vea.py --fcstd /absolute/path/CAD/VEA_Vanwide_R02.FCStd --output /absolute/path/previews --prefix VEA_Vanwide_R02 --samples 64 --width 2000 --height 1400 --views side_detail,end_detail,overview,opposite,end,underside,exploded,fullside,underframe_detail
+
+Renders extract placed native assembly links. The underframe detail view hides
+body and roof explicitly to expose the actual gear. The .blend embeds all meshes.
+Temporary render_meshes are reproducible caches and are omitted from the archive.
+
+Comparison/assembly report reproduction (ReportLab, Pillow and Nimbus Sans or
+Liberation Sans fonts; all picture assets and evidence are in the pack):
+python3 source/build_comparison_report.py --root /absolute/path/VEA_Vanwide_R02
+
+The technical end-trace script records the research coordinates. To reproduce
+its numeric results and figures (NumPy, SciPy and Matplotlib required):
+python3 source/trace_ends.py --output /absolute/path/trace_results
+
+The included PNG/SVG and research JSON are the durable trace results; the source
+PDF is linked in the guide. This script reuses the recorded trace coordinates.
+
+Release packaging (after all evidence and figures are complete):
+python3 source/package_release.py --root /absolute/path/VEA_Vanwide_R02
+This writes a SHA-256 inventory and verifies every file in the resulting ZIP.
+
+Important scope:
+R01 is preserved. Broad variant changes are not proven by twelve representative
+manufacturing/detail control tests. Photo-traced small dimensions are estimates.
+Native validity, measured clearances and watertight meshes do not qualify a
+resin/support profile, physical fits or running. Read the supplied guide and
+machine-readable validation evidence for actual PASS / NOT RUN records.

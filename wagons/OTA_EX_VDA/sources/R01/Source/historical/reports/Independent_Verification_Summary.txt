@@ -1,0 +1,158 @@
+OTA EX-VDA R01 — INDEPENDENT NATIVE VERIFICATION
+Final delivered geometry; performed digital checks only
+
+Master: OTA_ExVDA_R01.FCStd
+SHA-256: 111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25
+Verifier: source/verify_ota_independent.py
+Verifier SHA-256: 1954590e8f4d13a7d3950070e11a7566ba251cffc7e68def1cc745fe629b9040
+Runtime: FreeCAD 1.0.0; Open CASCADE 7.8.1
+
+RESULT AND SCOPE
+
+All performed independent checks pass on the same final saved master. The
+verifier imports standard FreeCAD modules only. It does not import the builder,
+save the delivered master or save the donor. Parameter trials use an isolated
+copy, restore its original inputs, save it, close it and reopen it.
+
+Phase       PASS  FAIL  NOT RUN  NOT APPLICABLE
+baseline      25     0        2               1
+edits         12     0        0               0
+reuse          4     0        0               0
+
+Global minimum wall-thickness certification and physical axle endplay are NOT
+RUN. A global scale driver is NOT APPLICABLE: scale is metadata, while actual
+geometry is checked against the published dimensions at 1:76.2. Physical
+manufacturing and running checks listed below remain NOT RUN. Digital PASS
+does not certify historical details or undocumented views of the prototype.
+
+NATIVE GEOMETRY AND ASSEMBLY
+
+56 final printable vehicle components and 7 separate coupons are valid single solids.
+All 48 sketches are fully constrained. No native error state or custom geometry
+Python proxy was found. Both assembled and exploded links refer to the same
+component definitions, with measured placement and geometry agreement.
+End crowns retain native cylindrical surfaces; buffer heads retain native
+spherical surfaces. This is separate from display and export mesh smoothness.
+
+Principal dimensions measured from actual final native shapes, in millimetres:
+
+Dimension                              Prototype     Model
+Length over buffer fronts                11250    147.637795
+Headstock front spacing                  10210    133.989501
+Wheelbase between bearing-seat axes       6320     82.939633
+Maximum printable assembly width          2692     35.328084
+Buffer head centre spacing                1740     22.834646
+Buffer axis height above rail             1041     13.661417
+Deck top above rail                       1199     15.734908
+Clear inner end-panel spacing            10157    133.293963
+Stanchion inner-face spacing              2366     31.049869
+
+The width includes all printable fittings, including reel cheeks; it is not
+just the nominal fascia width. End-panel spacing samples Y=0, Z=deck+5 mm.
+Stanchion inner widths sample all eight opposing stations at deck+10 mm.
+Low pocket projections and intentional deck assembly gaps are separate.
+Extra decimal places report CAD computation, not achieved print accuracy.
+Target dimensions come from inspected OT002A issue 1; donor type compatibility
+also uses inspected VD001A issue 3. Original diagram 1/284 (allocated) corrects
+the accepted donor metadata transcription, without editing that donor.
+
+INTERFERENCE AND LOCAL INTERFACES
+
+All 1,540 unique printable vehicle-component pairs were screened.
+Bounding-box rejection left 85 positive-extent pairs for Boolean volume tests.
+There are 55 recorded surface contacts, no positive-volume overlaps above
+0.00001 mm³, no declared overlap exceptions and no Boolean calculation errors.
+Coupons, load options and bought references are excluded from that assembly
+pair count. Bought hardware was checked separately against printable parts.
+
+Nominal wheel/axle/flange envelopes, both screw-coupling references and the air
+wire have no positive-volume intersection with printable vehicle components.
+Actual coupling pilot slots measure 1.20 mm wide by 2.20 mm high. They are
+pilot interfaces for measured bought screw couplings, not NEM pockets.
+The nominal 0.55 mm wire has at least 0.10 mm radial clearance to the floor,
+both headstocks, both disc-pack mounting regions and the distributor.
+
+All 16 actual sockets measure 2.10 by 1.60 mm in the sampled section at
+deck+1.00 mm. The post section is 1.80 by 1.30 mm: 0.15 mm clearance per side
+(0.30 mm total in each axis). Both principal sections through every 0.70 mm
+reinforcement bore were inspected at deck+10 mm. The 64 sampled walls measure
+0.55 mm longitudinally and 0.30 mm transversely. This is bounded local coverage,
+not a global thickness or strength certificate.
+
+All four carrier screw seats have a measured 3.20 mm mouth, 1.90 mm throat,
+0.65 mm countersink depth and 90° included angle. The remaining core web at
+each throat is 0.20 mm. Each deck underside relief is 3.50 mm diameter and
+0.15 mm deep; sampled deck material is 0.50 mm at the screw centre and 0.40 mm
+at the closest board joint. An explicitly idealised 3.0 mm screw-head profile
+has no floor/deck intersection and 0.25 mm clearance to the relief ceiling.
+Actual head rim, neck and fillet geometry, torque and thin-web strength have
+not been physically validated. The candidate screw is Accu SHK-M1.6-4-V2-A2:
+https://www.accu.co.uk/api/product-datasheet?id=474255
+
+ORDINARY RECOMPUTE TRIALS
+
+FrameLength: 133.989501 -> 135.989501 mm; 17 vehicle components changed.
+  Actual buffer-front span change: 2.000000 mm.
+  Native validity, both linked arrangements and geometric restoration PASS.
+Wheelbase: 82.939633 -> 84.939633 mm; 10 vehicle components changed.
+  Actual bearing-seat-axis wheelbase change: 2.000000 mm.
+  Native validity, both linked arrangements and geometric restoration PASS.
+StanchionHeight: 27.600000 -> 28.600000 mm; 16 vehicle components changed.
+  All 16 post tips moved +1.000000 mm; foot positions remained fixed.
+  Native validity, both linked arrangements and geometric restoration PASS.
+PocketClearance: 0.150000 -> 0.200000 mm; 2 vehicle components changed.
+  All 32 measured opening dimensions changed +0.100000 mm: per-side clearance.
+  Native validity, both linked arrangements and geometric restoration PASS.
+
+Changing Explode moved 59 presentation links and changed no component geometry.
+The restored trial copy was saved, closed and reopened. Final component
+geometry and link relationships matched the original delivery configuration.
+These trials establish bounded parametric behaviour, not physical qualification
+of arbitrary modified dimensions or a complete proof of every parameter range.
+
+DONOR COMPARISON AND PRESERVATION
+
+24 shared vehicle/coupon PartIDs were compared with the actual preserved VDA
+native model using bidirectional Boolean differences and assembly datums. 18
+unchanged claims match exactly: 17 vehicle components and the bearing-fit coupon.
+6 shared components are intentionally modified:
+  Disc_Brakes_A
+  Disc_Brakes_B
+  Handbrake_L
+  Headstock_A
+  Headstock_B
+  Structural_Floor
+
+No unchanged claim is absent from the donor. Exact geometry reuse alone does
+not establish equipment fitted to the selected wagon on an undocumented date.
+The donor and delivery hashes remained unchanged through all three phases.
+Separate preservation auditing checked 309 selectively extracted files against their
+original archives across VDA R01, OTA 112380 T01, OCA T05, VBB R02 and VBA R01,
+with zero mismatches. See donor_preservation.json and the donor audit report.
+
+OUTSTANDING PHYSICAL CHECKS — NOT RUN
+
+Printing, washing, curing, measured bought wheels and bearings, actual assembly
+fit, screw seating and torque, stanchion durability, transfer application,
+loaded stability and track running have not been completed. Support/slicer
+preparation is separate from geometry-only 3MF layouts. Minimum axle endplay
+cannot be established from nominal bearing mouth spacing without real cup
+and pinpoint measurements.
+
+SCOPE OF OTHER VERIFICATION RECORDS
+
+Display persistence, export mesh quality, actual STEP/STL/3MF readback, clean
+regeneration, visual prototype comparison and photographic uncertainty are
+covered by their separate project reports. They are not silently included in
+PASS totals from this independent native verifier.
+
+Current evidence: verification/independent_baseline.json, independent_edits.json
+and independent_reuse.json, with corresponding logs. Superseded diagnostics
+and their resolution notes remain in verification/diagnostics/.
+
+Repeat from the project root in a FreeCAD Python environment:
+  /usr/bin/python3 source/verify_ota_independent.py --phase baseline
+  /usr/bin/python3 source/verify_ota_independent.py --phase edits
+  /usr/bin/python3 source/verify_ota_independent.py --phase reuse --donor PATH_TO_VDA_R01.FCStd
+Use --work PATH to choose the isolated parameter-trial directory. Do not run
+against a delivery file while another process is changing or saving it.

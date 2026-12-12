@@ -1,0 +1,128 @@
+VBB R01: independent second-pass dimensional audit
+Prepared 24 November 2026 for the R02 revision
+
+DECISION
+
+The published principal dimensions do not require wholesale rescaling. Two
+changes are justified: correct the near-zero roof/eaves assembly allowance and
+replace the experimental-diagram-only roof curve with the flatter production
+profile supported by both VB003K and an independently rectified photograph.
+
+The original R01 native document remained unchanged throughout this audit:
+a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6
+
+1. CONFIRMED CAD ALLOWANCE DEFECT
+
+Stock FreeCAD exact BRep distance measures only 0.014041995 mm between the four
+upper side endposts and the roof hems. The inner hem faces lie at |y|17.414042;
+the post relief reaches |y|17.400000. A zero-overlap test did not expose this
+inadequate allowance. The nominal JointClearance is 0.15 mm.
+
+Trim the upper body details beneath the eaves to |y|<=17.264042, starting at
+z41.670105 or lower. These limits must follow RoofWidth, RoofHemThickness and
+JointClearance. Apply the relief to all protrusions in the zone: the centre
+seal and door top strips also approach the hem too closely. Preserve the
+0.25 mm roof hem, exterior roof width and visible lower post relief. Do not
+thin the hem to approximately 0.114 mm to manufacture a clearance.
+
+2. ROOF PROFILE CORRECTION
+
+The old BR 1/257 detailed drawing explicitly describes experimental lot 3696.
+Its traced curve supported R01's 5.90 mm rise. Production lot 3726 is covered by
+VB003K Issue 1 (Book320part4Issue.pdf, page 39), which retains the same labelled
+overall dimensions but draws a flatter curve.
+
+An independent trace of the production graphic yields an approximate circular
+rise 5.370 mm at the published 35.328 mm width. Its radius is 31.737 mm, with
+0.111 mm radial RMS fit residual. The graphic is not a manufacturing drawing:
+its drawn crown is about 0.32 mm below its own height-dimension extension, and
+the roof outline does not precisely coincide with the width extension lines.
+That graphic alone would not justify a confident correction.
+
+The actual production vehicle 200280 supplies a second check. Four visible
+end-sheet junctions were traced in the 1280 × 857 photograph:
+left hem (183,181), right hem (511,99), right floor (510,550), left floor (178,547).
+The end plane was rectified using the 1994 mm doorway-height datum. A separate
+horizontal calibration maps the outer roof endpoints to 2692 mm; the inferred
+34.2 mm body width was not used as a published datum. An independent photo
+review checked the four anchor meanings.
+
+The traced sample crown lies 48.953 mm above rail, within 0.207 mm of the published
+49.160 mm. The sample crown-to-endpoint rise is 5.281 mm; a circular fit to the
+whole profile gives 5.505 mm rise, radius 31.093 mm, RMS 0.151 mm and maximum
+residual 0.354 mm. Endpoint hem drops are approximately 1.77 and1.90 mm. Small
+cap projection, manual point selection and perspective uncertainty remain.
+
+Use RoofRise 5.4 mm and RoofHemDrop 1.94 mm for R02. Their combined 7.34 mm drop
+retains the accepted eaves-bottom datum 41.820 mm, crown 49.160 mm and maximum
+width 35.328 mm. This is a production-photo calibrated approximation with about
+±0.3 mm shape uncertainty, not an exact published radius. It improves agreement
+with two independent production references. Raw coordinates, homography and
+fit residuals are retained in roof_production_trace.json.
+
+3. DIMENSION SEMANTICS
+
+VB003K labels 9766 mm INSIDE length and 4807 mm for EACH clear doorway. Their
+152 mm residual (1.995 mm OO) is not a dimension for a fixed centre post.
+Each opening is obtained by moving a leaf. Photographs show a narrow meeting
+or overlap strip and support retaining R01's 0.5 mm strip. Closed leaf width,
+clear opening and inside length are different measurements. DoorSpan should
+be described as an inferred visible door-run anchor, not a published leaf
+dimension. These doors remain closed and do not claim a working opening.
+
+The 1194 mm floor datum and 1994 mm clear doorway height put the nominal doorway
+head at 3188 mm (41.837 mm OO). The model's eaves bottom is 41.820 mm, a negligible
+0.017 mm difference. The full door leaf, its track and framing must not all be
+described as the clear opening itself.
+
+4. HIDDEN INTERIOR AND BODY WIDTH
+
+At a clean section 5 mm above the floor, exact native geometry gives a hollow
+cavity 132.203 mm long and 32.400 mm wide. Published prototype inside dimensions
+scale to 128.163 × 33.084 mm. The differences are +4.040 mm length and −0.684 mm width.
+They follow the model's endplate placement and 0.9 mm manufacturing walls.
+Disclose this as a closed-shell interior simplification. The photographs do
+not resolve end-sheet setback well enough to justify moving the exterior end
+planes by 4 mm. No scale interior or internal load envelope has been certified.
+
+34.2 mm is the inferred outer width of the plain side walls. Ribs, door tracks
+and other fittings increase the actual body envelope; it reaches 35.2 mm.
+2692 mm is the published overall width, represented by the 35.328 mm roof.
+2521 mm is the inside width. Neither independently publishes 34.2 mm external
+panel width. Retain the current core width pending better section evidence;
+increasing it from schematic linework would consume the necessary eaves gap.
+
+5. DIMENSIONS RETAINED
+
+Production metric dimensions at 1:76.2:
+headstocks 134.002625; buffers 147.650919; wheelbase 83.005249;
+overall width 35.328084; crown 49.160105; floor 15.669291;
+buffer centre height 13.832021; buffer spacing 22.493438;
+buffer head diameter 5.997375 mm.
+
+Native extrema agree with those values. Bought wheels deliberately use 12.5 mm
+nominal diameter rather than 12.493438 mm from the rounded metric sheet.
+Metric/imperial rounding is negligible at this scale. See the CSV for each
+measurement and its semantic qualification.
+
+SOURCES AND LIMITS
+
+Primary production sheet:
+http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf
+Page 39, VB003K Issue 1, lot 3726; original© BRB Residuary Ltd; PDF J. D. Faulkner 2013.
+
+Earlier experimental sheet:
+http://www.barrowmoremrg.co.uk/BRBDocuments/BRFreight1Issue.pdf
+Page 220, BR 1/257, lot 3696; original© BRB Residuary Ltd; PDF J. D. Faulkner 2009.
+
+Production photograph:
+https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-hBWLRPJ/A
+VBA 200280, Tom Smith photograph hosted in the Martyn Read archive; date unknown.
+
+The referenced manufacturing GAs F-S-552 and F-S-489 were not located in the
+focused online search. There has been no physical print, fit/shrinkage trial
+or surviving-wagon survey. This dimensional audit does not certify an exact
+rivet pitch, handle mechanism or through-vacuum pipe route. Later VBA photos
+support the body but do not prove original VBB pipework. The photograph and
+full diagram pages remain internal research; deliver trace data and source
+links, not redistributed copyrighted books or source photographs.

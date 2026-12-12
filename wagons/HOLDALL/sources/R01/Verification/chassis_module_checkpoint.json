@@ -1,0 +1,275 @@
+{
+  "source_module_sha256": "43dffacf24d96e9f33047663844e67a4df209e9a019e25579499f2c76e2584c3",
+  "scope": "Standalone chassis subsystem; not the integrated Holdall assembly, export or physical verification. Analytic optimalBoundingBox(False,False) is used for dimensional restoration.",
+  "resolved_findings": [
+    {
+      "finding": "Native torus Boolean reported volume differs by0.0000886171mm3 after restore",
+      "diagnosis": "Native two-way BRep subtraction volume is0.0mm3, analytic dimensions within0.000000166mm; volume integration changed with recomputed topology.",
+      "resolution": "Report analytic dimensional bounds and native two-way BRep difference separately; do not loosen dimensional tolerance or repair geometry."
+    },
+    {
+      "finding": "Ordinary BoundBox changed by0.0001769127mm on one convex buffer after recompute",
+      "diagnosis": "Two-way native BRep difference was0.0mm3; analytic optimal bounds changed only1.42e-13mm. This was a cached/tessellated bound artefact, not a native surface change.",
+      "resolution": "Use analytic optimalBoundingBox with triangulation disabled for dimensional comparisons."
+    },
+    {
+      "finding": "Initial nominal air wire intersected right splice by2.3096304mm3",
+      "resolution": "Added explicit0.75mm open guide channel to right splice; no wire/part intersections remain."
+    }
+  ],
+  "retention_washer_checks": [
+    {
+      "end": "A",
+      "washer_top_z_mm": 10.85,
+      "washer_bottom_z_mm": 10.549999999999999,
+      "bogie_underside_z_mm": 11.0,
+      "total_axial_gap_mm": 0.15000000000000036,
+      "washer_floor_overlap_mm3": 0.0,
+      "shoulder_contact_distance_mm": 0.0,
+      "status": "PASS"
+    },
+    {
+      "end": "B",
+      "washer_top_z_mm": 10.85,
+      "washer_bottom_z_mm": 10.549999999999999,
+      "bogie_underside_z_mm": 11.0,
+      "total_axial_gap_mm": 0.15000000000000036,
+      "washer_floor_overlap_mm3": 0.0,
+      "shoulder_contact_distance_mm": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "physical_pairs": 120,
+  "positive_clashes": [],
+  "air_wire_clashes": [],
+  "parameter_edits": [
+    {
+      "parameter": "FrameLength",
+      "trial_mm": 258.1679790026247,
+      "measured_mm": 255.36797900262468,
+      "expected_mm": 255.36797900262468,
+      "changed_definitions": 13,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "BogieCentres",
+      "trial_mm": 196.48818897637796,
+      "measured_mm": 196.48818897637796,
+      "expected_mm": 196.48818897637796,
+      "changed_definitions": 8,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "JointClearance",
+      "trial_mm": 0.2,
+      "measured_mm": 3.6,
+      "expected_mm": 3.6,
+      "changed_definitions": 10,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "PivotAxialPlay",
+      "trial_mm": 0.25,
+      "measured_mm": 10.75,
+      "expected_mm": 10.75,
+      "changed_definitions": 5,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    }
+  ],
+  "restore_save_close_reopen": {
+    "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+    "maximum_reported_volume_delta_mm3": 4.637570327759022e-09,
+    "volume_integration_checks": [],
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "native_creation": {
+    "objects": 275,
+    "definitions": 22,
+    "invalid_definitions": [],
+    "errors": [],
+    "physical_printed_components": 16,
+    "coupons": 3,
+    "bought_references": 3
+  },
+  "baseline": {
+    "FrameLength": 256.1679790026247,
+    "BogieCentres": 194.48818897637796,
+    "BogieWheelbase": 23.62204724409449,
+    "FloorHeight": 17.454068241469816,
+    "FloorThickness": 1.5,
+    "FloorWidth": 32.65800524934383,
+    "PivotHeight": 13.2,
+    "BogieBolsterDepth": 2.2,
+    "PivotAxialPlay": 0.15,
+    "PivotShoulderDepth": 2.35,
+    "PivotWasherOD": 5,
+    "PivotWasherID": 2.2,
+    "PivotWasherThickness": 0.3,
+    "SolebarDeepInset": 30.0,
+    "SolebarShallowInset": 17.0,
+    "HandbrakeHangerOffset": 0.4,
+    "HandbrakeHangerOutboard": 0.8
+  },
+  "fit_allowances": [
+    {
+      "interface": "floor centre joint",
+      "value_mm": 0.3,
+      "definition": "TOTAL longitudinal gap"
+    },
+    {
+      "interface": "splice peg/socket",
+      "value_mm": 0.15,
+      "definition": "RADIAL, peg diameter3.20/socket diameter3.50"
+    },
+    {
+      "interface": "nut pocket",
+      "value_mm": 0.15,
+      "definition": "PER SIDE added to nominal across-flats, M2 4.0\u21924.3 and M1.6 3.2\u21923.5"
+    },
+    {
+      "interface": "pivot shoulder/bogie bore",
+      "value_mm": 0.2,
+      "definition": "DIAMETRAL, shoulder3.0/bore3.2; radial0.10"
+    },
+    {
+      "interface": "pivot washer/bogie underside",
+      "value_mm": 0.15,
+      "definition": "TOTAL vertical end play; washer bears shoulder and does not clamp bolster"
+    },
+    {
+      "interface": "M2 screw through-holes",
+      "value_mm": 0.2,
+      "definition": "DIAMETRAL nominal2.0/hole2.2"
+    },
+    {
+      "interface": "M1.6 screw through-holes",
+      "value_mm": 0.2,
+      "definition": "DIAMETRAL nominal1.6/hole1.8"
+    },
+    {
+      "interface": "air pipe guide",
+      "value_mm": 0.125,
+      "definition": "RADIAL, nominal0.50 wire/0.75 bore"
+    },
+    {
+      "interface": "buffer peg/headstock socket",
+      "value_mm": 0.15,
+      "definition": "RADIAL, peg1.50/socket1.80; socket geometry belongs to root body module"
+    },
+    {
+      "interface": "white handwheel pegs",
+      "value_mm": 0.1,
+      "definition": "RADIAL, peg0.60/socket0.80"
+    },
+    {
+      "interface": "coupling drawbar/boss",
+      "value_mm": 0.15,
+      "definition": "TOTAL vertical nominal gap; screw retention still requires a practical hardware trial"
+    }
+  ],
+  "manufacturing_notes": {
+    "frame_splices": "Four M2 x6 socket-cap screws and four M2 nuts, trial lengths; check head, engagement and torque on coupon.",
+    "bogie_retention": "Two M2 screws with thin washers and M2 captive nuts. M2 x10 candidate with washer5.0mmOD/2.2mmID/0.3mmthick; measure actual stack and nut engagement before fixing final length. Shoulder reaches below bolster by0.15mm total axialplay. Never clamp away running play.",
+    "coupling_retention": "Two M2 x10 screws and M2 nuts are dimensional candidates; chosen NEM coupling clips and swing remain untested.",
+    "hood_and_ends": "Twelve M1.6 fixing positions:8 hood feet plus4 end lugs. Root body module defines nuts and engagement; screws enter frombelow.",
+    "brake_module": "One M1.6 x6 screw and nut candidate, accessed through removable hood.",
+    "pipe": "0.50mm brass/nickel-silver wire;0.75mm guide bores imply0.125mm radial nominal gap. Form hose ends from flexible material.",
+    "materials": "FDM concealed frame/splices/drawbars:unfilledPLA X1C trial. Visible solebars/buffers/equipment:FormStudio1 resin trial. Adhesive and paint compatibility unqualified.",
+    "fits": "JointClearance0.15 is per-side; splice peg/socket gap0.15radial; centre gap0.30total; pivot3.0/3.2 gives0.20diametral; M2/M1.6 holes nominaldiametral+0.20. No global shrink scale."
+  },
+  "connectivity_contract": {
+    "floor": "Each half is one solid; two separate M2-retained splice plates form the central assembly. Gap is deliberate. Four nut pockets open from above with hoods removed.",
+    "hoods": "Eight \u00d81.8 mounting holes at X\u00b10.25FrameLength and \u00b10.40FrameLength, Y\u00b1(FloorWidth/2\u22121.8). Root hood feet/nut pockets own the mating parts.",
+    "ends": "Four \u00d81.8 mounting holes at X\u00b1(FrameLength/2\u22123.2),Y\u00b19. Floor stops1.4mm within structural end faces.",
+    "bogies": "A at negative X: two padsY\u00b19 atZ13.2; central faceZ13.25. B atpositive X: central faceZ13.2. Shoulder extends toZ10.85 through2.2mm bolster. Washers bear shoulder atZ10.85.",
+    "solebars": "Four resin tapered halves, new photo-inferred webs/flanges/stiffeners; bond tabs contact the floor underside. Opposite-side inner framing is engineering inference.",
+    "equipment": "One inferred removable air-brake module; M1.6 screw from floor above into bottom-open nut pocket. Exact prototype apparatus and routing unresolved.",
+    "couplings": "Two separate native swivelling NEM-sized sleeve/drawbar provisions; model interfaces, not prototype equipment. Actual chosen coupling absent."
+  },
+  "coverage_limits": [
+    "Standalone subsystem verification only. Parent integrated assembly, export readbacks, source/assembly/exploded consistency, actual bogie swept geometry and whole-wagon service paths govern final acceptance.",
+    "Original ILE690 drawing and actual 012-4 image detail were not inspected in this module task. Family morphology uses comparator010-8 on13October1990; applicability to1988 remains an inference.",
+    "Principal dimensions and exact axle/bogie data come from parent evidence ledger; module does not promote those values to independently verified measurements.",
+    "White side handwheel modelled on photographedSideL only. Approximate40px rim height vs~44px local axle-centre-to-tread calibration, assumed12mm wheel, supports about5.5\u00b10.8mm diameter. Perspective-sensitive; no mirrored counterpart.",
+    "600/900/1200mm curve clearance of handwheel versus rotating bogie belongs to final integrated sweep. Bogie agent warned that inner-corner sweep may approach this fitting at600mm. Do not move the fitting solely to conceal a clash.",
+    "Complete brake linkage, all valves/end hoses, ferry-securing gear, lifting fittings, full fastening detail, prototype screw coupling and unseen opposite-side equipment were not invented by this module. Overall feature inventory must identify omissions or separate module coverage.",
+    "FDM pivot shoulder wall is0.40mm radial around M2 hole. Actual pivot coupon includes it; strength, screw torque and wear areNOT RUN. A bought metal replacement sleeve is an engineering option requiring measured parts, not an included qualified solution.",
+    "Printing, washing, curing, fit, hardware measurement, painting and running trialsNOT RUN. No printed or track-running claim follows from digital PASS."
+  ],
+  "native_corrections": [
+    {
+      "issue": "Solebar inner-end region interfered with rotated bogies at all comparison radii.",
+      "change": "Deep/shallow insets changed15/4\u219230/17mm. This moves the visible taper inward; it is a photo-sensitive inference/manufacturing compromise, not hidden relief or verified prototype geometry."
+    },
+    {
+      "issue": "Original0.80mm handbrake peg bores atZ10.6/11.4 were exactly tangent and created one four-face mesh edge.",
+      "change": "New centresZ13.4/14.6 leave0.40mm between bores and mount within revised solebar web; hanger top15mm."
+    },
+    {
+      "issue": "Intermediate bogie yaw touched the handbrake support despite endpoint clearance.",
+      "change": "Hanger onlyX+0.4mm andYoutboard0.8mm; pegs extend1.40mm with0.05mm attachment overlap. Wheel centre/OD unchanged. Hanger extends about0.13mm beyond former rim frontplane. Full integrated sweep owns final clearance."
+    },
+    {
+      "issue": "Torus/spoke export meshes crossed at fine junctions; outboard hanger also exposed InvalidCurveOnSurface in an extended BRep check on a cylindrical spoke.",
+      "change": "Replace unverified round cross-sections with0.30\u00d70.30mm annular rim and rectangular spokes in native geometry. Frontal OD5.5mm and wheel axial envelope0.30mm retained. No repaired mesh is used; corrected native check and fresh mesh both pass."
+    }
+  ],
+  "corrected_native_and_mesh_checks": [
+    {
+      "object": "SolebarLA",
+      "native_extended_check": "PASS",
+      "native_valid": true,
+      "solids": 1,
+      "triangles": 1324,
+      "solid_mesh": true,
+      "nonmanifold": false,
+      "self_intersection_pairs": 0
+    },
+    {
+      "object": "SideHandbrakeWheel",
+      "native_extended_check": "PASS",
+      "native_valid": true,
+      "solids": 1,
+      "triangles": 2866,
+      "solid_mesh": true,
+      "nonmanifold": false,
+      "self_intersection_pairs": 0
+    }
+  ],
+  "source_files": {
+    "/workspace/scratch/7d0c461e271d/Norsk_Hydro_Holdall_R01/source/holdall_chassis.py": "43dffacf24d96e9f33047663844e67a4df209e9a019e25579499f2c76e2584c3",
+    "/workspace/scratch/7d0c461e271d/research/test_holdall_chassis.py": "a96c4b3a8e0a413f617850a8850ca6c7b7fbb56e88c62f42ea5a5f3184a49cc3",
+    "/workspace/scratch/7d0c461e271d/research/check_chassis_native.py": "a8252a8ea3b2c0347b24d478260136512f7d93962d55b35fd9a0fa61c4fda4eb",
+    "/workspace/scratch/7d0c461e271d/research/holdall_chassis_test.FCStd": "6e344b09d07e59fdc81eda1110be969f5cf0f59dea4dce3ba4573a78d38229bb",
+    "/workspace/scratch/7d0c461e271d/research/holdall_chassis_restored.FCStd": "edbe10f61b6e462207521be3ef9286520ae37c1a165fc43ca1a8fa08b3092bd0"
+  }
+}

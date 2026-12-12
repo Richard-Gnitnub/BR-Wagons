@@ -1,0 +1,193 @@
+{
+  "schema": "OBA-independent-final-acceptance-1",
+  "digital_status": "PASS",
+  "native_sha256": "d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77",
+  "native_file": "BR_OBA_R01.FCStd",
+  "check_table": [
+    {
+      "check": "Native solids and stock feature structure",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "93 valid single-solid definitions; 1,453 objects; one fully constrained sketch; no custom proxy or external document link."
+    },
+    {
+      "check": "Principal dimensions and coordinate datums",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "17 numerical/actual geometry checks. Actual maximum width 34.825 mm is inside 35.091864 mm published envelope; this is containment, not exact maximum-width reproduction."
+    },
+    {
+      "check": "Assembled and exploded definitions",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "164 links for 82 fitted definitions; source identity and exact placed BRep comparison."
+    },
+    {
+      "check": "Raised and static-loading alternatives",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "Two complete linked configurations; source identity, intended parameter-driven rigid placements and separate interference audits. Not working mechanisms."
+    },
+    {
+      "check": "Unintended normal/static-configuration interference",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "Exact positive-volume threshold 0.000001 mm 3; normal assembly 3,321 pair screens and 178 exact candidate checks; no exclusions silently applied."
+    },
+    {
+      "check": "Selected thin sections and bores",
+      "status": "PASS",
+      "evidence": "independent_native_final.json",
+      "scope": "35 exact material/void probes, including 0.30 mm margins around stanchion-cap wire holes. Not a global minimum-wall certification."
+    },
+    {
+      "check": "Ordinary recompute, save, reopen and restoration",
+      "status": "PASS",
+      "evidence": "independent_edits_final.json",
+      "scope": "All seven requested parameter trials on the actual final delivered file; 93 definitions compared after each edited reopen, restoration and restored reopen."
+    },
+    {
+      "check": "Documented servicing sequence and pocket yaw",
+      "status": "PASS",
+      "evidence": "independent_service_final.json",
+      "scope": "15 sampled removal trajectories and both pockets at 1 degree samples through \u221210 to +10 degrees. Remove inner posts+loops before deck; rejected deck-first obstruction retained."
+    },
+    {
+      "check": "Clean source regeneration",
+      "status": "PASS",
+      "evidence": "independent_regeneration_final.json",
+      "scope": "Fresh initially empty output; 93 exact component BReps and 182 parameter values agree with final delivered native."
+    },
+    {
+      "check": "Actual STL and STEP readback",
+      "status": "PASS",
+      "evidence": "independent_exports_final.json",
+      "scope": "167 actual STLs including 74 manufacturing files and 93 assembled/reference meshes; 77 STEP files. Native geometric agreement, closedness, connectivity, winding, duplicate/degenerate facets and sampled shell distances checked."
+    },
+    {
+      "check": "Actual geometry-only 3MF readback",
+      "status": "PASS",
+      "evidence": "independent_3mf_final.json",
+      "scope": "Seven strict-lib 3mf layouts; all 74 manufacturing instances; actual delivered STL triangles, units, rigid transforms, spacing, edge/support reservations and envelopes agree. No slicer job or supports supplied."
+    },
+    {
+      "check": "Preservation of inspected donors",
+      "status": "PASS",
+      "evidence": "independent_donor_preservation.json",
+      "scope": "All seven original archives and 20 inventoried extracted native files retain initialSHA-256 values."
+    },
+    {
+      "check": "Physical printing, cleaning and curing",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "No parts were printed or cured."
+    },
+    {
+      "check": "Physical fit, assembly, handling and durability",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "Printed fits, brass-wire fitting and repeated disassembly await coupons and actual parts."
+    },
+    {
+      "check": "Transfers and paint application",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "Artwork and locations require physical application trials."
+    },
+    {
+      "check": "Track running and actual coupling operation",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "Curve geometry and sampled cassette freedom do not establish running capability."
+    },
+    {
+      "check": "Continuous swept-volume paths",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "Only stated sampled positions were checked."
+    },
+    {
+      "check": "Global triangle self-intersection search",
+      "status": "NOT RUN",
+      "evidence": "Physical and digital limits stated in reports",
+      "scope": "Native validity, mesh topology and sampled geometric fidelity were checked; no global triangle-pair search was run."
+    },
+    {
+      "check": "Underlying analytic curves",
+      "status": "PASS",
+      "evidence": "independent_curves_final.json",
+      "scope": "Actual native round-end, capped-buffer, suspension and wheelset surfaces inspected independently of display tessellation."
+    }
+  ],
+  "core_cad_source_matches_regenerated_snapshot": [
+    {
+      "file": "source/build_oba.py",
+      "current_sha256": "230452678d30863d65ac4d318ec6e6b08b935f7c53a2745e924c164fed56bd07",
+      "regenerated_source_sha256": "230452678d30863d65ac4d318ec6e6b08b935f7c53a2745e924c164fed56bd07",
+      "matches": true
+    },
+    {
+      "file": "source/body.py",
+      "current_sha256": "23b741c0a87dd60812a0253b9aa7c51dc2841f268aec6b45c87860bb3d3c1e95",
+      "regenerated_source_sha256": "23b741c0a87dd60812a0253b9aa7c51dc2841f268aec6b45c87860bb3d3c1e95",
+      "matches": true
+    },
+    {
+      "file": "source/runninggear.py",
+      "current_sha256": "2308adafa90e363dbce4f8fb9e5a2ae55cee220a2d378aafa189fcf9cb4b5a31",
+      "regenerated_source_sha256": "2308adafa90e363dbce4f8fb9e5a2ae55cee220a2d378aafa189fcf9cb4b5a31",
+      "matches": true
+    },
+    {
+      "file": "source/details.py",
+      "current_sha256": "8ba212e327e127987153e4988c2287209be38d10f0afeebe7347a6324cd7362d",
+      "regenerated_source_sha256": "8ba212e327e127987153e4988c2287209be38d10f0afeebe7347a6324cd7362d",
+      "matches": true
+    },
+    {
+      "file": "source/configurations.py",
+      "current_sha256": "6140f2f58e9e47dac0dcf570305e6c0529f88c4292587d2799edb39ca6bbf7ac",
+      "regenerated_source_sha256": "6140f2f58e9e47dac0dcf570305e6c0529f88c4292587d2799edb39ca6bbf7ac",
+      "matches": true
+    },
+    {
+      "file": "source/organise_native.py",
+      "current_sha256": "f0ae57167c6300b6c284963f943f80efaa7e65790dc004e839cdaa73e6902f3f",
+      "regenerated_source_sha256": "f0ae57167c6300b6c284963f943f80efaa7e65790dc004e839cdaa73e6902f3f",
+      "matches": true
+    },
+    {
+      "file": "source/native.py",
+      "current_sha256": "b4e236186788500cbb37b999728ed3686517e3ee7228510f8ce873c6e66fe611",
+      "regenerated_source_sha256": "b4e236186788500cbb37b999728ed3686517e3ee7228510f8ce873c6e66fe611",
+      "matches": true
+    }
+  ],
+  "report_files": {
+    "native": "independent_native_final.json",
+    "edits": "independent_edits_final.json",
+    "service": "independent_service_final.json",
+    "regeneration": "independent_regeneration_final.json",
+    "exports": "independent_exports_final.json",
+    "three_mf": "independent_3mf_final.json",
+    "donors": "independent_donor_preservation.json"
+  },
+  "physical_acceptance": "NOT RUN",
+  "historical_acceptance_scope": "This independent report assesses actual CAD geometry and exchange files. Prototype evidence and consequential historical uncertainties remain in the research record. Digital PASS is not whole-prototype historical certification.",
+  "required_service_order": [
+    "Withdraw each of six removable inner stanchion modules with its attached wire lifting loop; do not permanently glue inner posts to outer posts.",
+    "Remove the deck fasteners and lift the deck with its six bolsters.",
+    "Access the carrier screws from above and lower the corresponding wheelset, bearings and carrier pair together."
+  ],
+  "rejected_sequence": "Deck-first removal is obstructed by the enlarged inner-post caps at 12 mm lift. The initial failed path and exact clash volumes remain recorded; the prescribed post-first sequence passes all sampled positions.",
+  "analytic_limits": [
+    "Selected material probes do not establish a universal minimum wall thickness.",
+    "Sampled motion and surface-distance checks do not certify intervening continuous paths or a global tessellation error bound.",
+    "Measured digital clearances remain provisional manufacturing allowances until hardware and printed coupons are tested."
+  ],
+  "status": "PASS",
+  "final_preservation_check": {
+    "native_sha256": "d13443a8dd6d81a6fe823f239d66f4c17fd3a43451b8c7c8d2d24461322eef77",
+    "status": "PASS"
+  }
+}

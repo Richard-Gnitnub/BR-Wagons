@@ -1,0 +1,106 @@
+VGA native R02 - fine-detail development, 23 November 2026
+=========================================================
+
+R01 and the original v0.1 input remain preserved. R02 develops the accepted
+native construction; it does not rescale the imported mesh. The BR VG001C
+principal dimensions and the accepted mechanical interfaces govern this pass.
+
+Evidence and correction
+-----------------------
+Calibrated primary photograph 210550 uses 9000 mm between axles. Independent
+body-length agreement checks its horizontal scale. Pixel landmarks, scale,
+uncertainty and tracing scripts are retained in reference/r02 and guide/r02.
+The BR end elevation is calibrated separately in X and Y because the raster
+is anisotropic. The 210633/210650 photographs corroborate section appearance;
+oblique perspective is not treated as a dimensioned orthographic drawing.
+Paul Bartlett's gallery text was accessible; individual photographs were not.
+No inaccessible image is claimed as a trace source.
+
+- Keep the accepted 0.72 mm rib face: the photo estimate is 0.71-0.92 mm.
+  Add 15 paired fastener rows to each of 20 ribs using one native cylinder and
+  600 linked heads. Printed diameter 0.30 mm/relief 0.12 mm deliberately exceeds
+  the roughly 0.10-0.20 mm photographic estimate. Rib-face projection reduces
+  by the relief so the maximum 35.826772 mm transverse envelope is retained.
+- Continue the centre seals and narrow raised lips across the curved shoulder.
+  Add separate lower runner edges, local stops and a shallow shoulder crease.
+  Preserve the accepted curve and the mechanical 0.25 mm centre joint.
+  A new0.20 mm seal-to-roof-lip clearance resolves a real overlap identified
+  by the whole-model assembly check; established roof geometry is unchanged.
+- Correct end upright flanges from 0.9 mm at approximately +/-6.7 mm to
+  3.4 mm at +/-8.0 mm. Use a broad outer face with a narrow supporting web.
+  Trace four crossbar levels at approximately18.2,23.6,30.1,37.2 mm above rail;
+  retain four rather than discarding levels obscured in oblique photographs.
+  Section depths/walls remain explicit inferred/manufacturing controls.
+- Make the cap recess deeper but retain a blind floor: a dark photograph
+  does not establish a through-opening. Add 0.5 mm wire representations for
+  four operating rods and four end grabs, with editable 0.6 mm mounting bores.
+- Correct the visible spring half-span from11.6 to8.5 mm and slope the long
+  links between upper offsets8.3 and lower offsets11.0 mm. Preserve the actual
+  bearing seats, axle datums and module attachments. Add leaf-separation relief,
+  native axlebox cover/rim/fasteners, sectioned crossmembers, a slotted handbrake
+  keeper and reservoir straps. Trace review lowers the cosmetic lever root
+  to5.85 mm ARL and sets the grip11.70 mm ARL, with a small native supporting
+  lug. Signed coordinate controls now use App::PropertyDistance, retaining
+  the negative lever root X=-5.3 mm and allowing panel-seam edits either side
+  of zero. The root is partly obscured: it is not a surveyed pivot-pin centre and
+  carries approximately+/-0.8 mm uncertainty. Unseen opposite-side detail
+  remains inferred.
+- Add a seventh coupon cropped from the actual rib/runner geometry. The22
+  printable assembly components remain unchanged in count. Wheelsets and
+  eight wire references appear in connected assembled/exploded arrangements
+  but are excluded from printable exports.
+
+Validation applies to the exact delivered R02 native file and export hashes.
+See validation/, parts_manifest.json, release_summary.json and the illustrated
+R02 guide for actual pass/fail results, warnings and the remaining physical
+print, fit and running work. The retained R01 report below is historical.
+
+
+VGA native R01 - reconstruction record
+
+Input: urbanprotocol VGA Wagon v0.1 STL and supported variant in supplied ZIP.
+No native modelling history or vehicle number was present. Originals preserved.
+New revision: R01, native FreeCAD1.0.0 / OO1:76.2 / millimetres.
+
+The Class47 R02 reference supplied the native-feature, shared-control,
+component/link, interchange and parameter-test method. It did not supply VGA
+prototype dimensions or an automatic claim of equivalent physical performance.
+
+Independent BR VG001C envelope corrections replace uniform mesh scaling:
+- Headstock span168.994 ->168.241470mm; roof span173.792 ->173.280840mm.
+- Full transverse envelope36.806 ->35.826772mm.
+- Conditional source crown49.486 ->50.839895mm above rail.
+- Wheelbase117.99124 ->118.110236mm; buffer spacing22.801 ->22.965879mm.
+- Buffers and wheelsets were absent from the source: length over buffers and
+  rail height were established through independent datums, not raw STL bounds.
+
+Accurate/useful source work retained by native reconstruction includes the
+closed two-panel-per-side layout, five intermediate ribs per panel, fishbelly
+solebars, approximate leaf-spring/axlebox arrangement, end cap/framing motifs,
+nominal2.2mm bearing/buffer bores and2.6mm bearing-seat depth. The interface
+values remain provisional until actual hardware/coupons are measured.
+
+All printable solids now regenerate from native sketches, curves, extrusions,
+primitives, offsets and Booleans. Four independent panels, two framed ends,
+central roof, chassis, four removable suspension modules, well/lid, couplings
+and optional printed buffers form22 assembly pieces. Six fit coupons use
+actual mating definitions. Shared App::Links drive assembled/exploded views.
+
+Visual validation corrected the initial interpretation of the2200mm aperture:
+it is not the visible panel tangent. Final ShoulderDrop3.7mm gives41.103150mm
+ARL; RoofRise4.3mm and5.6mm arched end caps follow approximate drawing/photo
+checks. End caps belong to the end frames; central skin170.480840mm fits
+between them. Inferred curves remain explicitly editable and documented.
+
+Other resolved development issues: rebuilt a shoulder whose radius was too
+small for the inward offset; shortened buffer pins to remove deck clashes;
+shortened an internal plunger that projected0.05mm beyond the face; made rib
+flanges respond to RibLip; separated the ballast well for flat deck-down
+printing; clipped roof keys to the outer envelope. Corrected the suspension
+orientation wording to match actual outer-face-down / bearing-seat-up exports.
+
+Final digital evidence: native solids/clearances/recompute/reopen, controlled
+mesh and STEP roundtrips, actual3MF slicer import,28 individual diagnostic
+slices and flat-shaded actual-mesh inspection images. Two chassis Voronoi
+warnings remain in the slice record. No physical print, fit, running or Bambu
+Studio stock-machine/profile qualification is claimed.

@@ -1,0 +1,166 @@
+VGA R02 - sources, decisions and dimensional qualifications
+
+GOVERNING EVIDENCE
+The production VG001C issue 2 BR diagram governs stated dimensions. It is
+Book 320 Part 4, PDF page 58 in the Chris Dugdale scan, design sheet V1022,
+GA drawing C1-A0-9005498. The alternative scan carries it on PDF page 56.
+Source URLs and image credits are in source_bibliography.json.
+
+IDENTITY
+The supplied archive contains two STL files labelled v0.1, with no number,
+livery, period or native modelling history. R01 deliberately represents an
+unnumbered production VG001C with clasp brakes in a generic late-1980s
+presentation. This is a modelling choice, not a recovered vehicle identity.
+No later VKA axle/journal modification is claimed or introduced.
+
+DIMENSIONS THAT DISAGREE
+LTSV's 29 ft 6 in wheelbase equals 8,991.6 mm; the BR sheet specifies
+9,000 mm. Its 42 ft 1 in headstock length equals 12,827 mm; BR specifies
+12,820 mm. These are small rounded-summary discrepancies. BR governs.
+The BR sheet labels 6,318 mm as each clear aperture. Do not treat a summary
+calling this a door length as a measurement of the physical sliding panel.
+
+The source STL is 175.100 x 36.806 x 46.500 mm in raw bounds. Buffers,
+wheelsets and couplings are absent, so these are neither length over buffers
+nor height above rail. Using the measured bearing axes with assumed 12 mm
+wheels gives a conditional crown height of 49.486 mm and buffer height of
+14.033 mm. Compare those with the BR targets of 50.840 and 13.753 mm.
+The source roof span, headstock span, width and wheelbase have different
+errors; one uniform scale factor cannot correct them all.
+
+VARIANTS MUST REMAIN SEPARATE
+VG001B specifies air disc and hand-lever brakes; VG001C specifies air clasp
+and hand-lever brakes. Both production sheets have the same stated envelope.
+VG001A is the prototype: its height, floor, buffer and journal datums differ.
+The chosen production C sheet governs; do not mix A's dimensions into R01.
+The primary production sheets permit 75 mph up to 41 t GLW and 60 mph above;
+claims that every VGA was always limited to 60 mph are too broad.
+
+WHAT REMAINS APPROXIMATE
+No independent external body-length dimension is stated. The verified
+13,204 mm dimension is over the roof; 12,820 mm is over headstocks, and
+12,776 mm is inside. These endpoints remain separate in the audit.
+Roof width, roof/shoulder radii, physical panel overlaps, rib sections,
+solebar depths and equipment coordinates are not explicitly dimensioned.
+The selected fixed-roof width of 26.8 mm uses approximate end-view scaling
+(about 26.5-27.6 mm for the upper cap); the cap and fixed-roof edge may differ.
+The end drawing's central trapezoid represents an end-cap recess, not the
+fixed-roof width. The roof rise and panel bend remain editable inferences.
+R01 selects a 4.3 mm black-roof camber (photographic estimate about 4.2 mm,
+plausible range 3.8-4.8 mm). Its separate approximately 5.6 mm arched end-cap
+height includes lower framing/skirt. The end caps are integral with the
+two end frames; the central roof skin fits between them. The BR 13,204 mm
+overall roof dimension spans the outer end caps, not just that skin.
+The 2,200 mm clear-opening height also does not define the flat side's
+shoulder tangent. A separate ShoulderDrop of 3.7 mm gives a 41.103 mm
+above-rail tangent, based on the side schematic and photographs, with
+roughly +/-0.7 mm uncertainty. The conditional source value, 40.836 mm,
+was useful evidence here. See upper_profile_evidence.txt for the independent
+raster/photo check and the related review of fixed-roof rise.
+Primary photographs show five ribs per half-panel, the inward upper panel
+shoulder and the continuous curved roof. The included photographs date from
+2010 and 2015; they do not establish all late-1980s fittings or markings.
+
+PRINTING AND RUNNING INTERFACES
+R01 uses inward 1.4 mm panel, end and roof walls, a 1.8 mm deck, 0.20 mm
+mating clearance per face, and finer 0.72 x 0.50 mm rib faces/projections.
+These are deliberate FDM choices, not full-size dimensions. Inward walls
+reduce the usable internal cavity below the prototype's clear dimensions.
+The exact scale wheel diameter is 12.07349 mm; selected 12.0 mm bought
+wheels are a small deliberate compromise. Model axle tips and brass bearing
+seats cannot be sized from the prototype's 2,070 mm journal centres.
+Source bearing and buffer bores are retained provisionally; physical part
+measurement, fit coupons and final assembly checks remain necessary.
+Four closed sliding panels become independently editable components;
+R01 does not claim an operating sliding-door mechanism.
+
+VALIDATION STATUS OF THIS AUDIT
+The CSV records targets, source measurements and measured native values.
+Its actual_cad_mm column distinguishes physical native features from
+layout-only reference datums. Measurements are recorded separately in
+validation/dimensional_measurements.json; target settings alone are not
+evidence that final solids have the intended dimensions. Positive
+existing_minus_target_mm values mean the source is larger/higher. Blank
+comparisons indicate unknown measurements or different endpoints.
+The BR minimum curves are 45 m singly and 55 m close coupled. Scaled values
+of 590.55 and 721.78 mm are references, not OO running guarantees. The chosen
+571.5 mm CAD comparison is a separate model test. Physical print, fit and
+running performance remain distinct from geometry and slicer checks.
+
+
+R02 DETAIL REVIEW
+The R01 principal-dimension decisions above remain the governing baseline.
+The added trace measurements and resulting native changes are tabulated in
+guide/r02/detail_trace_dimensions.csv, detail_dimensional_audit.csv and
+underframe_detail_changes.csv. At the R02 release, actual R02 measured values
+replaced the actual_cad_mm column in the principal audit. The current R03 column
+has since been measured afresh from its delivered native solids. Source-model measurements still
+refer to the original supplied v0.1 STL; they are not relabelled R01 measurements.
+
+The primary BR end drawing establishes four crossbar levels and broad upright
+flanges. An initial reading of the oblique end photograph under-counted the
+obscured crossbars; the calibrated end drawing governs. Upright width is about
+3.4-3.5 mm and centres about +/-8.0 mm at OO. Projection, wall and web thickness
+remain inferred manufacturing representations. The central dark cap shape
+remains a blind recess because no inspected source establishes a through-hole.
+
+The calibrated broadside photo supports the accepted 0.72 mm rib face,
+approximately1.58 +/-0.12 mm fastener-row pitch and roughly0.10-0.20 mm heads.
+The native rows distribute within the accepted rib height; the final measured
+pitch is recorded in the R02 audit. The0.30 mm head diameter and0.12 mm relief
+are deliberate FDM enlargements. The rib face is0.38 mm proud of the sheet;
+head tops retain the accepted0.50 mm maximum projection. Added seals stop
+0.20 mm clear of the existing roof eave lip, a concealed assembly allowance.
+
+The side photograph establishes the visible long-link direction, spring span
+and handbrake lever/keeper stations. The partly obscured lower lever root
+is set at5.85 mm ARL and the grip11.70 mm ARL; the root is an inferred
+cosmetic datum with approximately+/-0.8 mm uncertainty, not a resolved
+pivot-pin centre. Its supporting lug is an inferred print connection.
+The unseen opposite-side arrangement,
+section depths and hidden pneumatic routing remain inferred. R02 adds no
+unverified exact pipe route or claimed functional springing. The six axlebox
+cover heads carry forward useful source-mesh detail; their prototype sizes
+are not resolved by the photographs.
+
+Photograph dates2010/2015 do not establish every fitting of a late1980s wagon.
+No number, changed journal specification or VKA conversion is assigned.
+Paul Bartlett gallery text was reviewed again in R02; individual photo files
+were inaccessible, so those images are not presented as traced evidence.
+
+R03 — Form Studio 1 resin development, 23 November 2026
+-------------------------------------------------------
+The R02 dimensional/source findings above remain the prototype basis. Changing
+printer does not resolve the unnumbered vehicle identity, exact roof/shoulder
+cross-section, hidden pneumatic details or unobserved operating asymmetries.
+R03 preserves the principal dimensions and recorded feature stations. Its finer
+heads, channels, seams and straps are manufacturing trials, recorded separately
+from prototype evidence in guide/r03/body_resin_changes.csv and
+underframe_resin_changes.csv.
+
+Formlabs' current material compatibility table lists Alpha Model Resin V1 at
+30/50 micrometre layers on Studio 1. Its technical-data-sheet mechanical-test
+footnote describes 100 micrometre specimens. The current compatibility table
+governs the proposed 50 micrometre first trial and 30 micrometre comparison;
+the test footnote does not establish another available project profile.
+
+The linked minimum-feature design guide explicitly names Form 4/Grey V5 at
+50 micrometres. Those numeric minima do not qualify Studio 1/Alpha Model.
+The R03 coupons establish a practical comparison plan; no minimum-feature,
+strength, cured-fit or paint-survival result is claimed before physical tests.
+
+The first optional uniformly finer panel mesh attempt terminated with exit137,
+consistent with a resource kill; its peak memory was not captured. The requested
+standard 0.01 mm / 5 degree native export completed successfully. The final policy
+uses that standard for broad/structural parts and comparison coupons, with
+0.005 mm / 2 degree buffers, suspension and bore coupon. Every delivered mesh comes
+from the current native solid. The requested tolerances, resource diagnostic,
+readbacks and visual review appear in validation/meshing_policy.json,
+parts_manifest.json and validation/mesh_visual_review.json.
+
+PreForm was unavailable. Independent geometric sections and an actual Prusa
+3MF import are recorded solely as geometry/application checks. They do not
+supply a Formlabs print job, support design or exposure/material qualification.
+Primary process sources and exact scope are recorded in
+reference/r03/form_studio_1_sources.json.
+

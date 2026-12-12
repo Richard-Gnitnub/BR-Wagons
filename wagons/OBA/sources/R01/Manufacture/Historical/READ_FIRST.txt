@@ -1,0 +1,28 @@
+BR OBA R01 — exchange geometry
+
+stl/ contains the 74 individual proposed manufacturing meshes: 63 normal wagon
+components, one alternative loading door, and 10 fit/detail coupons. These are
+oriented proposals in millimetres. Consult records/print_orientations.csv and
+the illustrated guide; slicing, supports and physical results remain NOT RUN.
+
+3mf/ contains six resin layouts for a 200 x 125 x 235 mm Form Studio 1 envelope
+and one FDM layout for the 256 mm X1C envelope. They reserve support/brim space.
+They are GEOMETRY ONLY, not prepared slicer jobs. They contain no supports,
+exposure, layer settings, toolpaths or curing information.
+
+step/ contains the 74 individual exchange solids and three assemblies:
+- BR_OBA_R01_Empty_Assembly.step: 63 normal printable wagon components.
+- BR_OBA_R01_Hardware_Reference_DO_NOT_PRINT.step: six nominal bought metal
+  wheelset/bearing reference bodies. Actual samples remain unmeasured.
+- BR_OBA_R01_Complete_Assembly_With_References.step: 82 normal assembled bodies,
+  including the 63 wagon components and 19 bought/formed-wire references.
+  Reference bodies are not manufacturing parts.
+
+assembled_mesh/ contains assembled-coordinate STL meshes for rendering and
+comparison, including all reference geometry and the optional alternative.
+Do not use this folder as a print plate. The native linked model remains the
+editable authority; STEP, STL and 3MF do not replace its feature history.
+
+Use only the normal Door_L2 OR Optional_Door_L2_Loading in a vehicle.
+The optional door omits hidden locating tongues for a supported static scene.
+Neither the door hinges nor the telescopic posts are tested moving mechanisms.

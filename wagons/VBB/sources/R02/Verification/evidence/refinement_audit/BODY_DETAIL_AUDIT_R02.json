@@ -1,0 +1,406 @@
+{
+  "status": "SECOND_PASS_REVIEW_COMPLETED",
+  "scope": "Fresh visible body audit of accepted R01 source and primary photographs; no CAD files edited by this audit. Findings supersede the earlier coarse body-detail review where specified.",
+  "model_source": "VBB_R01/source/vbb_body.py",
+  "model_source_sha256": "49f7ab00ae283982761bcc5aa44aa3ee1f815c6f3bea41ede4d4ceaedf7a7d8c",
+  "sources": [
+    {
+      "id": "P1",
+      "photo": "200260, Westbury, 30 October 2006, later VBA",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-chwkp8c/A",
+      "file": "research/photo_audit/VBA_200260_Westbury_20061030.jpg",
+      "size_px": [
+        1280,
+        960
+      ],
+      "role": "Near-broadside check of whole-side layout and latch silhouette.",
+      "sha256": "28e61a29ee1ad8fa09523d4d9af4a07aef0aa2e1a4072cc1ab0938bf22fba4c5"
+    },
+    {
+      "id": "P2",
+      "photo": "200280, Tom Smith, date not supplied, later VBA",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-hBWLRPJ/A",
+      "file": "research/photo_audit/VBA_200280_TomSmith.jpg",
+      "size_px": [
+        1280,
+        857
+      ],
+      "role": "Best visible fixings, end fascia, corner post, and secondary perspective calibration.",
+      "sha256": "ebef1629c6c05380ce6f4b4e6e3e6f4d3f0b5a2801f06f387c97c23e65813840"
+    },
+    {
+      "id": "P3",
+      "photo": "200292, Bescot, 22 February 2004, later VBA",
+      "url": "https://ukrailwaypics.smugmug.com/UKRailRollingstock/V-Tops-codes/VBA-vans/i-JtTbwP4/A",
+      "file": "research/photo_audit/VBA_200292_Bescot_20040222.jpg",
+      "role": "Corroborating whole-body arrangement; insufficient for precise small-head counting.",
+      "sha256": "4a1c8482e64037d75b395800781fcd58a373fa729cb956821f7b9b18c09f9868"
+    },
+    {
+      "id": "D1",
+      "drawing": "BR 1/257, PDF page 220",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/BRFreight1Issue.pdf",
+      "local_detail": "research_vbb/door_detail_1257.png",
+      "role": "Experimental running gear is excluded, but the visible door shaft/well organisation is corroborated by production photographs."
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "SIDE_FIXING_FIELDS",
+      "severity": "visible omission",
+      "r01": "Only 20 isolated side heads per side: four at alternate rib heights on each of three LH shaft strips and two RH seams. Intermediate columns and continuous border/joint rows omitted.",
+      "evidence": [
+        "P1",
+        "P2"
+      ],
+      "observed_columns": {
+        "P1_rectified_pixel_extent": [
+          0,
+          1000
+        ],
+        "P1_centre_seam_pixel": 510,
+        "left_leaf_columns_px": [
+          53,
+          101,
+          182,
+          257,
+          327,
+          404,
+          458
+        ],
+        "right_leaf_columns_px": [
+          559,
+          605,
+          681,
+          749,
+          822,
+          899,
+          950
+        ]
+      },
+      "recommended_leaf_fractions": [
+        0.1,
+        0.2,
+        0.35,
+        0.5,
+        0.65,
+        0.8,
+        0.9
+      ],
+      "type_assignment": "LH 20/50/80% are operating-shaft lines. Other LH columns are fixing-only. All RH columns are fixing-only; do not add operating handles there. Fine lines do not establish seven deep panel ribs.",
+      "vertical_sample": {
+        "original_photo": "P2",
+        "column_x_px": "about 618–620",
+        "visually_identifiable_y_px": [
+          147,
+          179,
+          195,
+          211,
+          227,
+          243,
+          259,
+          275,
+          291,
+          307,
+          323,
+          339,
+          355,
+          371,
+          387,
+          403,
+          419,
+          435,
+          451,
+          467,
+          483,
+          499,
+          515
+        ],
+        "obscured_expected_site_y_px": 163,
+        "inferred_total_sites": 24,
+        "period_px": 16,
+        "estimated_pitch_model_mm": 1.05
+      },
+      "recommendation": {
+        "vertical_z_above_floor_mm": "1.35 + 1.05*n; n=0…23",
+        "horizontal_z_above_floor_mm": [
+          "DoorHeight−0.30",
+          "DoorHeight/2+0.10",
+          "0.35"
+        ],
+        "horizontal_pitch_mm": 1.0,
+        "head_diameter_mm": 0.22,
+        "handling": "Suppress sites in the latch wells; deduplicate near intersections. Keep additional line relief shallow. Do not cover every intermediate horizontal rib with a dense head row."
+      },
+      "uncertainty": "24-site count regularises one paint-obscured site. Vertical datum/phase uncertain about 0.4 mm; pitch about ±0.1 mm. Horizontal pitch observed approximately 0.9–1.1 mm. Head diameter remains a printing choice, not a surveyed prototype dimension."
+    },
+    {
+      "id": "LATCH_SHAFT_VERSUS_WELL",
+      "severity": "visible location and shape correction",
+      "r01": {
+        "well_centres_leaf_fractions": [
+          0.19,
+          0.49,
+          0.78
+        ],
+        "shaft": "Well centre + RecessWidth/2 +0.16 mm, outside the right edge.",
+        "lever_span_mm": 2.25,
+        "short_spindle_height_mm": 1.3
+      },
+      "evidence": [
+        "D1",
+        "P1",
+        "P2"
+      ],
+      "drawing_pixels": {
+        "leaf_bounds_x": [
+          63,
+          1103
+        ],
+        "shaft_axes_x": [
+          270,
+          583,
+          896
+        ],
+        "well_bounds_x": [
+          [
+            214,
+            278
+          ],
+          [
+            526,
+            593
+          ],
+          [
+            839,
+            904
+          ]
+        ]
+      },
+      "drawing_fraction_results": {
+        "shaft_axes": [
+          0.199,
+          0.5,
+          0.801
+        ],
+        "well_centres": [
+          0.176,
+          0.4774,
+          0.7774
+        ]
+      },
+      "photo_fraction_results": {
+        "P1_well_centres_approx": [
+          0.19,
+          0.49,
+          0.78
+        ],
+        "P2_well_centres_approx": [
+          0.172,
+          0.464,
+          0.774
+        ]
+      },
+      "recommendation": {
+        "shaft_leaf_fractions": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "well_centre": "Shaft axis − (RecessWidth/2−0.45 mm), about 1.45 mm left of shaft for 3.8 mm width.",
+        "well_width_mm": 3.8,
+        "well_height_mm": 6.2,
+        "well_bottom_above_floor_mm": 6.8,
+        "shape": "A long right-side shank inside the well, local collars/bearings, round pivot and a bent/cranked lower lever. Overall lever span about 3.8–4.2 mm, approximately the well width. Keep the crank handed rotationally, including all offsets.",
+        "pivot_diameter_mm": "0.6–0.8, approximate."
+      },
+      "uncertainty": "P1 and P2 differ by up to about 1.6 mm for first/second recess centres under different perspective calibrations. The drawing distinguishes shaft and well unambiguously; retain about ±1 mm source position uncertainty. Do not attribute the disagreement to a proven vehicle variant."
+    },
+    {
+      "id": "ROOF_END_PAIRS",
+      "severity": "visible omission",
+      "r01": "No paired fasteners on the roof-end fascia.",
+      "evidence": [
+        "P2"
+      ],
+      "quantitative_file": "end_fasteners_measured.json",
+      "recommendation": {
+        "groups_per_end": 4,
+        "group_centres_y_mm": [
+          -14.9,
+          -5.95,
+          5.95,
+          14.9
+        ],
+        "pair_spacing_along_arc_mm": 0.85,
+        "head_diameter_mm": "0.30–0.32, explicit print allowance",
+        "surface": "Removable roof end fascia, following outer roof arc at approximately 0.35–0.4 mm normal inset. The lower body curved strap lies below the photographed heads."
+      },
+      "uncertainty": "Observed pair spacings0.68–0.97 mm. Group centres regularised symmetrically; no evidence that small left/right photographic differences are genuine asymmetry. Other-end repetition remains a family inference."
+    },
+    {
+      "id": "CORNER_POST_FIXINGS",
+      "severity": "sparse/oversimplified pattern",
+      "r01": "Eight evenly spaced heads per end corner strap.",
+      "evidence": [
+        "P2"
+      ],
+      "quantitative_file": "end_fasteners_measured.json",
+      "recommendation": {
+        "paired_group_centre_z_above_floor_mm": [
+          2.3,
+          6.65,
+          10.85,
+          15.55,
+          19.4,
+          23.55
+        ],
+        "pair_spacing_mm": 0.65,
+        "alternating_single_z_above_floor_mm": [
+          4.1,
+          8.3,
+          12.7,
+          17.0,
+          21.2
+        ],
+        "placement": "Keep shallow paired/single fields on existing corner strap/post faces; do not widen the body based on homography-projected transverse coordinates."
+      },
+      "uncertainty": "Near corner of 200280 visibly carries staggered pairs/singles. One pair is partly obscured by the stop. Exact head type and end-face/side-face assignment are not fully resolved; use heights, not calibrated transverse offsets. Opposite-corner repetition is an inference."
+    },
+    {
+      "id": "HIGH_CORNER_STOP",
+      "severity": "placement error",
+      "r01_z_above_floor_mm": [
+        17.0,
+        18.0
+      ],
+      "evidence": [
+        "P1",
+        "P2"
+      ],
+      "P2_measured_z_top_bottom_mm": [
+        15.32,
+        13.77
+      ],
+      "recommendation": {
+        "lower_level_mm": 14.0,
+        "upper_level_mm": 15.6,
+        "shape": "Represent the short projecting bracket with upper/lower shelf character; do not identify it as a lamp iron."
+      },
+      "uncertainty": "About±0.4 mm; post projects ahead of calibrated plain end sheet. P1 independently places the stop at roughly14–15.8 mm."
+    },
+    {
+      "id": "LOW_LAMP_IRON",
+      "severity": "placement and shape error",
+      "r01": {
+        "transverse_offset_mm": 14.1,
+        "z_above_floor_mm": [
+          3.6,
+          4.8
+        ]
+      },
+      "evidence": [
+        "P1",
+        "P2"
+      ],
+      "P2_original_pixels": {
+        "upper_backplate": [
+          263,
+          510
+        ],
+        "lower_backplate": [
+          263,
+          536
+        ]
+      },
+      "P2_measured_model_mm": {
+        "upper_y_z_above_floor": [
+          -6.091,
+          2.518
+        ],
+        "lower_y_z_above_floor": [
+          -6.061,
+          0.784
+        ]
+      },
+      "recommendation": {
+        "transverse_offset_mm": 6.1,
+        "side": "Opposite transverse side to the high corner door stop. With high-stop y=e*(...), low bracket y≈−e*6.1.",
+        "backplate_z_above_floor_mm": [
+          0.8,
+          2.5
+        ],
+        "shape": "Upright backplate and short offset/bent arm; P1 shows a lighter upright tongue above it. Keep tongue/arm simplification declared."
+      },
+      "uncertainty": "About±0.4 mm for backplate placement; minor projecting shape remains approximate. Neither BR end diagram reliably locates it. The other end remains rotational inference."
+    }
+  ],
+  "no_change_findings": [
+    {
+      "feature": "Seven intermediate horizontal ribs / eight courses",
+      "finding": "Confirmed in P1,P2,P3 and D1; retain count and shallow treatment."
+    },
+    {
+      "feature": "Three operating wells in left leaf; one grab at far outside of right leaf",
+      "finding": "Confirmed; no extra operating wells in right leaf."
+    },
+    {
+      "feature": "Well envelope",
+      "finding": "P2 widths about 3.7/4.0/4.3 mm and heights about 6.3/6.5/6.4 mm; retain 3.8×6.2 mm as a practical mean within source uncertainty. Bottom6.8 mm remains within combined photographic uncertainty."
+    },
+    {
+      "feature": "Narrow centre meeting strip",
+      "finding": "P1/P2 support a narrow overlap/meeting seal. R01’s 0.5 mm is credible. The residual between inside length and two clear door widths does not justify a2 mm seam."
+    },
+    {
+      "feature": "Plain end sheets",
+      "finding": "No vents, glazing, corrugations or ladders should be added."
+    },
+    {
+      "feature": "Prototype dimensions versus manufacturing offsets",
+      "finding": "The audit does not justify changing the published frame, wheelbase or height datums. Body walls0.9, radial roof0.8, joint0.15 and well-depth0.42 mm are declared print/fit allowances, not photographed material gauges."
+    },
+    {
+      "feature": "Unverified roof bow-end straps",
+      "finding": "No stronger support from these photographs for a complete strap count on the roof surface. Retain omission; roof-end fastener pairs are separately evidenced."
+    }
+  ],
+  "related_findings": {
+    "roof_profile": "Separate dimension audit supports production rise5.4/hem1.94 mm while preserving crown/width; see work_vbb_r02/dimensions/roof_production_trace.json.",
+    "handbrake": "Independent crop inspection confirms keeper outside right axle on 200260 and inboard on 200280/200292. Do not claim same-vehicle mirrored arrangement; chassis audit owns correction."
+  },
+  "limitations": [
+    "Available photographs are later VBA condition, not original VBB through-pipe evidence.",
+    "Bartlett photographs remain blocked; no bypass attempted. A brief new search did not provide a better primary detail view.",
+    "Photographs are public 1280-pixel scans/images. Enlargements do not create extra resolution. Paint, corrosion and perspective hide individual fasteners.",
+    "Both sides and ends of one selected-period vehicle are unavailable; repeated reverse patterns remain declared inference.",
+    "Pixel-derived values are calculations with the stated source limits, not prototype survey tolerances.",
+    "No resin slicing, physical print or cured fit check is established by this photographic audit."
+  ],
+  "copyright": "Original photographs and crops in this working directory are internal research derivatives. Deliver links, measurements and our own analytical diagrams; do not automatically redistribute photographer images.",
+  "r02_implementation_review": {
+    "status": "SOURCE_DEFINITION_AND_FINAL_VIEW_REVIEW_COMPLETED",
+    "source": "VBB_R02/source/vbb_body.py",
+    "source_sha256": "f970b292d05ef3aabad38ca8b971d1ba491e17b2bc0130df68836ac39acfa605",
+    "reviewed_features": [
+      "Seven fixing columns on each leaf; 24 nominal vertical sites and three nominal 63-site horizontal rows before suppression. Substrate cuts and the independent field well/eaves cuts precede the final fixing union. Whole heads near nominal wells are suppressed using a 0.20 mm guard, a declared manufacturing adjustment against fragile crescents.",
+      "Shaft/well relationship and cranked handle profiles use rotational handedness for both outside views.",
+      "Four pairs on each removable roof end fascia, following the roof arc; separate from unverified bow-end strips.",
+      "Six paired and five single end-corner fixings per corner strip; inferred repeats declared.",
+      "Door-stop level 14.0–15.6 above floor; low lamp bracket at opposite transverse sign, 6.1 off centre, 0.8–2.5 above floor."
+    ],
+    "scope_limit": "Source definitions and final mesh-derived views were reviewed; numerical results are in the independent native records. Exchange-format checks remain separately scoped. No physical result is asserted.",
+    "manufacturing_adjustment": {
+      "head_suppression_guard_mm": 0.2,
+      "reason": "A larger-diameter recompute trial exposed fragile Boolean crescents at well edges. Omitting the whole affected head preserves printability and ordinary edit robustness.",
+      "prototype_status": "Deliberate modelling adjustment, not a surveyed absence of those prototype heads."
+    },
+    "native_evidence": [
+      "evidence/independent_validation.json",
+      "evidence/r02_targeted_native_edits.json",
+      "evidence/roof_native_validation.json"
+    ],
+    "retained_native_side_circle_count": 1360,
+    "visual_evidence": "evidence/refinement_audit/defining_feature_inventory.json"
+  }
+}

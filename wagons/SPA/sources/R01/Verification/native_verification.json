@@ -1,0 +1,157 @@
+{
+  "runtime": {
+    "FreeCAD": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "OCCT": "7.8.1"
+  },
+  "checks": [
+    {
+      "check": "Native reopen and BRep fabrication components",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Single source linked to actual assembled and exploded placements",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Prototype reference datums scaled 1:76.2",
+      "status": "PASS",
+      "detail": {
+        "length_over_buffer_faces": 150.78740157480314,
+        "axle_centres": 82.93963254593176,
+        "buffer_centres": 22.49343832020997,
+        "buffer_rail_height": 13.910761154855642
+      }
+    },
+    {
+      "check": "Native edit ProtoWB",
+      "status": "PASS",
+      "detail": {
+        "primitive_change_mm": 0.6561679790026247,
+        "expected_mm": 0.6561679790026247,
+        "component_volume_change_mm3": 2.2737367544323206e-12,
+        "linked_volume_delta": 0.0
+      }
+    },
+    {
+      "check": "Native edit DoorWall",
+      "status": "PASS",
+      "detail": {
+        "primitive_change_mm": 0.10999999999999943,
+        "expected_mm": 0.11,
+        "component_volume_change_mm3": 33.27425338582711,
+        "linked_volume_delta": 2.2737367544323206e-13
+      }
+    },
+    {
+      "check": "Native edit BearingHole",
+      "status": "PASS",
+      "detail": {
+        "primitive_change_mm": 0.09999999999999432,
+        "expected_mm": 0.1,
+        "component_volume_change_mm3": -0.47720792408028956,
+        "linked_volume_delta": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "Native edit LoadClearance",
+      "status": "PASS",
+      "detail": {
+        "primitive_change_mm": 0.10999999999999943,
+        "expected_mm": 0.11,
+        "component_volume_change_mm3": -0.5613868992259086,
+        "linked_volume_delta": 5.4569682106375694e-12
+      }
+    },
+    {
+      "check": "All baseline shapes restored",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Wheelset body and brake clearance at nominal seating",
+      "status": "PASS",
+      "detail": {
+        "A:DeckSolebarAssembly": {
+          "clearance_mm": 0.723832,
+          "intersection_mm3": 0.0
+        },
+        "A:BrakeCarrierA": {
+          "clearance_mm": 1.01,
+          "intersection_mm3": 0.0
+        },
+        "A:CarrierAL": {
+          "clearance_mm": 0.076158,
+          "intersection_mm3": 0.0
+        },
+        "A:CarrierAR": {
+          "clearance_mm": 0.076158,
+          "intersection_mm3": 0.0
+        },
+        "A:BrassCupAL": {
+          "clearance_mm": 0.0,
+          "intersection_mm3": 0.0
+        },
+        "A:BrassCupAR": {
+          "clearance_mm": 0.0,
+          "intersection_mm3": 0.0
+        },
+        "B:DeckSolebarAssembly": {
+          "clearance_mm": 0.723832,
+          "intersection_mm3": 0.0
+        },
+        "B:BrakeCarrierB": {
+          "clearance_mm": 1.01,
+          "intersection_mm3": 0.0
+        },
+        "B:CarrierBL": {
+          "clearance_mm": 0.076158,
+          "intersection_mm3": 0.0
+        },
+        "B:CarrierBR": {
+          "clearance_mm": 0.076158,
+          "intersection_mm3": 0.0
+        },
+        "B:BrassCupBL": {
+          "clearance_mm": 0.0,
+          "intersection_mm3": 0.0
+        },
+        "B:BrassCupBR": {
+          "clearance_mm": 0.0,
+          "intersection_mm3": 0.0
+        }
+      }
+    },
+    {
+      "check": "Removable load peg registration and extraction",
+      "status": "PASS",
+      "detail": {
+        "peg_diameter_mm": 1.5,
+        "socket_diameter_mm": 1.75,
+        "installed_overlap_mm3": 0.0,
+        "lift_1mm_overlap_mm3": 0.0
+      }
+    },
+    {
+      "check": "Independent clean regeneration",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Physical print and curing",
+      "status": "NOT RUN"
+    },
+    {
+      "check": "Physical hardware and running trials",
+      "status": "NOT RUN"
+    }
+  ]
+}

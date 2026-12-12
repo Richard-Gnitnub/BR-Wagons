@@ -1,16 +1,20 @@
 # BR-Wagons project state
 
-The tooling bootstrap establishes trusted verification policy for the import pull request. The engineering fleet,
-migration register and first historical model data belong to the import branch until owner review.
+All 25 model records in the live Wagon Family Reference v14 catalogue have an original delivery in this checkout.
+The [migration register](docs/migration-register.md) links each model to its source identity and outstanding scope.
+FPA, SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
+SEA has a retained checksum and an outstanding archive download.
 
 | Area | State | Evidence |
 | --- | --- | --- |
-| Primary Python and FreeCAD | PASS locally | `python -m br_wagons doctor` checks pinned identities |
-| Selector | Automated fixtures | [Selection rules](docs/selection.md) |
-| Engineering verification | Candidate policy | [Control parity](docs/control-parity.md) |
-| GitHub governance | BLOCKED | Private repository plan returns HTTP 403 for protection and rulesets |
-| Engineering approval and release | BLOCKED | Owner-approved baseline and physical evidence required per model |
+| Local Python, PyCharm and FreeCAD | PASS | PyCharm 2026.3 loads BR-Wagons with the CPython 3.12.3 project venv. `br_wagons doctor` verifies the separate FreeCAD 1.1.4, OCCT 7.8.1 and Python 3.13.16. |
+| Selective regression | Available | Git fixtures cover model ownership, revision dependencies and adverse matrix outcomes. See [selection](docs/selection.md). |
+| SPA native and manufacturing geometry | PASS within check scope | Independent native readback and rebuild, actual STL and 3MF build geometry. See [control parity](docs/control-parity.md). |
+| SPA original fresh FDM coupon slicing | FAIL | Bambu Studio rejects the original X1C layout. A disposable rearrangement passes the local toolpath screen. |
+| Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
+| Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
+| GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |
+| Physical validation and releases | BLOCKED | Approvals and actual trial evidence are outstanding per wagon. See [release controls](docs/release-control.md). |
 
-The live Engineering Regression Framework repository at `45b557924c6dfeca7327b28b72f3a9e8d2614fb1` contains a
-specification integrity harness. It supplies no approved engineering engine. See [integration](integration/README.md)
-for how a future reviewed engine can replace the adapter boundary.
+The [integration notes](integration/README.md) preserve the route to the Engineering Regression Framework and the
+internal Wagon Family Reference. Use independent model release tags after owner approval.

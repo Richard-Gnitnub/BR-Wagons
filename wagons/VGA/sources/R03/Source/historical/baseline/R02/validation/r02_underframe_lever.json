@@ -1,0 +1,272 @@
+{
+  "version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "parts": {
+    "suspension_BL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 291.1794303733476,
+      "bounds": [
+        -74.45511811023621,
+        -16.279999999999998,
+        2.8,
+        -43.65511811023622,
+        -10.61,
+        14.131758530183726
+      ],
+      "type": "Part::Cut"
+    },
+    "suspension_BR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 291.17949053955,
+      "bounds": [
+        -74.45511811023621,
+        10.61,
+        2.8,
+        -43.65511811023622,
+        16.279999999999998,
+        14.131758530183726
+      ],
+      "type": "Part::Cut"
+    },
+    "suspension_AL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 291.1794303733484,
+      "bounds": [
+        43.65511811023622,
+        -16.279999999999998,
+        2.8,
+        74.45511811023621,
+        -10.61,
+        14.131758530183726
+      ],
+      "type": "Part::Cut"
+    },
+    "suspension_AR": {
+      "valid": true,
+      "solids": 1,
+      "volume": 291.1794905395541,
+      "bounds": [
+        43.65511811023622,
+        10.61,
+        2.8,
+        74.45511811023621,
+        16.279999999999998,
+        14.131758530183726
+      ],
+      "type": "Part::Cut"
+    },
+    "ballast_well": {
+      "valid": true,
+      "solids": 1,
+      "volume": 673.1920373349374,
+      "bounds": [
+        -34.0,
+        -11.0,
+        15.931758530183727,
+        34.0,
+        11.0,
+        18.93175853018373
+      ],
+      "type": "Part::Cut"
+    },
+    "ballast_cover": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1584.0928149339768,
+      "bounds": [
+        -34.0,
+        -11.0,
+        18.331758530183727,
+        34.0,
+        11.0,
+        20.13175853018373
+      ],
+      "type": "Part::Cut"
+    },
+    "chassis": {
+      "valid": true,
+      "solids": 1,
+      "volume": 11912.149325113061,
+      "bounds": [
+        -82.52073490813649,
+        -16.313385826771654,
+        3.6999999999999957,
+        82.52073490813649,
+        16.363385826771655,
+        15.931758530183727
+      ],
+      "type": "Part::Cut"
+    },
+    "coupling_drawbar_A": {
+      "valid": true,
+      "solids": 1,
+      "volume": 134.55384890557275,
+      "bounds": [
+        63.52073490813648,
+        -3.6,
+        5.95,
+        84.75721784776903,
+        3.6,
+        9.3
+      ],
+      "type": "App::Link"
+    },
+    "coupling_retainer_A": {
+      "valid": true,
+      "solids": 1,
+      "volume": 36.913713679680065,
+      "bounds": [
+        63.52073490813648,
+        -3.6,
+        6.700000000000001,
+        70.72073490813648,
+        3.6,
+        7.700000000000001
+      ],
+      "type": "App::Link"
+    },
+    "coupling_drawbar_B": {
+      "valid": true,
+      "solids": 1,
+      "volume": 134.55384890557275,
+      "bounds": [
+        -84.75721784776903,
+        -3.6,
+        5.95,
+        -63.52073490813648,
+        3.6,
+        9.3
+      ],
+      "type": "App::Link"
+    },
+    "coupling_retainer_B": {
+      "valid": true,
+      "solids": 1,
+      "volume": 36.913713679680086,
+      "bounds": [
+        -70.72073490813648,
+        -3.6,
+        6.700000000000001,
+        -63.52073490813648,
+        3.6,
+        7.700000000000001
+      ],
+      "type": "App::Link"
+    }
+  },
+  "errors": [],
+  "references": {
+    "coupling_drawbar_definition": {
+      "valid": true,
+      "solids": 1,
+      "volume": 134.55384890557275
+    },
+    "coupling_retainer_definition": {
+      "valid": true,
+      "solids": 1,
+      "volume": 36.91371367968007
+    },
+    "wheelset_A": {
+      "valid": true,
+      "solids": 1,
+      "volume": 627.2721185649254
+    },
+    "wheelset_B": {
+      "valid": true,
+      "solids": 1,
+      "volume": 627.2721185649254
+    }
+  },
+  "clashes": [],
+  "parameter_edits": [
+    {
+      "parameter": "UFrame.HandbrakePivotZ",
+      "baseline": 5.85,
+      "candidate": 6.1499999999999995,
+      "chassis_volume": 11911.546718694894,
+      "all_parts_valid": true
+    }
+  ],
+  "chassis_volume_before_trial": 11912.149325113061,
+  "chassis_volume_after_restore": 11912.149325113061,
+  "coupling_sweep": [
+    {
+      "angle_deg": -15,
+      "results": [
+        {
+          "end": "A",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": -0.2617993877991494
+        },
+        {
+          "end": "B",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": 2.8797932657906435
+        }
+      ]
+    },
+    {
+      "angle_deg": 0,
+      "results": [
+        {
+          "end": "A",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": 0.0
+        },
+        {
+          "end": "B",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": 3.141592653589793
+        }
+      ]
+    },
+    {
+      "angle_deg": 15,
+      "results": [
+        {
+          "end": "A",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": 0.2617993877991494
+        },
+        {
+          "end": "B",
+          "valid": true,
+          "chassis_intersection_mm3": 0.0,
+          "rotation_rad": 3.4033920413889422
+        }
+      ]
+    }
+  ],
+  "save_reopen": {
+    "objects": 588,
+    "invalid_objects": []
+  },
+  "source_sha256": "fdcd82108291dd6c68faf43b955198804f635d826b1d32daf2862bdd9afc65bf",
+  "source_file": "source/underframe.py",
+  "scope": "Builder-assisted R02 underframe subsystem check; final whole-wagon independent checks govern delivery.",
+  "status": "PASS",
+  "native_handbrake_confirmation": {
+    "pivot_property_type": "App::PropertyDistance",
+    "root_x_mm": -5.3,
+    "root_z_mm": 5.85,
+    "grip_z_mm": 11.7,
+    "horizontal_span_mm": 17.300000000000004,
+    "lug_to_pivot_overlap_mm3": 0.8190801814193502,
+    "lug_to_solebar_overlap_mm3": 0.039000000000001304,
+    "method": "Read reopened saved subsystem native B-rep bounding boxes, vertex coordinates and solid intersections; no parameter assignment or save."
+  }
+}

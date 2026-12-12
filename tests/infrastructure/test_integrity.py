@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from br_wagons.checks import _baseline
+from br_wagons.checks import _baseline, _verification_scope
 from br_wagons.integrity import inventory, read_json, sha256, verify_inventory, write_report
 
 
@@ -62,3 +62,14 @@ def test_duplicate_json_and_report_overwrite_rejected(tmp_path):
         read_json(record)
     with pytest.raises(FileExistsError):
         write_report(record, {"status": "PASS"})
+
+
+def test_historical_scope_cannot_qualify_successor_or_component_adoption(tmp_path):
+    original = tmp_path / "model.json"
+    write_report(original, {"revision": "R01"})
+    assert _verification_scope("R01", original, [], None)["status"] == "PASS"
+    assert _verification_scope("R02", original, [], None)["status"] == "BLOCKED"
+    dependencies = ["Axle/R02"]
+    assert _verification_scope("R01", original, dependencies, None)["status"] == "BLOCKED"
+    assert _verification_scope("R01", original, dependencies, {"component_revisions": ["Axle/R01"]})["status"] == "BLOCKED"
+    assert _verification_scope("R01", original, dependencies, {"component_revisions": dependencies})["status"] == "PASS"

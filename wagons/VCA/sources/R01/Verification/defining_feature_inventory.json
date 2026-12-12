@@ -1,0 +1,896 @@
+{
+  "project": "VCA R01",
+  "date": "2026-11-25",
+  "scope": "Defining-feature evidence inventory for final model comparison",
+  "status": "HEADLESS MESH VISUAL REVIEW AND NATIVE GUI INSPECTION COMPLETE WITH RECORDED SCOPES; PROTOTYPE AND PHYSICAL-FIT QUALIFICATIONS REMAIN",
+  "source_index": "source_record.json",
+  "evidence_classes": {
+    "D": "Documented original dimension or original drawing system statement",
+    "P": "Photographic or scaled-drawing estimate; residual error remains",
+    "R": "Related-wagon evidence; not direct selected-wagon coverage",
+    "I": "Inferred geometry or handedness",
+    "M": "Deliberate manufacturing adjustment or nominal bought-in envelope"
+  },
+  "condition_caution": "Standard production VC010D geometry reconstructed using original diagram and surviving ADC200480 photo. Exact earlier revenue-service condition remains unresolved.",
+  "features": [
+    {
+      "id": "F01",
+      "feature": "Principal envelope",
+      "expected": "10211mm over headstocks;11251mm over buffers;6325mm wheelbase;2692mm overall width;3746mm crown above rail",
+      "evidence_classes": [
+        "D"
+      ],
+      "sources": [
+        "BR-VC010D"
+      ],
+      "coverage": "Original selected design",
+      "qualification": "Inside dimensions are recorded separately; model wall thickening reduces usable internal space.",
+      "model_comparison": {
+        "status": "VISUAL PROPORTIONS CONSISTENT; MEASUREMENT IN SEPARATE CAD RECORD",
+        "check": "Measure final master at documented datums; exclude projecting small fittings when checking frame length.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/roof.png"
+        ],
+        "observation": "The rendered envelope reads as a long, low four-panel van with the documented axle spacing and a smooth arched roof. This image review does not measure the numerical datums; use independent_verification.json for measured geometry."
+      },
+      "current_nominal_parameters": {
+        "FrameLength": 134.002624671916,
+        "Wheelbase": 83.00524934383202,
+        "RoofWidth": 35.32808398950131,
+        "RoofCrown": 49.16010498687664
+      }
+    },
+    {
+      "id": "F02",
+      "feature": "Floor and doorway",
+      "expected": "Floor1194mm above rail;central opening4876mm wide ×1994mm high",
+      "evidence_classes": [
+        "D"
+      ],
+      "sources": [
+        "BR-VC010D"
+      ],
+      "coverage": "Original selected design",
+      "qualification": "Closed cosmetic doors do not provide an operating access opening.",
+      "model_comparison": {
+        "status": "VISUALLY CONSISTENT; MEASUREMENT IN SEPARATE CAD RECORD",
+        "check": "Compare geometry and parameter measurements with nominal principal datums.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png"
+        ],
+        "observation": "The closed central pair occupies approximately half the body side and the fixed outer panels retain the expected proportions. Floor and doorway dimensions require native measurements. The rectified photograph has residual perspective and depth error, so small apparent fixed-panel differences do not override the BR dimensions."
+      },
+      "current_nominal_parameters": {
+        "FloorHeight": 15.669291338582676,
+        "CentralOpening": 63.98950131233595,
+        "DoorHeight": 26.16797900262467
+      }
+    },
+    {
+      "id": "F03",
+      "feature": "Operating door count",
+      "expected": "Two central sliding leaves per side; four leaves per wagon; fixed outer panels remain fixed",
+      "evidence_classes": [
+        "D",
+        "P"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480",
+        "NGS-75"
+      ],
+      "coverage": "Original drawing and one photographed selected side",
+      "qualification": "Reverse-side local handedness inferred; no VDA hinged cupboard pairs.",
+      "model_comparison": {
+        "status": "VISUALLY CONFIRMED",
+        "check": "Count both sides; distinguish stiles and thin fixing strips from additional doors.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png"
+        ],
+        "observation": "Two operating leaves are visible on each side, with one central meeting line and fixed outer panels. Three fine internal strips divide each large panel into four narrow columns; they are not additional operating leaves."
+      }
+    },
+    {
+      "id": "F04",
+      "feature": "Door mechanisms",
+      "expected": "Four tall recessed operating wells per side, two per leaf",
+      "evidence_classes": [
+        "D",
+        "P",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480"
+      ],
+      "coverage": "Drawing and direct selected side",
+      "qualification": "Well dimensions and depths estimated; local spindle/keeper sections thickened for supported resin representation.",
+      "model_comparison": {
+        "status": "GEOMETRY VISUALLY CONSISTENT; RECESS PAINT CORRECTION CONFIRMED",
+        "check": "Inspect both sides and close details; wells remain open and fittings connected.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png",
+          "../views/underside.png"
+        ],
+        "observation": "Four rectangular recesses are visible on each side, two per leaf. Their height, narrow width and low position broadly match the selected photograph. Spindles, cranked handles and retainers are visible. The first colour render showed unsupported near-white back faces; reinspection of the final badge-aligned assembled.png and side_l.png confirms dark body-grey recesses with restrained metal highlights. This presentation correction leaves the geometry unchanged. The final native and sheet use a 6.1 mm bottom offset, within the photographic estimate."
+      },
+      "current_nominal_parameters": {
+        "LatchWellWidth": 3.8,
+        "LatchWellHeight": 6.8,
+        "LatchWellBottom": 6.1,
+        "LatchWellDepth": 0.42,
+        "LatchShaftDiameter": 0.32
+      }
+    },
+    {
+      "id": "F05",
+      "feature": "Mechanism handedness",
+      "expected": "Wells sit left of their operating strips in the photographed side; leaves repeat by translation",
+      "evidence_classes": [
+        "P",
+        "I"
+      ],
+      "sources": [
+        "PHOTO-200480",
+        "BR-VC010D"
+      ],
+      "coverage": "Direct one side; other side inferred",
+      "qualification": "Do not mirror the complete left leaf about the centre. The whole opposite-side arrangement remains an explicit rotational inference.",
+      "model_comparison": {
+        "status": "PHOTOGRAPHED-SIDE ORDER CONFIRMED; REVERSE INFERRED",
+        "check": "Inspect local spindle/well order on both leaves, and qualify the reverse side.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png"
+        ],
+        "observation": "The recess lies to the left of the operating shaft in each of the four shown mechanisms. The two leaves repeat the same local arrangement rather than mirroring the mechanisms about the centre. The reverse side follows an inferred counterpart and remains unconfirmed by selected-wagon photography."
+      },
+      "current_nominal_parameters": {
+        "LatchWellOuterFraction": "0.14",
+        "LatchWellInnerFraction": "0.74"
+      }
+    },
+    {
+      "id": "F06",
+      "feature": "Horizontal ribs",
+      "expected": "Eight intermediate horizontal ribs per panel plus top/bottom borders; nine fields including shallow bottom field",
+      "evidence_classes": [
+        "D",
+        "P",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "BR-VC010A",
+        "PHOTO-200480"
+      ],
+      "coverage": "Drawing and selected side photograph",
+      "qualification": "Rib section and relief are printing choices. Count refers to each fixed or door panel, not eight door leaves.",
+      "model_comparison": {
+        "status": "VISUALLY CONFIRMED",
+        "check": "Count ribs on each of four panels on both sides.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png",
+          "../views/panel_detail.png"
+        ],
+        "observation": "Eight intermediate horizontal ribs can be counted across each of the four large side panels, with top/bottom framing separate from this count. Rib continuity is interrupted around the operating recesses. Exact section sizes remain photographic estimates/manufacturing choices."
+      },
+      "current_nominal_parameters": {
+        "RibHeight": 0.18,
+        "DetailRelief": 0.16
+      }
+    },
+    {
+      "id": "F07",
+      "feature": "Fine vertical strips",
+      "expected": "Three internal fine strips per panel, four narrow columns within each panel",
+      "evidence_classes": [
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "PHOTO-200480"
+      ],
+      "coverage": "Direct selected side; opposite inferred",
+      "qualification": "Column positions regularised; thin strips are not full structural door stiles.",
+      "model_comparison": {
+        "status": "VISUALLY CONFIRMED WITH MANUFACTURING LIMIT",
+        "check": "Compare panel hierarchy and keep fine joints subordinate to the central door edges.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/panel_detail.png"
+        ],
+        "observation": "Three fine internal vertical strips per large panel are present and remain visually subordinate to the central meeting stile and the door/fixed-panel boundaries. Their very small relief and width have not been demonstrated by a physical print."
+      }
+    },
+    {
+      "id": "F08",
+      "feature": "Fixings",
+      "expected": "Round-headed repeated fixings along horizontal rows and fine vertical strips",
+      "evidence_classes": [
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "PHOTO-200480"
+      ],
+      "coverage": "Visible selected side, incomplete count",
+      "qualification": "Approximately 30 heads per horizontal row regularises the photograph. Exact complete counts and rivet-versus-bolt type are unresolved.",
+      "model_comparison": {
+        "status": "LAYOUT VISUALLY CONSISTENT; EXACT COUNTS UNRESOLVED",
+        "check": "Inspect repeat spacing, well exclusions and supports; do not mark exact prototype count verified.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/door_detail.png",
+          "../views/panel_detail.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "Repeated round heads follow horizontal rows and vertical strips, with exclusions at the operating recesses. The rendered regular grid is a controlled approximation of the photograph. Neither exact complete head counts nor rivet/bolt identification has been independently established; head visibility on a cured model remains untested."
+      },
+      "current_nominal_parameters": {
+        "FixingDiameter": 0.22,
+        "FixingRelief": 0.08,
+        "EndFixingDiameter": 0.28
+      }
+    },
+    {
+      "id": "F09",
+      "feature": "Runners, overlaps and guides",
+      "expected": "Continuous upper/lower runner paths allow two central doors to move over fixed panels",
+      "evidence_classes": [
+        "D",
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480"
+      ],
+      "coverage": "Drawing and selected side",
+      "qualification": "Closed static representation. Overlap, runner section, guide/stop dimensions are estimates.",
+      "model_comparison": {
+        "status": "VISIBLE; DETAILED MECHANISM REMAINS QUALIFIED",
+        "check": "Inspect continuity, central joint and relationship to fixed panels.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/door_detail.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "Upper and lower runner/guide lines, meeting joint, leaf boundaries, lower small guide blocks and end stops are visible. The model represents the doors closed and cosmetic. Images alone do not validate operating travel, hidden runner sections or exact stop dimensions.",
+        "final_revision_review": "Final regenerated views retain a continuous lower runner and a coherent junction with the headstock edge. Both lower runners were raised 0.03 mm as a deliberate manufacturing/clearance adjustment; this is not a new prototype measurement. The images cannot certify removal of a 0.001275 mm3 interference. Use the separate numerical verification bound to the final master."
+      },
+      "current_nominal_parameters": {
+        "DoorOverlap": 0.65,
+        "DoorProjection": 0.16,
+        "DoorJointGap": 0.16,
+        "DoorJointDepth": 0.12
+      }
+    },
+    {
+      "id": "F10",
+      "feature": "Ends",
+      "expected": "Plain nonventilated end skins; no external VDA-style grid of posts",
+      "evidence_classes": [
+        "D",
+        "P",
+        "R",
+        "I"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480",
+        "PHOTO-200453",
+        "NGS-75"
+      ],
+      "coverage": "One selected end obliquely; related-wagon confirmation",
+      "qualification": "Hidden/dotted internal drawing members are not external stiffeners. Opposite end local fittings inferred.",
+      "model_comparison": {
+        "status": "VISUALLY CONFIRMED WITH EVIDENCE QUALIFICATION",
+        "check": "Inspect both ends for plain skins and absence of invented vent/post grid.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/assembled.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "Both ends are plain non-ventilated sheet skins under the roof arch, with corner straps and small fittings. No VDA-style external grid/stanchion construction appears. The selected photograph covers one end obliquely; complete counterpart fitting positions remain inferred."
+      }
+    },
+    {
+      "id": "F11",
+      "feature": "Roof and eaves",
+      "expected": "Smooth arched roof with a separate short eaves hem",
+      "evidence_classes": [
+        "D",
+        "P",
+        "R",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "BR-VC010A",
+        "PHOTO-200480"
+      ],
+      "coverage": "Documented crown/width; scaled related original end outline and partial selected roof",
+      "qualification": "Arc rise/radius and hem are scaled-drawing estimates, not works dimensions. Complete external seam/fixing schedule unavailable.",
+      "model_comparison": {
+        "status": "VISUALLY CONSISTENT; FIT MEASUREMENT SEPARATE",
+        "check": "Check crown, arc, hem drop and junction with plain ends; inspect roof underside joints.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/roof.png",
+          "../views/assembled.png",
+          "../views/exploded.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "The smooth circular roof, shallow eaves hem and plain end junction are visible without invented transverse raised ribs. The exploded view shows a separate removable roof. Small eaves/joint separation is visible in end orthographics and must be assessed against the native fit dimensions and coupon; these views do not establish cured fit."
+      },
+      "current_nominal_parameters": {
+        "RoofRise": 5.59,
+        "RoofHemDrop": 1.4,
+        "RoofThickness": 0.8,
+        "RoofHemThickness": 0.25,
+        "RoofOverhang": 0.25
+      }
+    },
+    {
+      "id": "F12",
+      "feature": "Long-link suspension",
+      "expected": "Long-link leaf springs and roller axleboxes",
+      "evidence_classes": [
+        "D",
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480"
+      ],
+      "coverage": "System documented; one selected side visible",
+      "qualification": "About 18 mm model spring span estimated; eleven leaf bands and axlebox caps are inferred. Clearances adjusted for the retained functional axle convention.",
+      "model_comparison": {
+        "status": "TYPE VISUALLY CONSISTENT; DETAIL PARTLY INFERRED",
+        "check": "Inspect all four units, leaf/long-link appearance and axlebox/bearing relationship.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/underside.png",
+          "../views/suspension_detail.png",
+          "../views/exploded.png"
+        ],
+        "observation": "All four suspension units are visible across the review views. Long links, graduated leaf packs and roller-axlebox forms agree with the original equipment type and selected-side appearance. The yellow circular axlebox cap treatment is present in the selected 2010 photo; exact earlier revenue paint is unresolved. Eleven leaf bands and hidden interfaces remain inferred/manufacturing choices."
+      }
+    },
+    {
+      "id": "F13",
+      "feature": "Disc brake system",
+      "expected": "Air disc braking with hand lever; no generic tread-block substitute",
+      "evidence_classes": [
+        "D",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D"
+      ],
+      "coverage": "Original design system statement",
+      "qualification": "Disc/caliper details, rotor diameter and eight socket pattern inferred; 2010 photograph does not prove concealed production routing.",
+      "model_comparison": {
+        "status": "DOCUMENTED TYPE PRESENT; DETAIL INFERRED",
+        "check": "Inspect underside and axle installation paths; do not label caliper detail a measured works replica.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/underframe.png",
+          "../views/underside.png",
+          "../views/suspension_detail.png",
+          "../views/exploded.png"
+        ],
+        "observation": "Disc forms and caliper representations are present at the axles, without tread blocks substituted for the documented disc system. The cosmetic discs have open assembly slots visible in the exploded view. Rotor dimensions, socket pattern, caliper details and complete actuator/linkage connections remain inferred; swept installation and clearances belong to the separate CAD verification."
+      }
+    },
+    {
+      "id": "F14",
+      "feature": "Handbrake levers",
+      "expected": "Long cranked lever; photographed-side approximate pivot u16, guide 54, grip 60 mm",
+      "evidence_classes": [
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "PHOTO-200480"
+      ],
+      "coverage": "Direct selected 2010 pose on one side",
+      "qualification": "Photo estimate about±2–3mm longitudinal; older revenue pose and opposite-side handedness unresolved.",
+      "model_comparison": {
+        "status": "PHOTOGRAPHED-SIDE APPEARANCE CONSISTENT; REVERSE INFERRED",
+        "check": "Compare lever reach/crank/grip to photographic trace and keep clear of wheels/installation paths.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/suspension_detail.png"
+        ],
+        "observation": "Long cranked levers run from the inner pivot region past the axleboxes to the outer guides/grips, consistent with the selected photograph. The white guide/handle highlights broadly reflect visible photographed treatment. The reverse side and exact production-period pose remain inferred; free running and installation clearances are not established by appearance."
+      }
+    },
+    {
+      "id": "F15",
+      "feature": "Solebars and headstocks",
+      "expected": "Raised lower flange over axle bays; plain production headstock faces",
+      "evidence_classes": [
+        "D",
+        "P",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480"
+      ],
+      "coverage": "Original profile plus selected side",
+      "qualification": "Local depths/flanges estimated. VDA post lands and unsupported later VBB V-bracket excluded. Inner flange reach reduced for model clearance.",
+      "model_comparison": {
+        "status": "VISUALLY CONSISTENT WITH INFERRED SECTION DETAIL",
+        "check": "Inspect both side profiles, buffer apertures and absence of through-vacuum detail.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/underframe.png"
+        ],
+        "observation": "Both solebars, axle-bay profile changes and headstocks are visible. The side profile broadly follows the selected photo, with hydraulic buffers and screw-coupling reference forms at the ends. Concealed internal framing is simplified by the functional floor; exact section dimensions remain qualified.",
+        "final_revision_review": "Both final side and end views and the enlarged end detail were rechecked after the runner adjustment. No consequential visible mismatch or distorted headstock junction was found."
+      }
+    },
+    {
+      "id": "F16",
+      "feature": "Hydraulic buffers",
+      "expected": "520mm projection;457mm heads;1054mm height;1714mm centres",
+      "evidence_classes": [
+        "D",
+        "R",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "DONOR-VBB"
+      ],
+      "coverage": "Original dimensions; donor native geometry comparison",
+      "qualification": "Exact collar/barrel fixing detail remains same-family inference. Geometry reuse passes standalone comparison, not physical proof.",
+      "model_comparison": {
+        "status": "FOUR BUFFER FORMS PRESENT; DIMENSIONS VERIFIED SEPARATELY",
+        "check": "Measure four buffers and datums; bind retained-geometry comparison to final saved master.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/roof.png",
+          "../views/exploded.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "Four circular-head hydraulic buffer representations are visible. The exploded view makes their separate mounting clear. Appearance alone does not establish individual head curvature or production buffer subtype, nor substitute for measured head diameter, projection and centre positions. The separate chassis_interfaces.json record binds all four retained buffer shapes to the final master and reports zero geometric differences from the donor."
+      },
+      "current_nominal_parameters": {
+        "BufferProjection": 6.824146981627297,
+        "BufferHeadDia": 5.997375328083989,
+        "BufferHeight": 13.832020997375327,
+        "BufferSpacing": 22.49343832020997
+      }
+    },
+    {
+      "id": "F17",
+      "feature": "Lamp irons, door stops and small end fittings",
+      "expected": "Small supported brackets only where evidence or explicit inference is recorded",
+      "evidence_classes": [
+        "P",
+        "R",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "PHOTO-200480",
+        "PHOTO-200453"
+      ],
+      "coverage": "Partial selected end and related image",
+      "qualification": "Exact fitting counts, positions on opposite end, and exposed sections unresolved. Wire/etched alternatives may be preferable.",
+      "model_comparison": {
+        "status": "FITTINGS PRESENT; COUNTS/POSITIONS PARTLY INFERRED",
+        "check": "Inspect both ends; retain evidence labels rather than asserting a complete matched pair.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/end_detail.png",
+          "../views/assembled.png"
+        ],
+        "observation": "Small low offset lamp irons and higher corner door-stop/bracket forms are visible. The model avoids an unsupported field of end handrails/steps. Exact counterpart fitting counts, exposed sections and dated condition remain unresolved, and delicate fittings may require wire/etched replacements after coupon trials."
+      },
+      "current_nominal_parameters": {
+        "DoorStopBottom": 14.0,
+        "DoorStopHeight": 1.6,
+        "LampBracketOffset": 6.1
+      }
+    },
+    {
+      "id": "F18",
+      "feature": "Underframe reservoir, actuator and pipework",
+      "expected": "Air-braked production arrangement; no through-vacuum train pipe",
+      "evidence_classes": [
+        "D",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "DONOR-VBB",
+        "DONOR-VDA"
+      ],
+      "coverage": "Original system type; hidden layout inferred",
+      "qualification": "Reservoir/actuator locations and concealed pipe routing are not established by retrieved works drawings.",
+      "model_comparison": {
+        "status": "REPRESENTATIVE EQUIPMENT PRESENT; COMPLETE ROUTING UNRESOLVED",
+        "check": "Inspect underside for coherent connections, omissions and service clearances.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/underframe.png",
+          "../views/underside.png",
+          "../views/exploded.png"
+        ],
+        "observation": "A reservoir, actuator and main air-pipe representation are visible below the removable floor. Complete valves, distribution pipes, mechanical linkage routes and detailed internal framing are not represented or established by retrieved evidence. This is a representative underframe arrangement, not a verified complete works-layout reproduction. No through-vacuum pipe is claimed."
+      }
+    },
+    {
+      "id": "F19",
+      "feature": "Functional wheel/bearing interface",
+      "expected": "12.5mm nominal model wheels near952mm prototype;26mm nominal axle; retained removable bearing blocks",
+      "evidence_classes": [
+        "D",
+        "R",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "DONOR-VBB"
+      ],
+      "coverage": "Original wheel size and model donor interface",
+      "qualification": "No actual wheelset/bearing measured; do not confuse prototype journal centres with pinpoint axle length.",
+      "model_comparison": {
+        "status": "REFERENCE ENVELOPES VISIBLE; PHYSICAL FIT NOT RUN",
+        "check": "Check nominal envelopes and disassembly paths; physical bearing fit/free running remain NOT RUN.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/underframe.png",
+          "../views/underside.png",
+          "../views/exploded.png",
+          "../views/suspension_detail.png"
+        ],
+        "observation": "Wheel/axle reference envelopes and separate carriers appear in assembled/exploded views. Neither actual bought-in measurements nor physical bearing fit, axle endplay or free-running trials can be inferred from these images. Refer to the nominal-envelope and measured-CAD records; physical checks remain NOT RUN."
+      },
+      "current_nominal_parameters": {
+        "WheelDiameter": 12.5,
+        "AxleLength": 26,
+        "BearingDiameter": 2.15,
+        "BearingDepth": 2.8,
+        "BearingMouthSpacing": 22
+      }
+    },
+    {
+      "id": "F20",
+      "feature": "Body, roof and floor construction",
+      "expected": "Separate visible resin shell/roof; removable functional FDM floor and carriers",
+      "evidence_classes": [
+        "M"
+      ],
+      "sources": [
+        "STD-R01",
+        "DONOR-VBB",
+        "DONOR-VDA"
+      ],
+      "coverage": "Engineering design for this model",
+      "qualification": "Walls, clearances and concealed fasteners are manufacturing adjustments. They are not full-scale thicknesses.",
+      "model_comparison": {
+        "status": "PART DIVISIONS VISUALLY CONFIRMED; FIT TESTS SEPARATE",
+        "check": "Verify connected solids, locators, fastener access and actual joint coupon compatibility.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/exploded.png",
+          "../views/underframe.png",
+          "../views/underside.png",
+          "../views/end_detail.png"
+        ],
+        "observation": "The exploded view shows separate body shell, roof, floor, solebar/suspension, buffers and cosmetic running-gear parts; underside fastener locations remain accessible in the rendered arrangement. These images do not validate native App::Link behaviour, solid validity, fastener engagement, printability or cured fit.",
+        "final_revision_review": "Body and matching body-joint coupon changed with the runner adjustment. The visual review addresses the assembled junction only; coupon validity and physical fit require their separate checks."
+      },
+      "current_nominal_parameters": {
+        "WallThickness": 0.9,
+        "FloorThickness": 1.5,
+        "JointClearance": 0.15,
+        "BodyMountX": 54,
+        "BodyMountY": 12.6
+      }
+    },
+    {
+      "id": "F21",
+      "feature": "Railfreight paint positions",
+      "expected": "Upper red band, lower grey, plain red end; BR double-arrow and Railfreight at upper left",
+      "evidence_classes": [
+        "P",
+        "I"
+      ],
+      "sources": [
+        "PHOTO-200480",
+        "NGS-75"
+      ],
+      "coverage": "Selected departmental survivor directly; reverse and opposite end inferred",
+      "qualification": "Clean production rendering is a reconstruction; photographic colours are not calibrated BR paint specifications.",
+      "model_comparison": {
+        "status": "PLACEMENT CONSISTENT WITH QUALIFICATIONS; PRESENTATION CORRECTIONS CONFIRMED",
+        "check": "Compare observed-side placement; ensure no hidden claim of an exact revenue-service date.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/assembled.png",
+          "../views/panel_detail.png",
+          "../views/end_a.png",
+          "../views/end_b.png"
+        ],
+        "observation": "Upper red band, lower grey side, plain red ends and top-left boxed BR double-arrow/Railfreight treatment are visible and broadly agree with the source. The clean render reconstructs surviving positions without reproducing weathering. RGB colours and Nimbus Sans lettering are illustrative. Reinspection of the revised assembled.png and side_l.png confirms dark grey recess backs and the aligned 30 x 5.8 mm badge at x0.95 mm/top inset0.7 mm, consistent with the placement sheet; ±0.6 mm photographic uncertainty is retained. Literal Speedlink and exact revenue data remain unresolved."
+      },
+      "current_nominal_parameters": {
+        "RailfreightBandBottom": 34.8
+      }
+    },
+    {
+      "id": "F22",
+      "feature": "Speedlink and number/data lettering",
+      "expected": "Literal Speedlink not substantiated; revenue number/data reserved",
+      "evidence_classes": [
+        "P",
+        "I"
+      ],
+      "sources": [
+        "PHOTO-200480",
+        "LTSV-27"
+      ],
+      "coverage": "Faded ADC 200480 observed; earlier revenue condition unavailable",
+      "qualification": "Do not silently remove ADC and certify a clean VCA 200480 revenue livery. Blank/dotted data area is a finishing-study placeholder.",
+      "model_comparison": {
+        "status": "UNRESOLVED CHOICE KEPT EXPLICIT",
+        "check": "Confirm no invented Speedlink wordmark, revenue date or unreadable microtext appears in deliverables.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/assembled.png",
+          "../views/door_detail.png"
+        ],
+        "observation": "No literal Speedlink wordmark, invented TOPS microtext or clean VCA 200480 revenue number panel appears in the inspected renders. The captions explicitly retain the unresolved revenue-lettering status. The primary evidence remains faded ADC 200480 in 2010; blank data areas do not establish a dated revenue livery."
+      }
+    },
+    {
+      "id": "F23",
+      "feature": "Two sides, two ends, roof and underside evidence",
+      "expected": "Both model sides/ends must be inspected even though selected-prototype coverage is incomplete",
+      "evidence_classes": [
+        "D",
+        "P",
+        "R",
+        "I",
+        "M"
+      ],
+      "sources": [
+        "BR-VC010D",
+        "PHOTO-200480",
+        "PHOTO-200359"
+      ],
+      "coverage": "Direct and inferred regions kept separate",
+      "qualification": "A model view of an inferred region does not create prototype evidence.",
+      "model_comparison": {
+        "status": "ALL REQUESTED REGIONS INSPECTED AS HEADLESS MESH RENDERS",
+        "check": "Record headless renders separately from actual GUI inspection; identify every unperformed physical test.",
+        "method": "Human visual inspection of CPU renders of actual exported component STL meshes",
+        "views": [
+          "../views/assembled.png",
+          "../views/exploded.png",
+          "../views/side_l.png",
+          "../views/side_r.png",
+          "../views/end_a.png",
+          "../views/end_b.png",
+          "../views/roof.png",
+          "../views/underframe.png",
+          "../views/underside.png",
+          "../views/door_detail.png",
+          "../views/panel_detail.png",
+          "../views/end_detail.png",
+          "../views/suspension_detail.png"
+        ],
+        "observation": "Both sides, both ends, roof, underside and door/running-gear detail views have been inspected. These are CPU renders of exported STL geometry, not FreeCAD GUI/OpenGL inspection and not physical checks. Rendering an inferred reverse side or concealed layout does not create prototype evidence.",
+        "final_revision_review": "Seven relevant final views were rechecked after the 0.03 mm runner correction. This supplements the original 13-view mesh review and remains distinct from GUI, numerical CAD and physical inspection.",
+        "native_gui_addendum": "A later bounded native FreeCAD 1.0.0 desktop inspection opened the saved document without build source; inspected assembled, both sides/ends, roof, underside, enlarged doors and the isolated existing exploded group; restored the display and closed with Discard. Master SHA-256 remained unchanged. GUI evidence is session-only and separate from the packaged CPU renders. See gui_inspection.json for exact scope and capture hashes."
+      }
+    }
+  ],
+  "inspection_required": [
+    "Photographed-side orthographic",
+    "Opposite-side orthographic",
+    "Both ends",
+    "Roof",
+    "Underframe",
+    "Door mechanisms close-up",
+    "Long-link/axlebox/handbrake close-up",
+    "Assembled and exploded comparison"
+  ],
+  "verification_caution": "Source-level presence and parameter values are not a substitute for reviewing final saved native/meshes and their rendered views.",
+  "visual_review": {
+    "reviewer": "Independent livery/prototype-photo review agent",
+    "reviewed_utc": "2026-11-25T09:22:49.423903+00:00",
+    "method": "Visual comparison of 13 CPU-rendered views of delivered STL meshes against the selected 2010 photograph, its rectification, original diagram datums and related-wagon evidence.",
+    "provenance": "../views/render_provenance.json",
+    "views_inspected": [
+      "assembled.png",
+      "exploded.png",
+      "side_l.png",
+      "side_r.png",
+      "end_a.png",
+      "end_b.png",
+      "roof.png",
+      "underframe.png",
+      "underside.png",
+      "door_detail.png",
+      "panel_detail.png",
+      "end_detail.png",
+      "suspension_detail.png"
+    ],
+    "primary_comparator": "PHOTO-200480; photo_trace/vca200480.jpg and photo_trace/vca200480_rectified.png",
+    "correction_log": [
+      {
+        "id": "VR01",
+        "finding": "Unsupported near-white rectangular operating-well back faces in the first colour render.",
+        "action": "Renderer uses darker body-grey recesses with limited metal highlights; geometry unchanged.",
+        "status": "CONFIRMED in revised assembled.png and side_l.png"
+      },
+      {
+        "id": "VR02",
+        "finding": "Earlier render badge size/placement differed slightly from the qualified placement sheet.",
+        "action": "Renderer aligned to x0.95 mm, top inset0.7 mm, 30 x5.8 mm; ±0.6 mm photographic uncertainty unchanged.",
+        "status": "CONFIRMED in revised assembled.png and side_l.png and source settings"
+      },
+      {
+        "id": "VR03",
+        "finding": "Earlier livery-sheet well bottom used 5.8 mm while final native model uses 6.1 mm.",
+        "action": "make_livery.py now uses WELL_BOTTOM=6.1; SVG, PNG and livery_record.json regenerated.",
+        "status": "CONFIRMED by native build_manifest comparison and visual review of regenerated sheet"
+      },
+      {
+        "id": "VR04",
+        "finding": "Final native correction raises two lower runners by 0.03 mm to address reported headstock-edge interference.",
+        "action": "Reinspected final assembled, both side, both end, door-detail and end-detail mesh views and refreshed hashes.",
+        "status": "VISUAL APPEARANCE CONSISTENT; numerical interference verification remains a separate CAD check",
+        "manufacturing_adjustment_mm": 0.03,
+        "prototype_dimension_claim": false
+      }
+    ],
+    "artwork_consistency_note": "Renderer and placement sheet now share the 30 x 5.8 mm badge at x0.95 mm/top inset0.7 mm. The ±0.6 mm photographic estimate remains; neither graphic claims certified transfer outlines.",
+    "separate_checks": {
+      "native_GUI_inspection_by_this_reviewer": "COMPLETED LATER AS A SEPARATE NATIVE DESKTOP CHECK; see gui_inspection.json. The CPU-render review itself remains a headless review.",
+      "native_parameter_measurements_by_this_reviewer": "NOT RUN; see independent_verification.json",
+      "slicing": "NOT RUN",
+      "physical_printing": "NOT RUN",
+      "cured_fit": "NOT RUN",
+      "actual_bearing_fit": "NOT RUN",
+      "running_trials": "NOT RUN"
+    },
+    "limitations": [
+      "Single selected-wagon photograph does not establish the reverse side or a complete pair of ends.",
+      "The 2010 ADC condition is departmental/preserved, not a proved revenue-service livery.",
+      "The representative underside does not establish complete valve, distribution-pipe and linkage routing.",
+      "Fine head counts, fixing types and actual printable feature limits remain qualified.",
+      "Image appearance does not verify native validity, fit clearances, parameter propagation or mesh integrity."
+    ],
+    "reinspection": {
+      "views": [
+        "assembled.png",
+        "side_l.png",
+        "side_r.png",
+        "end_a.png",
+        "end_b.png",
+        "door_detail.png",
+        "end_detail.png"
+      ],
+      "scope": "Final native revision: inspect lower-runner/headstock junction after two lower runners were raised 0.03 mm, and confirm door/end/livery appearance remains coherent.",
+      "method": "Human visual inspection of regenerated CPU mesh renders; no GUI or physical inspection",
+      "images_sha256": {
+        "assembled.png": "2897ce07110d2f89a79e2c9d25e3bf91bced3bc3c69cc805e2b27f7a9c96df73",
+        "side_l.png": "d73310d035e75fe86817c669038efcd5bb8005fc6e97670e11e4eada26ee320b",
+        "side_r.png": "9b5729535b77c6b07aa23cdf221e52b078ebbf7a830478507dfa2575653273f5",
+        "end_a.png": "5003ff35bd748fd3546b68520f29b529d4b7c2d5f2194a8ba716a04eb7dee926",
+        "end_b.png": "f74795461482a318abd5f7b0d80572ec638ade1cad486e01a9c6281169941d19",
+        "door_detail.png": "63d1407baf04b3586486b49ee2e9af2154a8ac9d4356d7212fa8cd9c0a3f8de0",
+        "end_detail.png": "b39dbb6694c1dc58690ea1f3cb74275064ed475c3c54b43737faa1ce25308996"
+      },
+      "livery_sheet_sha256": "3ac01b456d3775f70df7d326e7ac3193e761f451478b05c0d92499339826824e",
+      "render_provenance_sha256": "992f12126dcda8f110e95fa10dcaab71284000ce38cf53d12fed7186a9f9dc9c",
+      "native_master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0"
+    },
+    "native_master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "geometry_binding_note": "Final master supersedes the earlier reviewed master after a 0.03 mm upward adjustment to the two lower runners; only the body and body-joint coupon changed. Seven relevant regenerated final views were rechecked. The initial review covered all 13 views; other defining geometry and the livery remain unchanged. Render-provenance mesh hashes were checked against the present export files. Numerical clash clearance must be established by a separate verification record bound to this final master, not inferred from these images.",
+    "review_history": [
+      {
+        "master_sha256": "6f9cdd736fec891cafecc4c16b82cba81e0cc726771e00f4a2a3b24c0b297552",
+        "reviewed_utc": "2026-11-25T09:02:23.026256+00:00",
+        "scope": "Initial full 13-view review followed by correction of well shading, badge placement and sheet well-bottom placement.",
+        "reinspection": {
+          "views": [
+            "assembled.png",
+            "side_l.png"
+          ],
+          "scope": "Recess shading and badge placement after renderer-only corrections; geometry unchanged",
+          "images_sha256": {
+            "assembled.png": "44c87859b711882a6a37b82850b64566c5b5fa7a2caff67d215e95b373c9f121",
+            "side_l.png": "8722d98c141c425d654a4ad872c4c11b82050e810d2b796f386fe5244dc49121"
+          },
+          "livery_sheet_sha256": "3ac01b456d3775f70df7d326e7ac3193e761f451478b05c0d92499339826824e"
+        }
+      }
+    ]
+  },
+  "native_gui_review": {
+    "record": "gui_inspection.json",
+    "status": "COMPLETED WITH RECORDED SCOPE",
+    "application": "FreeCAD 1.0.0",
+    "master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "master_unchanged": true,
+    "views": [
+      "Assembled axonometric",
+      "Front side",
+      "Rear side",
+      "Right end",
+      "Left end",
+      "Roof plan",
+      "Underframe plan",
+      "Enlarged central door mechanisms",
+      "Isolated linked exploded arrangement",
+      "Restored assembled arrangement"
+    ],
+    "screenshots": "Session-only genuine CUA captures with paths/hashes in gui_inspection.json. No CPU image is relabelled as GUI.",
+    "livery_qualification": "Native face colours and default GUI lighting appear pale/white with simplified red patches; this inspection verifies geometry/display and linked arrangements, not a correct painted livery. Use the qualified placement sheet and explicitly labelled CPU colour studies for paint positions. GUI screenshots are not substituted for those colour studies.",
+    "parameter_and_recompute_scope": "No explicit GUI recompute or parameter edits in this inspection; see separate numerical verification."
+  }
+}

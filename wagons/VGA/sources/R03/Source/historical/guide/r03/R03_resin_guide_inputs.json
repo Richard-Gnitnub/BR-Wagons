@@ -1,0 +1,167 @@
+{
+  "release_ready": true,
+  "revision": "VGA R03",
+  "freecad_version": "1.0.0; OCCT 7.8.1",
+  "assembly_parts": 22,
+  "fit_coupons": 9,
+  "metal_reference_parts": 8,
+  "triangle_summary": "614,138 triangles across one complete set of 31 printables: 437,534 on 22 standard-setting parts and 176,604 on 9 fine-setting parts. Three geometry-only 3MF plates use these meshes. Per-part counts and hashes are in parts_manifest.json.",
+  "mesh_settings": "0.01 mm absolute / 5 degrees on panels, roof, ends, structure and detail/comparison coupons; 0.005 mm / 2 degrees on the four buffers, four suspension modules and bearing/buffer-bore coupon",
+  "assets": {
+    "assembled": "previews/assembled_overview.png",
+    "exploded": "previews/exploded_overview.png",
+    "ribs": "previews/detail_ribs.png",
+    "suspension": "previews/detail_suspension.png",
+    "before_ribs": "previews/baseline_detail_ribs.png",
+    "before_suspension": "previews/baseline_detail_suspension.png",
+    "coupon": "previews/resin_coupon.png",
+    "diagnostic": "validation/resin_geometry/rib_head_grid_phases.png"
+  },
+  "detail_changes": [
+    [
+      "Panel heads: diameter / relief",
+      "0.30 / 0.12",
+      "0.20 / 0.10",
+      "Smaller native heads; the photo estimate remains separate from this candidate."
+    ],
+    [
+      "Seal bead width / shoulder height",
+      "0.24 / 0.18",
+      "0.18 / 0.15",
+      "Reduces raised seal detail; retains the panel and roof relationship."
+    ],
+    [
+      "Runner face height / step centres",
+      "0.24 / 0.32",
+      "0.20 / 0.35",
+      "Shallow recess height/depth: 0.08/0.12 to 0.15/0.10. It is not a through-gap."
+    ],
+    [
+      "End flange / web / channel wall",
+      "0.30 / 0.55 / 0.25",
+      "0.25 / 0.45 / 0.20",
+      "Retains traced face widths and levels; reduces candidate section thicknesses."
+    ],
+    [
+      "Axlebox heads: diameter / relief",
+      "0.32 / 0.13",
+      "0.24 / 0.10",
+      "Smaller cover detail with a new native relief control."
+    ]
+  ],
+  "coupon_description": "Two new native comparison pieces sample fastener heads and recessed/raised channel detail. The dimensions below are deliberate process trials, including values smaller than the selected R03 baseline. Retained fit coupons remain available for joints and running interfaces.",
+  "coupon_rows": [
+    [
+      "Fastener matrix",
+      "With the square corner cut-out lower-left: columns left-to-right = diameters 0.15 / 0.20 / 0.25 / 0.30; rows bottom-to-top = reliefs 0.06 / 0.08 / 0.10 / 0.12. Wagon candidate: column 2, row 3."
+    ],
+    [
+      "Groove / channel rows",
+      "Square cut-out lower-left; grooves left and paired channel walls right. Rows bottom-to-top: groove widths 0.08 / 0.12 / 0.15 / 0.20; wall thicknesses 0.15 / 0.20 / 0.25 / 0.30. Groove depth 0.15; channel projection 0.70."
+    ],
+    [
+      "Map and acceptance",
+      "One-to-four shallow edge notches index rows/columns. Compare after wash, cure and primer. Select the smallest robust, legible feature; a visible green print alone is insufficient."
+    ]
+  ],
+  "diagnostic_description": "Blue lines show a section through the actual exported rib-head geometry. Black points mark occupied samples on four phases of a 0.035 mm grid. The comparison reveals dependence on grid alignment; it does not simulate anti-aliasing, resin exposure, support forces or cured dimensions.",
+  "diagnostic_is_formlabs_job": false,
+  "validation": [
+    {
+      "check": "Native solids / datums",
+      "status": "PASS",
+      "detail": "31 closed single solids; 64 shared-link checks; no positive assembly/nominal-wheel clash.",
+      "evidence_files": [
+        "validation/independent_native_final.json",
+        "validation/dimensional_measurements.json",
+        "validation/wall_samples.json"
+      ]
+    },
+    {
+      "check": "Edit, restore and reopen",
+      "status": "PASS",
+      "detail": "6 whole-wagon trial families restored; extra detail/coupon controls passed. Fresh-process reopening and both native views checked.",
+      "evidence_files": [
+        "validation/independent_native_final.json",
+        "validation/resin_detail_controls.json",
+        "validation/r03_underframe/underframe_validation.json",
+        "validation/native_display.json"
+      ]
+    },
+    {
+      "check": "Mesh / STEP reimport",
+      "status": "PASS",
+      "detail": "31 STL/STEP part round-trips and 3 geometry-only 3MF layouts passed. Native source stayed unchanged.",
+      "evidence_files": [
+        "parts_manifest.json",
+        "validation/export_roundtrip.json"
+      ]
+    },
+    {
+      "check": "Geometry / slicer import",
+      "status": "PASS",
+      "detail": "12,650 sections; 15 windows at 4 grid phases. Prusa --info imported 31 manifold objects from 3 plates. Import only.",
+      "evidence_files": [
+        "validation/resin_geometry/resin_geometry_summary.json",
+        "validation/3mf_slicer_import.json"
+      ]
+    },
+    {
+      "check": "Actual PreForm preparation",
+      "status": "NOT RUN",
+      "detail": "No saved .form job or manufacturer layer/support preview.",
+      "evidence_files": []
+    },
+    {
+      "check": "Print, cured fit and running",
+      "status": "NOT RUN",
+      "detail": "No hardware, purchased-interface or running trial completed.",
+      "evidence_files": []
+    }
+  ],
+  "limitations": "PreForm preparation, cured dimensional fits and running remain untested. Actual wheelsets, axle ends, bearings and coupling hardware still require measurement. The smallest analysed track-centreline radius is 571.5 mm, using nominal 12 mm wheels, 26 mm axles and assumed 14.5 mm back-to-back; this is not a proven coupled minimum radius. Hidden details, section depths and opposite-side differences retain the R02 evidence limits. No numbered vehicle is identified.",
+  "edit_controls": [
+    [
+      "D / Fit",
+      "Body envelope, axle and buffer datums; walls, joints and running interfaces."
+    ],
+    [
+      "BodyDetails",
+      "FastenerDiameter/Relief, seal beads, runners and end-section allowances."
+    ],
+    [
+      "UFrame",
+      "Cover head radius and exposed relief, leaf/seam detail, link straps and reservoir bands."
+    ],
+    [
+      "ResinCouponControls",
+      "Independent HeadDiameter columns, HeadRelief rows, GrooveWidth/ChannelWall trials and shared layout."
+    ],
+    [
+      "AssemblyControls",
+      "Shared assembled/exploded arrangement and coupling display angles."
+    ]
+  ],
+  "evidence_files": [
+    "validation/independent_native_final.json",
+    "validation/resin_detail_controls.json",
+    "validation/r03_underframe/underframe_validation.json",
+    "validation/native_display.json",
+    "validation/dimensional_measurements.json",
+    "validation/wall_samples.json",
+    "validation/curve_assessment.json",
+    "validation/meshing_policy.json",
+    "guide/r03/body_resin_changes.csv",
+    "guide/r03/underframe_resin_changes.csv",
+    "reference/r03/form_studio_1_sources.json",
+    "parts_manifest.json",
+    "validation/export_roundtrip.json",
+    "guide/parts_list.csv",
+    "validation/resin_geometry/resin_geometry_summary.json",
+    "validation/3mf_slicer_import.json",
+    "validation/release_integrity.json",
+    "validation/mesh_visual_review.json"
+  ],
+  "underframe_detail": "The nominal leaf step changes 0.32 to 0.28 (native radial section 0.31 including 0.03 overlap). Shallow seams become 0.15 wide by 0.18 deep; long-link straps 0.35; reservoir-band relief 0.12. These are connected, supported representations; the bearing and coupling geometry stays separate.",
+  "mesh_adjustment": "An optional all-fine export was terminated during the first panel before producing a mesh (exit 137, consistent with resource exhaustion; peak memory was not recorded). The bounded standard panel probe completed. Delivered per-part settings and round-trip results govern the release."
+}

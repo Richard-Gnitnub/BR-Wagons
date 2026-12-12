@@ -1,0 +1,155 @@
+OPEN /workspace/scratch/76fa2c1604c0/VAA_R01/VAA_R01.FCStd
+PASS Saved master single valid solids
+PASS Saved master feature states
+PASS Saved master assembled and exploded links
+PASS Final master geometry matches export manifest using analytic bounds
+PASS Native sketches fully constrained
+PASS Self-contained native construction
+FORCED_RECOMPUTE 993
+PASS Forced recompute single valid solids
+PASS Forced recompute feature states
+PASS Forced recompute assembled and exploded links
+PASS Forced recompute preserves saved geometry
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/native_recompute_reopen.FCStd
+PASS Saved copy reopened single valid solids
+PASS Saved copy reopened feature states
+PASS Saved copy reopened assembled and exploded links
+PASS Save close reopen preserves geometry
+PASS Principal dimensions from actual geometry
+PASS Roof and body clearance from final solids
+PASS Body-floor mounting axes coincide
+PASS Seven intermediate door ribs at intended height divisions
+PASS Closed door-run divisions match declared estimate
+PASS Critical wall and interface spot checks
+PASS New double-link upper detail clears solebars
+PASS Ventilator locators blind pockets and downward openings
+OPEN /workspace/scratch/76fa2c1604c0/VAA_R01/VAA_R01.FCStd
+COMMON 01_VAA_Body 02_VAA_Roof
+COMMON 01_VAA_Body 03_Ventilator_A
+COMMON 01_VAA_Body 03_Ventilator_B
+COMMON 01_VAA_Body Structural_Floor
+COMMON 01_VAA_Body Headstock_A
+COMMON 01_VAA_Body Hydraulic_Buffer_AL
+COMMON 01_VAA_Body Hydraulic_Buffer_AR
+COMMON 01_VAA_Body Headstock_B
+COMMON 01_VAA_Body Hydraulic_Buffer_BL
+COMMON 01_VAA_Body Hydraulic_Buffer_BR
+COMMON 02_VAA_Roof 03_Ventilator_A
+COMMON 02_VAA_Roof 03_Ventilator_B
+COMMON Bearing_Block_AL Structural_Floor
+COMMON Bearing_Block_AL Disc_Brakes_A
+COMMON Bearing_Block_AR Structural_Floor
+COMMON Bearing_Block_AR Disc_Brakes_A
+COMMON Bearing_Block_BL Structural_Floor
+COMMON Bearing_Block_BL Disc_Brakes_B
+COMMON Bearing_Block_BR Structural_Floor
+COMMON Bearing_Block_BR Disc_Brakes_B
+COMMON Structural_Floor Solebar_L
+COMMON Structural_Floor Solebar_R
+COMMON Structural_Floor Suspension_AL
+COMMON Structural_Floor Suspension_AR
+COMMON Structural_Floor Suspension_BL
+COMMON Structural_Floor Suspension_BR
+COMMON Structural_Floor Disc_Brakes_A
+COMMON Structural_Floor Disc_Brakes_B
+COMMON Structural_Floor Handbrake_L
+COMMON Structural_Floor Handbrake_R
+COMMON Structural_Floor Air_Reservoir
+COMMON Structural_Floor Brake_Cylinder
+COMMON Solebar_L Suspension_AL
+COMMON Solebar_L Suspension_BL
+COMMON Solebar_L Handbrake_L
+COMMON Solebar_R Suspension_AR
+COMMON Solebar_R Suspension_BR
+COMMON Solebar_R Handbrake_R
+COMMON Suspension_AR Handbrake_R
+COMMON Suspension_BL Handbrake_L
+COMMON Headstock_A Hydraulic_Buffer_AL
+COMMON Headstock_A Hydraulic_Buffer_AR
+COMMON Headstock_B Hydraulic_Buffer_BL
+COMMON Headstock_B Hydraulic_Buffer_BR
+PASS Physical component pairs do not overlap
+PASS Assumed wheel axle and flange envelopes are clear
+PASS Brake-pack-only nominal axle entry paths are clear
+PASS Continuous nominal wheelset and carrier removal paths
+PASS Eight nominal bought cap heads clear physical components
+PASS Nominal straight screwdriver access to eight fixings
+PASS Nominal bearing external envelopes fit final seats
+PASS Static coupling and air-route reference envelopes clear printed parts
+PASS Cosmetic brake crossbeams clear inferred air route
+PASS Continuous upward roof removal path
+PASS Continuous outward ventilator location/removal paths
+OPEN /workspace/scratch/76fa2c1604c0/VAA_R01/VAA_R01.FCStd
+PASS Final master geometry matches export manifest using analytic bounds
+EDIT_START VentWidth 13.0 -> 13.4
+PASS Edit VentWidth single valid solids
+PASS Edit VentWidth feature states
+PASS Edit VentWidth assembled and exploded links
+PASS Meaningful geometry response to VentWidth
+PASS Restored VentWidth single valid solids
+PASS Restored VentWidth feature states
+PASS Restored VentWidth assembled and exploded links
+PASS Same edited document restores VentWidth
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/restored_VentWidth.FCStd
+PASS Reopened restored VentWidth single valid solids
+PASS Reopened restored VentWidth feature states
+PASS Reopened restored VentWidth assembled and exploded links
+PASS Restored VentWidth survives save close reopen
+EDIT_START WallThickness 0.9 -> 1.0
+PASS Edit WallThickness single valid solids
+PASS Edit WallThickness feature states
+PASS Edit WallThickness assembled and exploded links
+PASS Meaningful geometry response to WallThickness
+PASS Restored WallThickness single valid solids
+PASS Restored WallThickness feature states
+PASS Restored WallThickness assembled and exploded links
+PASS Same edited document restores WallThickness
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/restored_WallThickness.FCStd
+PASS Reopened restored WallThickness single valid solids
+PASS Reopened restored WallThickness feature states
+PASS Reopened restored WallThickness assembled and exploded links
+PASS Restored WallThickness survives save close reopen
+EDIT_START JointClearance 0.15 -> 0.2
+PASS Edit JointClearance single valid solids
+PASS Edit JointClearance feature states
+PASS Edit JointClearance assembled and exploded links
+PASS Meaningful geometry response to JointClearance
+PASS Restored JointClearance single valid solids
+PASS Restored JointClearance feature states
+PASS Restored JointClearance assembled and exploded links
+PASS Same edited document restores JointClearance
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/restored_JointClearance.FCStd
+PASS Reopened restored JointClearance single valid solids
+PASS Reopened restored JointClearance feature states
+PASS Reopened restored JointClearance assembled and exploded links
+PASS Restored JointClearance survives save close reopen
+EDIT_START BearingDiameter 2.15 -> 2.25
+PASS Edit BearingDiameter single valid solids
+PASS Edit BearingDiameter feature states
+PASS Edit BearingDiameter assembled and exploded links
+PASS Meaningful geometry response to BearingDiameter
+PASS Restored BearingDiameter single valid solids
+PASS Restored BearingDiameter feature states
+PASS Restored BearingDiameter assembled and exploded links
+PASS Same edited document restores BearingDiameter
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/restored_BearingDiameter.FCStd
+PASS Reopened restored BearingDiameter single valid solids
+PASS Reopened restored BearingDiameter feature states
+PASS Reopened restored BearingDiameter assembled and exploded links
+PASS Restored BearingDiameter survives save close reopen
+EDIT_START Explode 1.0 -> 1.25
+PASS Edit Explode single valid solids
+PASS Edit Explode feature states
+PASS Edit Explode assembled and exploded links
+PASS Meaningful geometry response to Explode
+PASS Restored Explode single valid solids
+PASS Restored Explode feature states
+PASS Restored Explode assembled and exploded links
+PASS Same edited document restores Explode
+OPEN /workspace/scratch/76fa2c1604c0/validation_vaa/restored_Explode.FCStd
+PASS Reopened restored Explode single valid solids
+PASS Reopened restored Explode feature states
+PASS Reopened restored Explode assembled and exploded links
+PASS Restored Explode survives save close reopen
+PASS Delivered master remains byte-for-byte unchanged
+PASS Export manifest geometry remains unchanged during verification

@@ -1,0 +1,1 @@
+Accepted VGA R02 baseline. All native CAD, sources, assembly meshes and validation evidence here describe R02 only. The original R02 delivery remains separately available and unchanged. R03 evidence lives at the project root.

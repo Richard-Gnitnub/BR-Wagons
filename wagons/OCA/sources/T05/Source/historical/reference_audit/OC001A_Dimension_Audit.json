@@ -1,0 +1,146 @@
+{
+  "source": {
+    "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part03Dugdale01_Issue.pdf",
+    "document_title": "46 tonne G.L.W. OPEN WAGON",
+    "diagram": "OC001A",
+    "issue": 1,
+    "lot": 4014,
+    "physical_pdf_page": 17,
+    "zero_based_pdf_page": 16,
+    "kind": "BR wagon diagram / schematic; not a detailed manufacturing drawing",
+    "inspection": "Original PDF rendered and dimension labels visually inspected. Floor-height label independently enlarged at 400 dpi.",
+    "copyright_credit_on_source": "Original \u00a9 BRB Residuary Ltd; original diagrams courtesy of Chris Dugdale, 2016",
+    "local_reference_excerpt_files": [
+      "OC001A_Width_Dimensions.png",
+      "OC001A_Floor_Height_1298.png",
+      "OC001A_Side_Dimensions.png"
+    ]
+  },
+  "scale_denominator": 76.2,
+  "dimensions": [
+    {
+      "key": "overall_width",
+      "printed_label": "2570 OVERALL WIDTH",
+      "prototype_mm": 2570,
+      "model_mm": 33.727034120734906,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "between_doors",
+      "printed_label": "2435 BETWEEN DOORS",
+      "prototype_mm": 2435,
+      "model_mm": 31.95538057742782,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "between_stanchions",
+      "printed_label": "2339 BETWEEN STANCHIONS",
+      "prototype_mm": 2339,
+      "model_mm": 30.69553805774278,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "inside_body_length",
+      "printed_label": "10438 INSIDE BODY",
+      "prototype_mm": 10438,
+      "model_mm": 136.98162729658793,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "floor_height",
+      "printed_label": "1298 FLOOR HEIGHT",
+      "prototype_mm": 1298,
+      "model_mm": 17.034120734908136,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "overall_height",
+      "printed_label": "2203 OVERALL HEIGHT",
+      "prototype_mm": 2203,
+      "model_mm": 28.910761154855642,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "outer_door_aperture",
+      "printed_label": "3595 APERTURE",
+      "prototype_mm": 3595,
+      "model_mm": 47.17847769028871,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "middle_door_aperture",
+      "printed_label": "2718 APERTURE",
+      "prototype_mm": 2718,
+      "model_mm": 35.669291338582674,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "wheelbase",
+      "printed_label": "6320 WHEELBASE",
+      "prototype_mm": 6320,
+      "model_mm": 82.93963254593176,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "length_over_headstocks",
+      "printed_label": "10450 OVER HEADSTOCK",
+      "prototype_mm": 10450,
+      "model_mm": 137.13910761154855,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "buffer_centre_height",
+      "printed_label": "1060",
+      "prototype_mm": 1060,
+      "model_mm": 13.910761154855642,
+      "status": "explicit dimension visually verified"
+    },
+    {
+      "key": "buffer_centre_spacing",
+      "printed_label": "1714",
+      "prototype_mm": 1714,
+      "model_mm": 22.49343832020997,
+      "status": "explicit dimension visually verified"
+    }
+  ],
+  "correction": {
+    "parameter": "PrototypeFloorHeight",
+    "previous_mm": 1288,
+    "verified_mm": 1298,
+    "model_change_mm": 0.13123359580052493,
+    "reason": "Earlier transcription was wrong; the original dimension is 1298.",
+    "scope": "Correct the floor/body datum; retain accepted wheel, axle, bearing and cassette datums."
+  },
+  "derived_body_datums_mm": {
+    "maximum_outer_y": 16.863517060367453,
+    "inner_door_y": 15.97769028871391,
+    "inner_stanchion_y": 15.34776902887139,
+    "inner_end_x": 68.49081364829397,
+    "body_height_above_floor": 11.876640419947506,
+    "stanchion_centre_x": 19.57349081364829,
+    "intermediate_framing_allowance_from_aperture_remainder": 3.4776902887139105
+  },
+  "model_decisions": {
+    "body_width_interpretation": "2570 is the extreme overall envelope, not floor width or inner-door clearance.",
+    "door_skin_thickness_mm": 0.5,
+    "end_skin_thickness_mm": 0.6,
+    "floor_insert_thickness_mm": 0.6,
+    "floor_edge_clearance_per_edge_mm": 0.1,
+    "floor_stanchion_clearance_per_face_mm": 0.1,
+    "groove_pitch_mm": 3.0,
+    "groove_depth_mm": 0.12,
+    "groove_width_mm": 0.2,
+    "plank_orientation": "Transverse by default, following the supplied model; not verified as prototype practice. Editable angle.",
+    "floor_location": "Top at the corrected prototype floor datum; structural deck recessed by the insert thickness.",
+    "floor_retention": "Loose lift-out part; no underside ribs and no glue over fixing access.",
+    "solebar_width": "Accepted T04 geometry retained. No original solebar-spacing dimension has been verified.",
+    "stanchion_actual_width_mm": 1.5,
+    "stanchion_actual_width_basis": "Source-model-led thin post; not the entire interval between the adjacent aperture dimension extension lines."
+  },
+  "limitations": [
+    "Wall and groove thicknesses, assembly clearances and floor retention are manufacturing choices.",
+    "The 3.477690 mm aperture remainder is the allowance for intermediate framing and adjoining door edges, not a dimensioned post width. The actual 1.5 mm post follows the supplied model. The centres remain derived from the aperture layout.",
+    "A source model is not an original engineering drawing; its floor texture and wall thicknesses are not independent prototype evidence.",
+    "No physical, slicer or running test is claimed."
+  ]
+}

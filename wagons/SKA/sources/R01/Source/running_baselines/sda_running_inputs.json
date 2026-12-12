@@ -1,0 +1,88 @@
+{
+  "radii_mm": [
+    505,
+    572,
+    600,
+    900,
+    1200
+  ],
+  "station_step_mm": 0.5,
+  "refinement_step_mm": 0.25,
+  "minimum_screening_margin_mm": 0.5,
+  "coupling_scenarios": {
+    "nominal": {
+      "face_offset_delta_per_end_mm": 0.0,
+      "spa_family_extra_offset_mm": 0.0
+    },
+    "compressed": {
+      "face_offset_delta_per_end_mm": -0.25,
+      "spa_family_extra_offset_mm": 0.0
+    },
+    "short_SPA_ends": {
+      "face_offset_delta_per_end_mm": 0.0,
+      "spa_family_extra_offset_mm": -2.0
+    }
+  },
+  "vehicles": {
+    "SDA": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.48955380577428,
+      "body_half_width_mm": 17.69028871391076,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15.0,
+      "bogie_yaw_limit_deg": null,
+      "source": "SDA retains the native SPA axle, headstock, buffer and pivot datums. The SPA fixed outline is the conservative plan envelope for SDA, including its kept fixed ends and the inboard bolster/load assemblies. The manufactured coupling head reach and operating travel remain pending bench measurement."
+    },
+    "SPA": {
+      "support_span_mm": 82.9396325459,
+      "bogie_wheelbase_mm": null,
+      "body_half_length_mm": 69.48955380577428,
+      "body_half_width_mm": 17.69028871391076,
+      "buffer_face_x_mm": 75.3937007874,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 58.0,
+      "coupler_face_offset_mm": 3.25,
+      "coupler_yaw_limit_deg": 15.0,
+      "bogie_yaw_limit_deg": null,
+      "source": "BR_SPA_R01.FCStd Dims and fixed assembled detail envelope. The half-length includes the 0.92 mm external end stiffeners. The 2696 mm prototype outline is used as a conservative model half-width. BR SP020A Issue 3 sets the axle, headstock and buffer datums. The 3.25 mm pulling-face offset and \u00b115\u00b0 pivot range are release design settings. The selected purchased head and its mounting tolerances require physical measurement."
+    },
+    "BDA": {
+      "support_span_mm": 160,
+      "bogie_wheelbase_mm": 23.62204724409449,
+      "body_half_length_mm": 106.17,
+      "body_half_width_mm": 17.375380577427823,
+      "buffer_face_x_mm": 110.8241469816273,
+      "buffer_half_spacing_mm": 11.246719160104986,
+      "buffer_height_mm": 13.910761154855642,
+      "buffer_radius_mm": 2.9986876640419946,
+      "coupler_pivot_x_mm": 104.5,
+      "coupler_face_offset_mm": 7.585853018372703,
+      "coupler_yaw_limit_deg": 35.0,
+      "bogie_yaw_limit_deg": 12.0,
+      "source": "Exact BR BDA R01 released native and records. Native 104.50 mm swing pivot and 111.30 mm pocket mouth from wagon centre. The calculation uses the released 7.11 mm nominal No. 17 head reach beyond the mouth. The reopened native fixed rectangular envelope includes the coupling mast, drawhook and air hose. Yaw limits follow the released native sweep."
+    }
+  },
+  "evidence": {
+    "SPA": {
+      "native_master_sha256": "c8ccf385ea514bd70ee6b80444c250650df4e2b2186fd5860524b512d660f95d",
+      "BR_SPA_R01/source/running_inputs.json": "f98b9dc734c9f9ec8892496c484455585cb09ae1efa2daa86003ead90bdcb808",
+      "BR_SPA_R01/records/running_native_datums.json": "9afddaa966e722faec34f20e3e2032b2a457855d8d2527c6fc64698236863547"
+    },
+    "BDA": {
+      "archive_sha256": "bded19570099eaec49b3bb904bfb9ce5e9ad088431f9e9e4770bd743c77f251d",
+      "native_master_sha256": "6e4c6a419ee689b62e20d7fd31eeca04d205b7aa79e0874c131d50c48d042985",
+      "records/running_inputs.json": "9443a07d1b7d66857c104c354f960d9e62bf97883b06781140f90046d6d2c239",
+      "records/native-swing.json": "5b4c511161e1df1cbccd1d2726507d23442a45af3edce5b81a42ca01e9125a58",
+      "records/native-manifest.json": "01c5575a8c83e7ccce616ff82907054961b593d6668c06c2d9bd73f91a384e27",
+      "exact_native_readback": "Native file reopened without save. The maximum non-buffer fixed-plan extent is 106.17 mm from centre at the coupling mast and the fixed maximum half-width is 17.37538 mm at the handbrake levers."
+    }
+  }
+}

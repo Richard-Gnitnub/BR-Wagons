@@ -1,0 +1,218 @@
+Alias,Initial_value_or_expression,Evidence,Meaning
+FrameLength,137.13910761154855,BR OB001C,Published10450mm over outer headstock faces; nominal34ft3.75in is rounded.
+Wheelbase,82.93963254593176,BR OB001C,"Published6320mm axle-centre spacing, not exact20ft9in."
+DeckHeight,16.902887139107612,BR OB001C,Published floor top1288mm above rail.
+DeckThickness,1.25,MANUFACTURING,Resin floor web;0.40mm residual at0.85mm bolster recess before supported detailing.
+JointClearance,0.15,MANUFACTURING,"PER SIDE unless another parameter explicitly says radial,diametral or total."
+FrameTop,=DeckHeight-DeckThickness-JointClearance,DERIVED,Top of rigid FDM frame beneath detachable floor.
+FrameThickness,1.6,MANUFACTURING,Main concealed FDM plate before underside stiffening ribs.
+HeadstockThickness,1.2,MANUFACTURING,Resin beam web and mounting depth.
+WheelDiameter,12.0,BOUGHT NOMINAL,"AlanGibson4013 catalogue12mm. PrototypeBR952mm=12.4934mm; this is a deliberate hardware allowance, not measured sample."
+AxleHeight,=WheelDiameter/2,DERIVED,Model wheel axle height above rail. Body and buffer heights remain independently fixed.
+AxleDiameter,2.0,BOUGHT NOMINAL,AlanGibson published2mm steel axle.
+AxleLength,26.0,BOUGHT NOMINAL,26mm overall pinpoint axle; actual delivered points unmeasured.
+BufferHeight,13.779527559055117,BR OB001C,1050mm above rail independent of wheel diameter.
+BufferSpacing,22.49343832020997,BR OB001C,1714mm between centres.
+BufferProjection,6.824146981627297,BR OB001C,520mm headstock face to buffer-front datum.
+BufferHeadDiameter,5.997375328083989,BR OB001C,457mm self-contained buffer heads.
+WireDiameter,0.35,MANUFACTURING,Brass lifting handles; wire holes have separately defined diametral relief.
+InsideLength,=FrameLength-0.78740157480315 mm,BR OB001C / DERIVED,Published10390mm inside at10450mm headstocks; preserves60mm prototype difference when chassis length is edited.
+BetweenStanchions,29.973753280839894,BR OB001C,Published transverse clear space between stanchions.
+OverallHeight,34.33070866141732,BR OB001C,Rail to highest fixed end.
+BodyWidth,33.33333333333333,PHOTO / FAMILY INFERENCE,Width over door outer faces; +/-0.5mm at OO. Ashford diagram and Shildon photos support estimate; overall 35.092mm is separate.
+DoorHeight,11.55,PHOTO INFERENCE,Five horizontal planks; +/-0.6mm. Ends are higher.
+DoorThickness,0.75,MANUFACTURING,Solid resin door web; 0.65-0.95mm trial range.
+DoorPanelWidth,32.55,PHOTO / DIMENSION INFERENCE,"Four nominally equal panels within the published inside length. BR clear apertures are2405/2445mm, not panel widths; local sections inferred."
+StanchionWidth,1.5,PHOTO INFERENCE,Intermediate post width along vehicle.
+StanchionDepth,1.5,PHOTO INFERENCE,Transverse outside section; inner face follows between-stanchion datum.
+DoorPitch,=DoorPanelWidth+StanchionWidth+2*JointClearance,DERIVED,Equal door centres; fixed topology of four per side.
+PlankGap,0.075,MANUFACTURING,"Shallow joint groove width, TOTAL; no deep grain."
+PlankGrooveDepth,0.075,MANUFACTURING,Surface recess only; does not separate planks structurally.
+StrapWidth,0.42,PHOTO / MANUFACTURING,Supported metal strap relief; exact section not measured.
+StrapRelief,0.16,MANUFACTURING,Raised from door surface; coupon required.
+EndThickness,0.75,MANUFACTURING,Native end panel thickness; 0.65-1.0mm trial range.
+EndCornerRadius,1.25,PHOTO INFERENCE,"Analytic circular upper corner radius, +/-0.35mm."
+EndFrameRelief,0.65,PHOTO INFERENCE,External framing depth; +/-0.25mm.
+EndPosition,=InsideLength/2+EndThickness,DERIVED / MANUFACTURING,Inner panel faces preserve the published inside length. Thickened resin panels place outer faces0.3563mm beyond headstocks; framing projects a further0.65mm.
+EndHeight,=OverallHeight-DeckHeight,DERIVED,Top above deck; total published height held fixed.
+EndPostY,8.0,PHOTO INFERENCE,"Two main vertical end ribs, each side of centre."
+EndTabWidth,3.0,MANUFACTURING,Two positive locating tabs per end.
+EndTabDepth,1.5,MANUFACTURING,Longitudinal locating tongue depth.
+EndTabHeight,2.8,MANUFACTURING,Insertion depth below deck; dry fit before glue.
+EndTabY,8.0,MANUFACTURING,"End tongue centres +/-8mm transversely, inboard of the buffer mounting pegs."
+FloorLength,=InsideLength-2*JointClearance,DERIVED,Removable resin deck has0.15mm end clearance PER SIDE from the published end inner planes.
+FloorWidth,31.286089238845143,PHOTO / FAMILY INFERENCE,Ashford clear-body dimension supports Shildon deck estimate; not a published C floor width.
+FloorPlankPitch,2.15,PHOTO / FAMILY INFERENCE,Transverse floor timbers. Fixed 62-joint topology; material and exact pitch unverified for110678.
+FloorJointDepth,0.06,MANUFACTURING,Shallow visible floor joints.
+BolsterPitch,19.0,FAMILY INFERENCE,"Six transverse turnover timbers at +/-0.5,1.5,2.5 pitch; exact stations unmeasured."
+BolsterWidth,2.3,FAMILY INFERENCE,Longitudinal timber breadth when stowed; provisional.
+BolsterThickness,0.85,MANUFACTURING / INFERENCE,Flat timber thickness; whole recess retains a structural base.
+BolsterLength,=FloorWidth-1.7 mm,DERIVED,"Six separate transverse timbers, with0.85mm end space per side for pivots and door-tongue clearance."
+BolsterLift,0.0,CONFIGURATION,0mm stowed. Vertical removal-study offset only; a deployed turnover state is not established by this parameter.
+StanchionExtension,0.0,CONFIGURATION,0mm lowered; up to EndHeight-DoorHeight-0.8mm raised. Wire loop adds0.8mm.
+InnerStanchionWidth,0.64,MANUFACTURING,"Solid replaceable inner post, not a working miniature telescopic tube."
+StanchionCapWidth,2.05,MANUFACTURING,Widened loop seat leaves0.30mm material beyond each0.45mm wire hole at1.00mm leg spacing; prototype section unmeasured.
+StanchionCapDepth,1.05,MANUFACTURING,Loop seat depth leaves0.30mm material beside the0.45mm wire holes; handling coupon required.
+PostFootHeight,2.3,MANUFACTURING,Static outer post tongue depth below deck.
+PostFootDepth,0.9,MANUFACTURING,Concealed foot narrows inward to clear visible solebar web.
+PostFitClearance,0.15,MANUFACTURING,PER SIDE clearance in frame/floor sockets.
+BangerDrop,7.8,PHOTO INFERENCE,Length below solebar top; +/-0.6mm.
+SolebarTop,=DeckHeight-.65 mm,PHOTO INFERENCE,External channel datum independent of thickened resin floor and hidden FDM plate.
+SolebarDepth,2.9,PHOTO INFERENCE,Open channel depth; +/-0.3mm.
+SolebarWeb,0.55,MANUFACTURING,Visible resin web.
+SolebarFlange,0.3,MANUFACTURING,"Supported resin flange, not prototype sheet thickness."
+SolebarInset,1.4,MANUFACTURING,Inboard channel reach from body face.
+FrameWidth,=BodyWidth-2*SolebarInset,DERIVED,Rigid concealed FDM frame width.
+BallastLength,50.0,MANUFACTURING,Accessible concealed flat ballast recess length.
+BallastWidth,18.0,MANUFACTURING,Recess transverse width.
+BallastDepth,0.65,MANUFACTURING,Recess depth; secure a measured steel/brass strip before deck installation.
+DeckFixX,29.0,MANUFACTURING,Four removable deck-to-frame M1.6 mounting axes +/-X.
+DeckFixY,8.0,MANUFACTURING,Four removable deck mounting axes +/-Y.
+DeckScrewClearance,1.8,MANUFACTURING,DIAMETER through-hole for M1.6; actual hardware unmeasured.
+DeckPilot,1.25,MANUFACTURING,DIAMETER pilot in resin bosses; hand tap after coupon.
+WireHoleDiameter,=WireDiameter+0.10 mm,MANUFACTURING,0.10mm DIAMETRAL clearance over nominal wire.
+DoorHingeDiameter,0.8,MANUFACTURING,Supported fixed hinge knuckle; no working hinge claim.
+Explode,1,PRESENTATION,Dimensionless explosion spacing multiplier.
+Door1HingeLeft,0.12,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1HingeRight,0.87,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1StopLeft,0.07,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door1StopRight,0.93,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2HingeLeft,0.19,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2HingeRight,0.87,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2StopLeft,0.23,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door2StopRight,0.92,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3HingeLeft,0.12,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3HingeRight,0.81,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3StopLeft,0.09,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door3StopRight,0.77,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4HingeLeft,0.12,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4HingeRight,0.88,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4StopLeft,0.07,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+Door4StopRight,0.93,110678 PHOTO TRACE,"Fraction from left edge, photographed Side L; +/-0.03. Side R uses explicit structural inference, not photographic evidence."
+AirPipeDiameter,0.55,MANUFACTURING,Nominal brass wire or flexible hose; measured fit remains open.
+AirMainY,=-3 mm,INFERRED ROUTE,"Independent underfloor air-main route, not a recovered BR pipe plan."
+AirMainZ,=FrameTop-FrameThickness-.8 mm,DERIVED,Concealed wire height; clearance bores in structural crossmembers.
+AirPortY,=-5 mm,INFERRED ROUTE,Both end air ports on the same longitudinal main; exact dated hose positions unresolved.
+AirPortZ,=BufferHeight-.9 mm,INFERRED ROUTE,Hose root below buffer centreline.
+LiftingLoopWidth,1.0,PHOTO / MANUFACTURING,Wire leg-centre spacing; outer width includes wire diameter.
+LiftingLoopRise,0.875,PHOTO / MANUFACTURING,Centreline height from wire leg bottoms to crossbar.
+EndHandholdY,12.8,PHOTO INFERENCE,Pair of end handholds; later Shildon geometry supports this representation.
+EndHandholdHeight,3.0,PHOTO INFERENCE,Between wire leg centres.
+LampAY,=-11.2 mm,INFERRED DETAIL,"End A lamp-bracket transverse location, independently editable."
+LampBY,11.2,INFERRED DETAIL,End B independent lamp-bracket location; no claim of photographed reverse condition.
+RaisedPostExtension,4.0,CONFIGURATION,"Additional vertical extension in RaisedStanchions only; static pose, physical locking NOT RUN."
+LoadingDoorAngle,95 deg,CONFIGURATION,StaticLoading door L2 outward rotation about its hinge line. Display study; support jig and physical attachment NOT RUN.
+ExtendedEndHeight,=OverallHeight+5.4 mm,PHOTOGRAPHIC INFERENCE,Converted top above rail. Trace rise5.40mm; uncertainty about +/-1.5mm in OO. NOT a BR drawing dimension.
+ExtensionWidth,28.0,PHOTOGRAPHIC INFERENCE,"Width of the narrower flat top, inferred from rectified110535 end; about +/-1.5mm. Body face and overall fittings width kept distinct."
+ExtensionThickness,0.75,MANUFACTURING,Resin panel web; provisional0.65-1.0mm trial. Prototype plate gauge unknown.
+ExtensionInnerRibY,7.3,PHOTOGRAPHIC INFERENCE,Symmetric upper inner channel centres; photograph allows about +/-0.7mm. Original ribs remain at donor stations.
+ExtensionOuterRibY,12.9,PHOTOGRAPHIC INFERENCE,"Upper outer channel centres, inferred; not later PNA framing."
+ExtensionInnerOverlap,1.4,PHOTOGRAPHIC INFERENCE,Upper inner reinforcement overlap below old top; provisional.
+ExtensionOuterOverlap,3.7,PHOTOGRAPHIC INFERENCE,Outer reinforcement extends farther below old top; provisional.
+ExtensionRibWidth,1.3,MANUFACTURING / INFERENCE,Supported channel cap width. Exact steel section unknown.
+ExtensionRibDepth,1.2,MANUFACTURING / INFERENCE,Outer face from original end plate face; overlap clears old rib fasteners.
+ExtensionJointGap,0.1,MANUFACTURING,TOTAL vertical seam between separate original end and extension.
+ExtensionJointClearance,0.15,MANUFACTURING,RADIAL clearance around extension peg; socket DIA=peg+2*clearance. Cure trial required.
+ExtensionSpigotDiameter,0.8,MANUFACTURING,"Two vertical positive-location pegs per extension, concealed on inner face."
+ExtensionSpigotLength,1.5,MANUFACTURING,Insertion below original top plane; joint gap is additional.
+ExtensionSocketExtraDepth,0.3,MANUFACTURING,"TOTAL axial clearance below seated peg, not per-side."
+AnchorWireDiameter,0.25,MANUFACTURING,"Brass wire, independent removable references. Prototype loop gauge unmeasured."
+AnchorLoopSpacing,1.75,PROVISIONAL LAYOUT,Leg centre spacing; outside width2.0mm with nominal0.25mm wire.
+AnchorLoopRise,0.35,PROVISIONAL LAYOUT,Crown centre above floor; outer height adds wire radius.
+AnchorInsertion,0.45,MANUFACTURING,Leg insertion below floor; drill clearance0.10mm DIAMETRAL.
+AnchorLoopY,13.6,PROVISIONAL LAYOUT,Four pairs at door centre stations. OB001E gives no count or positions; independently replaceable interpretation.
+LoadPackLength,15.75,PROVISIONAL LOAD,"Longitudinal pack module. Approximate traffic lead1200mm, NOT established110535 pack size."
+LoadPackWidth,14.2,PROVISIONAL LOAD,Half-width pack chosen to clear original stanchions. Do not assert two1200mm packs fit between2284mm posts.
+LoadPackHeight,11.05,PHOTOGRAPHIC INFERENCE,One of two notional courses; total load follows visible silhouette. Block orientation and hidden layers unresolved.
+LoadPackGap,0.2,MANUFACTURING / INFERENCE,TOTAL gap represented at pack joints.
+LoadBankLength,=3*LoadPackLength+2*LoadPackGap,DERIVED,Three longitudinal pack stations in each bank; count is provisional.
+LoadBankWidth,=2*LoadPackWidth+LoadPackGap,DERIVED,Two notional transverse pack stations; provisional.
+LoadBankCentreX,40.0,PHOTOGRAPHIC INFERENCE,Bank centres +/-40mm. Two elevated groups and central lower gap visible; hidden packing inferred.
+LoadShell,0.8,MANUFACTURING,"Open underside shell, no sealed resin cavity. Cured strength NOT RUN."
+LoadBaseLift,0.8,MANUFACTURING,"Open underside shell starts above floor; four feet transfer load to deck, not doors."
+LoadPinDiameter,1.2,MANUFACTURING,Four removable locating pins per bank.
+LoadLocationClearance,0.15,MANUFACTURING,RADIAL allowance; deck socket diameter=pin+2*clearance.
+LoadPinInsertion,0.6,MANUFACTURING,Vertical insertion below floor; total bottom clearance0.10mm.
+LoadFootX,20.0,MANUFACTURING,"Four feet at bank localX+/-20mm, Y+/-8mm. Clear stowed bolster stations."
+LoadFootY,8.0,MANUFACTURING,Transverse support/locating position.
+LoadFootSize,2.4,MANUFACTURING,"Square feet supporting shell on deck, independent of fragile side fittings."
+LoadJointWidth,0.075,MANUFACTURING,"Shallow scored block seams, TOTAL width. No deep artificial texture."
+LoadJointDepth,0.075,MANUFACTURING,"Scoring only, leaves continuous0.725mm nominal shell."
+LoadBandHeight,0.7,APPEARANCE,Pale top treatment in render; material/wrapping identity unresolved.
+BearingMouthSpacing,22.4,PROVISIONAL hardware,Total separation of inward-facing bearing flange mouths; adjust after measuring cups.
+BearingBodyDiameter,2.0,SUPPLIER nominal,ScaleLink WPY54 body diameter.
+BearingBodyDepth,2.25,SUPPLIER nominal,"WPY54 body depth, excluding nominal flange."
+BearingFlangeDiameter,3.15,SUPPLIER nominal,WPY54 flange diameter.
+BearingFlangeDepth,0.25,SUPPLIER nominal,WPY54 flange depth.
+BearingBoreAllowance,0.05,PROVISIONAL fit,DIAMETRAL clearance added to nominal bearing body.
+BearingFlangeAllowance,0.1,PROVISIONAL fit,DIAMETRAL clearance at flange recess.
+BearingBlindWall,0.65,DESIGN,Material beyond bearing body in removable carrier.
+BearingFlangeDepthClearance,0.05,PROVISIONAL fit,TOTAL extra depth at flange counterbore.
+BearingAxialFloat,0.15,PROVISIONAL hardware,TOTAL axle-tip end float used only for reference-cone envelope.
+CarrierFixOffsetX,3.3,DESIGN,Mount axis offset from each axle in positive X.
+CarrierFixY,12.8,DESIGN,Absolute transverse position of carrier mount axes.
+CarrierPilotDiameter,1.35,PROVISIONAL fit,M1.6 pilot in FDM; test screw retention in chosen material.
+MountClearanceDiameter,1.8,PROVISIONAL fit,"M1.6 clearance bore,0.20mm diametral over nominal screw."
+CarrierBaseHeight,4.2,DESIGN,Bearing block height centred on axle.
+CarrierBlockLength,4.8,DESIGN,Bearing block X length.
+CarrierTowerWidth,3.2,DESIGN,Mount tower transverse width.
+CarrierTowerLength,3.4,DESIGN,Mount tower X length.
+SpringOuterY,14.58,PHOTO INFERENCE,Inward Y face of visible positive-side spring/axlebox module.
+SpringWidth,2.0,PHOTO / CLEARANCE INFERENCE,"Spring pack transverse width, kept inboard of the documented door bangers."
+SpringSpan,18.0,PHOTO INFERENCE,Full top-leaf span; four graduated leaves modelled.
+SpringRise,1.55,PHOTO INFERENCE,Top-leaf rise at ends; analytic circular approximation to parabolic leaf.
+SpringBaseZ,9.7,PHOTO INFERENCE,Bottom of lowest leaf above rail; clear of independently positioned solebar.
+SpringLeafThickness,0.4,MANUFACTURING adjustment,"Four separated leaves, resin static representation."
+SpringLeafPitch,0.46,MANUFACTURING adjustment,Vertical pitch;0.06mm nominal visual relief between leaves.
+SpringLeafShortening,2.0,PHOTO INFERENCE,Reduction in full span for each lower leaf.
+AxleboxLength,3.7,PHOTO INFERENCE,External cosmetic axlebox X length.
+AxleboxHeight,3.6,PHOTO INFERENCE,External cosmetic axlebox height.
+AxleboxDepth,2.4,PHOTO INFERENCE,External cosmetic axlebox transverse depth.
+AxleboxCapDiameter,2.25,PHOTO INFERENCE,Circular roller-bearing cover.
+AxleboxCapRelief,0.32,MANUFACTURING adjustment,Cover protrusion above axlebox face.
+WheelBackToBack,14.4,PROVISIONAL hardware,Gibson OO sample must be measured;14.4 envelope from Dapol is not a Gibson guarantee.
+WheelTreadWidth,2.2,PROVISIONAL hardware,Unverified bought wheel width; clearance envelope only.
+WheelFlangeDepth,0.6,PROVISIONAL hardware,"RADIAL flange depth envelope, not measured."
+WheelFlangeThickness,0.45,PROVISIONAL hardware,"Axial flange thickness envelope, not measured."
+WheelDiscDiameter,7.2,PHOTO INFERENCE,Cosmetic wheel-mounted brake-disc reference envelope.
+WheelDiscThickness,0.25,PROVISIONAL hardware,Disc relief; not an assertion of Gibson4013 actual geometry.
+BrakeCaliperOutboardY,9.95,PHOTO INFERENCE,Calipers are clear of nominal wheel-face envelope.
+BrakeCrossbeamOffsetX,7.2,DESIGN clearance,Offset keeps brake bridge clear of wheel envelope.
+ReservoirX,=-10 mm,UNVERIFIED layout,Independently positioned air reservoir; no mirrored counterpart.
+ReservoirY,5.0,UNVERIFIED layout,Reservoir transverse centre.
+ReservoirZ,11.6,UNVERIFIED layout,Reservoir centre height.
+ReservoirLength,10.0,PHOTO INFERENCE,Reservoir cylindrical length.
+ReservoirDiameter,3.6,PHOTO INFERENCE,Reservoir external diameter.
+CylinderX,12.0,UNVERIFIED layout,Brake cylinder centre X; independent of reservoir.
+CylinderY,=-4 mm,UNVERIFIED layout,Brake cylinder centre Y.
+CylinderZ,11.5,UNVERIFIED layout,Brake cylinder centre Z.
+CylinderLength,6.0,PHOTO INFERENCE,Brake cylinder body length.
+CylinderDiameter,2.7,PHOTO INFERENCE,Brake cylinder external diameter.
+DistributorX,=-1 mm,UNVERIFIED layout,Distributor position independently defined.
+DistributorY,=-6 mm,UNVERIFIED layout,Distributor position independently defined.
+DistributorZ,10.9,UNVERIFIED layout,Distributor lower face.
+HandbrakeAPivotX,1.2,UNVERIFIED layout,"Side A lever pivot, independently parameterised and clear of the adjacent banger."
+HandbrakeALength,30.0,PHOTO INFERENCE,Side A long lever length; no claim of exact linkage footprint.
+HandbrakeAZ,7.85,PHOTO / CLEARANCE INFERENCE,Side A lever pivot height; clears the adjacent lower banger foot.
+HandbrakeBPivotX,=-5 mm,UNVERIFIED layout,Side B independent lever pivot.
+HandbrakeBLength,27.0,PHOTO INFERENCE,Side B lever extends in negative X; not copied by mirroring A.
+HandbrakeBZ,9.0,PHOTO INFERENCE,Side B independent pivot height.
+HandbrakeFaceY,17.05,DESIGN clearance,Absolute lever mid-plane; lies within overall2674mm width.
+HandbrakeThickness,0.45,MANUFACTURING adjustment,Resin lever transverse thickness.
+HandbrakeSlope,4 deg,PHOTO INFERENCE,Long lever drop angle towards handle.
+BufferPegDiameter,1.8,DESIGN,Mounting peg diameter; headstock mating hole2.10mm gives0.15mm radial clearance.
+BufferPegLength,1.3,DESIGN,Peg engagement inward from headstock outer face.
+BufferCapRise,0.25,MANUFACTURING adjustment,Analytic spherical convex cap rise; not increased mesh faceting.
+BufferFaceBaseThickness,0.4,MANUFACTURING adjustment,Backing disc under convex buffer face.
+NEMPivotSetback,10.0,DESIGN,Pivot X setback from headstock plane.
+NEMPocketFrontSetback,0.7,DESIGN,Pocket front X setback from headstock; buffer plane is6.824mm further out.
+NEMApertureWidth,3.2,NEM362 nominal,Width before process correction; normative range3.1–3.2mm.
+NEMApertureHeight,1.75,NEM362 nominal,Height before process correction; normative range1.70–1.75mm.
+NEMApertureRoofZ,8.5,NEM362 datum,Rail top to TOP of pocket opening; not its centre.
+NEMPocketLength,7.1,NEM362 nominal,"Pocket insertion length, normative range7.0–7.1mm."
+NEMWall,0.55,MANUFACTURING adjustment,Resin housing wall; coupon required.
+NEMPivotPlate,1.2,DESIGN,Swing plate thickness.
+NEMPivotGap,0.15,PROVISIONAL fit,TOTAL vertical gap below fixed spacer and above swing plate.
+NEMPivotRadius,2.25,DESIGN,Swing plate radius atM1.6 pivot.
+NEMSpacerDiameter,4.2,DESIGN,Fixed round FDM spacer diameter;0.10mm radial clearance from pocket rear at all yaw angles.
+CouplerPullingFaceReach,11.68,KADEE20 published,Pocket-front/shoulder to pulling face; actual hardware envelope still requires checking.

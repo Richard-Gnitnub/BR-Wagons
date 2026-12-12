@@ -1,0 +1,14 @@
+Component,VBB_source,Decision,Reason_and_limits,Evidence_file
+Native authoring helper,native.py,UNCHANGED METHOD,"Same helper bytes retained from VBB R02; native primitives, expressions, sketches and linked presentations.",input_preservation_hashes.json
+Body helper methods,BodyBuilder / fixing_field / side_profile,REUSED METHOD,Extracted native expression/sketch construction helpers; VDA prototype body geometry is new.,source/body_native.py
+Body and roof,VBB shell/roof,NEW VDA PARTS,"New six-leaf doors, four operating wells, external framing and traced roof section.",source_record.json
+Hydraulic buffers,Four VBB hydraulic buffers,UNCHANGED LOCAL GEOMETRY,Local solid comparison passes after removing assembly datums. VDA height/spacing/headstock placement differ.,component_reuse_geometry.json
+Bearing coupon,VBB three-seat coupon,UNCHANGED GEOMETRY,"Same native solid and coordinates; bore 2.05/2.15/2.25 mm, flange seat retained.",component_reuse_geometry.json
+Body-floor fastening,"M1.6 centres X +/-54, Y +/-12.6",UNCHANGED INTERFACE,"Four fixing centres, clearance/head sizes and captive-nut method retained; actual hardware trial outstanding.",component_reuse_geometry.json
+Bearing blocks,Removable pinpoint holders,VDA VARIANT,Cup/flange/pilot interface retained; 24.5 mm axle moves carriers inward 0.75 mm each and 11.5 mm wheels lower axle axis 0.5 mm versus VBB.,component_reuse_geometry.json
+Floor,Removable FDM floor,VDA VARIANT,"VDA frame length, floor height, width, bearing positions and air-only seats.",build_manifest.json
+Solebars and suspension,VBB chassis details,NEW VDA PARTS,"Deep centre sills, long-link hangers and roller axleboxes follow VDA sources; hidden tab and hanger relief clears the retained body-screw heads.",source_record.json
+Headstocks,VBB end-beam interface method,VDA VARIANT,"VDA centres/height, recessed face with continuing end-post lands, air-only hole and retained buffer seats/coupling pilot.",build_manifest.json
+Brake equipment,VBB tread brake assembly,NOT REUSED,VDA wheel-face air-disc packs with upper installation slots; separate handed levers and inferred actuators.,source_record.json
+Coupling pilot,1.2 x 2.2 mm rectangular seat,UNCHANGED TRIAL INTERFACE,Bought screw coupling required; no NEM pocket or operational fit certified.,component_reuse_geometry.json
+Pipework,VBB air and vacuum method,VDA AIR-ONLY VARIANT,"Wire/flexible hose references retained as method; VDA has no vacuum pipe, exact air route inferred.",build_manifest.json

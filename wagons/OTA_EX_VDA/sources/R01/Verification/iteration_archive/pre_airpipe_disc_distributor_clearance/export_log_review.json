@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "log": "verification/export_pipeline.log",
+  "coverage": "Entire log searched for warning/error/fail/exception/traceback/corrupt; all matching lines inspected.",
+  "matching_lines": [
+    "[1795679671.905327] [1232f9509597:5    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted"
+  ],
+  "assessment": "One UCX VFS socket creation diagnostic appears at runtime startup, before the first export. The process continued and exited 0; every geometry/export readback passed. No native, STEP, STL or 3MF geometry warning was found.",
+  "resolution": "No geometry or mesh was altered to suppress the diagnostic. Environment socket creation remains unavailable; no permission or runtime setting was changed. The successful export/readback is the bounded evidence that this diagnostic did not prevent this task.",
+  "socket_service_check": "NOT RUN; outside the model verification scope"
+}

@@ -1,0 +1,28 @@
+OTA EX-VDA R01 — ACTUAL EXPORT READBACK SUMMARY
+
+Overall: PASS. Native master and build manifest preserved: PASS.
+FreeCAD 1.0.0; OpenCascade 7.8.1.
+
+65 individually separated print STL files: PASS.
+65 assembled-coordinate printed-part meshes: PASS.
+93 hardware/representative timber reference meshes: PASS for geometry only, DO NOT PRINT.
+67 STEP files: 65 individual printed parts/coupons/options, one 56-solid empty vehicle assembly, one separate hardware-reference assembly. All reopened with Part.read; all millimetre declarations, solid validity, counts, bounds and volumes passed.
+6 geometry-only 3MF files: five resin layouts and one FDM layout. Every ZIP/XML inspection and stock FreeCAD Mesh readback passed.
+
+Print STL facets: 461,020.
+Maximum print STL/native volume difference: 0.089715% (Hydraulic_Buffer_AR), required below 0.5%.
+Maximum print STL/native bounding-coordinate difference: 0.003714367 mm (Structural_Floor), required below 0.02 mm.
+Maximum STEP bounding-coordinate difference: 8.00071120466 e-12 mm.
+
+Resin settings: 0.005 mm absolute,2 degrees converted to radians, Relative=False.
+FDM settings: 0.01 mm absolute,5 degrees converted to radians, Relative=False.
+Requested deflections are meshing targets, not measured global surface-error bounds.
+
+Resin layouts:200 x 125 x 235 mm envelope,10 mm per bed edge and 20 mm TOTAL between part bounds, allowing 10 mm PER SIDE for subsequent support planning. A 6 mm height allowance is reserved, but no support geometry is present. FDM:256 x 256 x 256 mm,5 mm bed edges and 5 mm TOTAL part gaps. Transformed bounds, non-overlap, object/facet counts and volumes passed.
+
+The 3MF layouts contain geometry only. Supports, exposure/material/layer settings, slicer preparation and all physical printing/fit/running trials are NOT RUN. A global mesh self-intersection search was NOT RUN; native validity, closedness, component count, edge manifoldness, winding, corrupted facets, volumes and bounds were checked. No mesh repair was applied.
+
+The startup log contains one UCX VFS socket-permission diagnostic. It did not stop execution; all geometry checks passed. The warning was retained and its bounded impact recorded in export_log_review.json. No system permission was changed.
+
+Native SHA-256: 3ffca10458a4fdf0a8fa1523ddd87a1a29c9270bbc218be010b0da6200664874
+Build manifest SHA-256: 940310ebe5d54333471bd77088fd4e38c4b7e26152296e916059d67b7f7b4acd

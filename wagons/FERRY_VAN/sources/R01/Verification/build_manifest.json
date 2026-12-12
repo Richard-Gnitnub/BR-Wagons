@@ -1,0 +1,1429 @@
+{
+  "project": "BR Ferry Van R01",
+  "prototype": "B787148 VJX 1986-06-28",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "parts": [
+    {
+      "id": "01_BodyShell",
+      "process": "resin",
+      "description": "open shell, end framing, vents, runners and nut feet",
+      "explode": [
+        0,
+        0,
+        23
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "BodyShell",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 10510.704435919504,
+      "bbox": [
+        -84.44202099737532,
+        -16.91,
+        16.31233595800525,
+        84.49202099737532,
+        16.91,
+        48.68503937007874
+      ]
+    },
+    {
+      "id": "02_Roof",
+      "process": "resin",
+      "description": "analytic shell with locating lips and magnet recesses",
+      "explode": [
+        0,
+        0,
+        50
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "Roof",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5063.461911059764,
+      "bbox": [
+        -84.33202109737533,
+        -16.200000000000017,
+        43.48503937007874,
+        84.33202109737532,
+        16.200000000000017,
+        49.72503937007874
+      ]
+    },
+    {
+      "id": "03_Door_L",
+      "process": "resin",
+      "description": "closed leaf and latch; formed-wire handles separate",
+      "explode": [
+        0,
+        -22,
+        16
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "DoorLeafL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1029.1451576444474,
+      "bbox": [
+        -28.151312335958004,
+        -17.469999999999995,
+        16.26233595800525,
+        28.151312335958004,
+        -15.25,
+        43.75839895013123
+      ]
+    },
+    {
+      "id": "03_Door_R",
+      "process": "resin",
+      "description": "closed leaf and latch; formed-wire handles separate",
+      "explode": [
+        0,
+        22,
+        16
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "DoorLeafR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1029.1128576444453,
+      "bbox": [
+        -28.151312335958004,
+        15.25,
+        16.26233595800525,
+        28.151312335958004,
+        17.469999999999995,
+        43.75839895013123
+      ]
+    },
+    {
+      "id": "14_Bearing_AL",
+      "process": "fdm",
+      "description": "removable blind brass-bearing carrier",
+      "explode": [
+        -8,
+        -17,
+        -12
+      ],
+      "provenance": "new",
+      "basis": "New geometry; VBB/VBA independent bearing-block and screw-access method. Seats are provisional.",
+      "coupon": false,
+      "object_name": "BearingCarrierAL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 149.57534985979126,
+      "bbox": [
+        -54.743438320209975,
+        -14.45,
+        4.3,
+        -47.493438320209975,
+        -11.0,
+        14.712335958005252
+      ]
+    },
+    {
+      "id": "14_Bearing_AR",
+      "process": "fdm",
+      "description": "removable blind brass-bearing carrier",
+      "explode": [
+        -8,
+        17,
+        -12
+      ],
+      "provenance": "new",
+      "basis": "New geometry; VBB/VBA independent bearing-block and screw-access method. Seats are provisional.",
+      "coupon": false,
+      "object_name": "BearingCarrierAR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 149.57534985979126,
+      "bbox": [
+        -54.743438320209975,
+        11.0,
+        4.3,
+        -47.493438320209975,
+        14.45,
+        14.712335958005252
+      ]
+    },
+    {
+      "id": "14_Bearing_BL",
+      "process": "fdm",
+      "description": "removable blind brass-bearing carrier",
+      "explode": [
+        8,
+        -17,
+        -12
+      ],
+      "provenance": "new",
+      "basis": "New geometry; VBB/VBA independent bearing-block and screw-access method. Seats are provisional.",
+      "coupon": false,
+      "object_name": "BearingCarrierBL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 149.57534985979126,
+      "bbox": [
+        50.243438320209975,
+        -14.45,
+        4.3,
+        57.493438320209975,
+        -11.0,
+        14.712335958005252
+      ]
+    },
+    {
+      "id": "14_Bearing_BR",
+      "process": "fdm",
+      "description": "removable blind brass-bearing carrier",
+      "explode": [
+        8,
+        17,
+        -12
+      ],
+      "provenance": "new",
+      "basis": "New geometry; VBB/VBA independent bearing-block and screw-access method. Seats are provisional.",
+      "coupon": false,
+      "object_name": "BearingCarrierBR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 149.57534985979126,
+      "bbox": [
+        50.243438320209975,
+        11.0,
+        4.3,
+        57.493438320209975,
+        14.45,
+        14.712335958005252
+      ]
+    },
+    {
+      "id": "05_StructuralFloor",
+      "process": "fdm",
+      "description": "long floor with crossmembers and ballast pocket",
+      "explode": [
+        0,
+        0,
+        -20
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "StructuralFloor",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 8829.583023699926,
+      "bbox": [
+        -82.48202099737532,
+        -15.6,
+        12.36233595800525,
+        82.48202099737532,
+        15.6,
+        19.29233595800525
+      ]
+    },
+    {
+      "id": "06_Solebar_L",
+      "process": "resin",
+      "description": "straight channel, deep truss, ferry eyes and relieved suspension seats",
+      "explode": [
+        0,
+        -20,
+        -8
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "LongSolebarL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 266.47602131395064,
+      "bbox": [
+        -82.48202099737532,
+        -15.850000099999999,
+        6.275,
+        82.48202099737532,
+        -13.979999999999976,
+        14.71233595800525
+      ]
+    },
+    {
+      "id": "06_Solebar_R",
+      "process": "resin",
+      "description": "straight channel, deep truss, ferry eyes and relieved suspension seats",
+      "explode": [
+        0,
+        20,
+        -8
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "LongSolebarR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 266.47602131394444,
+      "bbox": [
+        -82.48202099737532,
+        13.98,
+        6.275,
+        82.48202099737532,
+        15.850000099999999,
+        14.71233595800525
+      ]
+    },
+    {
+      "id": "08_Headstock_A",
+      "process": "resin",
+      "description": "buffer beam with open screw-coupling slot",
+      "explode": [
+        -14,
+        0,
+        -9
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "HeadstockA",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 147.72732808398962,
+      "bbox": [
+        -84.73202099737533,
+        -15.9,
+        9.0,
+        -82.13202099737534,
+        15.9,
+        15.453280839895013
+      ]
+    },
+    {
+      "id": "24_Buffer_AL",
+      "process": "resin",
+      "description": "self-contained body and analytic oval head",
+      "explode": [
+        -25,
+        -6,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "SelfContainedBufferAL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.084791026845245,
+      "bbox": [
+        -91.96850393700787,
+        -15.41994760656168,
+        11.41732273430175,
+        -83.83202099737532,
+        -7.414698062729657,
+        16.08923894514558
+      ]
+    },
+    {
+      "id": "24_Buffer_AR",
+      "process": "resin",
+      "description": "self-contained body and analytic oval head",
+      "explode": [
+        -25,
+        6,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "SelfContainedBufferAR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.08479102684366,
+      "bbox": [
+        -91.96850393700787,
+        7.4146980627296575,
+        11.41732273430175,
+        -83.83202099737532,
+        15.419947606561681,
+        16.08923894514558
+      ]
+    },
+    {
+      "id": "08_Headstock_B",
+      "process": "resin",
+      "description": "buffer beam with open screw-coupling slot",
+      "explode": [
+        14,
+        0,
+        -9
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "HeadstockB",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 147.77232808398898,
+      "bbox": [
+        82.63202099737532,
+        -15.9,
+        9.0,
+        85.33202099737531,
+        15.9,
+        15.453280839895013
+      ]
+    },
+    {
+      "id": "24_Buffer_BL",
+      "process": "resin",
+      "description": "self-contained body and analytic oval head",
+      "explode": [
+        25,
+        -6,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "SelfContainedBufferBL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.08492570399089,
+      "bbox": [
+        83.83202099737532,
+        -15.41994760656168,
+        11.41732273464567,
+        91.96850393700787,
+        -7.4146980627296575,
+        16.089238945144363
+      ]
+    },
+    {
+      "id": "24_Buffer_BR",
+      "process": "resin",
+      "description": "self-contained body and analytic oval head",
+      "explode": [
+        25,
+        6,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "SelfContainedBufferBR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.084925703991175,
+      "bbox": [
+        83.83202099737532,
+        7.4146980627296575,
+        11.41732273464567,
+        91.96850393700787,
+        15.419947606561681,
+        16.089238945144363
+      ]
+    },
+    {
+      "id": "10_Suspension_AL",
+      "process": "resin",
+      "description": "original leaf form and roller-box cosmetic unit",
+      "explode": [
+        -6,
+        -28,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "New ferry-specific geometry from diagram roller-bearing designation and family photographs. B787148 suspension hidden; original form inferred, Bruninghaus NOT established.",
+      "coupon": false,
+      "object_name": "SuspensionAL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 67.0711500152892,
+      "bbox": [
+        -63.868438320209975,
+        -16.38,
+        4.65,
+        -41.118438320209975,
+        -14.63,
+        13.95
+      ]
+    },
+    {
+      "id": "10_Suspension_AR",
+      "process": "resin",
+      "description": "original leaf form and roller-box cosmetic unit",
+      "explode": [
+        -6,
+        28,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "New ferry-specific geometry from diagram roller-bearing designation and family photographs. B787148 suspension hidden; original form inferred, Bruninghaus NOT established.",
+      "coupon": false,
+      "object_name": "SuspensionAR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 67.07115001528909,
+      "bbox": [
+        -63.868438320209975,
+        14.63,
+        4.65,
+        -41.118438320209975,
+        16.38,
+        13.95
+      ]
+    },
+    {
+      "id": "18_TreadBrakes_A",
+      "process": "resin",
+      "description": "removable stationary tread shoes and yokes",
+      "explode": [
+        -4,
+        0,
+        -16
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "TreadBrakeAssembly_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 60.8539032152231,
+      "bbox": [
+        -60.493438320209975,
+        -11.0,
+        4.8,
+        -44.493438320209975,
+        11.0,
+        14.71233595800525
+      ]
+    },
+    {
+      "id": "10_Suspension_BL",
+      "process": "resin",
+      "description": "original leaf form and roller-box cosmetic unit",
+      "explode": [
+        6,
+        -28,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "New ferry-specific geometry from diagram roller-bearing designation and family photographs. B787148 suspension hidden; original form inferred, Bruninghaus NOT established.",
+      "coupon": false,
+      "object_name": "SuspensionBL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 67.07115001528919,
+      "bbox": [
+        41.118438320209975,
+        -16.38,
+        4.65,
+        63.868438320209975,
+        -14.63,
+        13.95
+      ]
+    },
+    {
+      "id": "10_Suspension_BR",
+      "process": "resin",
+      "description": "original leaf form and roller-box cosmetic unit",
+      "explode": [
+        6,
+        28,
+        -6
+      ],
+      "provenance": "new",
+      "basis": "New ferry-specific geometry from diagram roller-bearing designation and family photographs. B787148 suspension hidden; original form inferred, Bruninghaus NOT established.",
+      "coupon": false,
+      "object_name": "SuspensionBR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 67.0711500152891,
+      "bbox": [
+        41.118438320209975,
+        14.63,
+        4.65,
+        63.868438320209975,
+        16.38,
+        13.95
+      ]
+    },
+    {
+      "id": "18_TreadBrakes_B",
+      "process": "resin",
+      "description": "removable stationary tread shoes and yokes",
+      "explode": [
+        4,
+        0,
+        -16
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": false,
+      "object_name": "TreadBrakeAssembly1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 60.853903215223085,
+      "bbox": [
+        44.493438320209975,
+        -11.0,
+        4.8,
+        60.493438320209975,
+        11.0,
+        14.71233595800525
+      ]
+    },
+    {
+      "id": "20_AirBrakePack",
+      "process": "resin",
+      "description": "air cylinder, reservoir and distributor on screw-retained service plate",
+      "explode": [
+        0,
+        -5,
+        -23
+      ],
+      "provenance": "new",
+      "basis": "Working air brake specifiedVJ002A. Individual positions and cylinder sizes inferred; no exact brake GA obtained. OneM1.6 screw retains plate in hidden FDM pilot.",
+      "coupon": false,
+      "object_name": "AirBrakePack",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 430.8274508477693,
+      "bbox": [
+        -21.0,
+        -7.32,
+        8.08,
+        1.0,
+        6.6,
+        14.66233595800525
+      ]
+    },
+    {
+      "id": "21_VacuumBrakePack",
+      "process": "resin",
+      "description": "vacuum cylinder on screw-retained service plate",
+      "explode": [
+        0,
+        6,
+        -27
+      ],
+      "provenance": "new",
+      "basis": "Working vacuum brake specifiedVJ002A with10t brake force; hidden equipment layout inferred. Not a through-pipe-only model. OneM1.6 screw retains plate in FDM pilot.",
+      "coupon": false,
+      "object_name": "VacuumBrakePack",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 257.8153853603101,
+      "bbox": [
+        9.0,
+        -0.3,
+        6.0,
+        21.0,
+        10.7,
+        14.66233595800525
+      ]
+    },
+    {
+      "id": "22_Handbrake_L",
+      "process": "resin",
+      "description": "lever with keeper; fine brass replacement optional",
+      "explode": [
+        0,
+        -29,
+        -10
+      ],
+      "provenance": "new",
+      "basis": "Family-photo mechanism; chosen-wagon lever position/shape partly obscured. Independent side controls, no asserted mirrored weathering.",
+      "coupon": false,
+      "object_name": "HandbrakeL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.251107707509885,
+      "bbox": [
+        5.45,
+        -17.25,
+        7.400000000000006,
+        39.349999999999994,
+        -15.75,
+        13.5
+      ]
+    },
+    {
+      "id": "22_Handbrake_R",
+      "process": "resin",
+      "description": "lever with keeper; fine brass replacement optional",
+      "explode": [
+        0,
+        29,
+        -10
+      ],
+      "provenance": "new",
+      "basis": "Family-photo mechanism; chosen-wagon lever position/shape partly obscured. Independent side controls, no asserted mirrored weathering.",
+      "coupon": false,
+      "object_name": "HandbrakeR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.316857707509861,
+      "bbox": [
+        -39.35,
+        15.75,
+        7.400000000000006,
+        -5.449999999999999,
+        17.299999999999997,
+        13.5
+      ]
+    },
+    {
+      "id": "91_RoofFit_Male",
+      "process": "resin",
+      "description": "actual roof slice with locating lips",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": true,
+      "object_name": "RoofFitMale",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 207.81542558393244,
+      "bbox": [
+        50.83202099737532,
+        -16.200000000000017,
+        43.48503937007874,
+        57.832020997375324,
+        16.200000000000014,
+        49.68503937007877
+      ]
+    },
+    {
+      "id": "92_RoofFit_Female",
+      "process": "resin",
+      "description": "actual body-wall section on trial bridge",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": true,
+      "object_name": "BodyRoofFitCoupon",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 226.88056430446332,
+      "bbox": [
+        50.832020997375324,
+        -16.86,
+        40.48503937007874,
+        57.83202099737533,
+        16.86,
+        45.33503937007879
+      ]
+    },
+    {
+      "id": "90_DetailCoupon",
+      "process": "resin",
+      "description": "fastener/rib/slot trial; per-side0.10,0.15,0.20mm",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": true,
+      "object_name": "DetailCoupon",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 739.9459499912577,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        32.0,
+        18.0,
+        4.0
+      ]
+    },
+    {
+      "id": "93_BearingCoupon",
+      "process": "fdm",
+      "description": "actual-diameter blind-bearing trial, before ordering final seats",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "provenance": "new",
+      "basis": "Ferry-specific geometry; VBA native authoring/assembly method only.",
+      "coupon": true,
+      "object_name": "BearingCoupon",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1157.5688645862322,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        30.0,
+        12.0,
+        7.5
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "REF_Wheelset_A",
+      "description": "13.1mm wheel/26mm axle/14.5mm back-to-back approximate bought-wheel envelope; not printable wheels.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "WheelsetEnvelope_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 765.708231441074,
+      "bbox": [
+        -59.643438320209974,
+        -13.0,
+        -0.5999999999999996,
+        -45.34343832020998,
+        13.0,
+        13.7
+      ]
+    },
+    {
+      "id": "REF_Wheelset_B",
+      "description": "13.1mm wheel/26mm axle/14.5mm back-to-back approximate bought-wheel envelope; not printable wheels.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "WheelsetEnvelope1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 765.708231441074,
+      "bbox": [
+        45.34343832020998,
+        -13.0,
+        -0.5999999999999996,
+        59.643438320209974,
+        13.0,
+        13.7
+      ]
+    },
+    {
+      "id": "REF_AirPipe",
+      "description": "Formed metal wire route inferred beneath the frame; active system supported by design sheet, exact valves/branches unrecorded.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "AirTrainPipe",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 25.87059806628022,
+      "bbox": [
+        -81.33202099737532,
+        -4.225,
+        7.775,
+        81.33202099737532,
+        -3.775,
+        8.225000000000035
+      ]
+    },
+    {
+      "id": "REF_VacuumPipe",
+      "description": "Formed metal wire route inferred beneath the frame; active system supported by design sheet, exact valves/branches unrecorded.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "VacuumTrainPipe",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 53.976926829646374,
+      "bbox": [
+        -81.33202099737532,
+        3.675,
+        7.675,
+        81.33202099737532,
+        4.325,
+        8.325000000000035
+      ]
+    },
+    {
+      "id": "REF_Coupling_A",
+      "description": "Bought international/U-type screw coupling; nominal slot only. Detailed screw/link geometry and retention depend on purchased part.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "CouplingEnvelopeA",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.972136455860252,
+      "bbox": [
+        -86.28202109737532,
+        -1.3500001000000001,
+        10.653280739895013,
+        -85.83202089737532,
+        1.3500001000000001,
+        14.853280939895011
+      ]
+    },
+    {
+      "id": "REF_Coupling_B",
+      "description": "Bought international/U-type screw coupling; nominal slot only. Detailed screw/link geometry and retention depend on purchased part.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "CouplingEnvelopeB",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.972136455860252,
+      "bbox": [
+        85.83202089737532,
+        -1.3500001000000001,
+        10.653280739895013,
+        86.28202109737532,
+        1.3500001000000001,
+        14.853280939895011
+      ]
+    },
+    {
+      "id": "REF_Handles_L",
+      "description": "Formed0.25/0.35mm wire references. SideL from photographed mechanisms; SideR construction inferred. No unsupported resin rods in part exports. Cut/bend/fit physically NOT RUN.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "REF_Handles_L",
+      "valid": true,
+      "solids": 21,
+      "volume_mm3": 8.312771166355045,
+      "bbox": [
+        -71.30650338965539,
+        -17.425,
+        17.63733595800525,
+        72.21188921642704,
+        -16.325,
+        37.63371503872024
+      ]
+    },
+    {
+      "id": "REF_Handles_R",
+      "description": "Formed0.25/0.35mm wire references. SideL from photographed mechanisms; SideR construction inferred. No unsupported resin rods in part exports. Cut/bend/fit physically NOT RUN.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "REF_Handles_R",
+      "valid": true,
+      "solids": 21,
+      "volume_mm3": 8.312771166355066,
+      "bbox": [
+        -71.30650338965539,
+        16.325,
+        17.63733595800525,
+        72.21188921642704,
+        17.425,
+        37.63371503872024
+      ]
+    },
+    {
+      "id": "REF_EndFittings_A",
+      "description": "End handhold and distinct air/vacuum flexible-hose references. Arrangement inferred from family evidence, not a measured B787148 opposite-end view.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "REF_EndFittings_A",
+      "valid": true,
+      "solids": 7,
+      "volume_mm3": 4.761569913162179,
+      "bbox": [
+        -87.4640159988427,
+        -4.225,
+        6.703011246698416,
+        -83.73368970111964,
+        15.075000000000001,
+        29.48733595800525
+      ]
+    },
+    {
+      "id": "REF_EndFittings_B",
+      "description": "End handhold and distinct air/vacuum flexible-hose references. Arrangement inferred from family evidence, not a measured B787148 opposite-end view.",
+      "process": "bought-reference",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "object_name": "REF_EndFittings_B",
+      "valid": true,
+      "solids": 7,
+      "volume_mm3": 4.761569913162175,
+      "bbox": [
+        83.73368970111964,
+        -15.075000000000001,
+        6.703011246698416,
+        87.4640159988427,
+        4.325,
+        29.48733595800525
+      ]
+    }
+  ],
+  "rows": [
+    [
+      "Scale",
+      "76.2",
+      "JOB",
+      "OO; model units mm. Scale metadata; geometry uses converted dimensions below."
+    ],
+    [
+      "FrameLength",
+      167.66404199475065,
+      "PUBLISHED VJ002A",
+      "Outside headstock faces; geometric control, useful 165\u2013170mm."
+    ],
+    [
+      "BodyLength",
+      "=FrameLength",
+      "INFERRED",
+      "Outer end plane aligned to headstock faces. 12738mm drawing dimension is INSIDE, not exterior."
+    ],
+    [
+      "InsideLengthPrototype",
+      167.16535433070865,
+      "PUBLISHED INFORMATION",
+      "Informational original interior; thick model end walls deliberately reduce model interior."
+    ],
+    [
+      "Wheelbase",
+      104.98687664041995,
+      "PUBLISHED VJ002A",
+      "Axle centres. Original1/227=8001mm; later metric sheet adopted; edit103\u2013107mm."
+    ],
+    [
+      "OverallWidth",
+      35.0,
+      "PUBLISHED ENVELOPE",
+      "Extreme width including projections; not an instruction to make the side panel this wide."
+    ],
+    [
+      "BodyWidth",
+      31.8,
+      "INFERRED",
+      "Exterior plywood plane; schematic/photographic inference \u00b11mm OO. Edit31\u201332.2mm."
+    ],
+    [
+      "RoofWidth",
+      32.4,
+      "INFERRED",
+      "Roof outer chord; family end photos and diagram proportions. Edit32\u201333mm."
+    ],
+    [
+      "RoofCrown",
+      49.68503937007874,
+      "PUBLISHED VJ002A",
+      "Rail to roof outer crown; original imperial height agrees within metric rounding."
+    ],
+    [
+      "RoofRise",
+      4.2,
+      "INFERRED",
+      "Circular crown-to-eave rise; later sheet trace3.7\u20134.2mm; earlier sheet4.6\u20135.0mm."
+    ],
+    [
+      "RoofEave",
+      "=RoofCrown-RoofRise",
+      "DERIVED",
+      "Outer circular segment clipping datum."
+    ],
+    [
+      "RoofRadius",
+      "=(RoofWidth*RoofWidth/4+RoofRise*RoofRise)/(2*RoofRise)",
+      "DERIVED",
+      "Exact analytic circular roof radius, not display tessellation."
+    ],
+    [
+      "RoofCentreZ",
+      "=RoofCrown-RoofRadius",
+      "DERIVED",
+      "Roof arc centre above rail."
+    ],
+    [
+      "FloorHeight",
+      16.31233595800525,
+      "PUBLISHED VJ002A",
+      "Top floor datum above rail."
+    ],
+    [
+      "BufferHeight",
+      13.753280839895012,
+      "PUBLISHED VJ002A",
+      "Buffer axis above rail; independent of wheel diameter."
+    ],
+    [
+      "BufferSpacing",
+      22.834645669291337,
+      "PUBLISHED VJ002A",
+      "Transverse centres."
+    ],
+    [
+      "BufferProjection",
+      8.136482939632545,
+      "PUBLISHED VJ002A",
+      "Headstock face to buffer front; overall14016mm."
+    ],
+    [
+      "BufferHeadWidth",
+      8.005249343832022,
+      "PUBLISHED VJ002A",
+      "Horizontal oval; original24in."
+    ],
+    [
+      "BufferHeadHeight",
+      4.671916010498688,
+      "PUBLISHED VJ002A",
+      "Vertical oval; original14in."
+    ],
+    [
+      "BufferFaceRadius",
+      25.0,
+      "INFERRED SURFACE",
+      "Slightly convex spherical contact face; radius not published. Editable20\u201340mm model."
+    ],
+    [
+      "DoorOpening",
+      54.00262467191601,
+      "PUBLISHED VJ002A",
+      "Later doorway adopted; original1/227/E468=3962mm conflict retained in records."
+    ],
+    [
+      "DoorHeight",
+      26.49606299212598,
+      "PUBLISHED VJ002A",
+      "Clear opening above floor."
+    ],
+    [
+      "DoorOverlap",
+      1.15,
+      "INFERRED / MANUFACTURING",
+      "Overlap each side of opening; closed leaves only; no working door claim."
+    ],
+    [
+      "Wall",
+      1.0,
+      "MANUFACTURING TRIAL",
+      "Resin structural panels, inward. Trial range0.9\u20131.2mm."
+    ],
+    [
+      "RoofThickness",
+      0.85,
+      "MANUFACTURING TRIAL",
+      "Radial shell thickness; trial0.8\u20131.1mm."
+    ],
+    [
+      "DoorThickness",
+      0.65,
+      "MANUFACTURING TRIAL",
+      "Backed resin leaf with perimeter rails; independent of main wall; thin-feature coupon required."
+    ],
+    [
+      "FloorThickness",
+      1.6,
+      "MANUFACTURING TRIAL",
+      "Hidden FDM floor; edit1.4\u20131.9mm."
+    ],
+    [
+      "JointClearance",
+      0.15,
+      "MANUFACTURING TRIAL",
+      "PER SIDE linear allowance, radial for round locator pins; edit0.10\u20130.25mm."
+    ],
+    [
+      "DoorFaceGap",
+      0.55,
+      "MANUFACTURING TRIAL",
+      "Total plywood-to-leaf offset; clears0.50mm projecting body framing by0.05mm."
+    ],
+    [
+      "RibWidth",
+      0.65,
+      "PHOTO / TRIAL",
+      "Supported side frame width; exact steel section unmeasured."
+    ],
+    [
+      "RibRelief",
+      0.5,
+      "PHOTO / TRIAL",
+      "Outside panel relief; no claim of original steel thickness."
+    ],
+    [
+      "FastenerDiameter",
+      0.26,
+      "MANUFACTURING TRIAL",
+      "Supported bolt/rivet head representation; exact fastener type/count unresolved."
+    ],
+    [
+      "FastenerRelief",
+      0.12,
+      "MANUFACTURING TRIAL",
+      "Projection on structural rib; coupon provides alternatives."
+    ],
+    [
+      "VentWidth",
+      12.8,
+      "PHOTO INFERENCE",
+      "Four closed covers each side. Target photo positions; reverse condition inferred."
+    ],
+    [
+      "VentHeight",
+      6.4,
+      "PHOTO INFERENCE",
+      "Closed X-stiffened flaps; dimensions \u00b10.6mm OO."
+    ],
+    [
+      "VentTopGap",
+      1.1,
+      "PHOTO INFERENCE",
+      "Below roof eave; header rail sits above."
+    ],
+    [
+      "RailfreightBandBottom",
+      35.665,
+      "PHOTO INFERENCE",
+      "Observed-side red/grey boundary; \u00b10.6mm. Rendering/paint only."
+    ],
+    [
+      "WheelDiameter",
+      13.1,
+      "HARDWARE CANDIDATE",
+      "1000mm prototype=13.1234mm OO. 13.1mm nominal model envelope; supplier/hardware not yet measured."
+    ],
+    [
+      "AxleLength",
+      26.0,
+      "HARDWARE CANDIDATE",
+      "Nominal pinpoint tip-to-tip; selected bought part must be measured."
+    ],
+    [
+      "AxleDiameter",
+      2.0,
+      "HARDWARE CANDIDATE",
+      "Shaft envelope; actual cone not specified."
+    ],
+    [
+      "BackToBack",
+      14.5,
+      "TRIAL ENVELOPE",
+      "OO wheel envelope assumption, not a wheel standard certification."
+    ],
+    [
+      "WheelWidth",
+      2.5,
+      "TRIAL ENVELOPE",
+      "Includes useful tread envelope; actual profile unmeasured."
+    ],
+    [
+      "FlangeDepth",
+      0.6,
+      "TRIAL ENVELOPE",
+      "Radial allowance below tread; actual profile unmeasured."
+    ],
+    [
+      "BearingMouthSpacing",
+      22.0,
+      "TRIAL INTERFACE",
+      "Distance between inward-facing bearing mouths; 26mm axle trial only."
+    ],
+    [
+      "BearingDiameter",
+      2.15,
+      "TRIAL INTERFACE",
+      "Bearing body bore; supplier not confirmed. Coupon2.05/2.15/2.25mm."
+    ],
+    [
+      "BearingDepth",
+      2.8,
+      "TRIAL INTERFACE",
+      "Blind seat length; effective pinpoint cone depth/endplay not established."
+    ],
+    [
+      "BearingFlangeDia",
+      3.2,
+      "TRIAL INTERFACE",
+      "Flange recess nominal; confirm bought bearings."
+    ],
+    [
+      "BearingFlangeDepth",
+      0.4,
+      "TRIAL INTERFACE",
+      "Flange depth; total axial, not radial."
+    ],
+    [
+      "BearingBackWall",
+      0.65,
+      "MANUFACTURING",
+      "FDM material outside blind cup."
+    ],
+    [
+      "MountX",
+      "=BodyLength/2-11 mm",
+      "DERIVED",
+      "Four M1.6 body/floor fixing stations."
+    ],
+    [
+      "MountY",
+      12.0,
+      "MANUFACTURING",
+      "Four body/floor fixings transverse stations."
+    ],
+    [
+      "ScrewClearance",
+      1.8,
+      "TRIAL HARDWARE",
+      "M1.6 through-hole nominal."
+    ],
+    [
+      "ScrewPilot",
+      1.25,
+      "TRIAL HARDWARE",
+      "M1.6 hand-tap pilot in FDM; pilot is not a printed thread."
+    ],
+    [
+      "NutAcrossFlats",
+      3.2,
+      "NOMINAL HARDWARE",
+      "M1.6 hex nut AF; pocket adds2xJointClearance."
+    ],
+    [
+      "MagnetDiameter",
+      3.0,
+      "NOMINAL HARDWARE",
+      "Four3x1mm magnets for removable roof, two opposing pairs."
+    ],
+    [
+      "MagnetThickness",
+      1.0,
+      "NOMINAL HARDWARE",
+      "Nominal axial thickness; recess adds0.10mm total depth."
+    ],
+    [
+      "SolebarDepth",
+      2.0,
+      "PHOTO INFERENCE",
+      "Visible main channel below floor; revised from target photo, \u00b10.7mm including parallax/datum uncertainty."
+    ],
+    [
+      "FerryEyeHeight",
+      12.9,
+      "PHOTO INFERENCE",
+      "Observed yellow eye centres12.83\u201312.97mm, uncertainty\u00b10.7mm; opposite-side heights inferred."
+    ],
+    [
+      "SolebarWeb",
+      0.55,
+      "MANUFACTURING",
+      "Resin web, supported0.3mm channel flanges."
+    ],
+    [
+      "HeadstockThickness",
+      1.2,
+      "MANUFACTURING",
+      "Inboard thickening of end beam."
+    ],
+    [
+      "SpringSpan",
+      22.0,
+      "FAMILY PHOTO INFERENCE",
+      "Original laminated leaf/double-link form; individual1986 suspension obscured."
+    ],
+    [
+      "SpringSag",
+      0.5,
+      "FAMILY PHOTO INFERENCE",
+      "Smooth circular leaf camber approximation."
+    ],
+    [
+      "SpringMidHeight",
+      10.1,
+      "FAMILY PHOTO INFERENCE",
+      "Top spring centre above rail, \u00b10.8mm."
+    ],
+    [
+      "SpringLeafThickness",
+      0.18,
+      "MANUFACTURING",
+      "Seven supported leaf bands; exact leaf count unresolved."
+    ],
+    [
+      "SpringLeafGap",
+      0.07,
+      "MANUFACTURING",
+      "Relief separation, not a validated printed gap."
+    ],
+    [
+      "AirPipeDiameter",
+      0.45,
+      "METAL CANDIDATE",
+      "Formed brass wire; working air equipment supported byVJ002A, detailed route inferred."
+    ],
+    [
+      "VacuumPipeDiameter",
+      0.65,
+      "METAL CANDIDATE",
+      "Formed brass wire; working vacuum equipment supported byVJ002A, not mere through pipe."
+    ],
+    [
+      "WireDiameter",
+      0.35,
+      "METAL CANDIDATE",
+      "Handles/handrails; thin operating cables0.25mm."
+    ],
+    [
+      "Explode",
+      "1",
+      "PRESENTATION",
+      "Only link placement offsets change; dimensionless0\u20131.5."
+    ]
+  ],
+  "build_seconds": 18.068231105804443
+}

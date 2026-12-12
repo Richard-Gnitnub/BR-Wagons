@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "reviewed_utc": "2026-11-27T19:14:20.489344+00:00",
+  "scope": "Review of verification and packaging code with Python syntax parsing, archived evidence hashes and a narrow correction of the presentation-volume baseline. This is a code-review record, not execution acceptance or a physical test.",
+  "native_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "files": [
+    {
+      "file": "source/verify_native.py",
+      "sha256": "fc92881d6197f37e77e0e7d10c37ff42683be8e1233bed89569634765bab5bec",
+      "syntax": "PASS"
+    },
+    {
+      "file": "source/verify_native_core.py",
+      "sha256": "3401153039465c18541079f09f2d90982915e41010d3abe3f965395ef2efe558",
+      "syntax": "PASS"
+    },
+    {
+      "file": "source/verify_native_stages.py",
+      "sha256": "cedc7153c8369894c307f39d143ed571c60196c743f287def47310359938feb9",
+      "syntax": "PASS"
+    },
+    {
+      "file": "source/package_release.py",
+      "sha256": "6aef6e71e108ea83379695714628ca546b5d045ac8edd28caefe65ddad92ed47",
+      "syntax": "PASS"
+    },
+    {
+      "file": "source/reassess_native_presentation.py",
+      "sha256": "be76246fa1db14791d54b2e5e3f50799b5a43d45e6c59c5abec75a407b87f2a6",
+      "syntax": "PASS"
+    }
+  ],
+  "checks": [
+    {
+      "id": "NCR-001",
+      "check": "Strict complete checkpoint recovery",
+      "status": "PASS",
+      "evidence": "The recovered record must contain exactly the current component ID inventory, the six required baseline checks and all eight distinct planned measurements/restoration results. Raw interrupted process evidence is preserved and its failed process status is not adopted as aggregate acceptance."
+    },
+    {
+      "id": "NCR-002",
+      "check": "Placement-only source invariance and restored placements",
+      "status": "PASS",
+      "evidence": "Source BRep SHA-256 signatures are compared before and during the presentation trial. Full XYZ/quaternion values for the four probed links are checked after restoration and again after reopening; the stage PASS gate requires all of them."
+    },
+    {
+      "id": "NCR-003",
+      "check": "Geometry edit and save/close/reopen scope",
+      "status": "PASS",
+      "evidence": "The measured phase-one worker changed/restored BufferProjection and CouplingFit, measured source/assembled/exploded buffer geometry and the coupling cavity, then measured placement-only edits and saved that actual edited native. A separate hash-bound restoration worker opens it, restores presentation controls and saves/closes/reopens a restored copy. Geometry metrics, source volumes against the immediate before-presentation baseline, and full probed placements must pass. The independent Boolean diagnostic assesses the two earlier geometry-restoration volume drifts. No claim is made that the earlier eight-change trial document was saved/reopened."
+    },
+    {
+      "id": "NCR-004",
+      "check": "Export readback binding in the actual ZIP",
+      "status": "PASS",
+      "evidence": "The packager checks the archived export readback status, its exact export-manifest and native hashes, every generation-record export hash, ZIP CRC and the complete internal checksum inventory. It explicitly requires the extracted native reader report to be PASS."
+    },
+    {
+      "id": "NCR-005",
+      "check": "Streaming and input preservation",
+      "status": "PASS",
+      "evidence": "Each ZIP member is read fully in bounded blocks; only the native model and four reader dependencies are extracted. Reader inputs are hashed before and after, while the external final report binds the completed ZIP hash without self-reference."
+    },
+    {
+      "id": "NCR-006",
+      "check": "Exact executed recovery inputs",
+      "status": "PASS",
+      "evidence": "Both the supplied raw checkpoint and original monolithic checker were independently hashed during this review and match records/verification_attempts/provenance.json. New stages record their executed checker and component-manifest hashes."
+    },
+    {
+      "id": "NCR-007",
+      "check": "Single-solid compound centre of mass",
+      "status": "PASS",
+      "evidence": "The signature helper now computes a volume-weighted centre from Shape.Solids rather than assuming a Compound exposes CenterOfMass. Memory housekeeping does not alter the tested geometry or acceptance predicates. Actual native execution remains a separate result."
+    },
+    {
+      "id": "NCR-008",
+      "check": "Canonical spreadsheet inputs across the edited-state handoff",
+      "status": "PASS",
+      "evidence": "A standalone API probe observed getContents returning leading-equals canonical unit expressions. The initial raw-string comparison bug was corrected before the presentation worker started. The trial now records saved_trial_parameter_contents from actual cells and restoration compares those exact contents. See records/native_handoff_quantity_probe.json."
+    },
+    {
+      "id": "NCR-009",
+      "check": "Edited native handoff integrity",
+      "status": "PASS",
+      "evidence": "Restoration authenticates the complete PASS trial, master/manifest hashes and exact edited native. Where the genuinely executed phase-one checker differs from the current worker, it requires the separate reassessment, preserved raw FAIL/checker and independently measured coil Boolean evidence. The reassessment is regenerated in memory and its complete canonical output must match; old execution is never relabelled with a new checker hash."
+    },
+    {
+      "id": "NCR-010",
+      "check": "Reuse of a completed presentation stage",
+      "status": "PASS",
+      "evidence": "Reuse requires completed PASS, identical native and manifest, executed current-stage checker and referenced trial-checkpoint SHA. The completed dimensional stage additionally requires the current core-checker hash, exact component IDs and all eight distinct changed/restored measurements. It is not labelled an interrupted-check recovery. The original edited native is archived before transient working files are removed."
+    },
+    {
+      "id": "NCR-011",
+      "check": "Immediate presentation baseline and preserved reassessment",
+      "status": "PASS",
+      "evidence": "Future placement-only volume checks now compare to source_signatures_before after the geometry restoration. The preserved measured trial has all 108 before/during signature dictionaries exactly equal. The separate reassessment accepts only the two diagnosed earlier coil drifts and verifies native BREP extracts against the exact original/trial archives. It preserves the raw failure and genuine old executed checker hash."
+    }
+  ],
+  "archived_recovery_inputs": [
+    {
+      "file": "records/verification_attempts/native_dimensional_checkpoint.json",
+      "sha256": "092c68e4826c28657ab0913e4339b4a456cf140f4cf844df2147a287834e26d2",
+      "matches_provenance": true
+    },
+    {
+      "file": "records/verification_attempts/verify_native_monolithic_executed.py",
+      "sha256": "576104c052357c0f86277626bdafcaa92a951d640ed58a336e934c9a9eea3007",
+      "matches_provenance": true
+    }
+  ],
+  "limitations": [
+    "Static assembly checks exclude repeated internal bogie pairs and metal deck mesh from general pair Booleans; their separate scopes remain explicit.",
+    "This code correction altered only verifiers and evidence/documentation; no native geometry, authoring definition or CAD sweep changed.",
+    "Physical printing, fit, assembly and running remain NOT RUN.",
+    "Actual trial/restoration worker execution, final native aggregation and finished-archive readback have independent reports and must pass separately."
+  ],
+  "independent_root_review": {
+    "status": "PASS",
+    "scope": "Root independently read the reassessment, immediate-baseline restoration and exact completed-dimensional reuse changes; no blocking issue found. This remains code review, separate from actual execution reports."
+  },
+  "current_execution_evidence": [
+    {
+      "file": "records/native_dimensional_checks.json",
+      "sha256": "fc609fdac4c065363f33cfbae28a9b064152e3f5e008a86703845d666b43329b",
+      "status": "PASS"
+    },
+    {
+      "file": "records/native_presentation_checks.json",
+      "sha256": "72b8d2eb9afda19f665dbfd059556881d59194729e50003ec62c4d3bb23aa9a5",
+      "status": "PASS"
+    },
+    {
+      "file": "records/native_intersections_checks.json",
+      "sha256": "beb142b6f089ef531f9c2c76374cb9c2de00415c69f149a7d5f45f1545f6e9a0",
+      "status": "PASS"
+    }
+  ]
+}

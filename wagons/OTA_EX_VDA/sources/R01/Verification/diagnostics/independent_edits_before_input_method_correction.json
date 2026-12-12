@@ -1,0 +1,169 @@
+{
+  "scope": "Performed digital checks only. No physical manufacture or running test.",
+  "phase": "edits",
+  "verifier_sha256": "8958a13f944bb73db007c5d7bba19bd1643b5bca26229d38d44bed635e7fc49c",
+  "native_runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "checks": [
+    {
+      "name": "edit_start_valid",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": []
+    },
+    {
+      "name": "FrameLength_ordinary_recompute",
+      "status": "PASS",
+      "criterion": "Expected dimensional change measured in native final geometry and propagated to both linked arrangements",
+      "evidence": {
+        "before_parameter_mm": 133.989501312336,
+        "after_parameter_mm": 135.989501312336,
+        "changed_components": [
+          {
+            "id": "Structural_Floor",
+            "volume_delta_mm3": 57.63000000000375,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Solebar_L",
+            "volume_delta_mm3": 4.619999999997276,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Solebar_R",
+            "volume_delta_mm3": 4.61999999999756,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Headstock_A",
+            "volume_delta_mm3": -4.973799150320701e-12,
+            "bbox_max_delta_mm": 1.0000000000000426
+          },
+          {
+            "id": "Hydraulic_Buffer_AL",
+            "volume_delta_mm3": 3.2720492981752614e-10,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Hydraulic_Buffer_AR",
+            "volume_delta_mm3": 3.2721914067224134e-10,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Headstock_B",
+            "volume_delta_mm3": 7.389644451905042e-13,
+            "bbox_max_delta_mm": 0.9999999999999858
+          },
+          {
+            "id": "Hydraulic_Buffer_BL",
+            "volume_delta_mm3": -8.739675649849232e-13,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Hydraulic_Buffer_BR",
+            "volume_delta_mm3": -8.810729923425242e-13,
+            "bbox_max_delta_mm": 1.0000000000000284
+          },
+          {
+            "id": "Retained_End_A",
+            "volume_delta_mm3": 11.199999999996635,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Retained_End_B",
+            "volume_delta_mm3": 11.199999999986176,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Deck_Panel_A",
+            "volume_delta_mm3": 14.397414698166358,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Deck_Panel_B",
+            "volume_delta_mm3": 14.39741469816363,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Socket_Rail_L",
+            "volume_delta_mm3": 4.492125984251402,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Socket_Rail_R",
+            "volume_delta_mm3": 4.492125984250492,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Lamp_Bracket_A",
+            "volume_delta_mm3": 1.6653345369377348e-15,
+            "bbox_max_delta_mm": 1.0000000000000142
+          },
+          {
+            "id": "Lamp_Bracket_B",
+            "volume_delta_mm3": -4.829470157119431e-15,
+            "bbox_max_delta_mm": 1.0000000000000142
+          }
+        ],
+        "native_errors": [],
+        "all_final_shapes_valid": true,
+        "measured_over_buffer_span_change_mm": 2.000000000000057,
+        "link_failures": []
+      }
+    },
+    {
+      "name": "verifier_runtime",
+      "status": "FAIL",
+      "criterion": null,
+      "evidence": {
+        "error": "TypeError('set() argument 2 must be str, not Base.Quantity')",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/agent/ota_ex_vda_r01/source/verify_ota_independent.py\", line 467, in main\n    if args.phase in ['edits','all']:edits(args,R)\n                                     ~~~~~^^^^^^^^\n  File \"/home/agent/ota_ex_vda_r01/source/verify_ota_independent.py\", line 434, in edits\n    p.set(cell,old_raw);p.recompute();d.recompute()\n    ~~~~~^^^^^^^^^^^^^^\nTypeError: set() argument 2 must be str, not Base.Quantity\n"
+      }
+    },
+    {
+      "name": "delivered_master_preserved",
+      "status": "PASS",
+      "criterion": null,
+      "evidence": {
+        "path": "/home/agent/ota_ex_vda_r01/OTA_ExVDA_R01.FCStd",
+        "sha256_before": "ddcfd9df18fdfd55ef57ff3b8acec6ffa4b68fb3a4e85f8439d8527151a6d107",
+        "sha256_after": "ddcfd9df18fdfd55ef57ff3b8acec6ffa4b68fb3a4e85f8439d8527151a6d107"
+      }
+    }
+  ],
+  "physical": {
+    "status": "NOT RUN",
+    "items": [
+      "Printing",
+      "washing",
+      "curing",
+      "actual bearing/wheel measurements",
+      "assembly fit",
+      "stanchion durability",
+      "transfers",
+      "loaded stability",
+      "track running",
+      "slicer/support preparation"
+    ]
+  },
+  "master": {
+    "path": "/home/agent/ota_ex_vda_r01/OTA_ExVDA_R01.FCStd",
+    "sha256_before": "ddcfd9df18fdfd55ef57ff3b8acec6ffa4b68fb3a4e85f8439d8527151a6d107",
+    "sha256_after": "ddcfd9df18fdfd55ef57ff3b8acec6ffa4b68fb3a4e85f8439d8527151a6d107"
+  },
+  "counts": {
+    "PASS": 3,
+    "FAIL": 1,
+    "NOT RUN": 0,
+    "NOT APPLICABLE": 0
+  },
+  "status": "FAIL",
+  "completed_utc": "2026-11-26T07:42:23Z"
+}

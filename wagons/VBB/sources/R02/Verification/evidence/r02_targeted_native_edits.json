@@ -1,0 +1,461 @@
+{
+  "status": "PASS",
+  "release_file": "/workspace/scratch/7d41c1e27b9f/VBB_R02/VBB_R02.FCStd",
+  "release_sha256_before": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "started_utc": "2026-11-24T22:18:53.216758+00:00",
+  "executed_checker_sha256": "c933da03bace1893309dbaaef4c953842751d7fcde85978ff9dcd9628f5f7b73",
+  "executed_checker_source": "source/check_r02_changes.py",
+  "method": "Fresh file copy opened in stock FreeCAD without build helpers; ordinary sheet edits and document recompute; reset mode explicitly recorded; neither release nor copy saved.",
+  "reset_mode": "reopen",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "checks": [
+    {
+      "name": "no project build helpers imported",
+      "passed": true,
+      "imported_modules": []
+    },
+    {
+      "name": "two bought screw-coupling references are valid single solids",
+      "passed": true,
+      "parts": {
+        "Screw_Coupling_A_REFERENCE": {
+          "object": "BoughtScrewCouplingReferenceA",
+          "bbox_mm": [
+            -69.851312335958,
+            -1.0000001,
+            5.932020997375327,
+            -66.351312335958,
+            1.0000001,
+            14.982020997375328
+          ],
+          "volume_mm3": 5.0644357846778405,
+          "solids": 1,
+          "valid": true
+        },
+        "Screw_Coupling_B_REFERENCE": {
+          "object": "BoughtScrewCouplingReferenceB",
+          "bbox_mm": [
+            66.351312335958,
+            -1.0000001,
+            5.932020997375327,
+            69.851312335958,
+            1.0000001,
+            14.982020997375328
+          ],
+          "volume_mm3": 5.064435719371526,
+          "solids": 1,
+          "valid": true
+        }
+      }
+    },
+    {
+      "name": "Screw_Coupling_A_REFERENCE shared assembled/exploded definitions",
+      "passed": true
+    },
+    {
+      "name": "Screw_Coupling_B_REFERENCE shared assembled/exploded definitions",
+      "passed": true
+    },
+    {
+      "name": "retained earlier handbrake trial applies to identical final geometry",
+      "passed": true,
+      "earlier_native_sha256": "dafb56e392f03896ff66dfb3140d5d2be03b21fe08fdc2148a7e8def59869f23",
+      "earlier_trial": {
+        "parameter": "HandbrakeLengthL",
+        "before_mm": 42.0,
+        "trial_mm": 44.0,
+        "measured": {
+          "L_final_xmax_delta_mm": 2.0,
+          "L_link_xmax_delta_mm": {
+            "Assembled_": 2.0,
+            "Exploded_": 2.0
+          },
+          "R_geometry_and_links_fixed": true,
+          "L_links_share_definition": true,
+          "L_shape": {
+            "object": "HandbrakeDetailL",
+            "bbox_mm": [
+              15.35,
+              -17.35,
+              5.35,
+              60.0,
+              -16.1,
+              14.1692913385827
+            ],
+            "volume_mm3": 15.843508431943036,
+            "solids": 1,
+            "valid": true
+          },
+          "R_shape": {
+            "object": "HandbrakeDetailR",
+            "bbox_mm": [
+              -58.0,
+              16.1,
+              5.35,
+              -15.35,
+              17.350000000000005,
+              14.1692913385827
+            ],
+            "volume_mm3": 15.403508431943058,
+            "solids": 1,
+            "valid": true
+          }
+        },
+        "native_errors": [],
+        "passed": true,
+        "restored_geometry_and_values": true
+      },
+      "final_geometry_comparison": [
+        {
+          "part": "Handbrake_L",
+          "baseline_brep_sha256": "0aa33b8d300536d1eabad62040ac3eb2cb5ee04aadf12e95a7ad3e92b4a1dca1",
+          "baseline_hash_matches": true,
+          "missing_volume_mm3": 0.0,
+          "extra_volume_mm3": 0.0,
+          "shared_final_links": true,
+          "passed": true
+        },
+        {
+          "part": "Handbrake_R",
+          "baseline_brep_sha256": "a1b7231a1ed10452b8ad11a5a490878399ea49b86b9a8565df0c15b8e98445ea",
+          "baseline_hash_matches": true,
+          "missing_volume_mm3": 0.0,
+          "extra_volume_mm3": 0.0,
+          "shared_final_links": true,
+          "passed": true
+        }
+      ],
+      "fresh_parameter_trial_in_this_run": false,
+      "scope": "Earlier stock-recompute edit and ordinary restore retained only for unchanged L/R geometry; both final links checked here."
+    },
+    {
+      "name": "six native FDM parts retain R01 validated geometry metrics",
+      "passed": true,
+      "r01_native_sha256": "a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6",
+      "r01_validation_bound_native_sha256": "a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6",
+      "baseline_source": "preserved sibling R01 files",
+      "earlier_native_file_hashed_now": true,
+      "comparisons": [
+        {
+          "part": "Structural_Floor",
+          "volume_difference_mm3": 0.0,
+          "max_bbox_difference_mm": 2.4868995751603507e-14,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        },
+        {
+          "part": "Bearing_Block_AL",
+          "volume_difference_mm3": -2.8421709430404007e-13,
+          "max_bbox_difference_mm": 2.842170943040401e-14,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        },
+        {
+          "part": "Bearing_Block_AR",
+          "volume_difference_mm3": -2.8421709430404007e-13,
+          "max_bbox_difference_mm": 2.842170943040401e-14,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        },
+        {
+          "part": "Bearing_Block_BL",
+          "volume_difference_mm3": -2.8421709430404007e-13,
+          "max_bbox_difference_mm": 2.842170943040401e-14,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        },
+        {
+          "part": "Bearing_Block_BR",
+          "volume_difference_mm3": -2.8421709430404007e-13,
+          "max_bbox_difference_mm": 2.842170943040401e-14,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        },
+        {
+          "part": "Bearing_Fit_Coupon",
+          "volume_difference_mm3": -1.1368683772161603e-13,
+          "max_bbox_difference_mm": 0.0,
+          "valid": true,
+          "solids": 1,
+          "passed": true
+        }
+      ],
+      "limit": "Volume, precise bounds and single-solid validity comparison; exact sliced-input identity is established separately by STL hashes."
+    },
+    {
+      "name": "targeted native edits propagate and return to baseline",
+      "passed": true,
+      "reset_mode": "reopen"
+    },
+    {
+      "name": "no final native feature errors",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "release native file unchanged",
+      "passed": true
+    }
+  ],
+  "edit_tests": [
+    {
+      "parameter": "RivetDiameter",
+      "before_mm": 0.22,
+      "trial_mm": 0.26,
+      "recompute_seconds": 71.08102170599886,
+      "measured": {
+        "native_fixing_fields": 8,
+        "native_circle_count": 1360,
+        "radius_mm_min": 0.13,
+        "radius_mm_max": 0.13,
+        "body_volume_increase_mm3": 2.971302567388193,
+        "body_valid_single_solid": true,
+        "body_link_volumes_follow": true
+      },
+      "native_errors": [],
+      "passed": true,
+      "measurement_and_check_seconds": 9.456374248002248,
+      "reset_method": "Discard unsaved edit, close document and reopen unchanged file copy; NOT an ordinary reverse parameter edit.",
+      "reset_seconds": 11.849313888000324,
+      "reset_geometry_and_values": true,
+      "reset_check_seconds": 2.302352022001287,
+      "total_trial_seconds": 94.6891568150022
+    },
+    {
+      "parameter": "RecessWidth",
+      "before_mm": 3.8,
+      "trial_mm": 4.0,
+      "recompute_seconds": 76.37951380199956,
+      "measured": {
+        "actual_well_sections": [
+          {
+            "tool": "Side_1_LatchWell1",
+            "side": -1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": -52.8150918635172,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                -56.8150918635172,
+                -54.8150918635172
+              ],
+              [
+                -50.8150918635172,
+                -48.8150918635172
+              ]
+            ]
+          },
+          {
+            "tool": "Side_1_LatchWell2",
+            "side": -1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": -33.59068241469825,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                -37.59068241469825,
+                -35.59068241469825
+              ],
+              [
+                -31.59068241469825,
+                -29.59068241469825
+              ]
+            ]
+          },
+          {
+            "tool": "Side_1_LatchWell3",
+            "side": -1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": -14.3662729658793,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                -18.3662729658793,
+                -16.3662729658793
+              ],
+              [
+                -12.3662729658793,
+                -10.3662729658793
+              ]
+            ]
+          },
+          {
+            "tool": "Side1_LatchWell1",
+            "side": 1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": 52.8150918635172,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                48.8150918635172,
+                50.8150918635172
+              ],
+              [
+                54.8150918635172,
+                56.8150918635172
+              ]
+            ]
+          },
+          {
+            "tool": "Side1_LatchWell2",
+            "side": 1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": 33.59068241469825,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                29.59068241469825,
+                31.59068241469825
+              ],
+              [
+                35.59068241469825,
+                37.59068241469825
+              ]
+            ]
+          },
+          {
+            "tool": "Side1_LatchWell3",
+            "side": 1,
+            "tool_width_mm": 4.0,
+            "centre_x_mm": 14.3662729658793,
+            "actual_body_open_width_mm": 4.0,
+            "intervals_mm": [
+              [
+                10.3662729658793,
+                12.3662729658793
+              ],
+              [
+                16.3662729658793,
+                18.3662729658793
+              ]
+            ]
+          }
+        ],
+        "body_volume_change_mm3": -3.0459382529988943,
+        "body_valid_single_solid": true,
+        "body_link_volumes_follow": true
+      },
+      "native_errors": [],
+      "passed": true,
+      "measurement_and_check_seconds": 28.179830464003317,
+      "reset_method": "Discard unsaved edit, close document and reopen unchanged file copy; NOT an ordinary reverse parameter edit.",
+      "reset_seconds": 13.092320003997884,
+      "reset_geometry_and_values": true,
+      "reset_check_seconds": 2.6906886130018393,
+      "total_trial_seconds": 120.34254756999871
+    }
+  ],
+  "not_run": [
+    "New FDM slicing",
+    "Resin slicing/support layout",
+    "Physical print, fit, cure or track running"
+  ],
+  "timing_scope": "Observed wall times in the tested hosted FreeCAD runtime; not a benchmark on the user computer.",
+  "open_and_initial_recompute_seconds": 12.849483912003052,
+  "object_count": 1125,
+  "fdm_native_metrics": {
+    "Structural_Floor": {
+      "object": "FloorAndPipeSeats",
+      "bbox_mm": [
+        -65.801312335958,
+        -16.950000000000003,
+        12.669291338582676,
+        65.801312335958,
+        16.950000000000003,
+        15.669291338582676
+      ],
+      "volume_mm3": 6661.358355851951,
+      "solids": 1,
+      "valid": true
+    },
+    "Bearing_Block_AL": {
+      "object": "BearingBlockAL",
+      "bbox_mm": [
+        -43.70262467191601,
+        -14.4,
+        4.05,
+        -36.75262467191601,
+        -11.0,
+        14.169291338582678
+      ],
+      "volume_mm3": 154.3213491480409,
+      "solids": 1,
+      "valid": true
+    },
+    "Bearing_Block_AR": {
+      "object": "BearingBlockAR",
+      "bbox_mm": [
+        -43.70262467191601,
+        11.0,
+        4.05,
+        -36.75262467191601,
+        14.4,
+        14.169291338582678
+      ],
+      "volume_mm3": 154.32134914804078,
+      "solids": 1,
+      "valid": true
+    },
+    "Bearing_Block_BL": {
+      "object": "BearingBlockBL",
+      "bbox_mm": [
+        39.30262467191601,
+        -14.4,
+        4.05,
+        46.25262467191601,
+        -11.0,
+        14.16929133858268
+      ],
+      "volume_mm3": 154.3213491480409,
+      "solids": 1,
+      "valid": true
+    },
+    "Bearing_Block_BR": {
+      "object": "BearingBlockBR",
+      "bbox_mm": [
+        39.30262467191601,
+        11.0,
+        4.05,
+        46.25262467191601,
+        14.4,
+        14.16929133858268
+      ],
+      "volume_mm3": 154.32134914804078,
+      "solids": 1,
+      "valid": true
+    },
+    "Bearing_Fit_Coupon": {
+      "object": "BearingTrialCoupon",
+      "bbox_mm": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ],
+      "volume_mm3": 709.531706582135,
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "selected_parameter_trials": [
+    "RivetDiameter",
+    "RecessWidth"
+  ],
+  "release_sha256_after": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "elapsed_seconds": 231.28238642799988
+}

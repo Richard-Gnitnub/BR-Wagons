@@ -61,3 +61,10 @@ python -m br_wagons affected --base "$BEFORE_COMMIT" --head "$AFTER_COMMIT"
 ```
 
 Inspect `base`, `head`, and `tree` to confirm the comparison identity. The model and component dictionaries give exact matrix targets and reasons. A documentation-only plan has empty target dictionaries and `documentation: true`. The aggregate check still requires its lightweight verification result.
+
+## Hosted SPA dispatch
+
+[SPA-only run 48967300093](https://github.com/Richard-Gnitnub/BR-Wagons/actions/runs/48967300093) selected SPA for
+`manual wagon request` at commit `343a98887fba2e1de01e9432f23be89a272870e4`, tree
+`5dd290254b20a9fc1a14aa1ef11f369c058f0c59`. GitHub ran the SPA job and the lightweight evidence job.
+Both receipts passed. The direct and transitive dependency fixtures above exercise component-triggered selection.

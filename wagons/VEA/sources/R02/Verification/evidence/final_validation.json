@@ -1,0 +1,2896 @@
+{
+  "tests": [
+    {
+      "name": "Native component solids",
+      "status": "PASS",
+      "method": "Open saved FCStd, ordinary recompute, Shape.isValid(), one positive-volume solid per definition.",
+      "evidence": {
+        "BodyShell": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 5006.528112176696,
+          "bbox_mm": [
+            75.6,
+            33.989501512335956,
+            30.33346476692914
+          ],
+          "bounds_mm": [
+            -37.8,
+            -16.994750756167978,
+            15.9999999,
+            37.8,
+            16.994750756167978,
+            46.33346466692914
+          ]
+        },
+        "Roof": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 2043.7954027040905,
+          "bbox_mm": [
+            71.16,
+            33.27086614173228,
+            7.183464566929132
+          ],
+          "bounds_mm": [
+            -35.58,
+            -16.63543307086614,
+            40.1,
+            35.58,
+            16.63543307086614,
+            47.28346456692913
+          ]
+        },
+        "Underframe": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 3677.311982403402,
+          "bbox_mm": [
+            72.8,
+            33.19606299212599,
+            13.4
+          ],
+          "bounds_mm": [
+            -36.4,
+            -16.598031496062994,
+            3.9,
+            36.4,
+            16.598031496062994,
+            17.3
+          ]
+        },
+        "Hydraulic_Buffer": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 38.203221805240915,
+          "bbox_mm": [
+            9.936482939632546,
+            4.330708661417322,
+            4.330708661417322
+          ],
+          "bounds_mm": [
+            -1.8,
+            -2.165354330708661,
+            -2.165354330708661,
+            8.136482939632545,
+            2.165354330708661,
+            2.165354330708661
+          ]
+        },
+        "RG_Suspension_RH": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 413.4377173088406,
+          "bbox_mm": [
+            66.0,
+            8.280000000000001,
+            11.653280839895013
+          ],
+          "bounds_mm": [
+            -33.0,
+            7.6499999999999995,
+            2.846719160104987,
+            33.0,
+            15.93,
+            14.5
+          ]
+        },
+        "RG_Suspension_LH": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 413.4377173088399,
+          "bbox_mm": [
+            66.0,
+            8.280000000000001,
+            11.653280839895013
+          ],
+          "bounds_mm": [
+            -33.0,
+            -15.93,
+            2.846719160104987,
+            33.0,
+            -7.6499999999999995,
+            14.5
+          ]
+        },
+        "RG_Air_Brake_Tray": {
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 390.2248570441341,
+          "bbox_mm": [
+            23.0,
+            15.5000002,
+            5.9800001
+          ],
+          "bounds_mm": [
+            -11.5,
+            -7.7500001,
+            8.5199999,
+            11.5,
+            7.7500001,
+            14.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Native sketches",
+      "status": "PASS",
+      "method": "All saved sketches report FullyConstrained.",
+      "evidence": {
+        "count": 282
+      }
+    },
+    {
+      "name": "Self-contained native construction",
+      "status": "PASS",
+      "method": "No custom Python proxy feature types; all final sources derive from native document features.",
+      "evidence": {
+        "custom_proxy_types": [],
+        "component_definitions": 7,
+        "assembled_instances": 10
+      }
+    },
+    {
+      "name": "Principal dimensions",
+      "status": "PASS",
+      "method": "Measure actual assembled links and source headstock/axle/crown geometry; threshold 0.001 mm.",
+      "evidence": {
+        "Length_over_buffers": {
+          "expected_mm": 86.27296587926509,
+          "observed_mm": 86.27296587926509,
+          "difference_mm": 0.0
+        },
+        "Width_over_fittings": {
+          "expected_mm": 33.98950131233595,
+          "observed_mm": 33.989501512335956,
+          "difference_mm": 2.0000000233721948e-07
+        },
+        "Roof_crown_above_rail": {
+          "expected_mm": 47.28346456692913,
+          "observed_mm": 47.28346456692913,
+          "difference_mm": 0.0
+        },
+        "Headstock_face_length": {
+          "expected_mm": 70,
+          "observed_mm": 70.0,
+          "difference_mm": 0.0
+        },
+        "Wheelbase": {
+          "expected_mm": 40,
+          "observed_mm": 40.0,
+          "difference_mm": 0.0
+        }
+      }
+    },
+    {
+      "name": "Assembly interference",
+      "status": "PASS",
+      "method": "45 pairwise common-volume checks; 0.001 mm\u00b3 threshold excludes numerical face-contact residue.",
+      "evidence": {
+        "maximum_mm3": 9.200215534185153e-05
+      }
+    },
+    {
+      "name": "Selected skin sections",
+      "status": "PASS",
+      "method": "Native line/solid intersections at side x27,z25 and roof crown x0,y0.",
+      "evidence": {
+        "side_wall_mm": 0.9000000000000004,
+        "roof_crown_mm": 0.7999999999999972,
+        "coverage": "Two representative clear regions; not global minimum"
+      }
+    },
+    {
+      "name": "Analytical roof",
+      "status": "PASS",
+      "method": "Inspect native curved roof surface classes.",
+      "evidence": {
+        "surface_types": [
+          "Cylinder",
+          "Plane"
+        ]
+      }
+    },
+    {
+      "name": "R02 reference-detail geometry",
+      "status": "PASS",
+      "method": "Measure actual native features against documented trace-informed targets. Targets carry photographic uncertainty; these are CAD conformity checks, not prototype survey accuracy.",
+      "evidence": {
+        "door_pocket_mouth_mm": [
+          4.399999999999999,
+          2.3500000000000014
+        ],
+        "pocket_back_skin_mm": 0.6200000000000063,
+        "upper_grab_wire_height_mm": 4.200000199999998,
+        "lower_grab_wire_height_mm": 4.050000200000003,
+        "pressed_rib_relief_mm": 0.2900001000000003,
+        "pressed_rib_span_mm": 28.800000199999964,
+        "pressed_rib_footprint_height_mm": 0.9399999999999977,
+        "bonnet_width_mm": 10.50000000000001,
+        "bonnet_projection_mm": 2.799999999999997,
+        "end_lap_centre_z_mm": 29.75,
+        "diagonal_strap_width_mm": 0.999999999999997,
+        "upper_meeting_plate_height_mm": 2.3999999999999986,
+        "body_source_width_outside_BR_envelope_mm3": 0.0
+      }
+    },
+    {
+      "name": "R02 bought-wheel and brake clearance",
+      "status": "PASS",
+      "method": "Direct common volumes against each native reference wheel, flange and axle. Representative brake block-to-tread minimum distance; bought-part geometry remains provisional.",
+      "evidence": {
+        "block_tread_distance_mm": 0.34999999999999787,
+        "pairwise": [
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Axle__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Wheel__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Flange__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Wheel__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Flange__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Axle_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Wheel_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Flange_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Wheel_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_RH",
+            "reference": "Reference_Flange_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Axle__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Wheel__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Flange__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Wheel__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Flange__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Axle_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Wheel_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Flange_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Wheel_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Suspension_LH",
+            "reference": "Reference_Flange_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Axle__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Wheel__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Flange__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Wheel__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Flange__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Axle_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Wheel_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Flange_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Wheel_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "Underframe",
+            "reference": "Reference_Flange_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Axle__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Wheel__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Flange__1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Wheel__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Flange__1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Axle_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Wheel_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Flange_1__1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Wheel_1_1",
+            "common_mm3": 0.0
+          },
+          {
+            "part": "RG_Air_Brake_Tray",
+            "reference": "Reference_Flange_1_1",
+            "common_mm3": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "Representative edits and links",
+      "status": "PASS",
+      "method": "Twelve independent spreadsheet edits, ordinary recompute, expected measured geometry, link-source volume equality in both arrangements, exact baseline restoration.",
+      "evidence": [
+        {
+          "parameter": "WallThickness",
+          "baseline": "0.9 mm",
+          "changed": "1.0 mm",
+          "observed": {
+            "wall_section_mm": 1.0,
+            "body_volume_mm3": 5516.552924570294
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 4.148795596847776e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "RoofThickness",
+          "baseline": "0.8 mm",
+          "changed": "0.9 mm",
+          "observed": {
+            "roof_section_mm": 0.9000000000000341,
+            "roof_volume_mm3": 2293.9110561464854,
+            "body_roof_common_mm3": 0.0
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "Wheelbase",
+          "baseline": "40 mm",
+          "changed": "42 mm",
+          "observed": {
+            "bearing_seat_x_mm": [
+              -21.0,
+              21.0
+            ],
+            "reference_axles_follow": true
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "BearingBore",
+          "baseline": "2 mm",
+          "changed": "2.2 mm",
+          "observed": {
+            "RG_Suspension_RH": {
+              "removed_mm3": 1.9792033717566824,
+              "expected_mm3": 1.9792033717615714
+            },
+            "RG_Suspension_LH": {
+              "removed_mm3": 1.9792033717558297,
+              "expected_mm3": 1.9792033717615714
+            }
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "JointClearance",
+          "baseline": "0.15 mm",
+          "changed": "0.20 mm",
+          "observed": {
+            "floor_length_mm": 67.8,
+            "per_side_clearance_mm": 0.2
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "ExplodeGap",
+          "baseline": "16 mm",
+          "changed": "20 mm",
+          "observed": {
+            "exploded_roof_offset_z_mm": 40.0,
+            "body_offset_z_mm": 20.0
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "PocketDepth",
+          "baseline": "0.28 mm",
+          "changed": "0.32 mm",
+          "observed": {
+            "pocket_back_skin_mm": 0.5800000000000054
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "BonnetWidth",
+          "baseline": "10.5 mm",
+          "changed": "11 mm",
+          "observed": {
+            "bonnet_width_mm": 11.000000000000004
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "BonnetProjection",
+          "baseline": "2.8 mm",
+          "changed": "3 mm",
+          "observed": {
+            "bonnet_projection_mm": 3.0
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "CorrugationRelief",
+          "baseline": "0.29 mm",
+          "changed": "0.32 mm",
+          "observed": {
+            "pressed_rib_relief_mm": 0.32000010000000856
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "HandleDiameter",
+          "baseline": "0.32 mm",
+          "changed": "0.36 mm",
+          "observed": {
+            "grab_section_diameter_mm": 0.36,
+            "overall_body_width_mm": 33.98950151233602
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        },
+        {
+          "parameter": "BrakeShoeClearance",
+          "baseline": "0.35 mm",
+          "changed": "0.50 mm",
+          "observed": {
+            "block_tread_distance_mm": 0.4999999999999874
+          },
+          "restored": true,
+          "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "Save close reopen recompute",
+      "status": "PASS",
+      "method": "Restored native document saved, closed, reopened and recomputed; all components and links remain valid.",
+      "evidence": null
+    },
+    {
+      "name": "Actual STL reimport",
+      "status": "PASS",
+      "method": "Read each delivered STL; FreeCAD Mesh.isSolid and native/mesh bounds agreement within 0.001 mm using optimal native bounds (swept-torus bounding boxes otherwise overestimate).",
+      "evidence": [
+        {
+          "name": "BodyShell",
+          "file": "BodyShell.stl",
+          "triangles": 2908820,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 9.092427788459645e-07
+        },
+        {
+          "name": "Roof",
+          "file": "Roof.stl",
+          "triangles": 2612,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 1.8310546820998752e-06
+        },
+        {
+          "name": "Underframe",
+          "file": "Underframe.stl",
+          "triangles": 39874,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 1.5258789076710855e-06
+        },
+        {
+          "name": "Hydraulic_Buffer",
+          "file": "Hydraulic_Buffer.stl",
+          "triangles": 11532,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 2.528112972299823e-07
+        },
+        {
+          "name": "RG_Suspension_RH",
+          "file": "RG_Suspension_RH.stl",
+          "triangles": 55564,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 3.051757815342171e-07
+        },
+        {
+          "name": "RG_Suspension_LH",
+          "file": "RG_Suspension_LH.stl",
+          "triangles": 55564,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 3.051757815342171e-07
+        },
+        {
+          "name": "RG_Air_Brake_Tray",
+          "file": "RG_Air_Brake_Tray.stl",
+          "triangles": 70460,
+          "watertight_FreeCAD_isSolid": true,
+          "maximum_bbox_difference_mm": 5.577636716935785e-07
+        }
+      ]
+    },
+    {
+      "name": "Actual STEP reimport",
+      "status": "PASS",
+      "method": "Both actual STEP files reimported; validity, 7/10 solid counts, per-part bounds and volumes checked. Preserve surface p-curves and reparameterise complete reservoir spheres in export copies only. Tray symmetric differences with native are empty.",
+      "evidence": [
+        {
+          "file": "VEA_Vanwide_Components_R02.step",
+          "status": "PASS",
+          "valid": true,
+          "solids": 7,
+          "pcurve_records": 18774,
+          "bytes": 17384698,
+          "sha256": "af55b3c188f2dfe165a7199d673a79152d1422384d17dd8976ca11b03bb9c713",
+          "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+          "maximum_volume_difference_mm3": 5.4025897497922415e-05,
+          "export_copy_preparation": [
+            {
+              "source_name": "RG_Air_Brake_Tray",
+              "method": "Rotate complete spherical primitives about their centres, then fuse the unchanged native inputs again; physical boundary preserved.",
+              "rotated_spheres": [
+                {
+                  "name": "RG_Reservoir_End_A",
+                  "radius_mm": 1.65,
+                  "centre_mm": [
+                    -5.0,
+                    -3.0,
+                    10.4
+                  ],
+                  "rotation_axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "rotation_degrees": 90
+                },
+                {
+                  "name": "RG_Reservoir_End_B",
+                  "radius_mm": 1.65,
+                  "centre_mm": [
+                    3.6,
+                    -3.0,
+                    10.4
+                  ],
+                  "rotation_axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "rotation_degrees": 90
+                }
+              ],
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 65,
+                "volume_mm3": 390.2248570441341,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "export_copy": {
+                "valid": true,
+                "solids": 1,
+                "faces": 64,
+                "volume_mm3": 390.22492740728245,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              }
+            }
+          ],
+          "components": [
+            {
+              "source_name": "BodyShell",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 2565,
+                "volume_mm3": 5006.528112176696,
+                "bounds_mm": [
+                  -37.8,
+                  -16.994750756167978,
+                  15.9999999,
+                  37.8,
+                  16.994750756167978,
+                  46.33346466692914
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 2565,
+                "volume_mm3": 5006.528087199194,
+                "bounds_mm": [
+                  -37.8,
+                  -16.99475065616,
+                  15.9999999,
+                  37.8,
+                  16.994750756168,
+                  46.333464666929
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+              "absolute_volume_difference_mm3": 2.4977502107503824e-05,
+              "relative_volume_difference_ppm": 0.0049889866885505845
+            },
+            {
+              "source_name": "Roof",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 60,
+                "volume_mm3": 2043.7954027040905,
+                "bounds_mm": [
+                  -35.58,
+                  -16.63543307086614,
+                  40.1,
+                  35.58,
+                  16.63543307086614,
+                  47.28346456692913
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 60,
+                "volume_mm3": 2043.7954027070089,
+                "bounds_mm": [
+                  -35.58,
+                  -16.63543307086,
+                  40.1,
+                  35.58,
+                  16.635433070866,
+                  47.283464566929
+                ]
+              },
+              "maximum_bounds_difference_mm": 6.139089236967266e-12,
+              "absolute_volume_difference_mm3": 2.9183411243138835e-09,
+              "relative_volume_difference_ppm": 1.427902773659587e-06
+            },
+            {
+              "source_name": "Underframe",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 258,
+                "volume_mm3": 3677.311982403402,
+                "bounds_mm": [
+                  -36.4,
+                  -16.598031496062994,
+                  3.9,
+                  36.4,
+                  16.598031496062994,
+                  17.3
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 258,
+                "volume_mm3": 3677.311982403526,
+                "bounds_mm": [
+                  -36.4,
+                  -16.59803149606,
+                  3.8999999999999995,
+                  36.4,
+                  16.598031496063,
+                  17.3
+                ]
+              },
+              "maximum_bounds_difference_mm": 2.9949376312288223e-12,
+              "absolute_volume_difference_mm3": 1.241460267920047e-10,
+              "relative_volume_difference_ppm": 3.3759993001971476e-08
+            },
+            {
+              "source_name": "Hydraulic_Buffer",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.203221805240915,
+                "bounds_mm": [
+                  -1.8,
+                  -2.165354330708661,
+                  -2.165354330708661,
+                  8.136482939632545,
+                  2.165354330708661,
+                  2.165354330708661
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.203221805244354,
+                "bounds_mm": [
+                  -1.8,
+                  -2.165354330709,
+                  -2.165354330709,
+                  8.136482939633,
+                  2.165354330709,
+                  2.165354330709
+                ]
+              },
+              "maximum_bounds_difference_mm": 4.547473508864641e-13,
+              "absolute_volume_difference_mm3": 3.439026841078885e-12,
+              "relative_volume_difference_ppm": 9.001928838910391e-08
+            },
+            {
+              "source_name": "RG_Suspension_RH",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.4377173088406,
+                "bounds_mm": [
+                  -33.0,
+                  7.6499999999999995,
+                  2.846719160104987,
+                  33.0,
+                  15.93,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.43771730879865,
+                "bounds_mm": [
+                  -33.0,
+                  7.65,
+                  2.846719160105,
+                  33.0,
+                  15.93,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+              "absolute_volume_difference_mm3": 4.1950443119276315e-11,
+              "relative_volume_difference_ppm": 1.0146738278341225e-07
+            },
+            {
+              "source_name": "RG_Suspension_LH",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.4377173088399,
+                "bounds_mm": [
+                  -33.0,
+                  -15.93,
+                  2.846719160104987,
+                  33.0,
+                  -7.6499999999999995,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.43771730879524,
+                "bounds_mm": [
+                  -33.0,
+                  -15.93,
+                  2.846719160105,
+                  33.0,
+                  -7.65,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+              "absolute_volume_difference_mm3": 4.46789272245951e-11,
+              "relative_volume_difference_ppm": 1.0806688735469127e-07
+            },
+            {
+              "source_name": "RG_Air_Brake_Tray",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 65,
+                "volume_mm3": 390.2248570441341,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 64,
+                "volume_mm3": 390.2249110700316,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 0.0,
+              "absolute_volume_difference_mm3": 5.4025897497922415e-05,
+              "relative_volume_difference_ppm": 0.13844811913612187,
+              "boundary_equivalence_check": {
+                "native_minus_step_volume_mm3": 0.0,
+                "step_minus_native_volume_mm3": 0.0,
+                "difference_solid_counts": [
+                  0,
+                  0
+                ],
+                "common_valid": true,
+                "common_solids": 1,
+                "common_volume_mm3": 390.22485721971725
+              }
+            }
+          ]
+        },
+        {
+          "file": "VEA_Vanwide_Assembled_R02.step",
+          "status": "PASS",
+          "valid": true,
+          "solids": 10,
+          "pcurve_records": 18990,
+          "bytes": 17559526,
+          "sha256": "72d8f613721826d918c10a212c847b3f0b8d92a63e7539b01b9ce4a8ed652ce5",
+          "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+          "maximum_volume_difference_mm3": 5.4025897497922415e-05,
+          "export_copy_preparation": [
+            {
+              "source_name": "Assembled_RG_Air_Brake_Tray",
+              "method": "Rotate complete spherical primitives about their centres, then fuse the unchanged native inputs again; physical boundary preserved.",
+              "rotated_spheres": [
+                {
+                  "name": "RG_Reservoir_End_A",
+                  "radius_mm": 1.65,
+                  "centre_mm": [
+                    -5.0,
+                    -3.0,
+                    10.4
+                  ],
+                  "rotation_axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "rotation_degrees": 90
+                },
+                {
+                  "name": "RG_Reservoir_End_B",
+                  "radius_mm": 1.65,
+                  "centre_mm": [
+                    3.6,
+                    -3.0,
+                    10.4
+                  ],
+                  "rotation_axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "rotation_degrees": 90
+                }
+              ],
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 65,
+                "volume_mm3": 390.2248570441341,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "export_copy": {
+                "valid": true,
+                "solids": 1,
+                "faces": 64,
+                "volume_mm3": 390.22492740728245,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              }
+            }
+          ],
+          "components": [
+            {
+              "source_name": "Assembled_BodyShell",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 2565,
+                "volume_mm3": 5006.528112176696,
+                "bounds_mm": [
+                  -37.8,
+                  -16.994750756167978,
+                  15.9999999,
+                  37.8,
+                  16.994750756167978,
+                  46.33346466692914
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 2565,
+                "volume_mm3": 5006.528087199192,
+                "bounds_mm": [
+                  -37.8,
+                  -16.99475065616,
+                  15.9999999,
+                  37.8,
+                  16.994750756168,
+                  46.333464666929
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+              "absolute_volume_difference_mm3": 2.4977503926493227e-05,
+              "relative_volume_difference_ppm": 0.004988987051874102
+            },
+            {
+              "source_name": "Assembled_Roof",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 60,
+                "volume_mm3": 2043.7954027040905,
+                "bounds_mm": [
+                  -35.58,
+                  -16.63543307086614,
+                  40.1,
+                  35.58,
+                  16.63543307086614,
+                  47.28346456692913
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 60,
+                "volume_mm3": 2043.7954027070089,
+                "bounds_mm": [
+                  -35.58,
+                  -16.63543307086,
+                  40.1,
+                  35.58,
+                  16.635433070866,
+                  47.283464566929
+                ]
+              },
+              "maximum_bounds_difference_mm": 6.139089236967266e-12,
+              "absolute_volume_difference_mm3": 2.9183411243138835e-09,
+              "relative_volume_difference_ppm": 1.427902773659587e-06
+            },
+            {
+              "source_name": "Assembled_Underframe",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 258,
+                "volume_mm3": 3677.311982403402,
+                "bounds_mm": [
+                  -36.4,
+                  -16.598031496062994,
+                  3.9,
+                  36.4,
+                  16.598031496062994,
+                  17.3
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 258,
+                "volume_mm3": 3677.311982403526,
+                "bounds_mm": [
+                  -36.4,
+                  -16.59803149606,
+                  3.8999999999999995,
+                  36.4,
+                  16.598031496063,
+                  17.3
+                ]
+              },
+              "maximum_bounds_difference_mm": 2.9949376312288223e-12,
+              "absolute_volume_difference_mm3": 1.241460267920047e-10,
+              "relative_volume_difference_ppm": 3.3759993001971476e-08
+            },
+            {
+              "source_name": "Assembled_Buffer__1__1",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180524091,
+                "bounds_mm": [
+                  -43.13648293963254,
+                  -13.412073490813645,
+                  11.587926509186351,
+                  -33.2,
+                  -9.081364829396323,
+                  15.918635170603674
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180523213,
+                "bounds_mm": [
+                  -43.13648293963,
+                  -13.412073490809,
+                  11.587926509186,
+                  -33.2,
+                  -9.081364829391,
+                  15.918635170604
+                ]
+              },
+              "maximum_bounds_difference_mm": 5.323741447682551e-12,
+              "absolute_volume_difference_mm3": 8.775202786637237e-12,
+              "relative_volume_difference_ppm": 2.296979776044284e-07
+            },
+            {
+              "source_name": "Assembled_Buffer__1_1",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180524091,
+                "bounds_mm": [
+                  -43.13648293963254,
+                  9.081364829396326,
+                  11.587926509186351,
+                  -33.2,
+                  13.412073490813649,
+                  15.918635170603674
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180523945,
+                "bounds_mm": [
+                  -43.13648293963,
+                  9.081364829396,
+                  11.587926509186,
+                  -33.2,
+                  13.412073490814,
+                  15.918635170604
+                ]
+              },
+              "maximum_bounds_difference_mm": 2.5437429940211587e-12,
+              "absolute_volume_difference_mm3": 1.4566126083082054e-12,
+              "relative_volume_difference_ppm": 3.812800437968245e-08
+            },
+            {
+              "source_name": "Assembled_Buffer_1__1",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.2032218052409,
+                "bounds_mm": [
+                  33.2,
+                  -13.412073490813647,
+                  11.587926509186351,
+                  43.13648293963254,
+                  -9.081364829396325,
+                  15.918635170603674
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180523702,
+                "bounds_mm": [
+                  33.2,
+                  -13.412073490809,
+                  11.587926509186,
+                  43.136482939633,
+                  -9.081364829391,
+                  15.918635170604
+                ]
+              },
+              "maximum_bounds_difference_mm": 5.325517804521951e-12,
+              "absolute_volume_difference_mm3": 3.879563337250147e-12,
+              "relative_volume_difference_ppm": 1.0155068483564206e-07
+            },
+            {
+              "source_name": "Assembled_Buffer_1_1",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.2032218052409,
+                "bounds_mm": [
+                  33.2,
+                  9.081364829396325,
+                  11.587926509186351,
+                  43.13648293963254,
+                  13.412073490813647,
+                  15.918635170603674
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 22,
+                "volume_mm3": 38.20322180524434,
+                "bounds_mm": [
+                  33.2,
+                  9.081364829396,
+                  11.587926509186,
+                  43.136482939633,
+                  13.412073490814,
+                  15.918635170604
+                ]
+              },
+              "maximum_bounds_difference_mm": 4.547473508864641e-13,
+              "absolute_volume_difference_mm3": 3.439026841078885e-12,
+              "relative_volume_difference_ppm": 9.001928838910394e-08
+            },
+            {
+              "source_name": "Assembled_RG_Suspension_RH",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.4377173088406,
+                "bounds_mm": [
+                  -33.0,
+                  7.6499999999999995,
+                  2.846719160104987,
+                  33.0,
+                  15.93,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.43771730879865,
+                "bounds_mm": [
+                  -33.0,
+                  7.65,
+                  2.846719160105,
+                  33.0,
+                  15.93,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+              "absolute_volume_difference_mm3": 4.1950443119276315e-11,
+              "relative_volume_difference_ppm": 1.0146738278341225e-07
+            },
+            {
+              "source_name": "Assembled_RG_Suspension_LH",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.4377173088399,
+                "bounds_mm": [
+                  -33.0,
+                  -15.93,
+                  2.846719160104987,
+                  33.0,
+                  -7.6499999999999995,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 426,
+                "volume_mm3": 413.43771730879524,
+                "bounds_mm": [
+                  -33.0,
+                  -15.93,
+                  2.846719160105,
+                  33.0,
+                  -7.65,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+              "absolute_volume_difference_mm3": 4.46789272245951e-11,
+              "relative_volume_difference_ppm": 1.0806688735469127e-07
+            },
+            {
+              "source_name": "Assembled_RG_Air_Brake_Tray",
+              "native": {
+                "valid": true,
+                "solids": 1,
+                "faces": 65,
+                "volume_mm3": 390.2248570441341,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "step_reimport": {
+                "valid": true,
+                "solids": 1,
+                "faces": 64,
+                "volume_mm3": 390.2249110700316,
+                "bounds_mm": [
+                  -11.5,
+                  -7.7500001,
+                  8.5199999,
+                  11.5,
+                  7.7500001,
+                  14.5
+                ]
+              },
+              "maximum_bounds_difference_mm": 0.0,
+              "absolute_volume_difference_mm3": 5.4025897497922415e-05,
+              "relative_volume_difference_ppm": 0.13844811913612187,
+              "boundary_equivalence_check": {
+                "native_minus_step_volume_mm3": 0.0,
+                "step_minus_native_volume_mm3": 0.0,
+                "difference_solid_counts": [
+                  0,
+                  0
+                ],
+                "common_valid": true,
+                "common_solids": 1,
+                "common_volume_mm3": 390.22485721971725
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saved GUI-property persistence",
+      "status": "PASS",
+      "method": "Read final saved GUI XML and material records; 17 saved materials match independently GUI-read-back test. All 1116 BREP records byte-identical after appearance-only save. Interactive OpenGL inspection remains separate.",
+      "evidence": {
+        "record": "evidence/gui_final_verification.json",
+        "native_sha256": "ac9577b8f56b82c4134f16d347287dd4a2ee1f38ee11bb0768baabe5413067b0"
+      }
+    },
+    {
+      "name": "Actual geometry visual review",
+      "status": "PASS",
+      "method": "Nine CPU renders of actual placed native geometry inspected; four cameras match the R01 baseline. Reference-detail interpretation and limits recorded separately.",
+      "evidence": {
+        "record": "evidence/render_visual_review.json",
+        "views": 9,
+        "matched_R01_cameras": 4
+      }
+    },
+    {
+      "name": "Accepted R01 preservation",
+      "status": "PASS",
+      "method": "Original accepted R01 native master still matches its release manifest. R02 delivered separately.",
+      "evidence": {
+        "status": "PASS",
+        "file": "CAD/VEA_Vanwide_R01.FCStd",
+        "sha256": "6738125e70cf494935585084c69d20e29ee72acd66a58e769ca1182fd018a3db",
+        "method": "Compare current R01 native master to its accepted release manifest. R02 is a separate native reconstruction; original is unchanged."
+      }
+    },
+    {
+      "name": "PreForm slicing",
+      "status": "NOT RUN",
+      "method": "PreForm support, island and actual selected resin/profile checks have not been performed."
+    },
+    {
+      "name": "Physical manufacture and running",
+      "status": "NOT RUN",
+      "method": "No resin print, post-cure, bought-bearing fit, coupling or track-running trial has been performed."
+    },
+    {
+      "name": "FreeCAD OpenGL visual inspection",
+      "status": "NOT RUN",
+      "method": "Hosted OpenGL context unavailable. Saved GUI properties and actual native geometry CPU renders checked separately."
+    }
+  ],
+  "dimensions": {
+    "Length_over_buffers": {
+      "expected_mm": 86.27296587926509,
+      "observed_mm": 86.27296587926509,
+      "difference_mm": 0.0
+    },
+    "Width_over_fittings": {
+      "expected_mm": 33.98950131233595,
+      "observed_mm": 33.989501512335956,
+      "difference_mm": 2.0000000233721948e-07
+    },
+    "Roof_crown_above_rail": {
+      "expected_mm": 47.28346456692913,
+      "observed_mm": 47.28346456692913,
+      "difference_mm": 0.0
+    },
+    "Headstock_face_length": {
+      "expected_mm": 70,
+      "observed_mm": 70.0,
+      "difference_mm": 0.0
+    },
+    "Wheelbase": {
+      "expected_mm": 40,
+      "observed_mm": 40.0,
+      "difference_mm": 0.0
+    }
+  },
+  "components": {
+    "BodyShell": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5006.528112176696,
+      "bbox_mm": [
+        75.6,
+        33.989501512335956,
+        30.33346476692914
+      ],
+      "bounds_mm": [
+        -37.8,
+        -16.994750756167978,
+        15.9999999,
+        37.8,
+        16.994750756167978,
+        46.33346466692914
+      ]
+    },
+    "Roof": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2043.7954027040905,
+      "bbox_mm": [
+        71.16,
+        33.27086614173228,
+        7.183464566929132
+      ],
+      "bounds_mm": [
+        -35.58,
+        -16.63543307086614,
+        40.1,
+        35.58,
+        16.63543307086614,
+        47.28346456692913
+      ]
+    },
+    "Underframe": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3677.311982403402,
+      "bbox_mm": [
+        72.8,
+        33.19606299212599,
+        13.4
+      ],
+      "bounds_mm": [
+        -36.4,
+        -16.598031496062994,
+        3.9,
+        36.4,
+        16.598031496062994,
+        17.3
+      ]
+    },
+    "Hydraulic_Buffer": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 38.203221805240915,
+      "bbox_mm": [
+        9.936482939632546,
+        4.330708661417322,
+        4.330708661417322
+      ],
+      "bounds_mm": [
+        -1.8,
+        -2.165354330708661,
+        -2.165354330708661,
+        8.136482939632545,
+        2.165354330708661,
+        2.165354330708661
+      ]
+    },
+    "RG_Suspension_RH": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 413.4377173088406,
+      "bbox_mm": [
+        66.0,
+        8.280000000000001,
+        11.653280839895013
+      ],
+      "bounds_mm": [
+        -33.0,
+        7.6499999999999995,
+        2.846719160104987,
+        33.0,
+        15.93,
+        14.5
+      ]
+    },
+    "RG_Suspension_LH": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 413.4377173088399,
+      "bbox_mm": [
+        66.0,
+        8.280000000000001,
+        11.653280839895013
+      ],
+      "bounds_mm": [
+        -33.0,
+        -15.93,
+        2.846719160104987,
+        33.0,
+        -7.6499999999999995,
+        14.5
+      ]
+    },
+    "RG_Air_Brake_Tray": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 390.2248570441341,
+      "bbox_mm": [
+        23.0,
+        15.5000002,
+        5.9800001
+      ],
+      "bounds_mm": [
+        -11.5,
+        -7.7500001,
+        8.5199999,
+        11.5,
+        7.7500001,
+        14.5
+      ]
+    }
+  },
+  "parameter_checks": [
+    {
+      "parameter": "WallThickness",
+      "baseline": "0.9 mm",
+      "changed": "1.0 mm",
+      "observed": {
+        "wall_section_mm": 1.0,
+        "body_volume_mm3": 5516.552924570294
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 4.148795596847776e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "RoofThickness",
+      "baseline": "0.8 mm",
+      "changed": "0.9 mm",
+      "observed": {
+        "roof_section_mm": 0.9000000000000341,
+        "roof_volume_mm3": 2293.9110561464854,
+        "body_roof_common_mm3": 0.0
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "Wheelbase",
+      "baseline": "40 mm",
+      "changed": "42 mm",
+      "observed": {
+        "bearing_seat_x_mm": [
+          -21.0,
+          21.0
+        ],
+        "reference_axles_follow": true
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "BearingBore",
+      "baseline": "2 mm",
+      "changed": "2.2 mm",
+      "observed": {
+        "RG_Suspension_RH": {
+          "removed_mm3": 1.9792033717566824,
+          "expected_mm3": 1.9792033717615714
+        },
+        "RG_Suspension_LH": {
+          "removed_mm3": 1.9792033717558297,
+          "expected_mm3": 1.9792033717615714
+        }
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "JointClearance",
+      "baseline": "0.15 mm",
+      "changed": "0.20 mm",
+      "observed": {
+        "floor_length_mm": 67.8,
+        "per_side_clearance_mm": 0.2
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "ExplodeGap",
+      "baseline": "16 mm",
+      "changed": "20 mm",
+      "observed": {
+        "exploded_roof_offset_z_mm": 40.0,
+        "body_offset_z_mm": 20.0
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "PocketDepth",
+      "baseline": "0.28 mm",
+      "changed": "0.32 mm",
+      "observed": {
+        "pocket_back_skin_mm": 0.5800000000000054
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "BonnetWidth",
+      "baseline": "10.5 mm",
+      "changed": "11 mm",
+      "observed": {
+        "bonnet_width_mm": 11.000000000000004
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "BonnetProjection",
+      "baseline": "2.8 mm",
+      "changed": "3 mm",
+      "observed": {
+        "bonnet_projection_mm": 3.0
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "CorrugationRelief",
+      "baseline": "0.29 mm",
+      "changed": "0.32 mm",
+      "observed": {
+        "pressed_rib_relief_mm": 0.32000010000000856
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "HandleDiameter",
+      "baseline": "0.32 mm",
+      "changed": "0.36 mm",
+      "observed": {
+        "grab_section_diameter_mm": 0.36,
+        "overall_body_width_mm": 33.98950151233602
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    },
+    {
+      "parameter": "BrakeShoeClearance",
+      "baseline": "0.35 mm",
+      "changed": "0.50 mm",
+      "observed": {
+        "block_tread_distance_mm": 0.4999999999999874
+      },
+      "restored": true,
+      "maximum_restored_volume_difference_mm3": 3.3556289054104127e-06,
+      "status": "PASS"
+    }
+  ],
+  "assembly_collisions": [
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Roof",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Underframe",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Buffer__1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Buffer__1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Buffer_1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_BodyShell",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_Underframe",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_Buffer__1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_Buffer__1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_Buffer_1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Roof",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_Buffer__1__1",
+      "volume_mm3": 3.0667385113946216e-05,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_Buffer__1_1",
+      "volume_mm3": 3.066738511394868e-05,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_Buffer_1__1",
+      "volume_mm3": 9.200215534185153e-05,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 9.20021553418446e-05,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Underframe",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_Buffer__1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_Buffer_1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1__1",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1_1",
+      "b": "Assembled_Buffer_1__1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1_1",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1_1",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1_1",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer__1_1",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1__1",
+      "b": "Assembled_Buffer_1_1",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1__1",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1__1",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1__1",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1_1",
+      "b": "Assembled_RG_Suspension_RH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1_1",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_Buffer_1_1",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_RG_Suspension_RH",
+      "b": "Assembled_RG_Suspension_LH",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_RG_Suspension_RH",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "a": "Assembled_RG_Suspension_LH",
+      "b": "Assembled_RG_Air_Brake_Tray",
+      "volume_mm3": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "mesh_exports": [
+    {
+      "name": "BodyShell",
+      "file": "BodyShell.stl",
+      "triangles": 2908820,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 9.092427788459645e-07
+    },
+    {
+      "name": "Roof",
+      "file": "Roof.stl",
+      "triangles": 2612,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 1.8310546820998752e-06
+    },
+    {
+      "name": "Underframe",
+      "file": "Underframe.stl",
+      "triangles": 39874,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 1.5258789076710855e-06
+    },
+    {
+      "name": "Hydraulic_Buffer",
+      "file": "Hydraulic_Buffer.stl",
+      "triangles": 11532,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 2.528112972299823e-07
+    },
+    {
+      "name": "RG_Suspension_RH",
+      "file": "RG_Suspension_RH.stl",
+      "triangles": 55564,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 3.051757815342171e-07
+    },
+    {
+      "name": "RG_Suspension_LH",
+      "file": "RG_Suspension_LH.stl",
+      "triangles": 55564,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 3.051757815342171e-07
+    },
+    {
+      "name": "RG_Air_Brake_Tray",
+      "file": "RG_Air_Brake_Tray.stl",
+      "triangles": 70460,
+      "watertight_FreeCAD_isSolid": true,
+      "maximum_bbox_difference_mm": 5.577636716935785e-07
+    }
+  ],
+  "limitations": [
+    "PreForm slicing, support, island and resin-profile checks NOT RUN.",
+    "Physical printing, post-curing, bearing fit and running tests NOT RUN.",
+    "Small detail positions remain tied to this prototype condition; broad variant changes need review.",
+    "Wall measurements are selected sections, not a certified global minimum.",
+    "Export deflection is a requested meshing target, not a measured error bound.",
+    "Photo-derived bonnet projection, local rib profiles and exact fastener counts remain inferred.",
+    "Concealed air equipment and opposite-side handbrake orientation retain the documented R01 inference.",
+    "Native/mesh/STEP bounding and volume checks do not establish a measured global maximum surface-error bound.",
+    "Hosted interactive FreeCAD OpenGL inspection NOT RUN; persisted GUI state and independent actual-geometry renders checked instead."
+  ],
+  "FreeCAD_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "OCC_version": "7.8.1",
+  "native_master_sha256": "ac9577b8f56b82c4134f16d347287dd4a2ee1f38ee11bb0768baabe5413067b0",
+  "step_exports": [
+    {
+      "file": "VEA_Vanwide_Components_R02.step",
+      "status": "PASS",
+      "valid": true,
+      "solids": 7,
+      "pcurve_records": 18774,
+      "bytes": 17384698,
+      "sha256": "af55b3c188f2dfe165a7199d673a79152d1422384d17dd8976ca11b03bb9c713",
+      "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+      "maximum_volume_difference_mm3": 5.4025897497922415e-05,
+      "export_copy_preparation": [
+        {
+          "source_name": "RG_Air_Brake_Tray",
+          "method": "Rotate complete spherical primitives about their centres, then fuse the unchanged native inputs again; physical boundary preserved.",
+          "rotated_spheres": [
+            {
+              "name": "RG_Reservoir_End_A",
+              "radius_mm": 1.65,
+              "centre_mm": [
+                -5.0,
+                -3.0,
+                10.4
+              ],
+              "rotation_axis": [
+                0,
+                1,
+                0
+              ],
+              "rotation_degrees": 90
+            },
+            {
+              "name": "RG_Reservoir_End_B",
+              "radius_mm": 1.65,
+              "centre_mm": [
+                3.6,
+                -3.0,
+                10.4
+              ],
+              "rotation_axis": [
+                0,
+                1,
+                0
+              ],
+              "rotation_degrees": 90
+            }
+          ],
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 65,
+            "volume_mm3": 390.2248570441341,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "export_copy": {
+            "valid": true,
+            "solids": 1,
+            "faces": 64,
+            "volume_mm3": 390.22492740728245,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "source_name": "BodyShell",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 2565,
+            "volume_mm3": 5006.528112176696,
+            "bounds_mm": [
+              -37.8,
+              -16.994750756167978,
+              15.9999999,
+              37.8,
+              16.994750756167978,
+              46.33346466692914
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 2565,
+            "volume_mm3": 5006.528087199194,
+            "bounds_mm": [
+              -37.8,
+              -16.99475065616,
+              15.9999999,
+              37.8,
+              16.994750756168,
+              46.333464666929
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+          "absolute_volume_difference_mm3": 2.4977502107503824e-05,
+          "relative_volume_difference_ppm": 0.0049889866885505845
+        },
+        {
+          "source_name": "Roof",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 60,
+            "volume_mm3": 2043.7954027040905,
+            "bounds_mm": [
+              -35.58,
+              -16.63543307086614,
+              40.1,
+              35.58,
+              16.63543307086614,
+              47.28346456692913
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 60,
+            "volume_mm3": 2043.7954027070089,
+            "bounds_mm": [
+              -35.58,
+              -16.63543307086,
+              40.1,
+              35.58,
+              16.635433070866,
+              47.283464566929
+            ]
+          },
+          "maximum_bounds_difference_mm": 6.139089236967266e-12,
+          "absolute_volume_difference_mm3": 2.9183411243138835e-09,
+          "relative_volume_difference_ppm": 1.427902773659587e-06
+        },
+        {
+          "source_name": "Underframe",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 258,
+            "volume_mm3": 3677.311982403402,
+            "bounds_mm": [
+              -36.4,
+              -16.598031496062994,
+              3.9,
+              36.4,
+              16.598031496062994,
+              17.3
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 258,
+            "volume_mm3": 3677.311982403526,
+            "bounds_mm": [
+              -36.4,
+              -16.59803149606,
+              3.8999999999999995,
+              36.4,
+              16.598031496063,
+              17.3
+            ]
+          },
+          "maximum_bounds_difference_mm": 2.9949376312288223e-12,
+          "absolute_volume_difference_mm3": 1.241460267920047e-10,
+          "relative_volume_difference_ppm": 3.3759993001971476e-08
+        },
+        {
+          "source_name": "Hydraulic_Buffer",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.203221805240915,
+            "bounds_mm": [
+              -1.8,
+              -2.165354330708661,
+              -2.165354330708661,
+              8.136482939632545,
+              2.165354330708661,
+              2.165354330708661
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.203221805244354,
+            "bounds_mm": [
+              -1.8,
+              -2.165354330709,
+              -2.165354330709,
+              8.136482939633,
+              2.165354330709,
+              2.165354330709
+            ]
+          },
+          "maximum_bounds_difference_mm": 4.547473508864641e-13,
+          "absolute_volume_difference_mm3": 3.439026841078885e-12,
+          "relative_volume_difference_ppm": 9.001928838910391e-08
+        },
+        {
+          "source_name": "RG_Suspension_RH",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.4377173088406,
+            "bounds_mm": [
+              -33.0,
+              7.6499999999999995,
+              2.846719160104987,
+              33.0,
+              15.93,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.43771730879865,
+            "bounds_mm": [
+              -33.0,
+              7.65,
+              2.846719160105,
+              33.0,
+              15.93,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+          "absolute_volume_difference_mm3": 4.1950443119276315e-11,
+          "relative_volume_difference_ppm": 1.0146738278341225e-07
+        },
+        {
+          "source_name": "RG_Suspension_LH",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.4377173088399,
+            "bounds_mm": [
+              -33.0,
+              -15.93,
+              2.846719160104987,
+              33.0,
+              -7.6499999999999995,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.43771730879524,
+            "bounds_mm": [
+              -33.0,
+              -15.93,
+              2.846719160105,
+              33.0,
+              -7.65,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+          "absolute_volume_difference_mm3": 4.46789272245951e-11,
+          "relative_volume_difference_ppm": 1.0806688735469127e-07
+        },
+        {
+          "source_name": "RG_Air_Brake_Tray",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 65,
+            "volume_mm3": 390.2248570441341,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 64,
+            "volume_mm3": 390.2249110700316,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 0.0,
+          "absolute_volume_difference_mm3": 5.4025897497922415e-05,
+          "relative_volume_difference_ppm": 0.13844811913612187,
+          "boundary_equivalence_check": {
+            "native_minus_step_volume_mm3": 0.0,
+            "step_minus_native_volume_mm3": 0.0,
+            "difference_solid_counts": [
+              0,
+              0
+            ],
+            "common_valid": true,
+            "common_solids": 1,
+            "common_volume_mm3": 390.22485721971725
+          }
+        }
+      ]
+    },
+    {
+      "file": "VEA_Vanwide_Assembled_R02.step",
+      "status": "PASS",
+      "valid": true,
+      "solids": 10,
+      "pcurve_records": 18990,
+      "bytes": 17559526,
+      "sha256": "72d8f613721826d918c10a212c847b3f0b8d92a63e7539b01b9ce4a8ed652ce5",
+      "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+      "maximum_volume_difference_mm3": 5.4025897497922415e-05,
+      "export_copy_preparation": [
+        {
+          "source_name": "Assembled_RG_Air_Brake_Tray",
+          "method": "Rotate complete spherical primitives about their centres, then fuse the unchanged native inputs again; physical boundary preserved.",
+          "rotated_spheres": [
+            {
+              "name": "RG_Reservoir_End_A",
+              "radius_mm": 1.65,
+              "centre_mm": [
+                -5.0,
+                -3.0,
+                10.4
+              ],
+              "rotation_axis": [
+                0,
+                1,
+                0
+              ],
+              "rotation_degrees": 90
+            },
+            {
+              "name": "RG_Reservoir_End_B",
+              "radius_mm": 1.65,
+              "centre_mm": [
+                3.6,
+                -3.0,
+                10.4
+              ],
+              "rotation_axis": [
+                0,
+                1,
+                0
+              ],
+              "rotation_degrees": 90
+            }
+          ],
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 65,
+            "volume_mm3": 390.2248570441341,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "export_copy": {
+            "valid": true,
+            "solids": 1,
+            "faces": 64,
+            "volume_mm3": 390.22492740728245,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "source_name": "Assembled_BodyShell",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 2565,
+            "volume_mm3": 5006.528112176696,
+            "bounds_mm": [
+              -37.8,
+              -16.994750756167978,
+              15.9999999,
+              37.8,
+              16.994750756167978,
+              46.33346466692914
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 2565,
+            "volume_mm3": 5006.528087199192,
+            "bounds_mm": [
+              -37.8,
+              -16.99475065616,
+              15.9999999,
+              37.8,
+              16.994750756168,
+              46.333464666929
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.0000797701081865e-07,
+          "absolute_volume_difference_mm3": 2.4977503926493227e-05,
+          "relative_volume_difference_ppm": 0.004988987051874102
+        },
+        {
+          "source_name": "Assembled_Roof",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 60,
+            "volume_mm3": 2043.7954027040905,
+            "bounds_mm": [
+              -35.58,
+              -16.63543307086614,
+              40.1,
+              35.58,
+              16.63543307086614,
+              47.28346456692913
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 60,
+            "volume_mm3": 2043.7954027070089,
+            "bounds_mm": [
+              -35.58,
+              -16.63543307086,
+              40.1,
+              35.58,
+              16.635433070866,
+              47.283464566929
+            ]
+          },
+          "maximum_bounds_difference_mm": 6.139089236967266e-12,
+          "absolute_volume_difference_mm3": 2.9183411243138835e-09,
+          "relative_volume_difference_ppm": 1.427902773659587e-06
+        },
+        {
+          "source_name": "Assembled_Underframe",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 258,
+            "volume_mm3": 3677.311982403402,
+            "bounds_mm": [
+              -36.4,
+              -16.598031496062994,
+              3.9,
+              36.4,
+              16.598031496062994,
+              17.3
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 258,
+            "volume_mm3": 3677.311982403526,
+            "bounds_mm": [
+              -36.4,
+              -16.59803149606,
+              3.8999999999999995,
+              36.4,
+              16.598031496063,
+              17.3
+            ]
+          },
+          "maximum_bounds_difference_mm": 2.9949376312288223e-12,
+          "absolute_volume_difference_mm3": 1.241460267920047e-10,
+          "relative_volume_difference_ppm": 3.3759993001971476e-08
+        },
+        {
+          "source_name": "Assembled_Buffer__1__1",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180524091,
+            "bounds_mm": [
+              -43.13648293963254,
+              -13.412073490813645,
+              11.587926509186351,
+              -33.2,
+              -9.081364829396323,
+              15.918635170603674
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180523213,
+            "bounds_mm": [
+              -43.13648293963,
+              -13.412073490809,
+              11.587926509186,
+              -33.2,
+              -9.081364829391,
+              15.918635170604
+            ]
+          },
+          "maximum_bounds_difference_mm": 5.323741447682551e-12,
+          "absolute_volume_difference_mm3": 8.775202786637237e-12,
+          "relative_volume_difference_ppm": 2.296979776044284e-07
+        },
+        {
+          "source_name": "Assembled_Buffer__1_1",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180524091,
+            "bounds_mm": [
+              -43.13648293963254,
+              9.081364829396326,
+              11.587926509186351,
+              -33.2,
+              13.412073490813649,
+              15.918635170603674
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180523945,
+            "bounds_mm": [
+              -43.13648293963,
+              9.081364829396,
+              11.587926509186,
+              -33.2,
+              13.412073490814,
+              15.918635170604
+            ]
+          },
+          "maximum_bounds_difference_mm": 2.5437429940211587e-12,
+          "absolute_volume_difference_mm3": 1.4566126083082054e-12,
+          "relative_volume_difference_ppm": 3.812800437968245e-08
+        },
+        {
+          "source_name": "Assembled_Buffer_1__1",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.2032218052409,
+            "bounds_mm": [
+              33.2,
+              -13.412073490813647,
+              11.587926509186351,
+              43.13648293963254,
+              -9.081364829396325,
+              15.918635170603674
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180523702,
+            "bounds_mm": [
+              33.2,
+              -13.412073490809,
+              11.587926509186,
+              43.136482939633,
+              -9.081364829391,
+              15.918635170604
+            ]
+          },
+          "maximum_bounds_difference_mm": 5.325517804521951e-12,
+          "absolute_volume_difference_mm3": 3.879563337250147e-12,
+          "relative_volume_difference_ppm": 1.0155068483564206e-07
+        },
+        {
+          "source_name": "Assembled_Buffer_1_1",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.2032218052409,
+            "bounds_mm": [
+              33.2,
+              9.081364829396325,
+              11.587926509186351,
+              43.13648293963254,
+              13.412073490813647,
+              15.918635170603674
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 22,
+            "volume_mm3": 38.20322180524434,
+            "bounds_mm": [
+              33.2,
+              9.081364829396,
+              11.587926509186,
+              43.136482939633,
+              13.412073490814,
+              15.918635170604
+            ]
+          },
+          "maximum_bounds_difference_mm": 4.547473508864641e-13,
+          "absolute_volume_difference_mm3": 3.439026841078885e-12,
+          "relative_volume_difference_ppm": 9.001928838910394e-08
+        },
+        {
+          "source_name": "Assembled_RG_Suspension_RH",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.4377173088406,
+            "bounds_mm": [
+              -33.0,
+              7.6499999999999995,
+              2.846719160104987,
+              33.0,
+              15.93,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.43771730879865,
+            "bounds_mm": [
+              -33.0,
+              7.65,
+              2.846719160105,
+              33.0,
+              15.93,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+          "absolute_volume_difference_mm3": 4.1950443119276315e-11,
+          "relative_volume_difference_ppm": 1.0146738278341225e-07
+        },
+        {
+          "source_name": "Assembled_RG_Suspension_LH",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.4377173088399,
+            "bounds_mm": [
+              -33.0,
+              -15.93,
+              2.846719160104987,
+              33.0,
+              -7.6499999999999995,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 426,
+            "volume_mm3": 413.43771730879524,
+            "bounds_mm": [
+              -33.0,
+              -15.93,
+              2.846719160105,
+              33.0,
+              -7.65,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 1.3322676295501878e-14,
+          "absolute_volume_difference_mm3": 4.46789272245951e-11,
+          "relative_volume_difference_ppm": 1.0806688735469127e-07
+        },
+        {
+          "source_name": "Assembled_RG_Air_Brake_Tray",
+          "native": {
+            "valid": true,
+            "solids": 1,
+            "faces": 65,
+            "volume_mm3": 390.2248570441341,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "step_reimport": {
+            "valid": true,
+            "solids": 1,
+            "faces": 64,
+            "volume_mm3": 390.2249110700316,
+            "bounds_mm": [
+              -11.5,
+              -7.7500001,
+              8.5199999,
+              11.5,
+              7.7500001,
+              14.5
+            ]
+          },
+          "maximum_bounds_difference_mm": 0.0,
+          "absolute_volume_difference_mm3": 5.4025897497922415e-05,
+          "relative_volume_difference_ppm": 0.13844811913612187,
+          "boundary_equivalence_check": {
+            "native_minus_step_volume_mm3": 0.0,
+            "step_minus_native_volume_mm3": 0.0,
+            "difference_solid_counts": [
+              0,
+              0
+            ],
+            "common_valid": true,
+            "common_solids": 1,
+            "common_volume_mm3": 390.22485721971725
+          }
+        }
+      ]
+    }
+  ],
+  "resolved_export_findings": {
+    "record": "evidence/step_export_verification.json",
+    "body_crank_pcurve_transfer": "Resolved by retaining native p-curves",
+    "reservoir_spherical_branch_transfer": "Resolved by reparameterising complete spheres in export copies; actual native/STEP symmetric differences empty",
+    "native_geometry_changed": false
+  },
+  "execution_note": "Native geometry, twelve edits, restoration, reopen and seven STL reimports completed in the original validation run. STEP-only completion followed diagnosis and correction of actual roundtrip faults; the valid native geometry was preserved. No broad native tests were needlessly repeated.",
+  "summary": "Digital CAD, native editing, reference comparison and actual export verification complete. PreForm, physical fit, printing and running qualification remain outstanding.",
+  "complete": true
+}

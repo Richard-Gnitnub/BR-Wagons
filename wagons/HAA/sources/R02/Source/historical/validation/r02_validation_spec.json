@@ -1,0 +1,141 @@
+{
+  "baseline_sha256": "3f1ed822e3ee8f3836adaaee43978d296708a5fa4a5d848c3b251a9ea6f22cdb",
+  "changed_sources": [
+    "Hopper_and_Cradle",
+    "Operating_Gear__1",
+    "Operating_Gear_1",
+    "Handbrake_Assembly__1",
+    "Handbrake_Assembly_1"
+  ],
+  "added_sources": [],
+  "removed_sources": [],
+  "protected_features": [
+    "Upper_Sheet_Shell",
+    "Chute_1_Thin_Shell",
+    "Chute_2_Thin_Shell",
+    "Chute_3_Thin_Shell",
+    "Three_Discharge_Chutes",
+    "Top_Capping_Angle",
+    "Top_Tie_1",
+    "Top_Tie_2",
+    "Top_Tie_3",
+    "Cradle_Perimeter_Belt",
+    "End_Channel__1__1",
+    "Diagonal_End_Stay__1__1",
+    "Stay_Foot__1__1",
+    "Body_Locating_Tab__1__1",
+    "End_Channel__1_1",
+    "Diagonal_End_Stay__1_1",
+    "Stay_Foot__1_1",
+    "Body_Locating_Tab__1_1",
+    "End_Horizontal_Tie__1",
+    "End_Channel_1__1",
+    "Diagonal_End_Stay_1__1",
+    "Stay_Foot_1__1",
+    "Body_Locating_Tab_1__1",
+    "End_Channel_1_1",
+    "Diagonal_End_Stay_1_1",
+    "Stay_Foot_1_1",
+    "Body_Locating_Tab_1_1",
+    "End_Horizontal_Tie_1"
+  ],
+  "edits": [
+    {
+      "alias": "BrakePivotX",
+      "new_text": "14.5 mm",
+      "affected_sources": [
+        "Operating_Gear__1",
+        "Operating_Gear_1",
+        "Handbrake_Assembly__1",
+        "Handbrake_Assembly_1"
+      ],
+      "probes": [
+        {
+          "object": "R02_Handbrake_Pivot__1",
+          "measure": "centre_x",
+          "delta_factor": 1
+        },
+        {
+          "object": "R02_Handbrake_Pivot_1",
+          "measure": "centre_x",
+          "delta_factor": -1
+        },
+        {
+          "object": "R02_VHanger_Pin__1__1",
+          "measure": "centre_x",
+          "delta_factor": -1
+        },
+        {
+          "object": "R02_VHanger_Pin__1_1",
+          "measure": "centre_x",
+          "delta_factor": 1
+        },
+        {
+          "object": "R02_VHanger_Pin_1__1",
+          "measure": "centre_x",
+          "delta_factor": -1
+        },
+        {
+          "object": "R02_VHanger_Pin_1_1",
+          "measure": "centre_x",
+          "delta_factor": 1
+        },
+        {
+          "object": "Handbrake_Assembly__1",
+          "measure": "bbox_xlen",
+          "delta_factor": -1
+        },
+        {
+          "object": "Handbrake_Assembly_1",
+          "measure": "bbox_xlen",
+          "delta_factor": -1
+        }
+      ]
+    },
+    {
+      "alias": "BrakeLeverThickness",
+      "new_text": "0.65 mm",
+      "affected_sources": [
+        "Handbrake_Assembly__1",
+        "Handbrake_Assembly_1"
+      ],
+      "probes": [
+        {
+          "object": "R02_Handbrake_Blade__1",
+          "measure": "bbox_ylen",
+          "delta_factor": 1
+        },
+        {
+          "object": "R02_Handbrake_Blade_1",
+          "measure": "bbox_ylen",
+          "delta_factor": 1
+        }
+      ]
+    },
+    {
+      "alias": "BodyPanelPitch",
+      "new_text": "14.4 mm",
+      "affected_sources": [
+        "Hopper_and_Cradle"
+      ],
+      "probes": [
+        {
+          "object": "R02_Sheet_Lap__1_0",
+          "measure": "centre_x",
+          "delta_factor": -1.5
+        },
+        {
+          "object": "R02_Sheet_Lap_1_3",
+          "measure": "centre_x",
+          "delta_factor": 1.5
+        }
+      ]
+    },
+    {
+      "alias": "ExplodeGap",
+      "new_text": "20 mm",
+      "mode": "explode",
+      "affected_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+R02 - LESSONS FOR THE BR 3D MODELLING METHOD
+
+These are model-specific recorded lessons. The supplied R01 standard is
+retained unchanged as the construction standard, not silently revised.
+
+1. Validity and preservation are separate from reference fidelity. A correctly
+   regenerated inherited part can still reproduce the wrong visible shape.
+2. Keep the exterior prototype datum independent of manufacturing wall
+   thickness where practical. Prefer inward reinforcement with explicit
+   local rebates, rather than consuming ribs or moving external profiles.
+3. A valid single solid may contain multiple closed shells. Check whether
+   internal cavities are intentional, especially in static dummy mechanisms.
+4. Test the actual delivered mesh. Float32 tessellation can introduce tiny
+   boundary loops even when the native solid is valid. Bound and record any
+   numerical export correction; do not use hole filling to disguise a real
+   geometry error or delete internal surfaces without a native design decision.
+5. A perspective fit against inherited anchors does not independently verify
+   those anchors. Separate confirmed topology from estimated dimensions.
+6. Preserve previous revisions and explicitly supersede mistaken analysis.
+   Use a traceable correction/verification chain when later changes are bounded.
+
+7. A static clash test does not prove assembly or removal. Inward wall
+   reinforcement can trap a floor that fits its seated rebate. Check the
+   complete extraction sweep and preserve access to hidden fasteners.

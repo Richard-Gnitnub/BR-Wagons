@@ -1,0 +1,49 @@
+BR BBA R01 — CONDITIONAL KADEE No.17 GAP ASSESSMENT
+
+Assessment execution: PASS. Conservative buffer criterion across the
+complete set of named scenarios: FAIL.
+13 of 24 scenarios pass; 11 fail.
+
+This supplement tests a prescribed 14.22 mm face-centre gap. That value
+comes from two nominal 7.11 mm reaches only IF both No.17 shoulders seat
+at the assumed buffer-plane pocket entries. Actual seating, paired
+engagement and physical running are NOT RUN. No coupling-head CAD is
+supplied. The VBA donor has no working NEM interface; its comparison
+uses buffer geometry at the prescribed gap, not a validated installation.
+
+PAIR / RADIUS | CONSTANT CURVE | IMMEDIATE REVERSE AT X -50 / 0 / +50 mm
+BBA / BBA / 600 mm | PASS | FAIL / FAIL / FAIL
+BBA / BBA / 900 mm | PASS | FAIL / FAIL / FAIL
+BBA / BBA / 1200 mm | PASS | PASS / FAIL / PASS
+BBA / VBA / 600 mm | PASS | FAIL / FAIL / FAIL
+BBA / VBA / 900 mm | PASS | PASS / FAIL / PASS
+BBA / VBA / 1200 mm | PASS | PASS / PASS / PASS
+
+All six constant-curve cases pass this buffer-only geometric screen.
+Every failed case loses projected overlap between corresponding buffer
+faces. No native buffer-solid intersection occurs in the 24 scenarios.
+Loss of overlap is an adverse conservative buffer-interaction result;
+it is not direct evidence that a real Kadee installation collides,
+derails or cannot run. A functioning coupling could constrain the gap
+and articulation differently; those mechanics remain untested.
+
+At the centred immediate reverse, BBA/BBA loses overlap at all three
+radii. BBA/VBA loses overlap at 600 and 900 mm, but retains about 0.626 mm
+at 1200 mm. The BBA/BBA 900 mm off-centre cases miss overlap by only about
+0.085 mm; provisional buffer dimensions and physical tolerances matter.
+
+The four BBA BREP files are byte-identical saved shape members extracted
+from the final native archive. Source/link placements are identity and
+scales are unity; hashes, solid validity, bounds and volumes are recorded.
+Four supplied VBA BREP extracts are verified
+against their extraction hashes. The full FCStd was not opened as a CAD
+document; the native file and established curve report remain unchanged.
+
+Final native SHA-256: dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995
+Full inputs, thresholds and measurements: kadee_17_gap_assessment.json
+Reproduce from project root:
+  /usr/bin/python3 source/assess_kadee_gap.py --project .
+
+The original 0–12 mm curve table remains unchanged. This is an additional
+single-gap comparison, not a repeated bogie sweep, continuous trajectory
+proof, physical fit test or general running acceptance.

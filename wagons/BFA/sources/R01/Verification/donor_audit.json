@@ -1,0 +1,1168 @@
+{
+  "status": "PASS",
+  "scope": "Read-only audit of BDA R01 donor and BAA/BBA native peer identity.",
+  "runtime": {
+    "FreeCAD": "1.1.4",
+    "OCCT": "7.8.1"
+  },
+  "donor_identity": "BR BDA R01, BD006C, 950423",
+  "archive_sha256": "bded19570099eaec49b3bb904bfb9ce5e9ad088431f9e9e4770bd743c77f251d",
+  "release_native_sha256": "6e4c6a419ee689b62e20d7fd31eeca04d205b7aa79e0874c131d50c48d042985",
+  "archived_input_fingerprints": {
+    "native/BR_BDA_R01.FCStd": "6e4c6a419ee689b62e20d7fd31eeca04d205b7aa79e0874c131d50c48d042985",
+    "source/build_bda.py": "82a47ffc0626309ca510fee2c11c042f5ae90fb404e4deaae8f9034d3bb53cdd",
+    "source/body.py": "cedac424c04b3d5ca9cd297511d946fbf922c987fdd8cd8ff4388c4572da79f1",
+    "source/bogie.py": "2ac7706dcfc0a88ec98eb5d5aa4030b7654b73d7067ac38ed8c79ac706063a82",
+    "source/native.py": "3ceb23ad2b2d68434d82fab7acf4f5ec15b36aad9303af22f4686c386036ada3",
+    "source/winch.py": "15eacf457ac91ffbb42dd6a39e48238ebb442d14bdf4083cec9ef789fb21a55c",
+    "records/native-manifest.json": "01c5575a8c83e7ccce616ff82907054961b593d6668c06c2d9bd73f91a384e27",
+    "records/native-verification.json": "ea0cb95e7ddea62783f14bf6ca97b3388381e6c1f4bdfb3f07c3c8eaa8986a0d",
+    "records/fixed-fit-verification.json": "cfa67d78e8c207a56f902477ceba2f0242c61a7299eb9d85c26b60530b95451c",
+    "records/native-swing.json": "5b4c511161e1df1cbccd1d2726507d23442a45af3edce5b81a42ca01e9125a58",
+    "records/running_inputs.json": "9443a07d1b7d66857c104c354f960d9e62bf97883b06781140f90046d6d2c239",
+    "records/regeneration-verification.json": "2b89fe9570dcf8596540857bce85fa7a052d5dee751fff32eab0db0f02dbfaab",
+    "records/BR_BD006C_Drawing_Comparison.csv": "78e15351496eb8c25052f0e3b67b648db702e07b25b252b34bb957c2598157d4",
+    "records/release-gate.json": "4b354e2f32f28a733afd494ff81a1fdc8e95ab7efdb70dfcdfca49f351e7cf7c",
+    "reference/BR_3D_Modelling_Standard_R01.txt": "9f6588fdf85a156de56bd62bb40b52af33f8b6ec06e3648385efb4f84af737f4",
+    "reference/BR_3D_Modelling_Reference_Guide_R01.pdf": "73f0f59db6c790e951fb43b3d1033a89d321ea7307a89ada37b5189cc5304377"
+  },
+  "mixed_running_reference_native_sha256": {
+    "BAA": "958a3f0dc5a43e277e0065cab4537003a6103d636f80868f4f08672a17d09bac",
+    "BBA": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995"
+  },
+  "document_objects": 802,
+  "component_definitions": 53,
+  "assembled_counts": {
+    "underframe": 1,
+    "deck_left": 1,
+    "deck_centre": 1,
+    "deck_right": 1,
+    "solebar_half": 2,
+    "solebar_half_handed": 2,
+    "outer_truss_half": 2,
+    "outer_truss_half_handed": 2,
+    "inner_truss_half": 2,
+    "inner_truss_half_handed": 2,
+    "headstock": 2,
+    "buffer": 4,
+    "bolster": 6,
+    "load_winch": 12,
+    "stanchion": 12,
+    "draw_hook": 2,
+    "air_cock": 2,
+    "hose_wire": 2,
+    "lamp_iron": 2,
+    "handbrake_lever": 1,
+    "brake_rods": 1,
+    "air_reservoir": 1,
+    "brake_cylinder": 1,
+    "handbrake_lever_opposite": 1,
+    "coupler_mast": 2,
+    "nem_swing_arm": 2,
+    "y25_bolster": 2,
+    "y25_carrier_r": 2,
+    "y25_sideframe_r": 2,
+    "y25_carrier_l": 2,
+    "y25_sideframe_l": 2,
+    "y25_end_tie_a": 2,
+    "y25_wheelset_a": 2,
+    "y25_brake_a": 2,
+    "y25_suspension_ar": 2,
+    "y25_bearing_ar": 2,
+    "y25_suspension_al": 2,
+    "y25_bearing_al": 2,
+    "y25_end_tie_b": 2,
+    "y25_wheelset_b": 2,
+    "y25_brake_b": 2,
+    "y25_suspension_br": 2,
+    "y25_bearing_br": 2,
+    "y25_suspension_bl": 2,
+    "y25_bearing_bl": 2
+  },
+  "assembled_links": 107,
+  "stock_native_types": [
+    "App::DocumentObjectGroup",
+    "App::Link",
+    "Part::Box",
+    "Part::Compound",
+    "Part::Cone",
+    "Part::Cut",
+    "Part::Cylinder",
+    "Part::Extrusion",
+    "Part::Feature",
+    "Part::Mirroring",
+    "Part::MultiFuse",
+    "Part::Polygon",
+    "Part::Torus",
+    "Sketcher::SketchObject",
+    "Spreadsheet::Sheet"
+  ],
+  "measured": {
+    "headstock_length_mm": 208.0,
+    "bogie_centres_mm": 160.0,
+    "buffer_face_length_mm": 221.6482939632546,
+    "buffer_diameter_mm": 5.99737532808399,
+    "buffer_transverse_pitch_mm": 22.49343832020997,
+    "buffer_centre_above_rail_mm": 13.910761154855642,
+    "deck_top_mm": 16.509186351706035,
+    "wheelbase_end_a_mm": 23.62204724409449,
+    "wheelbase_end_b_mm": 23.62204724409449
+  },
+  "parameters_mm": {
+    "HeadstockLength": 208.0,
+    "BogieCentres": 160.0,
+    "BodyWidth": 33.9107611548556,
+    "DeckWidth": 31.5907611548556,
+    "DeckTop": 16.509186351706,
+    "DeckThickness": 1.22,
+    "BolsterRise": 4.82939632545932,
+    "StakePitch": 30.0,
+    "BufferProjection": 6.8241469816273,
+    "BufferPitch": 22.49343832021,
+    "BufferHeight": 13.9107611548556,
+    "FaceWidth": 5.99737532808399,
+    "BogieWheelbase": 23.6220472440945,
+    "PivotSpigot": 3.0,
+    "BogiePivotBore": 3.2,
+    "BogieSupportHeight": 12.25,
+    "WheelTreadDiameter": 12.0,
+    "AxlePointSpan": 26.0,
+    "WheelBackToBack": 14.4,
+    "BearingBodyDiam": 2.0,
+    "BearingFlangeDiam": 3.0,
+    "BearingSeatAllowance": 0.1,
+    "CouplerMouthOffset": 7.3,
+    "CouplerPivotOffset": 0.5,
+    "CouplerSocketTop": 8.5,
+    "CouplerSocketWidth": 3.2,
+    "CouplerSocketHeight": 1.85
+  },
+  "deck_groove_edit": {
+    "baseline_volume_mm3": 2645.618897607349,
+    "edited_volume_mm3": 2639.7896641742595,
+    "restored_volume_mm3": 2645.6188976073468
+  },
+  "components": {
+    "underframe": {
+      "native_name": "StructuralUnderframe",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2853.972486427169,
+      "bounds_mm": [
+        -102.35,
+        -14.595380577427822,
+        9.3,
+        102.35,
+        14.595380577427822,
+        15.289186351706034
+      ]
+    },
+    "deck_left": {
+      "native_name": "DeckTile1",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2582.2764892157493,
+      "bounds_mm": [
+        -102.35,
+        -15.79538057742782,
+        15.289186351706034,
+        -34.760000000000005,
+        15.79538057742782,
+        16.509186351706035
+      ]
+    },
+    "deck_centre": {
+      "native_name": "DeckTile2",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2645.618897607349,
+      "bounds_mm": [
+        -34.64,
+        -15.79538057742782,
+        15.289186351706034,
+        34.64,
+        15.79538057742782,
+        16.509186351706035
+      ]
+    },
+    "deck_right": {
+      "native_name": "DeckTile3",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2580.485066258265,
+      "bounds_mm": [
+        34.760000000000005,
+        -15.79538057742782,
+        15.289186351706034,
+        102.35,
+        15.79538057742782,
+        16.509186351706035
+      ]
+    },
+    "solebar_half": {
+      "native_name": "SolebarHalf",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 304.28329399999996,
+      "bounds_mm": [
+        0.0,
+        15.81538057742782,
+        13.109186351706034,
+        102.35,
+        17.19038057742782,
+        16.499186351706033
+      ]
+    },
+    "solebar_half_handed": {
+      "native_name": "SolebarHalfHanded",
+      "native_type": "Part::Mirroring",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 304.28329399999996,
+      "bounds_mm": [
+        0.0,
+        -17.19038057742782,
+        13.109186351706034,
+        102.35,
+        -15.81538057742782,
+        16.499186351706033
+      ]
+    },
+    "outer_truss_half": {
+      "native_name": "OuterTruss",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 42.02872921599952,
+      "bounds_mm": [
+        0.0,
+        15.39538057742782,
+        4.36,
+        75.5,
+        15.995380577427824,
+        13.109186351706034
+      ]
+    },
+    "outer_truss_half_handed": {
+      "native_name": "OuterTrussHanded",
+      "native_type": "Part::Mirroring",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 42.02872921599952,
+      "bounds_mm": [
+        0.0,
+        -15.995380577427824,
+        4.36,
+        75.5,
+        -15.39538057742782,
+        13.109186351706034
+      ]
+    },
+    "inner_truss_half": {
+      "native_name": "InnerTruss",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 76.34935803626614,
+      "bounds_mm": [
+        0.0,
+        6.559999999999999,
+        4.36,
+        75.5,
+        7.170000000000002,
+        13.839186351706035
+      ]
+    },
+    "inner_truss_half_handed": {
+      "native_name": "InnerTrussHanded",
+      "native_type": "Part::Mirroring",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 76.34935803626615,
+      "bounds_mm": [
+        0.0,
+        -7.170000000000002,
+        4.36,
+        75.5,
+        -6.559999999999999,
+        13.839186351706035
+      ]
+    },
+    "headstock": {
+      "native_name": "Headstock",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 251.89840717072912,
+      "bounds_mm": [
+        102.35,
+        -16.95538057742782,
+        12.059186351706035,
+        104.31,
+        16.95538057742782,
+        16.509186351706035
+      ]
+    },
+    "buffer": {
+      "native_name": "BufferUnit",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 43.17951675765031,
+      "bounds_mm": [
+        104.0,
+        -2.9986876640419946,
+        10.912073490813647,
+        110.8241469816273,
+        2.9986876640419946,
+        16.909448818897637
+      ]
+    },
+    "bolster": {
+      "native_name": "TimberBolster",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 502.21801131644514,
+      "bounds_mm": [
+        -2.05,
+        -16.78038057742782,
+        0.0,
+        2.05,
+        16.78038057742782,
+        5.019396325459317
+      ]
+    },
+    "load_winch": {
+      "native_name": "LoadTensioningWinch",
+      "native_type": "Part::Cut",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.075622755790329,
+      "bounds_mm": [
+        -2.075,
+        -0.94,
+        -1.6,
+        2.17,
+        0.28,
+        0.0
+      ]
+    },
+    "stanchion": {
+      "native_name": "RemovableStanchion",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 12.29775526925664,
+      "bounds_mm": [
+        -0.75,
+        -0.56,
+        -1.46,
+        0.75,
+        0.56,
+        10.466167979002625
+      ]
+    },
+    "draw_hook": {
+      "native_name": "DrawHook",
+      "native_type": "Part::Extrusion",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.901060999999998,
+      "bounds_mm": [
+        104.31,
+        -0.37,
+        13.460761154855643,
+        105.9,
+        0.37,
+        14.780761154855641
+      ]
+    },
+    "air_cock": {
+      "native_name": "AirCock",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.3914452750289316,
+      "bounds_mm": [
+        103.9999999,
+        4.3699999,
+        12.260761054855642,
+        104.58000009999999,
+        5.2300001,
+        13.580761254855641
+      ]
+    },
+    "hose_wire": {
+      "native_name": "AirHoseBend",
+      "native_type": "Part::Torus",
+      "process": "WIRE",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.12324394340182528,
+      "bounds_mm": [
+        104.0199999,
+        4.6699999,
+        10.970761054855643,
+        105.68000009999999,
+        4.9300001,
+        11.944889142319195
+      ]
+    },
+    "lamp_iron": {
+      "native_name": "LampIron",
+      "native_type": "Part::Extrusion",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.20043450000000465,
+      "bounds_mm": [
+        104.0,
+        -6.83,
+        14.379186351706036,
+        104.54,
+        -6.2,
+        15.429186351706035
+      ]
+    },
+    "handbrake_lever": {
+      "native_name": "HandBrakeLeverAndGuide",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.735404652646133,
+      "bounds_mm": [
+        45.51,
+        16.415380577427822,
+        8.27,
+        57.47,
+        17.375380577427823,
+        13.109186351706034
+      ]
+    },
+    "brake_rods": {
+      "native_name": "BrakeRigging",
+      "native_type": "Part::Compound",
+      "process": "WIRE",
+      "valid": true,
+      "solids": 5,
+      "volume_mm3": 34.31306071929833,
+      "bounds_mm": [
+        -64.7,
+        -17.01538057742782,
+        10.270000000000001,
+        46.599999999999994,
+        17.01538057742782,
+        12.25
+      ]
+    },
+    "air_reservoir": {
+      "native_name": "AirReservoir",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 123.04117081566008,
+      "bounds_mm": [
+        -29.4,
+        2.01,
+        10.23,
+        -17.299999999999997,
+        5.75,
+        15.289186351706034
+      ]
+    },
+    "brake_cylinder": {
+      "native_name": "AirBrakeCylinder",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 61.54162518936853,
+      "bounds_mm": [
+        -5.6,
+        -5.9399999999999995,
+        10.16,
+        2.4499999999999997,
+        -1.6599999999999997,
+        15.289186351706034
+      ]
+    },
+    "handbrake_lever_opposite": {
+      "native_name": "HandBrakeLeverAndGuideOpposite",
+      "native_type": "Part::Mirroring",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.735404652646128,
+      "bounds_mm": [
+        45.51,
+        -17.375380577427823,
+        8.27,
+        57.47,
+        -16.415380577427822,
+        13.109186351706034
+      ]
+    },
+    "coupler_mast": {
+      "native_name": "CouplerMast",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 44.90465376769537,
+      "bounds_mm": [
+        102.27,
+        -3.6,
+        9.35,
+        106.17,
+        3.6,
+        12.059186351706035
+      ]
+    },
+    "nem_swing_arm": {
+      "native_name": "CouplerSwingArm",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 60.882447844189905,
+      "bounds_mm": [
+        102.42,
+        -2.21,
+        5.97,
+        111.3,
+        2.21,
+        9.15
+      ]
+    },
+    "interface_coupon": {
+      "native_name": "InterfaceCouponPlate",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 690.0006854044968,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        25.0,
+        10.0,
+        3.0
+      ]
+    },
+    "socket_coupon": {
+      "native_name": "NEMCouplingCoupon",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 585.8399999999998,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        12.0,
+        18.0,
+        3.7
+      ]
+    },
+    "steel_bundle": {
+      "native_name": "SteelChannelBundle",
+      "native_type": "Part::MultiFuse",
+      "process": "DISPLAY",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3338.608000000003,
+      "bounds_mm": [
+        -70.0,
+        -10.58,
+        0.99,
+        70.0,
+        7.860000000000001,
+        4.03
+      ]
+    },
+    "pack_chocks": {
+      "native_name": "TimberPacking",
+      "native_type": "Part::Compound",
+      "process": "DISPLAY",
+      "valid": true,
+      "solids": 2,
+      "volume_mm3": 134.30979999999977,
+      "bounds_mm": [
+        -51.52499999999999,
+        -10.1,
+        0.0,
+        51.52499999999999,
+        10.1,
+        1.09
+      ]
+    },
+    "binding_bands": {
+      "native_name": "BindingBands",
+      "native_type": "Part::Compound",
+      "process": "FOIL",
+      "valid": true,
+      "solids": 6,
+      "volume_mm3": 6.774768000000004,
+      "bounds_mm": [
+        -39.5,
+        -10.76,
+        1.33,
+        40.13,
+        8.200000000000001,
+        4.15
+      ]
+    },
+    "steel_load_pack": {
+      "native_name": "RemovableSteelLoad",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3463.3347000000017,
+      "bounds_mm": [
+        -70.0,
+        -10.58,
+        0.0,
+        70.0,
+        10.1,
+        4.03
+      ]
+    },
+    "y25_bolster": {
+      "native_name": "Y25BolsterL",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 187.50066511836295,
+      "bounds_mm": [
+        -3.05,
+        -10.5,
+        8.84,
+        3.05,
+        10.5,
+        12.25
+      ]
+    },
+    "y25_carrier_r": {
+      "native_name": "Y25CarrierR",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 162.53184918913033,
+      "bounds_mm": [
+        -13.711023622047245,
+        -14.379999999999999,
+        4.2,
+        13.711023622047245,
+        -8.120000000000001,
+        9.45
+      ]
+    },
+    "y25_sideframe_r": {
+      "native_name": "Y25WeldedSideR",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 116.34578805780463,
+      "bounds_mm": [
+        -20.021023622047245,
+        -14.38,
+        6.45,
+        20.021023622047245,
+        -13.270000000000001,
+        11.709999999999999
+      ]
+    },
+    "y25_carrier_l": {
+      "native_name": "Y25CarrierL",
+      "native_type": "Part::Cut",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 162.5318491891302,
+      "bounds_mm": [
+        -13.711023622047245,
+        8.12,
+        4.2,
+        13.711023622047245,
+        14.38,
+        9.45
+      ]
+    },
+    "y25_sideframe_l": {
+      "native_name": "Y25WeldedSideL",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 116.3457880578046,
+      "bounds_mm": [
+        -20.021023622047245,
+        13.27,
+        6.45,
+        20.021023622047245,
+        14.379999999999999,
+        11.709999999999999
+      ]
+    },
+    "y25_end_tie_a": {
+      "native_name": "Y25EndTieA",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 27.952519999999993,
+      "bounds_mm": [
+        -20.056023622047242,
+        -13.335,
+        9.78,
+        -18.606023622047243,
+        13.335,
+        11.5
+      ]
+    },
+    "y25_wheelset_a": {
+      "native_name": "Y25WheelsetA",
+      "native_type": "Part::MultiFuse",
+      "process": "BOUGHT",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 518.9576992220077,
+      "bounds_mm": [
+        -18.391023622047243,
+        -13.0,
+        -0.5800000000000001,
+        -5.231023622047244,
+        13.0,
+        12.58
+      ]
+    },
+    "y25_brake_a": {
+      "native_name": "Y25BrakeA",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.72110853911229,
+      "bounds_mm": [
+        -19.711023622047243,
+        -12.385,
+        5.03,
+        -3.911023622047244,
+        12.385,
+        9.860000099999999
+      ]
+    },
+    "y25_suspension_ar": {
+      "native_name": "Y25SuspensionAR",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 17.049840122736175,
+      "bounds_mm": [
+        -15.151023622047246,
+        -15.4,
+        4.639999899999999,
+        -8.471023622047245,
+        -13.4599999,
+        8.110000000000001
+      ]
+    },
+    "y25_bearing_ar": {
+      "native_name": "Y25BearingAR",
+      "native_type": "Part::Cut",
+      "process": "BRASS",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.450741973433284,
+      "bounds_mm": [
+        -13.311023622047244,
+        -13.97,
+        4.5,
+        -10.311023622047244,
+        -11.47,
+        7.5
+      ]
+    },
+    "y25_suspension_al": {
+      "native_name": "Y25SuspensionAL",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 17.049840122736175,
+      "bounds_mm": [
+        -15.151023622047246,
+        13.4599999,
+        4.639999899999999,
+        -8.471023622047245,
+        15.4,
+        8.110000000000001
+      ]
+    },
+    "y25_bearing_al": {
+      "native_name": "Y25BearingAL",
+      "native_type": "Part::Cut",
+      "process": "BRASS",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.450741973433284,
+      "bounds_mm": [
+        -13.311023622047244,
+        11.47,
+        4.5,
+        -10.311023622047244,
+        13.97,
+        7.5
+      ]
+    },
+    "y25_end_tie_b": {
+      "native_name": "Y25EndTieB",
+      "native_type": "Part::MultiFuse",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 27.952519999999993,
+      "bounds_mm": [
+        18.606023622047246,
+        -13.335,
+        9.78,
+        20.056023622047245,
+        13.335,
+        11.5
+      ]
+    },
+    "y25_wheelset_b": {
+      "native_name": "Y25WheelsetB",
+      "native_type": "Part::MultiFuse",
+      "process": "BOUGHT",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 518.9576992220078,
+      "bounds_mm": [
+        5.231023622047244,
+        -13.0,
+        -0.5800000000000001,
+        18.391023622047243,
+        13.0,
+        12.58
+      ]
+    },
+    "y25_brake_b": {
+      "native_name": "Y25BrakeB",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.72110853911235,
+      "bounds_mm": [
+        3.911023622047244,
+        -12.385,
+        5.03,
+        19.711023622047247,
+        12.385,
+        9.860000099999999
+      ]
+    },
+    "y25_suspension_br": {
+      "native_name": "Y25SuspensionBR",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 17.049765909228086,
+      "bounds_mm": [
+        8.471023622047243,
+        -15.4,
+        4.639999899999999,
+        15.151023622047244,
+        -13.4599999,
+        8.110000000000001
+      ]
+    },
+    "y25_bearing_br": {
+      "native_name": "Y25BearingBR",
+      "native_type": "Part::Cut",
+      "process": "BRASS",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.450741973433284,
+      "bounds_mm": [
+        10.311023622047244,
+        -13.97,
+        4.5,
+        13.311023622047244,
+        -11.47,
+        7.5
+      ]
+    },
+    "y25_suspension_bl": {
+      "native_name": "Y25SuspensionBL",
+      "native_type": "Part::Feature",
+      "process": "RESIN",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 17.049765909228086,
+      "bounds_mm": [
+        8.471023622047243,
+        13.4599999,
+        4.639999899999999,
+        15.151023622047244,
+        15.4,
+        8.110000000000001
+      ]
+    },
+    "y25_bearing_bl": {
+      "native_name": "Y25BearingBL",
+      "native_type": "Part::Cut",
+      "process": "BRASS",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7.450741973433284,
+      "bounds_mm": [
+        10.311023622047244,
+        11.47,
+        4.5,
+        13.311023622047244,
+        13.97,
+        7.5
+      ]
+    },
+    "y25_bearing_seat_matrix": {
+      "native_name": "BogieBearingSeatMatrix",
+      "native_type": "Part::Feature",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 547.7910737275121,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        27.0,
+        6.4,
+        3.61
+      ]
+    },
+    "y25_pivot_bore_matrix": {
+      "native_name": "BogiePivotBoreMatrix",
+      "native_type": "Part::Feature",
+      "process": "FDM",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 353.85576896584206,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        27.0,
+        7.4,
+        2.31
+      ]
+    }
+  },
+  "physical_trials": "NOT RUN",
+  "conversion_comparison": {
+    "bfa_native_sha256": "8ff3c45d46ef91a9e9888b7084d8a3561fa53ca05418542beac2c178bdcaf334",
+    "scope": "Definition solid count, volume and bounding datums at 0.00001 mm or mm\u00b3. Running occurrence groups and baseline link placements at 0.000001.",
+    "retained_geometry_signatures": [
+      "underframe",
+      "solebar_half",
+      "solebar_half_handed",
+      "outer_truss_half",
+      "outer_truss_half_handed",
+      "inner_truss_half",
+      "inner_truss_half_handed",
+      "headstock",
+      "buffer",
+      "load_winch",
+      "draw_hook",
+      "air_cock",
+      "hose_wire",
+      "lamp_iron",
+      "handbrake_lever",
+      "brake_rods",
+      "air_reservoir",
+      "brake_cylinder",
+      "handbrake_lever_opposite",
+      "coupler_mast",
+      "nem_swing_arm",
+      "interface_coupon",
+      "socket_coupon",
+      "y25_bolster",
+      "y25_carrier_r",
+      "y25_sideframe_r",
+      "y25_carrier_l",
+      "y25_sideframe_l",
+      "y25_end_tie_a",
+      "y25_wheelset_a",
+      "y25_brake_a",
+      "y25_suspension_ar",
+      "y25_bearing_ar",
+      "y25_suspension_al",
+      "y25_bearing_al",
+      "y25_end_tie_b",
+      "y25_wheelset_b",
+      "y25_brake_b",
+      "y25_suspension_br",
+      "y25_bearing_br",
+      "y25_suspension_bl",
+      "y25_bearing_bl",
+      "y25_bearing_seat_matrix",
+      "y25_pivot_bore_matrix"
+    ],
+    "modified_geometry_signatures": [
+      "deck_left",
+      "deck_centre",
+      "deck_right"
+    ],
+    "new_definitions": [
+      "billet_bolster",
+      "billet_end_stake",
+      "billet_centre_stake",
+      "billets",
+      "bands",
+      "packing_1",
+      "packing_2",
+      "packing_3",
+      "packing_4",
+      "billet_deck_stake_coupon",
+      "billet_deck_key_coupon",
+      "billet_saddle_coupon",
+      "billet_saddle_bolster_coupon"
+    ],
+    "unused_donor_definitions": [
+      "binding_bands",
+      "bolster",
+      "pack_chocks",
+      "stanchion",
+      "steel_bundle",
+      "steel_load_pack"
+    ],
+    "matched_running_occurrence_placements": 44,
+    "bf002a_drawing_check": {
+      "status": "PASS",
+      "source": "BR Book 320 Part 1 BF002A Issue 2, Dugdale scan page 35, design sheet W1545",
+      "reference_url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part01Dugdale01_Issue.pdf#page=35",
+      "reference_pdf_sha256": "f31e2f688c16fb81ddb97695e879a2e0c28fb1d3a3609f874fcf882a4438c592",
+      "bogie_and_brake": "Y25CS primary coil, air tread block and hand lever",
+      "bolster_stations_mm": [
+        -83.66141732283464,
+        -27.887139107611546,
+        27.887139107611546,
+        83.66141732283464
+      ],
+      "bolster_spacing_mm": [
+        55.77427821522309,
+        55.77427821522309,
+        55.77427821522309
+      ],
+      "bolster_end_offsets_mm": [
+        20.338582677165363,
+        20.338582677165363
+      ],
+      "bolster_tops_mm": [
+        21.338582677165352,
+        21.338582677165352,
+        21.338582677165352,
+        21.338582677165352
+      ],
+      "stanchion_tops_mm": [
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798,
+        31.99475065616798
+      ],
+      "stanchion_pitch_mm": 21.653543307086615,
+      "stub_inside_mm": 18.661417322834644,
+      "stub_stanchions": 4,
+      "tensioning_winches": 12,
+      "winch_centres_mm": [
+        [
+          -80.4,
+          16.95538057742782
+        ],
+        [
+          -46.2,
+          16.95538057742782
+        ],
+        [
+          -21.2,
+          16.95538057742782
+        ],
+        [
+          21.0,
+          16.95538057742782
+        ],
+        [
+          45.8,
+          16.95538057742782
+        ],
+        [
+          80.4,
+          16.95538057742782
+        ],
+        [
+          80.4,
+          -16.95538057742782
+        ],
+        [
+          46.2,
+          -16.95538057742782
+        ],
+        [
+          21.2,
+          -16.95538057742782
+        ],
+        [
+          -21.0,
+          -16.95538057742782
+        ],
+        [
+          -45.8,
+          -16.95538057742782
+        ],
+        [
+          -80.4,
+          -16.95538057742782
+        ]
+      ],
+      "winch_placement_basis": "Transcribed visually from one side of the elevation. Opposite side inferred."
+    }
+  }
+}

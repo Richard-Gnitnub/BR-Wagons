@@ -1,0 +1,263 @@
+{
+  "title": "Shildon SPA steel plate wagon",
+  "cover": {
+    "subtitle": "BR SPA R01 • Assembly and first-run guide • OO 1:76.2",
+    "blocks": [
+      {
+        "kind": "figure",
+        "file": "BR_SPA_R01_Empty.png",
+        "caption": "<b>Figure 1.</b> The empty 460770 assembly rendered from native FreeCAD geometry."
+      },
+      {
+        "kind": "table",
+        "header": [
+          "Selected condition",
+          "Design",
+          "Physical trials"
+        ],
+        "fractions": [
+          0.49,
+          0.28,
+          0.23
+        ],
+        "rows": [
+          [
+            "460770 at Llanwern, 3 November 1988<br/>BR Shildon, lot 3962",
+            "SP020A Issue 3<br/>Railfreight red",
+            "<b>NOT RUN</b>"
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "paragraphs": [
+          "The model represents the three-door production SPA in revenue service. The optional plate stack lifts out to expose the full deck. Test the wheel and coupler interfaces before committing the body to a print."
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "title": "Select parts and print coupons",
+      "anchor": "print",
+      "blocks": [
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Choose the process-specific parts under <b>exports/stl</b> or the grouped geometry-only plates under <b>exports/3mf</b>. Set the printer, material, supports and layer height in your slicer.",
+            "Start with the interface coupons and your chosen wheelsets. Print each coupon in the same material and local orientation as the part it represents, then remove supports and post-cure resin before judging the fit."
+          ]
+        },
+        {
+          "kind": "table",
+          "header": [
+            "Assembly",
+            "Method",
+            "What to check"
+          ],
+          "fractions": [
+            0.25,
+            0.23,
+            0.52
+          ],
+          "rows": [
+            [
+              "Deck and straight channel solebars",
+              "Resin",
+              "Print as one piece. Check for longitudinal bow and clear door rebates and load seats."
+            ],
+            [
+              "Six dropsides, four posts, two fixed ends and four buffers",
+              "Resin",
+              "Inspect the hinge and catch relief. Match each dropside to its shown position and keep the buffer faces square."
+            ],
+            [
+              "Suspension and disc brake fittings",
+              "Resin",
+              "Inspect spring leaves, W-irons, callipers, cylinders, pull rod and hand levers."
+            ],
+            [
+              "Four split bearing carriers and two coupling assemblies",
+              "Bambu X1C",
+              "Check the brass bearing seat and pivot fit. Test the carrier with a coupling head before assembly."
+            ],
+            [
+              "Removable load and two flush deck plugs",
+              "Resin",
+              "Keep the two load seats clear. Fit either the plate cassette or the plugs."
+            ],
+            [
+              "Wheelsets, bearings and coupling heads",
+              "Bought parts",
+              "Two OO pinpoint wheelsets, four brass bearings and two compatible couplings. CAD wheelsets and reach gauges show the trial envelopes."
+            ]
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "X1C setup"
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Use 0.08 mm layers as a starting point for X1C functional parts. Use the 0.2 mm nozzle if the 0.4 mm nozzle loses a key or pocket on the coupon. For resin, angle the deck and put support contacts on the underside and concealed edges. Check and cure it flat.",
+            "Measure the current wheelset, brass pinpoint bearings and coupler against the corresponding interfaces. Prime the body after checking each key. Keep paint off sliding and rotating surfaces."
+          ]
+        },
+        {
+          "kind": "note",
+          "label": "Before the full set",
+          "text": "Use <b>CouponBearing0–2</b> for the brass cup, <b>CouponDoorFoot</b> and <b>CouponDoorSeat</b> for the dropside heel, <b>CouponEndTab</b>, <b>CouponEndSocket</b> and <b>CouponBufferSeat</b> for the ends, <b>CouponPocket</b> for the coupling and <b>CouponLoadPeg</b> with <b>CouponPegSeat0–2</b> for the load. The male parts should seat by finger pressure.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "title": "Build the chassis and running gear",
+      "anchor": "chassis",
+      "blocks": [
+        {
+          "kind": "figure",
+          "file": "BR_SPA_R01_Underframe.png",
+          "caption": "<b>Figure 2.</b> Underframe from below. Check the bearing centreline, brake rigging and coupling space with the wheelsets seated.",
+          "max_height_mm": 103
+        },
+        {
+          "kind": "heading",
+          "text": "Seat the axleboxes and wheels"
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Dry-fit the four carriers square to the deck. Seat each metal wheelset between a pair of brass pinpoint bearings while the opposite carrier remains loose. Pilot-drill the deck for the M1.6 carrier screws. Keep adhesive out of the brass bearing cones.",
+            "Set the chassis on level OO track. Turn each wheelset by hand, then check diagonal rock and lateral play. Fit the visible resin spring and axlebox assemblies after the carriers sit square."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Fit brake and coupling parts"
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Fit the resin disc brake callipers and their brackets in the marked underframe positions. Spin the wheelsets and check the calliper clearance at both limits of axle side play. The CAD axle disc is a reference envelope.",
+            "Fit the swivel pocket arms to the pivot mounts with M1.4 pivots and plain 3 mm washers. Check ±15° yaw. The digital setup uses a pocket centre 7.64 mm above rail and a coupling plane 3.25 mm past the buffer face at neutral. Verify your coupling’s actual reach and swing."
+          ]
+        },
+        {
+          "kind": "note",
+          "label": "Keep the mechanism free",
+          "text": "OO trial sizes are 12.49 mm tread diameter, 14.50 mm wheel back-to-back, 26.00 mm between nominal bearing apices, Ø2.12 mm bearing bores and a 3.35 × 1.72 mm coupling pocket.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "title": "Assemble the body and removable load",
+      "anchor": "body",
+      "blocks": [
+        {
+          "kind": "figure",
+          "file": "BR_SPA_R01_Exploded.png",
+          "caption": "<b>Figure 3.</b> Exploded CAD view of the body, chassis and load. Offsets show the separate assembly layers.",
+          "max_height_mm": 94
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "<b>Deck and fixed ends.</b> Keep the one-piece deck and underframe flat. Engage the fixed-end locating tabs and check the body diagonals before bonding. Add the four buffers with their faces square.",
+            "<b>Posts and doors.</b> Dry-fit four dividing posts and six keyed steel dropsides. The 7.30 × 1.25 × 0.63 mm heel fits a 7.70 × 1.45 mm slot. Put hinges at the lower edge and keep catches and control springs outwards.",
+            "<b>Finishing.</b> Use the dated photograph to place the red finish and lettering. Keep paint clear of the locating keys, bearings, coupling pivots and load seats."
+          ]
+        },
+        {
+          "kind": "figure",
+          "file": "BR_SPA_R01_Loaded.png",
+          "caption": "<b>Figure 4.</b> Optional steel plate load. The 1988 photograph shows scrap. The plate stack, dunnage and restraints represent an inferred alternative.",
+          "max_height_mm": 54
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Remove both flush deck plugs. The load’s two Ø1.50 mm pegs fit Ø1.75 mm seats 64.00 mm apart and 0.90 mm deep. Lift the load vertically. Keep the deck joint free of adhesive."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verify the build and preserve the datums",
+      "anchor": "verify",
+      "blocks": [
+        {
+          "kind": "figure",
+          "file": "BR_SPA_R01_Side.png",
+          "caption": "<b>Figure 5.</b> Orthographic side elevation of the selected SPA model.",
+          "max_height_mm": 62
+        },
+        {
+          "kind": "table",
+          "header": [
+            "Reference",
+            "Prototype (mm)",
+            "OO (mm)"
+          ],
+          "fractions": [
+            0.46,
+            0.27,
+            0.27
+          ],
+          "rows": [
+            [
+              "Over buffer faces",
+              "11,490",
+              "150.787"
+            ],
+            [
+              "Axle-to-axle wheelbase",
+              "6,320",
+              "82.940"
+            ],
+            [
+              "Outside headstocks",
+              "10,450",
+              "137.139"
+            ],
+            [
+              "Rail to deck top",
+              "1,283",
+              "16.837"
+            ],
+            [
+              "Rail to buffer centres",
+              "1,060",
+              "13.911"
+            ]
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "First running session"
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "Test the wheelsets and actual couplings on straight track before working down from larger curves. Check both ends when pulling and pushing with SPA, OCA, OBA and BFA partners. Watch for buffer locking, wheel lift, rubbing and load movement.",
+            "At 3.25 mm neutral reach, the 505 mm continuous curve is a digital candidate. The analysis restricts immediate reversals at 505, 572 and 600 mm. Reversals at 900 and 1,200 mm remain trial candidates. The OCA uses proxy buffer and coupling hardware. See <b>records/RUNNING.md</b> for overlaps, yaw and assumptions. Physical trials remain <b>NOT RUN</b>."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Prototype and native reference"
+        },
+        {
+          "kind": "text",
+          "paragraphs": [
+            "BRB Book 320, Part 4, p. 20, drawing <link href=\"http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf#page=20\" color=\"#145176\">SP020A Issue 3</link>, controls the production SPA dimensions. <link href=\"https://www.ltsv.com/rd/profile_detail.php?id=31\" color=\"#145176\">LTSV Profile 31</link> records the swap of the OCA and SPA drawings in <i>Rolling Stock Recognition 2</i>. The <link href=\"https://www.flickr.com/photos/95430950@N07/50823511753/\" color=\"#145176\">Llanwern image</link> establishes the selected appearance.",
+            "Keep the dimensional spreadsheet and the deck, headstock and axle datums when starting an SDA. Paul Bartlett's 26 February 1989 Rotherham photograph of 460920 is the lead for the retained ends, three bolsters and removable stanchions.",
+            "Edit the <b>Parameters | OO millimetres</b> spreadsheet in FreeCAD and then run export verification again. Record any new fit coupon results against the changed interface values."
+          ]
+        }
+      ]
+    }
+  ]
+}

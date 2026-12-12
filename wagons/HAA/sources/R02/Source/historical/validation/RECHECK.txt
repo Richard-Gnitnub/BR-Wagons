@@ -1,0 +1,9 @@
+OPTIONAL NATIVE R02 RECHECK
+
+Run from the extracted package root with the tested FreeCAD Python environment:
+
+/usr/bin/python3 source/validate_r02.py HAA_Hopper_R02.FCStd components.json --baseline baseline/HAA_Hopper_R01.FCStd --baseline-manifest baseline/components.json --spec validation/r02_validation_spec.json --output output/R02_native_recheck
+
+The utility works on a disposable copy and checks the retained baseline identity.
+Normal model editing does not require this script. After an intentional master
+edit, its new results supersede the delivered-master checks for that edited copy.

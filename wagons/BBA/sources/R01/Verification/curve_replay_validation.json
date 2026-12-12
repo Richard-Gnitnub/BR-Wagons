@@ -1,0 +1,98 @@
+{
+  "schema": "BBA-R01-curve-packaged-replay-3",
+  "status": "PASS",
+  "created_utc": "2026-11-27T18:21:20.736597+00:00",
+  "commands": [
+    "/usr/bin/python3 source/verify_curve_amendment.py --project .",
+    "/usr/bin/python3 source/finish_curve_assessment.py --project ."
+  ],
+  "method": "The supplied 2114a7 input retains the complete freshly measured finite sweep. Both current package-default replay commands were executed after the dd1 final correction: native subset/equivalence and relocated-hose envelope proofs, then refreshed 24 buffer scenarios. No external donor file was supplied. This is not a fresh 35-state sweep of the later master.",
+  "verification_inputs": [
+    {
+      "file": "verification_inputs/curve_checked/BR_BBA_R01_curve_checked.FCStd",
+      "expected_sha256": "2114a7acc4cb50824702006d95ecee008730b0c79a5f2162e92ecd7ce922137b",
+      "sha256": "2114a7acc4cb50824702006d95ecee008730b0c79a5f2162e92ecd7ce922137b",
+      "status": "PASS"
+    },
+    {
+      "file": "verification_inputs/curve_checked/component_manifest.json",
+      "expected_sha256": "f64e83c9255e13f146990bbebe857db628135f7853c86d76ac83a0aa80499fb8",
+      "sha256": "f64e83c9255e13f146990bbebe857db628135f7853c86d76ac83a0aa80499fb8",
+      "status": "PASS"
+    },
+    {
+      "file": "verification_inputs/curve_checked/curve_assessment_executed.py",
+      "expected_sha256": "854740e35a7da16970afca87c9c01137b49621829200160c90d256815ecd15e5",
+      "sha256": "854740e35a7da16970afca87c9c01137b49621829200160c90d256815ecd15e5",
+      "status": "PASS"
+    },
+    {
+      "file": "verification_inputs/curve_checked/curve_assessment_checkpoint.json",
+      "expected_sha256": "a85d2513ba8a634424fa45e4719dec21cab5ca8afac8e49b5b00986c3d4bd355",
+      "sha256": "a85d2513ba8a634424fa45e4719dec21cab5ca8afac8e49b5b00986c3d4bd355",
+      "status": "PASS"
+    }
+  ],
+  "checked_states": {
+    "yaw": 35,
+    "coupling": 10,
+    "service": 2,
+    "wheel_disc_source_pairs": 4,
+    "buffer_pair_scenarios": 24,
+    "prescribed_gap_cases": 240
+  },
+  "fresh_sweep": {
+    "status": "PASS",
+    "seconds": 143.694,
+    "used_resume": false,
+    "log": "records/curve_sweep_execution.log",
+    "log_sha256": "a006aef382c5ffe52d1d09d56ef3f744e9081889756ee162063c0a193e9a1431",
+    "master_sha256": "2114a7acc4cb50824702006d95ecee008730b0c79a5f2162e92ecd7ce922137b",
+    "scope": "Original complete measurement on the preserved input, before the final concealed relief/hose routing amendment."
+  },
+  "final_master": {
+    "file": "BR_BBA_R01.FCStd",
+    "sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995"
+  },
+  "results": [
+    {
+      "file": "records/curve_scope_equivalence.json",
+      "sha256": "57626002d5ed8d5bcc69073f58b9bb413498934640813a9b3a4f1196f749e410",
+      "status": "PASS"
+    },
+    {
+      "file": "records/curve_clearance_assessment.json",
+      "sha256": "ba4faba380d9ca74b7971876f90cf87864270233d9b060a72b1c5f4f3380dfe2",
+      "status": "PASS"
+    }
+  ],
+  "limitations": "Checkpoint replay reuses the measured finite sweep. The targeted amendment binds it to the final master by unchanged moving/buffer geometry, headstock subset proofs and fresh relocated-hose exclusion. It does not claim byte-identical final geometry or a repeated full sweep. Buffer-scenario failures remain independent; the original full VBA donor is not re-read and physical work remains NOT RUN.",
+  "execution_logs": [
+    {
+      "file": "records/curve_amendment_execution.log",
+      "sha256": "21291105e8b98725ab43f7fe741fec2d70936b23f49a3e30899a40c0af6b8b12"
+    },
+    {
+      "file": "records/curve_replay_execution.log",
+      "sha256": "b40f77d4a945f97f405f8cc7a990067fddd01fb07ba136a36d415e9ae294ffa1"
+    }
+  ],
+  "replay_sources": [
+    {
+      "file": "source/verify_curve_amendment.py",
+      "sha256": "738a4012e3a869463866da581860ce5cd109d995c7c3afc08e92a8e6e2d486f4"
+    },
+    {
+      "file": "source/compare_curve_scope.py",
+      "sha256": "6d27a39de0737a2c29f5549781f669c3fc7864aa24c995a27fbd568ee4964004"
+    },
+    {
+      "file": "source/finish_curve_assessment.py",
+      "sha256": "d217dcca87ca06407a3596114c5fd8ab7a213334e35930fcac3ae86eb01e6466"
+    },
+    {
+      "file": "source/curve_assessment.py",
+      "sha256": "854740e35a7da16970afca87c9c01137b49621829200160c90d256815ecd15e5"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+BR FERRY VAN R01 - MANUFACTURING BRIEF
+
+SUBJECT AND EVIDENCE
+B787148, visibly VJX, at Willesden SW Sidings on 28 June 1986.
+The red/grey condition is documented. Revenue operation on that date,
+complete selected-date equipment and the exact UIC mapping remain unproven.
+The preferred 1987-89 date range is not met. No departmental alternative
+has been silently substituted. See prototype_dimensions_and_equipment.txt.
+
+STANDARD AND BASELINE
+BR 3D Modelling Reference Pack R01 core plus Fine-Detail Railway Models.
+New, separate project. Preserve all accepted existing models. All physical
+ferry geometry is new; native construction, serviceable carriers and linked
+arrangements reuse established methods.
+
+SCALE, DATUMS AND GEOMETRY
+OO 1:76.2; millimetres; X longitudinal, Y transverse, Z above rail.
+X=0 at vehicle centre; Z=0 at rail; photographed side L=-Y; end A=-X.
+Later VJ002A baseline: wheelbase 104.986877 mm; headstocks 167.664042 mm;
+over buffers 183.937008 mm; roof crown 49.685039 mm; extreme width 35 mm;
+buffer centres 22.834646 mm.
+Body width 31.8 mm, roof width 32.4 mm and rise 4.2 mm are inferred.
+Original doorway 3962 mm conflicts with later 4115 mm: later value adopted.
+Original buffer height 1065 mm conflicts with later 1048 mm: later adopted.
+
+VISIBLE PARTS - RESIN
+Formlabs Form Studio 1, nominal build volume 200 x 125 x 235 mm.
+Alpha Model Resin at 50 micrometre layers is a compatible candidate.
+User resin, exposure, cure cycle and measured shrinkage are unconfirmed.
+An initial scale of 1.000 is an unvalidated baseline, not compensation data.
+
+HIDDEN FLOOR AND CARRIERS - FDM
+Bambu Lab X1C; PLA, 0.4 mm nozzle and 0.12 mm layers as a job trial.
+Actual material and settings remain unconfirmed. Resin preference for visible
+parts explicitly overrides the reference pack's original process defaults.
+
+ORIENTATION, SUPPORTS AND ACCESS
+Body/roof starting orientation: 25 degrees about native Y. Reserve 5 mm on
+each X/Y side, 8 mm below for raft/supports, and 5 mm above. The record checks
+rotated bounding boxes, not actual supports or sliced jobs. The geometry-only
+3MF layouts are not single printer plates and may exceed build volume.
+Protect visible surfaces; favour interior/underside support contacts.
+Open body top/bottom and separate open roof allow washing and inspection.
+Inspect blind recesses before cure. Keep long components straight during cure.
+
+WALLS AND EXPLICIT ALLOWANCES
+Body wall 1.0 mm; radial roof 0.85 mm; door 0.65 mm;
+floor 1.6 mm. These are manufacturing choices, not prototype plate thicknesses.
+Eight local buffer-rim sections measure 0.228149 mm axial material, with an
+analytic edge limit 0.227500 mm. Supported leaf bands measure 0.18 mm;
+solebar webs/flanges measure 0.55/0.30 mm. Body fastener faces measure
+0.26 mm diameter x 0.12 mm projection (180 faces). See detail_thickness_audit.json
+for selected coverage. Global minimum-wall analysis is NOT RUN. These thin
+features need resin reproduction, curing, strength and handling trials;
+none of those physical outcomes is established by the digital dimensions.
+JointClearance 0.15 mm PER SIDE. Round locators: 0.15 mm RADIAL / 0.30 mm
+DIAMETRAL allowance. Magnet bore 3.2 mm for 3.0 mm magnet: 0.10 mm RADIAL /
+0.20 mm DIAMETRAL; axial depth is a separate allowance.
+DoorFaceGap 0.55 mm is the TOTAL face-to-face offset.
+M1.6 nut pocket: 3.5 mm across flats. Screw clearance: 1.8 mm DIAMETER.
+Carrier pilot: 1.25 mm DIAMETER, with no printed thread; hand-tap and test.
+Bearing seat: 2.15 mm DIAMETER x 2.8 mm axial depth; flange recess 3.2 mm
+DIAMETER x 0.4 mm axial depth. All bought-part seat values are provisional.
+Bearing mouths 22 mm apart and a 26 mm axle imply about 2 mm engagement per
+side, but the bought cone depth/endplay must be measured.
+
+HARDWARE AND MATERIALS
+- Four M1.6 body/floor screws and four M1.6 nuts.
+- Four M1.6 bearing-carrier screws. Select lengths from the actual stack.
+- Two M1.6 brake-pack screws: one each for the air and vacuum plates.
+  Total: ten M1.6 screws, plus the four body/floor nuts.
+- Four nominal 3 x 1 mm magnets, two opposing pairs.
+- Two bought wheelsets: nominal 13.1 mm wheels and 26 mm pinpoint axles.
+- Four bought brass bearings, with dimensions and cone geometry to confirm.
+- Two bought screw couplings. The 1.4 x 2.0 mm headstock slot is provisional;
+  actual tail, spring, keeper and secure retention need the selected part.
+- Wire candidates: 0.25 mm cables, 0.35 mm handles, 0.45 mm air pipe and
+  0.65 mm vacuum pipe. Detailed hidden routes remain inferred.
+- Compatible adhesive, primer, red/grey/roof/frame paint and transfer finish.
+Paint body, doors, roof, frame and fittings separately where practical.
+Keep bearing seats, nut/screw pockets, magnet seats and joints free of paint.
+
+COUPONS
+90_DetailCoupon: fine heads/ribs and 0.10/0.15/0.20 mm PER-SIDE joint slots.
+91/92_RoofFit: actual roof/body mating sections.
+93_BearingCoupon: 2.05/2.15/2.25 mm bearing bores.
+Test cooled/cured parts and, where relevant, after primer. Record material
+batch, layer/exposure/nozzle, cure cycle, dimensions and fit outcome.
+All physical coupon checks remain NOT RUN.
+
+ASSEMBLY AND SERVICING
+Lift the magnet-retained roof for access. Four M1.6 screws into captive nuts
+join body and floor. For wheelset removal, release both carrier screws for
+that axle and lower the wheelset together with its two carriers.
+Fixed solebars/headstocks use adhesive faces. Air and vacuum packs each have
+one M1.6 retaining screw. Smaller fitting attachments are not all screw retained.
+Do not obstruct carrier screws or axle release.
+Dry-assemble first, then paint and fit fragile details last. Test magnet
+polarity before adhesive cures. See illustrated guide for the assembly order.
+
+CURVES AND COUPLINGS
+See curve_clearance_assessment.json for R600/R660/R900/R1200 calculations.
+These describe the rigid chord, end throw and angles only. The user's minimum
+radius is unconfirmed. The scaled prototype R660 minimum does not validate
+model running. No steering/compensation is claimed. Trial bearing drag,
+flanges, coupling articulation, buffer locking, reverse curves and pointwork.
+
+ACCEPTANCE STATUS
+Physical printing, washing, curing, assembly fit, transfer application and
+track running: NOT RUN. Geometry-only 3MF files are not prepared slicer jobs.
+Digital results are recorded separately; file existence does not mean PASS.

@@ -1,0 +1,660 @@
+{
+  "title": "Bass R02 bounded repaired-hinge parameter check",
+  "scope": "Only BodyHingePinDiameter 0.32 -> 0.36 mm, then restore/reopen, on a disposable native copy. No authoritative file saved.",
+  "master_sha256_before": "aa76cf8492fae751492b5e1f5ff954f9b8d383cdce18bd1ec25ce835e576528f",
+  "source_sha256_before": "ee8f7b582d4340e7b492ca887d7f54fc998e45d5440c09a46eb01fedbcb3fb54",
+  "work_copy": "/workspace/scratch/10e6b04ea8c9/work/baseline_audit/hinge_parameter/Bass_R02_Hinge_Control_Work.FCStd",
+  "checks": [
+    {
+      "check": "Baseline corrected hinge uses 0.32 mm pins and 0.01 mm radial overlap",
+      "status": "PASS",
+      "data": [
+        {
+          "feature": "BodyDoorRightBRib1",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightBRib2",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyMiddleLeafWidth / 2 - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightBRib3",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyMiddleLeafWidth - Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib1",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib2",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyOuterLeafWidth / 2 - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib3",
+          "pin_diameter_actual_mm": 0.3200000000000003,
+          "bore_radius_property_mm": 0.15,
+          "radial_overlap_mm": 0.010000000000000009,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyOuterLeafWidth - Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "check": "All six native pin/bore features respond to 0.36 mm while retaining overlap",
+      "status": "PASS",
+      "data": [
+        {
+          "feature": "BodyDoorRightBRib1",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.01649336143134643,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightBRib2",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.016493361431346443,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyMiddleLeafWidth / 2 - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightBRib3",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.016493361431346443,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "-Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyMiddleLeafWidth - Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib1",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.016493361431346457,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib2",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.016493361431346457,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyOuterLeafWidth / 2 - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        },
+        {
+          "feature": "BodyDoorRightCRib3",
+          "pin_diameter_actual_mm": 0.35999999999999943,
+          "bore_diameter_actual_mm": 0.3400000000000034,
+          "pin_radius_property_mm": 0.18,
+          "bore_radius_property_mm": 0.16999999999999998,
+          "radial_overlap_mm": 0.010000000000000009,
+          "pin_eye_common_mm3": 0.016493361431346443,
+          "bore_expression": [
+            [
+              ".Placement.Base.x",
+              "Parameters.BodyStanchionCentreX + Parameters.BodyStanchionWidth / 2 + Parameters.BodyDoorSeam + Parameters.BodyOuterLeafWidth - Parameters.BodyEdgeRibInset - (Parameters.BodyRibWidth - 0.1 mm) / 2 - 0.02 mm"
+            ],
+            [
+              ".Placement.Base.y",
+              "Parameters.BodyOverallWidth / 2 - Parameters.BodyHingeBarrelDiameter / 2"
+            ],
+            [
+              ".Placement.Base.z",
+              "Parameters.BodyDoorBottom + Parameters.BodyHingePivotRise"
+            ],
+            [
+              "Height",
+              "Parameters.BodyRibWidth - 0.1 mm + 0.04 mm"
+            ],
+            [
+              "Radius",
+              "Parameters.BodyHingePinDiameter / 2 - 0.01 mm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "check": "All six revised doors remain valid single-solid single-shell and respond geometrically",
+      "status": "PASS",
+      "data": [
+        {
+          "name": "BodyDoorLeftA",
+          "type": "Part::Mirroring",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 362.17157477121896,
+          "volume_after_mm3": 362.1875969558801,
+          "volume_gain_mm3": 0.01602218466115346,
+          "bounds_before_mm": [
+            -68.410813648294,
+            -20.403490813648297,
+            -16.863517060367464,
+            -15.577690288713896,
+            14.934120734908138,
+            28.91076115485566
+          ],
+          "bounds_after_mm": [
+            -68.41081364829398,
+            -20.40349081364819,
+            -16.863517060367535,
+            -15.57769028871391,
+            14.934120734908138,
+            28.9107611548557
+          ]
+        },
+        {
+          "name": "BodyDoorLeftB",
+          "type": "Part::Mirroring",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 286.313134086176,
+          "volume_after_mm3": 286.32915657518515,
+          "volume_gain_mm3": 0.016022489009174024,
+          "bounds_before_mm": [
+            -18.7434908136483,
+            18.743490813648336,
+            -16.863517060367453,
+            -15.577690288713896,
+            14.934120734908138,
+            28.91076115485565
+          ],
+          "bounds_after_mm": [
+            -18.74349081364838,
+            18.7434908136483,
+            -16.863517060367528,
+            -15.57769028871391,
+            14.934120734908138,
+            28.910761154855702
+          ]
+        },
+        {
+          "name": "BodyDoorLeftC",
+          "type": "Part::Mirroring",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 362.17157477121896,
+          "volume_after_mm3": 362.18759695588045,
+          "volume_gain_mm3": 0.01602218466149452,
+          "bounds_before_mm": [
+            20.403490813648297,
+            68.410813648294,
+            -16.863517060367464,
+            -15.577690288713896,
+            14.934120734908138,
+            28.91076115485566
+          ],
+          "bounds_after_mm": [
+            20.4034908136482,
+            68.41081364829397,
+            -16.863517060367535,
+            -15.57769028871391,
+            14.934120734908138,
+            28.910761154855702
+          ]
+        },
+        {
+          "name": "BodyDoorRightA",
+          "type": "Part::Mirroring",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 362.17157477121896,
+          "volume_after_mm3": 362.1875969558804,
+          "volume_gain_mm3": 0.016022184661437677,
+          "bounds_before_mm": [
+            -68.410813648294,
+            -20.403490813648297,
+            15.577690288713896,
+            16.86351706036746,
+            14.934120734908138,
+            28.91076115485566
+          ],
+          "bounds_after_mm": [
+            -68.41081364829398,
+            -20.403490813648197,
+            15.57769028871391,
+            16.863517060367535,
+            14.934120734908138,
+            28.9107611548557
+          ]
+        },
+        {
+          "name": "BodyDoorRightB",
+          "type": "Part::MultiFuse",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 286.3131340861758,
+          "volume_after_mm3": 286.3291565751853,
+          "volume_gain_mm3": 0.016022489009515084,
+          "bounds_before_mm": [
+            -18.7434908136483,
+            18.743490813648336,
+            15.577690288713896,
+            16.863517060367453,
+            14.934120734908138,
+            28.91076115485565
+          ],
+          "bounds_after_mm": [
+            -18.74349081364838,
+            18.7434908136483,
+            15.57769028871391,
+            16.863517060367528,
+            14.934120734908138,
+            28.9107611548557
+          ]
+        },
+        {
+          "name": "BodyDoorRightC",
+          "type": "Part::MultiFuse",
+          "valid": true,
+          "solids": 1,
+          "shells": 1,
+          "volume_before_mm3": 362.17157477121896,
+          "volume_after_mm3": 362.1875969558802,
+          "volume_gain_mm3": 0.016022184661267147,
+          "bounds_before_mm": [
+            20.403490813648297,
+            68.410813648294,
+            15.577690288713896,
+            16.86351706036746,
+            14.934120734908138,
+            28.91076115485566
+          ],
+          "bounds_after_mm": [
+            20.4034908136482,
+            68.41081364829397,
+            15.57769028871391,
+            16.863517060367535,
+            14.934120734908138,
+            28.9107611548557
+          ]
+        }
+      ]
+    },
+    {
+      "check": "Existing source mirrors propagate the pin-size response",
+      "status": "PASS",
+      "data": {
+        "mirrors": [
+          {
+            "name": "BodyDoorLeftA",
+            "source": "BodyDoorRightA",
+            "volume_gain_mm3": 0.01602218466115346
+          },
+          {
+            "name": "BodyDoorLeftB",
+            "source": "BodyDoorRightB",
+            "volume_gain_mm3": 0.016022489009174024
+          },
+          {
+            "name": "BodyDoorLeftC",
+            "source": "BodyDoorRightC",
+            "volume_gain_mm3": 0.01602218466149452
+          },
+          {
+            "name": "BodyDoorRightA",
+            "source": "BodyDoorRightC",
+            "volume_gain_mm3": 0.016022184661437677
+          }
+        ],
+        "all_six_volume_gains_mm3": {
+          "BodyDoorLeftA": 0.01602218466115346,
+          "BodyDoorLeftB": 0.016022489009174024,
+          "BodyDoorLeftC": 0.01602218466149452,
+          "BodyDoorRightA": 0.016022184661437677,
+          "BodyDoorRightB": 0.016022489009515084,
+          "BodyDoorRightC": 0.016022184661267147
+        },
+        "expected_visible_pin_end_gain_mm3": 0.01602212253330794
+      }
+    },
+    {
+      "check": "Restore, save and reopen recovers the original pin value and all six door geometries",
+      "status": "PASS",
+      "data": {
+        "restored_parameter_mm": 0.32,
+        "doors": [
+          {
+            "name": "BodyDoorLeftA",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 6.212627567947493e-08
+          },
+          {
+            "name": "BodyDoorLeftB",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 3.6645576528826496e-07
+          },
+          {
+            "name": "BodyDoorLeftC",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 6.212655989656923e-08
+          },
+          {
+            "name": "BodyDoorRightA",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 6.212655989656923e-08
+          },
+          {
+            "name": "BodyDoorRightB",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 3.664559926619404e-07
+          },
+          {
+            "name": "BodyDoorRightC",
+            "valid_single_solid_shell": true,
+            "raw_brep_equal": false,
+            "symmetric_difference_mm3": [
+              0.0,
+              0.0
+            ],
+            "volume_error_mm3": 6.212633252289379e-08
+          }
+        ]
+      }
+    },
+    {
+      "check": "Both authoritative native files remained byte-identical",
+      "status": "PASS",
+      "data": {
+        "master_sha256": "aa76cf8492fae751492b5e1f5ff954f9b8d383cdce18bd1ec25ce835e576528f",
+        "source_sha256": "ee8f7b582d4340e7b492ca887d7f54fc998e45d5440c09a46eb01fedbcb3fb54"
+      }
+    }
+  ],
+  "failures": [],
+  "master_sha256_after": "aa76cf8492fae751492b5e1f5ff954f9b8d383cdce18bd1ec25ce835e576528f",
+  "source_sha256_after": "ee8f7b582d4340e7b492ca887d7f54fc998e45d5440c09a46eb01fedbcb3fb54",
+  "status": "PASS",
+  "duration_seconds": 83.02,
+  "native_hinge_correction_provenance": {
+    "path": "native_hinge_correction.json",
+    "sha256": "a4a44f94a312ad10eea64fbcbd155ca67a3afef3a44f4d9e319d82945bb76f64"
+  }
+}

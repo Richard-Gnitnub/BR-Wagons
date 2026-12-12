@@ -1,0 +1,379 @@
+{
+  "status": "PASS_WITH_PHYSICAL_LIMITS",
+  "reviewed_at_utc": "2026-11-23T19:05:55.737832+00:00",
+  "native_sha256": "bb4c90d1f2fe1e6ed5cd4c8adbd768a5819422a1e34ff6594fdc9ccab62811af",
+  "final_profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+  "part_count": 29,
+  "all_current_stls_and_profile_confirmed": true,
+  "actionable_slicer_message_count": 0,
+  "final_profile": {
+    "slicer": "PrusaSlicer2.9.2",
+    "printer_envelope_mm": [
+      256,
+      256,
+      256
+    ],
+    "material": "generic PLA",
+    "nozzle_mm": 0.2,
+    "first_and_model_layer_mm": 0.08,
+    "nominal_line_width_mm": 0.22,
+    "minimum_bead_width_nozzle_percent": 70,
+    "minimum_bead_width_mm": 0.14,
+    "minimum_feature_size_nozzle_percent": 25,
+    "minimum_feature_size_mm": 0.05,
+    "slice_closing_radius_mm": 0.005,
+    "input_resolution_mm": 0,
+    "requested_gcode_resolution_mm": 0.001,
+    "walls": 3,
+    "infill_percent": 15,
+    "brim_mm": 5,
+    "supports": "automatic, all surfaces",
+    "nozzle_temperature_c": 205,
+    "bed_temperature_c": 60
+  },
+  "method": "Reviewed actual G-code-derived critical and fine-detail layer plots and the initial/tuned profile comparison. Input, profile and source G-code hashes accompany the caches. Toolpath centrelines are shown with illustrative drawing line weights.",
+  "observations": [
+    {
+      "feature": "Raised rib heads",
+      "result": "Distinct local contour peaks remain at adjacent fastener rows in the sampled head-column layer; the relief affects both outer and neighbouring perimeter paths."
+    },
+    {
+      "feature": "Lower runner edges",
+      "result": "The initial85%/default-closing profile merged the two ledges into one raised contour. The selected70%/0.005mm-closing profile shows two separate contour peaks and a recessed interval at nozzle Z41.92mm. This is digital path separation, not a proof of a visible groove after printing or paint."
+    },
+    {
+      "feature": "Curved panel return and end sections",
+      "result": "The upper return follows the curved shoulder in the actual paths. Narrow end flanges and channel returns produce paths; their handling strength and support removal remain physical checks."
+    },
+    {
+      "feature": "Leaf relief",
+      "result": "Correctly located nozzle Z2.32mm samples the shallow material and shows separate curved leaf paths in both profiles. The earlier Z2.24mm review sampled below the leaf face and was not evidence of missing native geometry."
+    },
+    {
+      "feature": "Inclined suspension link",
+      "result": "At nozzle Z2.48mm through the outer strap, the final profile shows a clear window and surrounding paths. The earlier midpoint view intentionally lay between front/back straps. Nearby automatic support paths require careful removal."
+    },
+    {
+      "feature": "Keeper and lever root",
+      "result": "The keeper recess remains visible in the local paths. The lowered root/lug produces continuous wall paths at the reviewed section; native connectivity was checked separately."
+    },
+    {
+      "feature": "Assembly interfaces and curved features",
+      "result": "The critical sheet shows panel-foot and roof-key material, buffer mounting opening, bearing-seat loops, buffer-head loops and socket void. Curves use linear G-code segments; no maximum path-to-native surface deviation was measured."
+    }
+  ],
+  "review_window_correction": "Native feature planes are converted to nozzle Z by adding half the0.08mm layer height. The link review uses actual outer-strap material rather than the intervening void.",
+  "limits": [
+    "No physical print, support-removal, fit, paint or running test.",
+    "Generic X1C-envelope geometry diagnostic, not Bambu Studio machine/profile qualification or printer-ready G-code.",
+    "The 3MF was imported and its placement/mesh arrays checked; a combined-plate support layout was not sliced.",
+    "Small detail survival and practical finish require the supplied detail coupon, calibration and restrained primer/paint."
+  ],
+  "images": [
+    {
+      "file": "previews/slicing_critical_features.png",
+      "sha256": "1cea39affd3992ce38068634ef0ba74fee013e00809abb8fe2dd65c3fd9b8c6a"
+    },
+    {
+      "file": "previews/r02_slicing_details.png",
+      "sha256": "6a64032451008381ac0b19e6b1ccad3990088ac275eac4e60bbe3be54a55467c"
+    },
+    {
+      "file": "previews/r02_slice_profile_comparison.png",
+      "sha256": "436864f04e8a99ca091a1aad12228dba89698a3cb96d168909c669ea2f3656a6"
+    }
+  ],
+  "comparison": "validation/slice_profile_comparison/comparison.json",
+  "parts": [
+    {
+      "part": "Panel_Right_B",
+      "input_sha256": "59e34c54830d487b70900a9cd93d2a1a804fbac3df1e47356499544b89c66d87",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "9e5a0e417c7b672299a1fec7958170d20c7d6e8c9ede784fd98a8f26abc8501e",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Panel_Right_A",
+      "input_sha256": "3472899fc97f70e153c24353d895ea276401f63f5d9081295adc0142c18eb368",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "922fe43590530ad4979b8b4a6b21cf04b45b27ab3ac2277c0a551bcfe22271b8",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Panel_Left_B",
+      "input_sha256": "9ed891cb637725bc2649abb0fdf7e40d08cd0c10bdbc88b0855b41072f8c36bf",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "d45e65965fe7d8428638c3e6dd9f4639465c623f2865a0121974f843fc20c2b2",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Panel_Left_A",
+      "input_sha256": "d717468250506f6fca80dde3d029f0aafdf5fb03e96637055ada59a1e0325bff",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "626c8e1307a8af4499c7f01eb9bc32e37d5a4e4ed77a9f04fc848a355172aa6d",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fixed_Roof",
+      "input_sha256": "503bc9cc17f72c473b820ef186f2c0a9208a76145b30ba4daaa7cc8fc5506c3b",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "10fc1b3596485c43fb90c640d29305ef59580a52988e8809eef9bf2851f4ee65",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "End_A",
+      "input_sha256": "0c1921f27d735b67951494ee645b1126acdd1aa2cfc62e5289da8fc2689771d3",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "58a6fd5fe83f4e73f48c752c68bb824e97f206813b163e82dcac9d3817ee6e9c",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "End_B",
+      "input_sha256": "bffd8ca63f1ec534c2aa7f333b8d2018b872f0bf96e7f5692f0fc1b782862021",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "71ac141b18431e4aed7fdd162269ea0588040e39125ca88b1d8352445d6255f6",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Buffer_A_L",
+      "input_sha256": "ce04e737cf66206c83619437e58d61cb957863215c3661eb15ede38697258103",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "029307c27b8c614071858c8f76a8aec4a9a6a93abeb70b5b8482c9ff8e759553",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Buffer_A_R",
+      "input_sha256": "93cf573c129145e60acf36c67de3fef05044c6ebc2d7050befda845f256ab44e",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "4e8b57498bf1cd75e8e79de9ec81ece4c2c77ace8d80a5837e86a0ae63c363ae",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Buffer_B_L",
+      "input_sha256": "b77c11130db3ef4c31f5e6a16d5857280f6ef9e02d5cea61fccb8d3b08cb2d61",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "c79d18b42db3ab6db711a70b00807b52d3cd698cfdc9664cdbbf0592dadcfb6b",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Buffer_B_R",
+      "input_sha256": "f4c20f2c2aed288db94f6388adab9aaecaf5b3b27e76512f74cb53efbf255a03",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "a07d5202fe1e52bd3ca9f5eed5e8ec127c40f512114608ff402dd643fac8f76f",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "suspension_BL",
+      "input_sha256": "57b8a0dcdcd0db379b3d3992e85e2d3da61c86401993ec34b19bbe47b7263f20",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "693b75f03cf87d31a0a8842b4285e2c03222d1d6e3f0a865f628b5cb17f06032",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "suspension_BR",
+      "input_sha256": "dde9214656dba099febefbb0b45501c31e9349e2a04a6b4ad46e90ce954ffd13",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "1d8abe4406b0b45e01d06a19fa065245518582fc0435774c4c776c5b57717c6a",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "suspension_AL",
+      "input_sha256": "a85ba6d791607b9512de345cc226c1b4205903246fb071f2abf75d89e1d34b81",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "2f03e5ec2e28974b9bdd71540ad8dad5b2b4c3cc7d3d7cd6ea37a5a0af823536",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "suspension_AR",
+      "input_sha256": "e301144edd417e3e03666ac357e0033edf92297a1060b82bbb66fa2ff906ed5c",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "c8f89b30243fd08c59aa2709ca66e0c428e2053827c49fa58c7f4233a8e1ff29",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "ballast_well",
+      "input_sha256": "7d3e09ce972a76d41ffcc96307fdff74a46b9d26a98d9a7c89de6524273a445c",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "3fdab9d83bccea1d4e9227bd82b04a98f010665cd0a9421b4fe6ab1cf6fb7fb5",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "ballast_cover",
+      "input_sha256": "deaf9c98ccafdbc1b50a34bc9a26ea300c18ee1e8806995fe5a766a5b8ab52d1",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "93db6bb4c296ca7dc63249b8e07876738d47829cd1b032cd8d8f1036a955d708",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "chassis",
+      "input_sha256": "74ad72612bbbe70f7ba88595755f0c213860c959556d3e9a8c198b8dece1334b",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "0442fa9a23b0cd1748d687729705e00979a4a42f9a78c6563570dd4d5505036a",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "coupling_drawbar_A",
+      "input_sha256": "fb8ff2a3a71a75e07afab176682f37e3abfdd61da8fc5afcb045ed487bed6533",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "c675757cb8f6c97add6f628330a332d9cc23315a83aa71c355f3ff710f6dbabf",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "coupling_retainer_A",
+      "input_sha256": "b8b1fe18608192dfd9137e09aa348cab64a8225dfefc91a92276af605f1c5485",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "a6dab767ae5a43a02c46be1223809d8e6371b44841022b3cfc5ab0dc84674985",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "coupling_drawbar_B",
+      "input_sha256": "a43c7c76564bf92728cbf288a58dc99266fe0f2251fd43da23d0ccf92cd18434",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "a950d8258ea3bee1ddd1be4a17ab03c4245f23708bff6e9fd10fa8f457e643c4",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "coupling_retainer_B",
+      "input_sha256": "415fb7959455c54b26f1eb5fec75ee893600da95dcabc8721632757b01ac37b0",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "28fc10242f4a95e79930b8371d5899ff9543d4cd26763a2a96dfe0d4dabf4748",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Bearing_Buffer_Bores",
+      "input_sha256": "96824580fb3027295bd47d478913348eb13d6ceb80c3de23a58b12267ea0e0ea",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "f092d7d45724b57fe28cda0a4bf179051fe3e8573e244eb2db8555b7d1fe9ebb",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_NEM_Socket",
+      "input_sha256": "d74f2486f8d4ff16c818f39070e65393ad01d0be74e7c497094b86b4d1a84b69",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "09433cc075a9fc7b11c800d0eadbb0c92d11ef8a4043e688883f38da553f081f",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Roof_Key",
+      "input_sha256": "9ad14917c337e87400ee733c4f1eab32e88aac125f72a81928bbc3244fb9dfd3",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "85306ba62d5768ab24dbb81eea2e16affd4c4171cfc8127789d4f599bf57eace",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Roof_Socket",
+      "input_sha256": "b197eb8f6f73440a1cf58b6e00709e8616a134adef3dd9d0fbaafaab3770d946",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "0cacd448f8a57e1a9ede7778c5c9bbed552edaf748c700be4952eb4d9ce9ccd1",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Panel_Foot",
+      "input_sha256": "41b59e220edeb57d69475210d2f02cc8c314c5deb043b98500c73ad22d64156c",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "213288014d8be559b824b80555dbbc3712205dc6ab2197cfb5c7cf020a51cb32",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Deck_Edge",
+      "input_sha256": "e59e2205acad8af3a9550100e305af36358292616d81554fbdf2b27848c3b50e",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "a307d0ce89e7127aaaa0d19febbcfa8c069aa4ab801b898db1210deefdf935f5",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    },
+    {
+      "part": "Fit_Rib_Runner_Detail",
+      "input_sha256": "ac4d51bd3bad7b75e7024ae3ccc25e2b685cb27614ac541e4b314e023465278b",
+      "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+      "gcode_sha256": "d5273499487053df3012a3d850738f09ef16d393d8d84ea3d6fcdff70126e818",
+      "same_final_profile": true,
+      "requested_settings_applied": true,
+      "bounded_checks_passed": true,
+      "actionable_messages": []
+    }
+  ]
+}

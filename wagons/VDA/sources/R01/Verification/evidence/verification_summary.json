@@ -1,0 +1,59 @@
+{
+  "schema": "VDA-release-verification-summary-1",
+  "scope": "Performed digital construction and exchange checks. Prototype coverage and manufacturing assumptions remain qualified; physical acceptance is outstanding.",
+  "completed_utc": "2026-11-25T02:25:19Z",
+  "native_hash": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+  "overall_status": "PASS",
+  "overall_status_scope": "Digital checks listed as PASS only. No claim of physical validation or complete same-wagon photographic coverage.",
+  "physical_status": "NOT RUN",
+  "detailed_report": "evidence/independent_verification.json",
+  "detailed_report_sha256": "13a9d83012675f48cba2f3bb72b04c5db7d7e6fa6a540bad77af6a350e565e54",
+  "performed_native_check_count": 63,
+  "checks": [
+    {
+      "item": "Native construction",
+      "status": "PASS",
+      "result": "32 single-solid definitions, 42 fully constrained sketches and 56 self-contained links; ordinary native features and expressions."
+    },
+    {
+      "item": "Save / reopen / recompute",
+      "status": "PASS",
+      "result": "Forced recompute and save/close/reopen retain geometry. Edited and restored documents also survive the round trip; no builder proxy."
+    },
+    {
+      "item": "Principal dimensions",
+      "status": "PASS",
+      "result": "External BR datums measured from solids; reduced internal cavity is recorded as a manufacturing departure."
+    },
+    {
+      "item": "Component and hardware fit",
+      "status": "PASS",
+      "result": "All 300 printed-part pairs clear. Nominal wheel/entry envelopes and eight cap heads clear; body-head gap is 0.15 mm."
+    },
+    {
+      "item": "Parameter edits",
+      "status": "PASS",
+      "result": "Six measured edits: wall, clearance, roof rise, well width/depth and one handbrake. Handbrake restoration in the same document returns the baseline."
+    },
+    {
+      "item": "Fresh source reproduction",
+      "status": "PASS",
+      "result": "A fresh build from the supplied source matches all 32 definitions in validity, volume, analytic bounds and face/edge counts."
+    },
+    {
+      "item": "STEP / STL / 3MF readback",
+      "status": "PASS",
+      "result": "25 valid STEP solids, 29 closed single-part STLs and three geometry-only layouts pass independent readback and comparison."
+    },
+    {
+      "item": "Views and display records",
+      "status": "PASS",
+      "result": "Saved 0.01% / 5\u00b0 settings, materials and 56 links. Actual mesh views inspected. OpenGL GUI inspection NOT RUN."
+    },
+    {
+      "item": "Slicing / physical trials",
+      "status": "NOT RUN",
+      "result": "PreForm supports/layers, Bambu machine job, printing, cured fits, bearing tests, coupling strength and running."
+    }
+  ]
+}

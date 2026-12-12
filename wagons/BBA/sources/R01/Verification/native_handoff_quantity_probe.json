@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "created_utc": "2026-11-27T18:40:39.230619+00:00",
+  "scope": "Observed FreeCAD Spreadsheet getContents canonicalisation on a tiny independent temporary document. No project native was opened or changed.",
+  "input": {
+    "B1": "7 deg",
+    "B2": "15 deg",
+    "B3": "24 mm",
+    "B4": "32 mm"
+  },
+  "before_save": {
+    "B1": "=7 deg",
+    "B2": "=15 deg",
+    "B3": "=24 mm",
+    "B4": "=32 mm"
+  },
+  "after_save_close_reopen": {
+    "B1": "=7 deg",
+    "B2": "=15 deg",
+    "B3": "=24 mm",
+    "B4": "=32 mm"
+  },
+  "raw_input_string_equality": false,
+  "canonical_contents_round_trip": true,
+  "finding": "Comparing reopened contents directly with raw unit strings would reject a correct handoff. The corrected checker records actual canonical contents before saving and compares those after reopening.",
+  "temporary_document_removed": true
+}

@@ -1,0 +1,259 @@
+{
+  "scope": "Independent visual audit of R01 against the user-linked LTSV HAA references; no CAD edited.",
+  "auditor": "detail_audit",
+  "sources": [
+    {
+      "id": "9338",
+      "url": "https://www.ltsv.com/rd/photo_view.php?id=9338&size=XL",
+      "image_url": "https://www.ltsv.com/rd/photos_extra_large/9/9338X.jpg",
+      "local_file": "ltsv_9338_XL.jpg",
+      "wagon": "355613",
+      "date": "1991-07-06",
+      "credit": "Simon Burrell / LTSV",
+      "status": "HAA original-body reference"
+    },
+    {
+      "id": "9352",
+      "url": "https://www.ltsv.com/rd/photo_view.php?id=9352&size=XL",
+      "image_url": "https://www.ltsv.com/rd/photos_extra_large/9/9352X.jpg",
+      "local_file": "ltsv_9352_XL.jpg",
+      "wagon": "350380",
+      "date": "1991-07-06",
+      "credit": "Simon Burrell / LTSV",
+      "status": "HAA original-body reference"
+    },
+    {
+      "id": "9343",
+      "url": "https://www.ltsv.com/rd/photo_view.php?id=9343&size=XL",
+      "image_url": "https://www.ltsv.com/rd/photos_extra_large/9/9343X.jpg",
+      "local_file": "ltsv_9343_XL.jpg",
+      "wagon": "354846",
+      "date": "2007-04-16",
+      "credit": "Simon Burrell / LTSV",
+      "status": "HAA-V rebodied comparison"
+    },
+    {
+      "id": "9345",
+      "url": "https://www.ltsv.com/rd/photo_view.php?id=9345&size=XL",
+      "image_url": "https://www.ltsv.com/rd/photos_extra_large/9/9345X.jpg",
+      "local_file": "ltsv_9345_XL.jpg",
+      "wagon": "354698",
+      "date": "2007-04-16",
+      "credit": "Simon Burrell / LTSV",
+      "status": "HAA-V rebodied comparison; some operating guards absent"
+    }
+  ],
+  "selected_reference": "9352 (350380, 1991), with 9338 corroboration, per root selection. The model stays unnumbered; this does not establish a complete as-built variant.",
+  "9352_trace": {
+    "image_size_px": [
+      2400,
+      1600
+    ],
+    "rim_points_px": [
+      [
+        480,
+        475
+      ],
+      [
+        1925,
+        304
+      ]
+    ],
+    "axlebox_centres_px": [
+      [
+        632,
+        993
+      ],
+      [
+        1656,
+        1080
+      ]
+    ],
+    "x_vanishing_point_px": [
+      -2004.436022990569,
+      769.0059238279497
+    ],
+    "wheelbase_anchor_mm": 73,
+    "rim_length_anchor_mm": 100,
+    "wheelbase_1d_projective_map": {
+      "a": 8.930472200157707,
+      "b": 1060.7383430739048,
+      "c": -0.004455354073528205,
+      "denominator_constant": 1
+    },
+    "rim_1d_projective_map": {
+      "a": 9.031705130557542,
+      "b": 1039.725860990762,
+      "c": -0.004505858519286868,
+      "denominator_constant": 1
+    },
+    "map_definition": "u = (a*X+b)/(c*X+1). Inversion uses X=(b-u)/(u*c-a).",
+    "limitations": [
+      "Manual pixel selection; approximately +/-5 px per landmark.",
+      "Guards and axlebox caps are not exactly coplanar; about +/-1mm model-coordinate uncertainty.",
+      "Vertical guard heights are weaker estimates from local wheel scale; not dimensioned drawing data.",
+      "Hidden profile, guard depth, linkage pivots and handedness require further photographs or a drawing."
+    ],
+    "guards": [
+      {
+        "name": "inboard_small",
+        "pivot_pixel": [
+          1224,
+          850
+        ],
+        "x_bounds_pixel": [
+          1150,
+          1269
+        ],
+        "pivot_model_x_mm": 11.35,
+        "x_bounds_model_mm": [
+          6.35,
+          14.28
+        ],
+        "width_model_mm": 7.93,
+        "centre_offset_from_pivot_mm": -1.03,
+        "height_adoption_mm": 4.7,
+        "position_uncertainty_mm": 1.0,
+        "height_uncertainty_mm": 1.0
+      },
+      {
+        "name": "outboard_rectangular",
+        "pivot_pixel": [
+          1709,
+          862
+        ],
+        "x_bounds_pixel": [
+          1601,
+          1772
+        ],
+        "pivot_model_x_mm": 39.18,
+        "x_bounds_model_mm": [
+          33.63,
+          42.27
+        ],
+        "width_model_mm": 8.64,
+        "centre_offset_from_pivot_mm": -1.23,
+        "height_adoption_mm": 4.5,
+        "position_uncertainty_mm": 1.0,
+        "height_uncertainty_mm": 1.0
+      }
+    ],
+    "rib_upper_pixel_x": [
+      747,
+      1036,
+      1374
+    ],
+    "rib_upper_model_x_mm_from_rim": [
+      -23.61,
+      -0.27,
+      21.96
+    ],
+    "rib_upper_x_uncertainty_mm": 2.0,
+    "rib_status": "Three ribs visually certain. Approximate centres near +/-23mm and 0; lower chute X slope and exact transverse profile remain inferred.",
+    "vertical_homography_sensitivity": {
+      "assumptions": "Treat axlebox centres and near rim corners as one approximate side plane; anchors X+/-36.5,Z6.25 and X+/-50,Z42.5. Rim and axlebox Y differ so use only as a height plausibility estimate. TopZ retains the accepted +/-2mm envelope uncertainty.",
+      "model_to_image_matrix": [
+        [
+          8.913247169055907,
+          -0.8994031766679601,
+          1064.3136683754506
+        ],
+        [
+          -3.419585257363409,
+          -17.214873411580395,
+          1135.0334208412396
+        ],
+        [
+          -0.004446760618359653,
+          -0.0003086068591355286,
+          1.0
+        ]
+      ],
+      "landmarks": {
+        "small_pivot": [
+          11.743,
+          17.063
+        ],
+        "small_top": [
+          10.562,
+          19.049
+        ],
+        "small_bottom": [
+          10.403,
+          14.739
+        ],
+        "large_pivot": [
+          39.426,
+          17.071
+        ],
+        "large_top": [
+          38.33,
+          19.328
+        ],
+        "large_bottom": [
+          38.231,
+          15.045
+        ]
+      },
+      "small_height_estimate_mm": 4.31,
+      "large_height_estimate_mm": 4.28
+    }
+  },
+  "prioritised_changes": [
+    {
+      "priority": 1,
+      "feature": "Brake V-hangers and separate bars",
+      "observation": "Two principal V-hangers per near side appear in 9343 and 9352, not the R01 repeated trio. The lower long central bar and near handbrake are separate pieces.",
+      "action": "Use brake_reference calibrated geometry; do not reuse the old central handbrake fulcrum."
+    },
+    {
+      "priority": 2,
+      "feature": "Upper sheet seams",
+      "observation": "Four riveted vertical laps are clear on original 9338/9352 and rebodied 9343/9345; R01 has six.",
+      "action": "Use four at approximately X +/-20.2 and +/-6.7mm, with +/-1mm inferred uncertainty. Values independently rectified by brake_reference on 9343/9345."
+    },
+    {
+      "priority": 2,
+      "feature": "Horizontal body fastenings",
+      "observation": "All four images show a prominent horizontal fixing row below the top angle, and a dense row at the upper edge of the belt, in addition to the rim-angle fixings. R01 lacks those two horizontal rows.",
+      "action": "Add relief fixings around Z=TopZ-3 to4mm and immediately above the belt, clipped to the flat side face. Exact count/spacing are inferred."
+    },
+    {
+      "priority": 2,
+      "feature": "Lower chute ribs and edge flange",
+      "observation": "Three main slope-following reinforcing ribs, one per discharge chute, replace the R01 four-rib distribution. Riveted lower edge/flange and adjacent vertical sheet seams are conspicuous.",
+      "action": "Adopt three near X +/-23 and 0mm after root/brake_reference check; add a narrow riveted lower face flange. Preserve the three open chutes and accepted shell envelope."
+    },
+    {
+      "priority": 3,
+      "feature": "Operating gear guards",
+      "observation": "Original 9338/9352 show the inboard compact rounded guard and an outboard broad lower-rounded rectangular guard. Their pivots are right of the silhouette centres. R01 uses identical, substantially smaller covers.",
+      "action": "Use the attached bounded guard measurements and hand the opposite side. Do not copy the rebodied 9343 arrangement or 9345 missing-guard condition wholesale."
+    },
+    {
+      "priority": 3,
+      "feature": "Solebar relief and rods",
+      "observation": "Long tapered dark recesses/reliefs with longitudinal rods are visible in the solebar zone, unlike the full, externally flat R01 web. Photographs do not establish whether all these areas are fully open through.",
+      "action": "A slotted thin overlay and internal rod channel over the retained structural web is a reasonable print allowance. Record the retained backing web as modelling licence."
+    },
+    {
+      "priority": 4,
+      "feature": "Optional small end details",
+      "observation": "Brake hose loops, coupling/drawhook components, oval vehicle plates and small end plates add visible detail.",
+      "action": "Only add isolated visual fittings with explicit provisional hardware status. They do not establish functioning coupler or hose clearances."
+    }
+  ],
+  "preserve": [
+    "Accepted overall wheelbase/length and main hopper envelope.",
+    "Three discharge chutes and major triangular corner folds.",
+    "Revised endstay lower-quarter attachment and horizontal end tie: new photographs support their general appearance.",
+    "Single-link leaf-spring/roller-bearing suspension concept and bought-in wheel reference, subject to existing hardware qualification limits.",
+    "Existing tolerances and assembly locators unless a demonstrated detail interference requires change."
+  ],
+  "incomplete_checks": [
+    "No manufacturing drawing for guard profiles, hidden door drive or underside component dimensions was recovered.",
+    "No overhead/inside photograph confirms the inferred top ties and full discharge-door interior.",
+    "Exact rib section and local riveting counts remain inferred.",
+    "Photographs show original/rebodied and guard-condition differences; do not claim a single exact numbered condition from this mixed evidence."
+  ]
+}

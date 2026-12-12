@@ -1,0 +1,48 @@
+SEAHORSE R01 - GUIDE AND PREVIEW VISUAL CHECK
+24 November 2026
+
+RESULT: PASS
+
+Reviewed file: Seahorse_DC112040_R01_Guide.pdf
+SHA-256: 21d1a1b6005c2e069366cba9f04eea7c66fd5aaee415ebb810f92d7679229a2a
+
+METHOD
+All seven A4 guide pages were rendered with Poppler at 120 dpi and inspected
+individually. The initial review identified undersized text in the embedded
+figures on pages 2 and 5. After those figures were replaced and the final
+verification wording updated, changed pages 2, 5 and 6 were rendered and
+inspected again. Pages 1, 3, 4 and 7 had already passed and their content/layout
+was unchanged by the correction. The standalone labelled preview was also
+inspected, including all four dimension blocks and its footer.
+
+REVISED FIGURES
+Page 2 now uses a native PDF vector trace with readable labels and a separate
+annotation band. Supporting explanation appears as normal PDF text. No label
+is crossed by the vehicle outline or dimension/reference lines.
+Page 5 now uses the actual 3MF bounding-rectangle placements with a readable
+colour legend and principal labels. The source still provides the full-size
+layout and part legend separately. The PDF calls this an inventory layout
+without supports or tilt and does not imply a ready-to-print plate.
+Page 6 now reports the final PASS result for 23 matched STEP solids and saved
+presentation properties. This agrees with export_view_verification.json,
+whose overall status and all six recorded checks are PASS.
+
+LAYOUT FINDINGS
+- No clipped paragraphs, table cells, captions or footer content identified.
+- No text-to-text or text-to-diagram collisions identified.
+- Headers, page numbers and margins remain consistent across the seven pages.
+- Table text remains legible and each row keeps its intended meaning.
+- The preview's lower information blocks and qualification footer are clear
+  and do not overlap each other or the model image.
+
+CONTENT CROSS-CHECK
+The guide agrees with the independent records for 23 physical parts,
+210 fully constrained sketches, 19 passed native checks and 449,596 STL
+triangles. It identifies photographic estimates and hidden/opposite-side
+inferences. It separately states that PreForm support/slicing checks, physical
+fit, cure distortion, running and FreeCAD OpenGL inspection were not run.
+The retained engineering underframe and missing full prototype brake system
+remain explicit limitations.
+
+This is a document/readability and report-consistency check. It does not add
+CAD, slicing or physical qualification beyond the independently recorded tests.

@@ -1,0 +1,127 @@
+SEAHORSE DC112040 R01 - VALIDATION RECORD
+24 November 2026 | BR 3D Modelling Reference Pack R01
+
+Scope: fine-detail OO Seahorse body and visible fittings on the established
+OCA T05 functional underframe and high ends. These checks qualify the digital
+artefacts within the stated scope. They do not qualify a physical print.
+
+RUNTIME
+FreeCAD 1.0.0; Python 3.13.5; OCCT 7.8.1.
+Blender 4.3.2 Cycles CPU for actual-mesh render review.
+lib3mf 2.5.0 for independent strict 3MF readback.
+Printer target: Formlabs Form Studio 1, 200 x 125 x 235 mm.
+Proposed fine-detail starting material/layer: Alpha Model, 50 micrometres.
+Slicer and physical trials: NOT RUN.
+
+1. UNITS, DATUMS AND REFERENCE FIDELITY - PASS WITH STATED EVIDENCE LIMITS
+OO 1:76.2, model mm, X longitudinal/Y transverse/Z up. Origin at wagon centre
+in plan and nominal railhead Z=0. Original OCA diagram anchors independently
+checked: wheelbase 82.939633, over-headstock 137.139108, over-buffer 150.787402,
+body width 33.727034, high-end top 28.910761 and floor 17.034121 mm.
+Side top 23.534121 is a photographic reconstruction, not a drawing dimension.
+See Prototype_Evidence.txt, Completed_Brief.txt and evidence/ photo study.
+
+2. ACCEPTED WORK PRESERVED - PASS
+Eleven retained physical components have unchanged volumes, bounds and zero
+geometric symmetric difference against the retained accepted source.
+The original source remains unchanged. See verification_native_independent.json
+and evidence/retained_baseline_verification.json.
+
+3. NATIVE GEOMETRY AND EDITABILITY - PASS
+23 final physical components are valid single solids. 210 of 210 sketches are
+fully constrained. No native errors, frozen final geometry or custom Python
+geometry proxies were found. Ordinary editing uses standard native features.
+
+4. THICKNESS COVERAGE - PASS, SAMPLED
+Eleven selected skin/end/floor samples agree with expected local dimensions:
+new side skin 0.50 mm, retained end skin 0.60 mm, floor 0.60 mm at baseline.
+This is not a global minimum-wall certification. Short 0.22 mm rib-face
+flanges and 0.38 mm handbrake stock remain manufacturing choices requiring
+resin handling/support trials.
+
+5. ASSEMBLY AND NEW-PART INTERFERENCE - PASS, DIGITAL STATIC SCREEN
+450 candidate pairs involving new components were screened; 31 required exact
+Boolean intersections. No positive-volume collision was found with retained
+components or bought-part envelopes. This does not qualify dynamic running or
+physical joints. Inherited mechanism geometry is preserved.
+Buffer mounts seat on the retained outer apron at X=+/-69.090814 while buffer
+head fronts stay at +/-75.393701 mm. This avoids changing the accepted ends.
+Side end gaps are 0.15 mm per end; floor gaps 0.10 mm per edge; buffer-pin
+clearance is 0.20 mm diametral. Very fine rib-tail clearance needs a print trial.
+
+6. REPRESENTATIVE GEOMETRY EDIT - PASS
+LowSideHeight changed from 6.5 to 7.0 mm. Both side tops rose by 0.5 mm; retained
+geometry stayed unchanged. Source and linked results were measured, then the
+baseline was restored.
+
+7. REPRESENTATIVE THICKNESS/INTERFACE EDIT - PASS
+SideWall changed from 0.5 to 0.6 mm. Inner face moved inwards by 0.1 mm; floor
+width reduced by 0.2 mm; external envelope stayed fixed and per-edge clearance
+remained 0.1 mm. Source and linked results were measured, then restored.
+
+8. SHARED ASSEMBLED AND EXPLODED DEFINITIONS - PASS
+88 source/arrangement checks passed. ExplodeBody and ExplodeFloor each changed
+by 6 mm; the intended exploded links moved by 6 mm while the assembled links
+and source geometry stayed unchanged. Each edit restored its baseline.
+
+9. SAVE, REOPEN AND RECOMPUTE - PASS
+The restored working copy saved, reopened and recomputed with its complete
+native dependency set. Master/source hashes stayed unchanged through native
+testing. The later saved-camera correction was display-only; final geometry
+and expressions are tied to the final files in export_view_verification.
+
+10. SAVED GUI PROPERTIES - PASS
+Both files contain the intended linked visibility arrangements, colours and
+explicit display tessellation. Camera persistence was checked and corrected
+by disabling animated view transitions before saving. See
+export_view_verification.txt/.json for final measurements.
+FreeCAD OpenGL visual inspection: NOT RUN. The offscreen session lacked a
+working OpenGL context. Six actual mesh renders were reviewed separately.
+
+11. ACTUAL STL EXPORTS - PASS
+23 files; 449,596 triangles. All are closed, consistently oriented, singly
+connected surfaces with no duplicate or degenerate faces. No mesh repairs.
+Maximum dimension difference from native bounds: 0.00000677 mm.
+Maximum absolute native-volume difference: 0.00972 percent.
+Settings: linear deflection 0.005 mm, angular deflection 2 degrees (converted
+to radians), Relative=False. This requested target is not an independently
+measured global surface-error bound and says nothing about printer accuracy.
+See mesh_and_3mf_verification.json/.txt.
+
+12. EXCHANGE EXPORTS - PASS AS RECORDED
+3MF strict independent lib3mf readback: 23 valid resources; no warnings.
+STL coordinates, triangle ordering and winding preserved exactly. Units mm;
+only in-plane rotations and XY translations added for the inventory layout.
+Layout bounds [3,3,0] to [195.408661,121.429451,18.310760] mm, at least 3 mm
+between XY bounding boxes, inside the manufacturer's stated build envelope.
+This is an unsupported geometry layout, not a printable supported plate.
+Actual STEP readback is recorded separately in export_view_verification.
+All 23 STEP solids matched by geometry, with 0.0001 mm bound tolerance.
+The largest measured bound difference is about 0.000024 mm at the reservoir.
+
+13. VISUAL REFERENCE/PRESENTATION REVIEW - PASS FOR DECLARED SCOPE
+Six actual exported-mesh renders reviewed: assembled, side, end, interior,
+underside and body exploded. No new major body-shape error or clipped overall
+part was found. The principal cameras show the inferred opposite side; these
+are not calibrated photographic overlays. See Visual_Review.txt.
+
+14. PROCESS AND PHYSICAL CHECKS
+PreForm import/profile, supports, suction/orientation and layer previews: NOT RUN.
+Resin printing, cure shrinkage/warping, handling of fine features: NOT RUN.
+Bearing/hardware fit, assembly, rolling and curve negotiation: NOT RUN.
+FreeCAD 1.1.4 compatibility on the user's computer: NOT RUN in this task.
+Powered/motor interface: NOT APPLICABLE to this unpowered wagon.
+
+DELIVERY DECISION
+Deliver the native model, actual component/exchange exports, construction
+source, photographic evidence record and illustrated guide. Digital checks
+support the declared R01 reconstruction. They do not establish an exact survey
+of every prototype feature or production readiness.
+
+CONSEQUENTIAL UNCERTAINTIES
+Low-side height about +/-0.8 mm; rib stations +/-1.5 mm longitudinally; small
+sections, opposite side, floor material/seams and reservoir arrangement inferred.
+Complete disc/air-brake calipers, actuators, rods, pipes, operational coupling
+links and hoses are not reproduced. The flat deck and removable running-gear
+mechanism are retained model engineering adaptations. The 12 mm model wheels
+remain as accepted; the prototype 952 mm wheels would scale to 12.493 mm.

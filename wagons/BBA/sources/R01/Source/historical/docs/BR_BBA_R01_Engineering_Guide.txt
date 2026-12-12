@@ -1,0 +1,507 @@
+01. BR BBA R01
+
+Bogie steel carrier | Engineering guide | OO gauge 1:76.2
+
+Figure: views/assembled.png
+Native model view generated from the delivered definitions. Colours are presentation choices; physical finish and individual 1988 configuration remain unverified.
+
+An editable BBA engineering candidate
+
+The supplied model develops the original end-equipped BBA form with a structural open frame, perforated deck, new FBT6A bogies, removable running components and source-linked exploded presentations. This guide explains the evidence, engineering choices, assembly and measured digital checks that accompany it.
+
+Historical acceptance as one documented wagon in 1987-89: FAIL. The working number 910570 is identified in 1980; its requested-period condition is not established.
+
+Physical printing, fit, assembly, paint, servicing and track running: NOT RUN.
+
+Construction standard: BR 3D Modelling Reference Pack R01, Fine-Detail Railway Models profile. Full inventories and test records accompany this guide.
+
+02. USING THIS GUIDE
+
+Read the dated-identity limit before treating the livery or detail as historical fact. The native file is editable without the build scripts; the scripts reproduce the project and its checks. Each test label applies only to the scope stated beside it.
+
+Acceptance area | Result
+Native definitions and dimensions | PASS
+Parameter/presentation challenges | PASS
+Final STEP/STL/3MF readback | PASS
+Independent regeneration | PASS
+Bogie/coupling/service digital scope | PASS
+14.22 mm buffer-overlap criterion | FAIL
+Named thin-section measurements | PASS
+Individual 1987-89 condition | FAIL
+Printing, assembly, paint, running | NOT RUN
+
+Guide sections
+
+Pages | Subject | Pages | Subject
+3-5 | Identity, dimensions and evidence | 14-16 | Assembly, servicing and couplings
+6-9 | Native frame, deck and ends | 17-20 | Curve, native and export checks
+10-11 | FBT6A and hardware | 21-22 | Finish, provenance and derivatives
+12-13 | Manufacture and test coupons | 23-24 | Regeneration and source register
+
+PASS means the stated digital or documentary criterion was met. FAIL records an unmet requirement, including the requested-period identity. NOT RUN records work that has not occurred. NOT APPLICABLE identifies a test or feature outside this configuration. A digital PASS never substitutes for a physical trial.
+
+Records: native_verification.json; parameter_verification.json; export_verification.json; regeneration_verification.json; curve_clearance_assessment.json; section_measurements.json.
+
+03. PROTOTYPE AND DATED CONDITION
+
+Field | Recorded condition
+Working identity | BBA 910570; British Rail, Ashford; lot 3959, 1980
+Examined individual image | Paul Bartlett, Ebbw Junction, 9 September 1980; small LTSV reprint
+Requested epoch | 1988 preferred; 1987-89 acceptable. No accepted individual image in this interval
+Dimensional drawing | Original BR BB001B Issue 2, PDF page 71; lot 3959 included; former diagram 1/519 allocated
+Code conflict | BB001F in the 1980 caption and later individual records; introduction date and physical differences unresolved
+Works general arrangements | F-S-7452 and F-S-7465 referenced by the diagram; neither obtained nor examined
+
+The working identity comes from the photographer/LTSV caption; the painted number cannot be independently read in the 150-pixel reproduction. The image supports red end structures and a dark frame, but cannot resolve exact shade, lettering, detailed equipment or all four faces. The original Bartlett gallery returned a 403 challenge during ordinary access; this project does not claim a complete gallery examination. [BARTLETT-910570-1980; LTSV-PROFILE]
+
+John Dedman images at South Bank on 4 and 5 July 1988 provide dated family context for dark-framed, red-ended BBAs, including unloaded and coil-carrying formations. Their unreadable numbers cannot establish that any is 910570. A locomotive appearing on successive days does not establish the same wagon consist. [DEDMAN-1988-EMPTY; DEDMAN-1988-COILS]
+
+Retain the BB001B drawing as the geometry basis and the BB001F evidence as an unresolved identification issue. Withhold the design-code transfer and exact maintenance panels. The record does not assign a dated physical modification simply because a later database uses another code.
+
+Full identity, conflicts and chronology: records/prototype_identity.json and docs/Prototype_and_Evidence.txt.
+
+04. PRINCIPAL GEOMETRY AND DATUMS
+
+The examined BR metric diagram controls the baseline. Divide prototype millimetres by 76.2; do not treat 15,240 mm over headstocks as the length over buffers. The 620 mm projection is added at each end. These are nominal diagram dimensions, not fabrication tolerances or a measurement of the selected wagon in service. [BR-BB001B-I2]
+
+Dimension | Prototype mm | Model mm
+Length over headstocks | 15240 | 200.000
+Buffer projection at each end | 620 | 8.136
+Length over buffer faces | 16480 | 216.273
+Bogie pivot centres | 11126 | 146.010
+Bogie wheelbase | 2000 | 26.247
+Underframe width | 2440 | 32.021
+Extreme width over side stanchion fittings | 2635 | 34.580
+Rail to floor / rib crest height | 1472 | 19.318
+Maximum end-structure height above rail | 2490 | 32.677
+Buffer centre height above rail | 1054 | 13.832
+Buffer centre spacing | 1727 | 22.664
+Inside length between end structures | 14632 | 192.021
+
+The model datum is the wagon centre: X longitudinal, end A negative and end B positive; Y transverse, side L negative and side R positive; Z above the rail. Bogie pivots lie at X +/-73.005249 mm. Wheel diameter is a bought 12.500 mm; this represents 952.5 mm full size. The diagram states 952 mm and the October 1988 WOSS table states 953 mm new, with different overhaul and scrap limits. None establishes the wear on 910570. [BR-WOSS-1988; M4]
+
+First-batch BB001C uses 520 mm buffer projection and 16,280 mm over buffers. Those values are not mixed into this BB001B-based candidate.
+
+Exact values, calibration, uncertainty, category and native aliases: records/dimensions_evidence.csv. Principal native measurements use a 0.002 mm numerical comparison tolerance, not a prototype accuracy claim.
+
+05. EVIDENCE AND FIDELITY AUDIT
+
+Figure: views/prototype_angle_1980.png
+Approximate camera-angle comparison with the 1980 Bartlett reference. This is not a calibrated overlay, and the source photograph is not reproduced without permission.
+
+The original diagram establishes the envelope and equipment family. The examined Colin Craig 1999 BB001B model drawing supplies side, end and plan detail for tracing. It is not the missing works general arrangement. Scaled features retain their calibration datum and uncertainty in the dimension inventory. No perspective-corrected individual photographic overlay was possible from the small identified image. [BR-BB001B-I2; CRAIG-BB001B-1999]
+
+Evidence category | How it is used
+Published / directly measured | Original metric dimensions or a bought-hardware specification; source and limits retained
+Derived from drawing | Trace calibrated to stated dimensions; contour stations and tracing uncertainty recorded
+Photographically inferred | Appearance or position inferred from available views; individual and date scope retained
+Engineering adjustment | Print thickness, joint allowance, support or retention geometry; never passed off as full-size steel
+
+The dimension inventory contains 87 entries and the feature inventory 55, covering both sides, both ends, deck, frame, bogies, braking, securing, couplings and lettering. Family-level Confirmed entries do not override the separate Unverified status for 910570 in 1987-89.
+
+Audit: records/feature_fidelity_inventory.csv. External photographs and drawings remain linked references with their owners and examined scopes recorded.
+
+06. NATIVE MODEL AND EDITING
+
+Figure: views/exploded.png
+Exploded presentation uses links to the same source definitions as the assembled wagon. Moving the presentation does not split or replace native source geometry.
+
+The native document contains 1441 objects, 108 component definitions and 125 assembled occurrences. The recorded check finds 59 fully constrained sketches and 287 source-linked presentation objects. Built-in sketches, extrusions, booleans, cylinders and helical sweeps retain native editable geometry; no custom Python proxy is required. [records/build_record.json; native_verification.json]
+
+Open BR_BBA_R01.FCStd in FreeCAD, expand Parameters and edit the intended driving cells. Length, pivot spacing, wheelbase, wheels, structural sections, deck, end structures, bearings, joints, pivots, couplings and explosion distances have named controls. A normal recompute updates the document. The perforated deck and mesh can make a cold recompute slow; allow it to finish before judging the file unresponsive.
+
+Use the parameter usage audit when choosing a control. Scale is informational: changing 76.2 alone does not rescale every dimension. Some future stake and side-bearer aliases are not active geometry drivers. The saved Assembled, Exploded and BogieExploded groups provide separate views; show one presentation at a time and retain the hidden source definitions.
+
+Yellow cells are direct inputs; blue cells contain formulae, including LengthOverBuffers and InsideLength as derived reporting values. Grey cells are metadata or future fields. Eight aliases do not drive geometry: those two reporting values plus Scale, FasciaMountZ, SideBearerOffset, SideBearerRockGap, StanchionHeight and StanchionWire. Consult parameter_usage.csv; BogieSideBearerGap controls the actual side-stop clearance.
+
+Native opening and ordinary recompute are checked with the FreeCAD core. The saved GUI/display metadata is inspected separately. Interactive GUI/OpenGL inspection is NOT RUN in the headless checking environment; native renders and an XML camera record do not substitute for it.
+
+Editable controls: records/parameter_inventory.csv; parameter_usage.csv; parameter_usage_audit.json. Reproduction is optional for normal native editing.
+
+07. STRUCTURAL UNDERFRAME
+
+Figure: views/frame_without_deck.png
+Frame with the deck presentation hidden. The open core, deep-centre solebar profile, cross-members, headstocks and bogie supports remain individual native construction.
+
+UF01_Open_Structural_Core supplies a one-piece concealed FDM structure, approximately 198.9 mm long, with longitudinal beam webs/flanges and transverse supports. Four resin UF02 solebar halves reproduce the changing visible depth without making the whole chassis a solid slab. Their seams are 0.15 mm TOTAL. UF03 headstocks carry hidden end joints, buffers and coupling supports; lower reliefs clear the sloping solebar flanges by 0.15 mm PER SIDE laterally and 0.15 mm TOTAL vertically at the highest overlap station. [M1]
+
+The visible solebar contour is traced from the examined drawing. Internal beam sections, cross-member details, fasteners and welds include reconstruction where the original works sections were unavailable. Printed webs and flanges are explicitly manufacturing choices: 0.65 mm visible solebar web, 0.35 mm supported resin flange, 1.00 mm inner core web and 0.65 mm core flange. These values are not unqualified prototype steel gauges. [CRAIG-BB001B-1999; dimensions_evidence.csv]
+
+Body support uses two side pads at end A and a central support at B, with nominal 0.25 mm vertical clearance at the B side stops. Removable shoulder bushes and washers retain the bogies without intentionally clamping their bolsters. This model arrangement aims to avoid over-restraint; roll/pitch behaviour and resistance to rocking still require physical trials.
+
+Definitions and material responsibilities: records/manufacturing_schedule.csv. Exact geometry and supports: source/bba_frame.py.
+
+08. PERFORATED DECK AND MESH
+
+Figure: views/top.png
+Unloaded deck plan. Four resin combs retain open perforations and cover four bought-metal mesh references; no solid deck slab is substituted.
+
+Forty-seven transverse ribs lie at 4.00 mm model pitch, reconstructed from the Craig plan. A single native hat-section master carries holes through the cap and both webs; linked ribs form four connected resin combs with 12, 12, 12 and 11 ribs. The exact prototype hat section, hole diameter and spacing remain provisional. The printable cap/web is 0.30 mm, cap width 1.40 mm, depth 1.20 mm and hole diameter 0.60 mm. [CRAIG-BB001B-1999; M1]
+
+The lattice is a bought-metal reference, not a resin print. Four nominal cuts are 46.700 x 30.420997 mm, using the SVG template at 100% after checking its 50 mm calibration bar. Stock gauge and pattern are unselected. The nominal 0.15 mm thickness, 1.00 mm pitch and 0.12 mm strands only support interface development. Leave 0.15 mm PER SIDE transversely, 0.30 mm TOTAL between metal panels, and 0.15 mm TOTAL between resin combs.
+
+The baseline mesh underside clears CoreTop by only 0.00735 mm nominally. This is not a credible physical tolerance allowance. Measure actual mesh gauge and printed flatness, then coupon-correct the support interface before bonding if it contacts.
+
+Use small concealed adhesive contacts, preserve drain/open areas, and avoid paint bridges in the perforations. Keep the deck accessible until the piping, screw access and support arrangements have passed dry fitting. Specialist coil cradles, removable bolsters and a solid/timber floor are not added to the unloaded baseline.
+
+Cutting template: artwork/Deck_Mesh_Cut_Templates.svg. Earlier standalone native deck checks: records/provenance/deck_test.json.
+
+09. END STRUCTURES AND EQUIPMENT
+
+Figure: views/end_b.png
+End B shows the original-style four-upright outline and centre notch. End A has its own source definition; small fittings are not assumed to establish identical dated equipment.
+
+EN01_End_Frame_A/B have vertical notched inboard load plates, outer upright faces tapering inward towards the top and exterior lower bands. Their primary envelope follows the drawings; local plate gauges, welds and small fittings include inference. A 0.70 mm printed panel preserves handling strength. Hidden 1.50 x 3.00 mm tabs locate in 1.80 x 3.30 mm sockets, a 0.15 mm PER SIDE allowance. [BR-BB001B-I2; CRAIG-BB001B-1999; M1]
+
+The 6.036745 mm headstock depth derives from SolebarTop minus SolebarEndBottom and supports the complete buffer seats and fixings. BC01 buffers retain the 8.1365 mm projection and 6.10 mm round heads. Their rounded rectangular bases are 5.20 x 3.20 x 0.60 mm, with bolt centres +/-2.00 mm horizontally and +/-1.00 mm vertically. These adjusted local dimensions remain provisional; static buffers have no compression travel.
+
+CP03 drawhooks are cosmetic; the running coupling uses a removable NEM arm. The 0.35 mm wire handholds have unequal legs seating in 0.50 mm holes in the sloping band. Handhold and step lie viewer-left at each end, with the opposite-end condition inferred. Fit fragile steps and brackets after major handling.
+
+The BR diagram confirms an air-disc and hand-screw braking system. One reservoir, one distributor, end cocks, hoses and bogie equipment reconstruct obscured details. Do not mirror the distributor or add generic tread shoes. The main pipe is 200 mm of 0.50 mm wire, trimmed to the cocks; branches use 0.35 mm wire. Hoses move 0.30 mm towards the centreline to clear buffer bolts: an engineering route adjustment, not a prototype dimension. [BR-BB001B-I2; M1]
+
+Source dimensions and inferred equipment limits: bba_ends.py; bba_equipment.py; records/feature_fidelity_inventory.csv.
+
+10. NEW FBT6A BOGIE ASSEMBLY
+
+Figure: views/bogie_detail.png
+New FBT6A reconstruction: shaped frames, axlebox/coil cosmetics, wheel-face disc/calliper detail, handbrake shaft and a separate functional bearing carrier.
+
+The original BR sheet names FBT6 and the published family description identifies FBT6A. The model uses the documented 2,000 mm wheelbase, 26.246719 mm at this scale, and independent new geometry. The Holdall WU83-style bogie is not reused. Exact spring rates, secondary suspension and side-bearer construction for the selected vehicle remain unresolved; the model does not claim working prototype suspension. [BR-BB001B-I2; LTSV-PROFILE; M11]
+
+Each bogie separates its FDM bolster and removable L/R bearing carriers from resin sideframes, four axlebox/coil packs, four disc/calliper assemblies, brake transom/actuator and handwheels. This keeps replaceable detail away from functional bearing seats. The 0.36 mm helical coil wire and nominal 0.24 mm inter-turn gap are cosmetic; an internal support web connects the springs for printing and handling.
+
+The 0.80 mm resin sideframe has a 0.30 mm recess, retaining 0.50 mm backing. This is a provisional manufacturing choice, not a measured full-size section or proof that every real frame pocket was blind. The later, different-variant NWPG comparator does not justify removing that backing. [records/fbt6_sideframe_review.json]
+
+The model discs remain stationary while the real wheel-face discs rotate. A nominal 0.45 mm axial gap at each model wheel face accommodates the assumed wheel width; the 3.0 mm disc centre opening passes the axle. These are explicit modelling compromises. Real wheel width, insulation and pinpoint geometry must be checked before accepting this interface.
+
+Construction: source/fbt6a.py. Bogie trial sequence and materials: records/manufacturing_schedule.csv; materials_list.csv; docs/Manufacturing_and_Assembly.txt.
+
+11. BOUGHT HARDWARE AND FIT CONVENTIONS
+
+Item | Wagon requirement and confirmed basis
+Wheelsets | 4 Dapol 4A-003-002 axles: 12.5 mm tread, 26 mm pinpoints, 14.4 +/-0.1 mm back-to-back. Maker pack: 10 axles [M4]
+Bearing cups | 8 MU23: stated 2 mm body, 3 mm flange and 2.5 mm length. Internal cone and flange thickness unmeasured [M5]
+Carrier retention | 8 M1.6 screws and 8 nuts. Actual head, length, nut AF and thread engagement require trial
+Bogie pivots | 2 nominal M1.6 x 6 screws and 2 washers, candidate 5 mm OD / 1.8 mm ID / 0.3 mm thick
+Couplings | 2 M1.6 retainers, length/head after trial; 2 Kadee #17 heads as fit-trial candidates only [M13]
+Mesh and wire | 4 metal mesh cuts; 0.35 mm handhold/branch wire, 0.50 mm main pipe, 0.80 mm shafts, 0.60 mm flexible hose stock
+
+MU23 is advertised as 2.5 mm length; the supplier does not explicitly define flange inclusion. The native BearingBodyLength caption uses the phrase supplier overall length, but that interpretation remains a CAD assumption. Measure the real cup before accepting its axial location and the assumed 0.25 mm flange.
+
+Interface | Allowance convention
+Hidden end joint | 0.15 mm PER SIDE; 0.30 mm TOTAL across two faces
+MU23 2.00 mm body / 2.10 mm bore | 0.10 mm TOTAL DIAMETRAL; 0.05 mm RADIAL
+Pivot 3.00 mm shoulder / 3.20 mm bore | 0.20 mm TOTAL DIAMETRAL; 0.10 mm RADIAL
+Retained bogie movement | 0.15 mm TOTAL AXIAL; B side-stop separation 0.25 mm VERTICAL
+Stationary disc to wheel | 0.45 mm nominal AXIAL clearance at EACH wheel face
+
+All untested fits are provisional. A pilot hole for a screw is not a clearance bore. Bonded contact is not an asserted interference fit. Do not interpret allowance values as achievable accuracy of a printer or as dimensional tolerances on the prototype.
+
+Complete purchase list, stock lengths, unmodelled nuts/fixings and outstanding measurements: records/materials_list.csv.
+
+12. MANUFACTURING PLAN
+
+Process | Definitions | Quantity including coupons | Responsibility
+RESIN | 67 | 80 | Visible structure, ends, bogie cosmetics and detail
+FDM | 16 | 19 | Core, functional running interfaces and coupling parts
+BOUGHT | 19 | 30 | Wheelsets, cups, fastener references, mesh and hoses
+WIRE | 6 | 6 | Handholds, main/branch pipes and shafts
+
+Quantities include coupons and reference envelopes. The four METAL mesh references in the native/export manifest are counted here as BOUGHT stock. The materials list also includes unmodelled nuts and fixing choices, so this table is not a complete purchase tally.
+
+The Form Studio 1 maker states 200 x 125 x 235 mm. Ownership, tank and installed resin are not confirmed. Alpha Model Resin V1 at 50 micrometre layers is a candidate; supports, exposure, wash and cure remain unvalidated. Confirm the material/tank compatibility, particularly Standard versus Pro tank requirements. [M7; M8]
+
+The X1C nominal envelope is 256 x 256 x 256 mm. A 0.2 mm nozzle, 0.08 mm layers and unfilled PETG are trial choices, not confirmed installed hardware or accepted settings. The one-piece core fits the nominal envelope; cool it flat. Resin halves and combs keep visible components well inside the nominal resin width. [M9; M1]
+
+Parts | Candidate print orientation
+UF01 core; FBT6 bolster | Core inverted about X with CoreTop on bed; bolster flat on underside
+Bearing carriers and coupon | Opposite +/-90-degree X rotations; bearing axis vertical
+Resin solebars / ends | Visible exterior away from support contacts; additional 25-degree incline
+Deck combs | 25 degrees about X; support stringer undersides and rib feet
+
+3MF files are geometry-only layouts. They contain no supports, rafts, process profile or toolpaths. Check islands, support access and the actual slicer envelope before printing.
+
+Every part: records/manufacturing_schedule.csv. Export orientations and translations: records/export_manifest.json. All physical process trials NOT RUN.
+
+13. COUPONS AND THIN FEATURES
+
+Print and measure coupons using the actual material, orientation and post-processing before committing to the long structure. Record both raw and painted fits. Use an actual axle and cups in the adjustable fixture; changing a nominal CAD allowance does not measure the hardware.
+
+Coupon / witness | What it resolves
+Hidden_Joints + male | 1.50 x 3.00 mm male; 0.10 / 0.15 / 0.20 mm PER SIDE sockets
+Deck_Sections | Actual perforated rib and 0.30 / 0.40 / 0.50 mm walls; clean holes and post-paint strength
+Deck_Mesh_Fit | Actual metal gauge plus 0.05 / 0.10 / 0.15 mm TOTAL height clearance
+Bearing_Seat_Matrix | 0 / 0.05 / 0.10 / 0.15 mm TOTAL diametral cup allowance
+Wheelset_Fixture | L/R adjustment +/-0.60 mm each; total 1.20 mm travel per carrier
+Pivot_Fit_Matrix | 3.05 / 3.10 / 3.20 / 3.30 mm bores for a 3.00 mm shoulder
+NEM_Socket | Bought-head latch fit, gauge, retention and extraction
+Actual axlebox/coil pack | 0.36 mm wire and 0.24 mm nominal turn gap; washing and handling
+
+The SF01 stake sockets now have a 0.65 mm pilot, retaining approximately 0.31476 mm per transverse wall. Optional 0.50 mm stake wire would have 0.15 mm TOTAL diametral clearance, but the baseline contains no installed stakes. A future 0.80 mm stake requires a metal or revised bracket. The reservoir drain handle has a 0.35 x 0.35 mm section.
+
+The named section measurement report is PASS for 22 sampled checks. Its line/chord measurements are spot checks, not an exhaustive minimum-wall field or a strength test. The separate physical strength and fit status remains NOT RUN.
+
+Native coupon definitions: source/bogie_coupons.py; bba_deck.py; bba_ends.py. Actual measured sections: records/section_measurements.json.
+
+14. FRAME, ENDS AND DECK ASSEMBLY
+
+Figure: views/underframe_detail.png
+Use the saved underside arrangement to identify the single distributor, reservoir, pipe passages, pivot supports and access before attaching the deck.
+
+1. Prepare UF01_Open_Structural_Core and check straightness/twist on a flat reference. Keep passages and supports open. Dry-fit UF02_Solebar_LA/LB/RA/RB using their hidden tongues; preserve top-edge continuity and the 0.15 mm TOTAL seams. Fit UF03_Headstock_A/B and verify 200 mm over headstocks before bonding small tested contact areas. Once bonded straight and stable, fill the visible fascia seam with compatible modelling filler, then dress it carefully to preserve the fishbelly profile. Mask joint/socket interfaces; resin, filler and adhesive compatibility remain unverified.
+
+2. Fit SF01 sockets and SF02 lugs at their saved stations. Dry-fit EN01_End_Frame_A/B on the tabs/shelves and check each end separately. Trial-fit BC01_Buffer_AL/AR/BL/BR: 1.80 mm spigots in 2.10 mm sockets give 0.30 mm TOTAL diametral allowance. Preserve buffer height and projection. Leave handholds, fragile steps, lamp brackets and hoses until major handling is finished.
+
+3. Install BK01 reservoir and the single BK02 distributor. Thread nominal 200 mm BK03 0.50 mm wire through 0.90 mm passages and trim to the end cocks. Form BK04 branches from 0.35 mm wire, checking actual bends. Keep every wire clear of bogie and coupling travel; do not mirror unrecorded equipment.
+
+4. Dry-fit four metal mesh cuts and Deck_Comb_01-04, checking the gauge/flatness concern on page 8. Keep screw access until bogies and couplings work freely. Bond at small concealed points, leave perforations open and avoid loading unsupported caps. Complete the coupon-led dry build before final paint.
+
+Full numbered sequence, actual IDs and source citations: docs/Manufacturing_and_Assembly.txt. Do not count exploded presentation copies as additional manufactured parts.
+
+15. BOGIE ASSEMBLY AND REMOVAL
+
+Figure: views/bogie_exploded.png
+One exploded FBT6A bogie. Links share the same component definitions as the two running assemblies; retention and closed disc openings determine the assembly order.
+
+5. Fit four actual M1.6 nuts in each bolster before their top access is covered. The nominal recess is about 3.2043 mm across flats; measure the real nuts. Prepare L/R carriers with cups and disc/calliper parts. Loosely mount one carrier. Feed wheelset pinpoints through the closed disc centre openings into the cups, then present the opposite carrier to the other pinpoints.
+
+6. Adjust carriers for free rotation and measured end float, then tighten without shifting them. The nominal 0.10 mm total end float depends on an unmeasured cup cone. Check each wheel-to-disc gap through a full revolution. Add sideframes and axlebox/coil cosmetics separately; never glue bearing or wheel surfaces. Fit the 0.80 mm shaft and handwheels, then trim and deburr.
+
+7. Mount each bogie with machinery towards its nearest wagon end. Fit UF04 bushes, HW01 washers and HW02 screws. The corrected shoulder end at Z 11.45 and bolster underside at Z 11.60 leave 0.15 mm TOTAL axial freedom. Tighten against the shoulder; verify that the moving bolster remains free. Check A-side pads and B central support independently.
+
+For wheel replacement, support any unsecured nuts and remove one carrier's two retaining screws. Withdraw it laterally with its cups and outboard closed disc assemblies beyond the pinpoints. The adjustment slots alone do not provide removal travel. A disc annulus cannot be pulled vertically through the axle.
+
+All assembly/removal steps are proposed procedures; physical servicing NOT RUN. See the full guide for cleaning and refitting checks.
+
+16. COUPLINGS AND SERVICING
+
+Fit CP02 hangers beneath the headstocks and retain each CP01 swing arm with its M1.6 fixing. Current pivot X is +/-98.20 mm; the earlier +/-93 mm position is obsolete. CP03 cosmetic drawhooks sit separately above. Actual screw length, head/washer arrangement and material-specific pilot finishing require trial; preserve free swing without clamping the arm.
+
+Coupling reference | Dimension / interpretation
+NEM nominal internal cavity | 3.20 x 1.75 mm; functional depth 7.10 mm
+NEM rail datum | TOP of internal socket 8.50 mm above rail
+Model allowance | 0.10 mm PER SIDE in width and height; opening 3.40 x 1.95 mm; top 8.60 mm
+Kadee #17 candidate | 7.11 mm pulling face to dovetail shoulder; published centreline 9.9 mm
+Paired reach assumption | About 14.22 mm straight buffer gap IF both shoulders seat at the current buffer-plane pocket entries
+
+Two #17 heads are fit-trial candidates. No matching head CAD or tested installation exists. The conditional 14.22 mm estimate lies outside the original 0-12 mm series; its separate buffer-only assessment is reported on page 18. That assessment does not establish actual shoulder seating, head articulation, latching or physical running. Increasing the gap can worsen immediate-reverse-curve buffer mismatch. Reducing CouplingFaceOffset needs renewed clearance checks. Use current maker instructions and a gauge because the product page contains conflicting trip-pin units. [M6; M13]
+
+For normal servicing, remove the central bogie screw/washer from below and label parts by end. The digital screwdriver envelope is 3 mm diameter; prove actual tool/head access. Remove cosmetic sideframes as needed to reach carrier screws. Inspect cup seating, pinpoints, insulation, end float, wheel-face gaps and screw slots after each change.
+
+Coupling swing and access results: records/curve_clearance_assessment.json. Physical coupling retention, centring and servicing: NOT RUN.
+
+17. CURVE GEOMETRY AND NATIVE SWEEP
+
+The long 146.010499 mm bogie-centre spacing matters more than the wagon body alone. A rigid body supported on a circular curve follows the chord between its pivots. The bogie yaw relative to the body is approximately asin(C / 2R); body centre throw and end overhang follow from the same chord construction.
+
+Track radius mm | Pivot yaw degrees | Centre throw mm | Buffer-centre throw mm
+600.0 | 6.989 | 4.458 | 5.280
+900.0 | 4.653 | 2.966 | 3.528
+1200.0 | 3.488 | 2.223 | 2.649
+
+These analytic values describe body geometry with ideal supports, not an operating limit. The finite bogie wheelbase slightly changes the pivot path: the assessment records that correction and samples the actual native bogie/body geometry in both directions. Its stated angular steps do not prove continuous collision freedom between samples.
+
+The saved curve assessment reports PASS for its stated bogie/body, coupling-arm and service-access scope. The smallest recorded free bogie/body clearance is 0.228 mm at -7.000 degrees on end A. This is a finite sample with stated assumptions, not a proof of every intermediate angle or reliable track running.
+
+The record contains 35 bogie-angle samples and 10 combinations of arm and bogie angle. Native disc-to-wheel distance is 0.450 mm against the provisional bought-wheel envelope. A 3 mm screwdriver route clears the retained bogie screws.
+
+The final release uses a targeted clearance amendment to the recorded 35-state sweep: moving solids, buffer shapes and pivot datums remain identical; the headstocks only lose material, and relocated hoses receive fresh conservative motion/service-envelope checks. This is not a new full sweep or a claim of byte-identical final geometry. The binding report preserves the original measured minimum and its limiting pair. [records/curve_scope_equivalence.json]
+
+The final static assembly screen is PASS: 7,260 pairs considered and 127 native Boolean candidates. Intended thread/wire insertions are declared. Metal mesh uses a direct Z-stack check; repeated within-bogie pairs have a separate 351-pair record. Read native_verification.json for those exclusions and contact meanings.
+
+The assessment separately checks the coupling-arm sweep, rail-height interface, wheel/disc clearance, retaining stack and screwdriver approach. Intended seats, bonded contacts and hardware engagement are identified separately from unwanted collisions. A yaw check alone cannot establish roll/pitch freedom, suspension compliance, bearing friction or wheel unloading.
+
+Track running at 1,200, 900 and 600 mm, pulling and propelling, with actual couplers and stock: NOT RUN.
+
+Authoritative samples, pair identities, numerical methods, exact solid checks and limitations: records/curve_clearance_assessment.json.
+
+18. REVERSE CURVES AND BUFFER INTERACTION
+
+An immediate reverse curve can align bogies acceptably while moving facing buffer heads laterally past one another. The paired-wagon assessment therefore treats buffer clearance independently from bogie yaw and coupling-arm motion. It considers BBA-to-BBA and the inspected VBA donor geometry at 600, 900 and 1,200 mm, with stated straight-equivalent face-centre gaps.
+
+The VBA comparison uses inspected native donor dimensions and buffer extracts. It has no working NEM pocket, so the comparison does not establish a coupled installation. The BBA static buffer diameter is the provisional 6.10 mm model value. [records/provenance; curve_clearance_assessment.json]
+
+Same constant curve: smallest tested clear buffer gap
+
+Radius mm | BBA / BBA gap mm | BBA / VBA gap mm
+600 | 6.0 | 5.0
+900 | 4.0 | 3.0
+1200 | 3.0 | 3.0
+
+Centred immediate reverse: tested gaps that pass
+
+Radius mm | BBA / BBA passing gaps mm | BBA / VBA passing gaps mm
+600 | NONE | NONE
+900 | NONE | 1, 2, 3
+1200 | 0, 1, 2, 3, 4, 5, 6, 8 | 1, 2, 3, 4, 5, 6, 8, 10, 12
+
+The sampled gaps are 0, 1, 2, 3, 4, 5, 6, 8, 10 and 12 mm; only the passing samples appear above. NONE means every tested gap fails. These discrete tests do not optimise a threshold. At 1,200 mm the centred BBA/BBA pair loses buffer overlap at 10 and 12 mm; at 900 mm the BBA/VBA pair passes 1-3 mm but loses overlap from 4 mm. A larger gap is not automatically safer on a reverse curve.
+
+Supplement: conditional 14.22 mm gap
+
+The separate conditional 14.22 mm screen completed with PASS execution. It uses hashed buffer BREP members extracted directly from the final native archive, with the preserved VBA extracts. 6 of 6 constant-curve cases pass; 11 of 18 immediate-reverse cases lose projected buffer-face overlap. There are 0 native buffer-solid intersections. At centred reversal, BBA/BBA loses overlap at 600, 900, 1200 mm; BBA/VBA loses overlap at 600, 900 mm; BBA/VBA retains 0.626 mm overlap at 1200 mm. This is an adverse result against the stated buffer-overlap criterion, not proof that an actual Kadee installation collides, derails or cannot run. Shoulder seating, head articulation and physical fit remain NOT RUN.
+
+Begin physical trials on straight track, then 1,200 mm, 900 mm and 600 mm curves. Test both directions and pulling/propelling separately. Record reverse-curve straight lengths, buffer passing, side loads and wheel unloading.
+
+Source series: curve_clearance_assessment.json. Supplement and off-centre cases: kadee_17_gap_assessment.json; kadee_17_gap_findings.txt. Neither produces general running acceptance.
+
+19. NATIVE AND PARAMETER VERIFICATION
+
+Check | Result / measured scope
+Saved native geometry | PASS; 108 definitions checked; 108 contain one native solid each
+Constraint state | 59 sketches fully constrained where recorded; no unavailable custom proxy
+Linked presentations | 287 links checked against common source definitions
+Ordinary recompute | PASS
+Named dimensions | PASS; saved values compared with declared targets
+Linked geometric/interface trial | PASS; source and both presentations measured
+Baseline restoration/reopen | PASS
+
+Principal native bounds measure 200.000000 mm over headstocks and 216.272966 mm over buffer faces; pivot centres are 146.010499 mm, deck crest 19.317585 mm and buffer centres 13.832021 mm above rail. Exact targets, differences and the 0.002 mm comparison tolerance are retained in the native report.
+
+Driving challenge | Measured before | Changed | Restored
+FrameLength / XMax | 100.000 | 102.000 | PASS
+BogieWheelbase / XLength | 44.647 | 45.647 | PASS
+WheelDiameter / ZMax | 13.150 | 13.350 | PASS
+SolebarWeb / YLength | 0.650 | 0.750 | PASS
+EndWall / XLength | 0.700 | 0.800 | PASS
+BufferProjection and FrameLength / XMax | 108.136 | 110.636 | PASS
+JointAllowance / YLength | 2.500 | 2.600 | PASS
+CouplingFit / YLength | 3.400 | 3.500 | PASS
+
+The eight dimensional changes form one combined challenge, with each effect measured and all values restored. The delivered-master dimensional stage runs in a fresh process, separately from the linked-geometry, presentation and interference stages. Their source hashes identify the exact tested configuration.
+
+A separate worker adds 0.50 mm to BufferProjection and 0.05 mm per side to CouplingFit, measuring the buffer source, both presentations and cavity width. It restores those controls, then tests bogie/coupling yaw of 7/15 degrees and deck/general explosion of 32/24 mm. BREP signatures prove unchanged source geometry before saving the actual edited native file. A fresh worker verifies the file, checkpoint and checker hashes, reopens that edited state and restores its presentation values. It then saves, closes and reopens the restored copy, remeasuring geometry and placements. Intersections use another process; the delivered master remains untouched.
+
+The raw presentation FAIL came from a volume comparison against the wrong baseline. Reassessment uses captured identical BREP signatures and independent native differences; the actual restore/save/reopen then ran. Raw results and the executed checker remain archived. See native_presentation_trial_reassessment.json and Verification_Method_and_Limits.txt. Every stage retains its input hash; GUI-only changes require unchanged native payload. Section checks sample named locations.
+
+20. EXPORTS AND REPRODUCIBILITY CHECKS
+
+Delivered format / check | Recorded result
+Component and assembly STEP readback | 109 files; PASS overall export record
+Assembly occurrence correspondence | 125 / 125; PASS; one-to-one volume and six world bounds, not exact surface identity
+Printable STL readback | 83 files; topology, connectivity, bounds and volume compared
+Individual / layout 3MF | 86 files; ZIP/OPC/XML and exact indexed vertices/faces checked
+Quantity placement | 83 part quantities checked against all numbered layouts
+Independent source regeneration | PASS; fresh process, native graph, all definitions and link placements compared
+Vendor slicer import | NOT RUN
+
+Export tessellation requests absolute linear deflection 0.01 mm and angular deflection 5 degrees, with 0.005 mm / 5 degrees for coil packs. These are meshing inputs, not independently measured maximum surface error or printer accuracy. STEP uses native geometry. Display tessellation is recorded separately: 0.01 percent deviation and 5 degrees in the saved GUI metadata; the percent is not an absolute export distance.
+
+STL acceptance checks watertight edge use, winding, edge-connected component count, duplicate/degenerate facets, bounds and volume. The volume tolerance is 0.5% against native print geometry. Native defects are not hidden by mesh repair. Any kernel self-intersection warnings are retained and investigated with an independent triangle-contact audit; unresolved findings fail the export check.
+
+The 83 delivered print meshes contain 3,553,866 triangles. The largest measured volume difference is 0.04858%. 20 meshes produced raw kernel intersection flags; 1,906 unique pairs received the independent audit. The smallest proven separating gap is 0.000021578 mm. No unresolved pair or mesh repair is accepted.
+
+Assembled STEP readback uses bounded memory: read the actual file once, extract its unmodified solids, then validate each in a fresh process. Hashes, topology and dimensions bind each extracted solid to that STEP. Earlier resource interruptions reported no geometric failure; their stdout-only passes were discarded. [records/export_pipeline_notes.md]
+
+3MF readback verifies exact indexed meshes, placements, quantities, envelopes and gaps; repeated copies share resources. Resin plates reserve 5 mm borders, gaps and base height. FDM reserves 5 mm borders/gaps and Y below 30 mm. Nominal bed sizes appear on page 12. These are geometry-only layouts.
+
+Regeneration compares geometry and native graph rather than demanding byte-identical FCStd archives, which may contain different save metadata. It reopens both files and compares every definition, source link and placement. Export and regeneration reports also record whether the delivered master remained unchanged.
+
+All nine delivered native-authoring modules match the executed rebuild snapshot; later export-check, render, report and replay utility edits do not alter that result and are verified separately. [records/regeneration_source_scope.json]
+
+Exact files, hashes, tolerances, warnings and readback results: records/export_manifest.json; export_verification.json; assembly_occurrence_readback.json; regeneration_verification.json.
+
+21. LIVERY, LETTERING AND FINISH
+
+Figure: views/side_l.png
+Side L presentation. The dark frame and red ends illustrate the candidate colour separation; lettering positions and complete period finish are not historically accepted.
+
+Dark frames and red original ends are supported by the 1980 individual thumbnail and dated 1988 fleet views. Neither proves an exact paint shade or every marking on 910570 in the target period. The model therefore keeps the Railfreight-style finish provisional. No exact colour match, maintenance date, load/tare panel, repair patch or warning legend is invented. Opposite-side and end markings are not mirrored into evidence gaps. [BARTLETT-910570-1980; DEDMAN-1988-EMPTY]
+
+Confirmed_Identity_Content.svg records the confirmed text BBA and 910570 only. Its font, size, colour and placement remain candidates. Provisional_Livery_Sheet.svg contains separately labelled original approximations; it is not an accepted transfer master. Lettering_Placement_Candidates.csv provides model coordinates and evidence status rather than a calibrated photographic registration. Glyph paths use DejaVu Sans as a disclosed substitute; no Rail Alphabet font is bundled.
+
+Finish after coupon-led dry fitting. Separate wheels/cups, bogies, deck and delicate fittings. Mask bearing seats, pinpoints, treads/flanges, insulation, pivot/washer contacts, screw access, sliding lugs and NEM cavities/latches. Apply compatible primer and thin coats according to the selected material makers. Repeat clearances after paint, then fit handholds, steps, lamp brackets and hoses.
+
+This report uses embedded Nimbus Sans Regular/Bold as an available Swiss-style fallback. It does not claim Rail Alphabet typography. Blue, white and red report colours are a document palette, not prototype paint specifications.
+
+Artwork rights and typography: artwork/FONT_AND_ARTWORK_NOTE.txt. Painting and finishing trials: NOT RUN.
+
+22. PROVENANCE, DERIVATIVES AND OPEN WORK
+
+Actual native Holdall, Ferry Van, VBB, VBA and VGA masters were inspected in separate extracted audit folders. Their accepted files were not saved over. Before/after SHA-256 records cover retrieved inputs and examined masters. No compatible BBA/BAA/BDA donor geometry was established. All BBA physical geometry is new; unchanged geometry reuse is NONE. [M11]
+
+Methods adapted from the donors include long open-frame organisation, removable assemblies, native editable construction, linked presentations, hidden joints, coupons, component records and reproducible verification. The VBA cosmetic-disc method informed the approach, while BBA dimensions and interfaces were developed separately. Holdall WU83 geometry was explicitly rejected for the FBT6A.
+
+Actual VBA curve benchmark: 147.650919 mm over buffers; 83.005249 mm wheelbase; 13.832021 mm buffer height; 22.493438 mm spacing; 5.997375 mm buffer-head diameter. These measured donor dimensions do not establish BBA component compatibility.
+
+Future direction | Potential common basis / required evidence
+Modified end-equipped BBA | Frame/pivots may transfer only after matching lot, ends, floor, buffers and braking
+BBA carrying coils | Retain compatible base geometry; establish the actual removable loading/chain equipment
+BXA / BWA covered carriers | Research cover support, modified deck and chassis before sharing components
+Later BB002G or other conversion | Keep as a new dated variant; do not backdate its details into this candidate
+
+Consequential work still open
+
+Obtain a readable, identified 1987-89 image of the selected wagon or select a better documented individual. Resolve BB001B/BB001F chronology and the missing works GA detail. Confirm exact buffer, suspension, brake equipment, deck section/mesh and all marking locations. Physical priorities are real cups/axles, mesh gauge, resin strength, pivot/retainer fit, coupling geometry and reverse-curve trials.
+
+Preservation: records/provenance/donor_preservation.json. Every definition: component_provenance.csv. Future options: future_derivatives.csv. Preserve this R01 source before any derivative.
+
+23. REPRODUCTION AND PACKAGE MAP
+
+Extract the complete ZIP, keep the baseline unchanged and use a new output directory. The tested native runtime is stock FreeCAD 1.0.0 on Linux. Native geometry requires no donor, internet connection, external font, imported mesh or unavailable custom proxy. Ordinary editing needs only FreeCAD.
+
+bba_work=/absolute/path/BBA_regenerated
+mkdir -p "$bba_work/source"
+cp -a source/. "$bba_work/source/"
+/usr/bin/python3 source/build_bba.py --output "$bba_work"
+QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/configure_view.py "$bba_work/BR_BBA_R01.FCStd"
+/usr/bin/python3 source/verify_native.py --root "$bba_work" --parameters --intersections
+QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/export_bba.py --root "$bba_work"
+/usr/bin/python3 source/verify_exports.py --root "$bba_work"
+
+Run these source commands from the extracted delivery folder. Copy source before verification because its workers execute from the new project's source directory; every target above names that working project. Configure GUI metadata before freezing native hashes for verification/export. Follow Regeneration_Instructions.txt for evidence files, curve replay, rendering and report generation. FreeCAD's library path may need adjustment on another installation. Reports require ReportLab, Pillow, pypdf and Nimbus Sans; rendering requires Blender.
+
+Package location | Complete contents / purpose
+BR_BBA_R01.FCStd; source/ | Native assembly, reproducible builder and verification/export/report source
+exports/ | Assembled STEP, component STEP, print-oriented STL, geometry-only 3MF parts/layouts
+views/ | Assembled/exploded, both sides/ends, top, frame/underframe and bogie detail
+records/ | Identity, dimensions, parameters, components, manufacture, fidelity, checks and provenance
+docs/; artwork/ | This PDF/HTML/text, full assembly/regeneration instructions, vector lettering and mesh template
+references/; checksums | Source/rights registers and user standard; exact final SHA-256 package inventory
+
+Check the delivered checksum list and the final file-verification report before using the exports. The complete native and source definitions support future correction, while historical and physical acceptance retain their explicit open status.
+
+Full recipe and GUI limits: docs/Regeneration_Instructions.txt and README.txt. Deliverable index: docs/Deliverable_Map.txt; records/deliverable_inventory.csv.
+
+24. SOURCE REGISTER AND EXAMINATION SCOPE
+
+The research register contains 34 entries, with examination limits and unaccepted leads stated individually. Citations refer to references/source_register.csv or the 13 manufacturing references in manufacturing_sources.csv. Selected links follow. Copyright remains with each owner; external photographs and drawings are linked, not republished without a redistribution licence.
+
+[BR-BB001B-I2 / M2] British Rail, BB001B Issue 2, PDF p.71. Original diagram actually examined; F-S-7452/F-S-7465 only referenced, not obtained.
+http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part1Issue.pdf
+
+[CRAIG-BB001B-1999 / M3] Colin Craig, BB001B drawing, 1999. Side, plan and end model drawing examined.
+http://www.barrowmoremrg.co.uk/Colin_Craig/Bxx/BBA_Bogie_steel_wagon_BB001B.pdf
+
+[LTSV-PROFILE; BARTLETT-910570-1980] Paul Bartlett individual photograph, 9 September 1980, examined as the small LTSV reprint; original gallery access limited.
+https://www.ltsv.com/w_profile_001.php
+https://paulbartlett.zenfolio.com/bba/hfeb0a90
+
+[LTSV-BATCH-3959; LTSV-NUMBER-910570] Secondary batch and individual chronology.
+https://www.ltsv.com/rd/batch_detail.php?id=BWA-910492
+https://www.ltsv.com/rd/number_detail.php?id=WA-910570
+
+[DEDMAN-1988-EMPTY; DEDMAN-1988-COILS] John Dedman, South Bank, 4/5 July 1988. Period fleet context; individual numbers unreadable.
+https://www.flickr.com/photos/johndedman/21297549753/
+https://www.flickr.com/photos/johndedman/21758443030/
+
+[BR-WOSS-1988 / M10] British Rail WOSS 612/10 Issue 2, October 1988, printed p.37 / PDF p.40; wheel limits.
+https://preserved.railcar.co.uk/documentation/woss/woss-612-10-2.pdf
+
+[M4] Dapol 4A-003-002 maker specification; bought axle profile partly unpublished.
+https://www.dapol.co.uk/products/4a-003-002-wagon-3-hole-disc-12-5mm-wheels-pack-20-wheels-on-10-axles
+
+[M5] 3SMR MU23 supplier external dimensions; internal cup geometry unmeasured.
+https://www.3smr.co.uk/wheelstock.html
+
+[M6; M13] MOROP NEM 362, nominal HO interface; Kadee #17 current product and installation guidance.
+https://www.morop.org/images/NEM_register/NEM_E/nem362_en_2004.pdf
+https://kadee.com/17-ho-scale-nem-362-european-style-couplers-short-7-11mm-280-inch-932
+https://kadee.com/media/documents/NEM-362.pdf
+
+[M7-M9] Formlabs Form Studio 1 envelope/tank guidance and Bambu Lab X1C specification; no installed materials or settings confirmed.
+https://formlabs.com/uk/support/What-is-the-largest-part-I-can-print-on-a-Formlabs-printer/
+https://formlabs.com/eu/support/resin-tank-types-form-studio-1/
+https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250715085516
+
+[M1; M11; M12] Project-native source, measured records, donor audit and identity record. Their hashes identify the actual examined files. The project reference standard is user-supplied and applied using its Fine-Detail Railway Models profile.

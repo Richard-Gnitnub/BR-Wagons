@@ -1,0 +1,1819 @@
+{
+  "created_utc": "2026-11-24T00:37:19.036262+00:00",
+  "manifest": "build_manifest.json",
+  "manifest_sha256": "7b144a828ea51c637bb29c2ad0d5db050412d50f6d658d12736667f8328de870",
+  "method": "Exact-coordinate vertex welding; triangle area and duplicate checks; edge incidence/orientation; edge-connected surface components; signed volume; exported extents against the manifest.",
+  "coordinate_weld_tolerance_mm": 0.0,
+  "degenerate_area_threshold_mm2": 1e-12,
+  "manifest_bound_tolerance_mm": 0.02,
+  "input_geometry_modified": false,
+  "global_triangle_self_intersection_tested": false,
+  "slicer_tested": false,
+  "physical_print_tested": false,
+  "bearing_fit_tested": false,
+  "track_running_tested": false,
+  "manifest_errors": [],
+  "unlisted_stl_files": [],
+  "files": [
+    {
+      "file": "01_MainFrame.stl",
+      "sha256": "5cda1e7db64d069d3a41a77cb388863bbb0d8c32d48c30fafba84446ae847fe3",
+      "encoding": "binary",
+      "triangles": 12608,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 6278,
+      "edges": 18912,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        12608
+      ],
+      "net_signed_volume_mm3": 5575.088458284321,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -3.552713678800501e-15
+        ],
+        [
+          137.1391143798828,
+          32.955379486083984,
+          8.302886962890625
+        ]
+      ],
+      "extent_mm": [
+        137.1391143798828,
+        32.955379486083984,
+        8.302886962890629
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "02_FixedCarrier.stl",
+      "sha256": "43e5b295c65a34cdbad70d99f1eb0ce7b8a7ef9056f9b412c66511841ce8941f",
+      "encoding": "binary",
+      "triangles": 3920,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 1950,
+      "edges": 5880,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        3920
+      ],
+      "net_signed_volume_mm3": 764.0226843045724,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          29.399999618530273,
+          3.799999952316284
+        ]
+      ],
+      "extent_mm": [
+        16.0,
+        29.399999618530273,
+        3.799999952316284
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "03_RockingCarrier.stl",
+      "sha256": "7c0e27b4c1c73403dbf09bb367fd198218b4138bbd44d8fccf079961edc53c4b",
+      "encoding": "binary",
+      "triangles": 3276,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 1630,
+      "edges": 4914,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        3276
+      ],
+      "net_signed_volume_mm3": 949.4866294546622,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          29.399999618530273,
+          5.400000095367432
+        ]
+      ],
+      "extent_mm": [
+        16.0,
+        29.399999618530273,
+        5.400000095367432
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "04_FixedLeftBearingHolder.stl",
+      "sha256": "b5b7779e18176422cb219a158c6dfc5346944b51c9f7c6bd584382e6a3076105",
+      "encoding": "binary",
+      "triangles": 18864,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9386,
+      "edges": 28296,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        18864
+      ],
+      "net_signed_volume_mm3": 146.8490184918208,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          1.4070936416032964e-08,
+          -1.7763568394002505e-15
+        ],
+        [
+          22.58602523803711,
+          8.199999809265137,
+          4.449999809265137
+        ]
+      ],
+      "extent_mm": [
+        22.58602523803711,
+        8.1999997951942,
+        4.4499998092651385
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "05_FixedRightBearingHolder.stl",
+      "sha256": "c85a78f3e1fd4fbb416e503cee09ee1c5f3f781258714c10ed0d16247fa0aff4",
+      "encoding": "binary",
+      "triangles": 18864,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9386,
+      "edges": 28296,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        18864
+      ],
+      "net_signed_volume_mm3": 146.84902545863704,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          4.6053054347794387e-07,
+          0.0
+        ],
+        [
+          22.58602523803711,
+          8.199999809265137,
+          4.449999809265137
+        ]
+      ],
+      "extent_mm": [
+        22.58602523803711,
+        8.199999348734593,
+        4.449999809265137
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "06_RockerLeftBearingHolder.stl",
+      "sha256": "24445e7aeb7ab7e5746a3dfe556b8f7ced74564404f19b5ea7f7b8433b4bbf20",
+      "encoding": "binary",
+      "triangles": 18864,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9386,
+      "edges": 28296,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        18864
+      ],
+      "net_signed_volume_mm3": 146.84901849182066,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          1.4070963061385555e-08,
+          -1.7763568394002505e-15
+        ],
+        [
+          22.58602523803711,
+          8.199999809265137,
+          4.449999809265137
+        ]
+      ],
+      "extent_mm": [
+        22.58602523803711,
+        8.199999795194174,
+        4.4499998092651385
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "07_RockerRightBearingHolder.stl",
+      "sha256": "dd5216036f1a6e0aa0b685dbccb43c0d5b58ab589d1ae039cf9614b7689acb6c",
+      "encoding": "binary",
+      "triangles": 18864,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9386,
+      "edges": 28296,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        18864
+      ],
+      "net_signed_volume_mm3": 146.84902545863702,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          4.6053054347794387e-07,
+          0.0
+        ],
+        [
+          22.58602523803711,
+          8.199999809265137,
+          4.449999809265137
+        ]
+      ],
+      "extent_mm": [
+        22.58602523803711,
+        8.199999348734593,
+        4.449999809265137
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "08_SolebarLeft.stl",
+      "sha256": "5c7043872df6d2df93b3026f4d0c853692ca4d5f355150dea11eb32f20d12d14",
+      "encoding": "binary",
+      "triangles": 6182,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3081,
+      "edges": 9273,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6182
+      ],
+      "net_signed_volume_mm3": 553.1343908492323,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          134.43910217285156,
+          12.802886962890625,
+          6.199999809265137
+        ]
+      ],
+      "extent_mm": [
+        134.43910217285156,
+        12.802886962890625,
+        6.199999809265137
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "09_SolebarRight.stl",
+      "sha256": "ab120b9373d69aa01f73dc21299c30e373f6d473fcdf6c51c228d301a025ba63",
+      "encoding": "binary",
+      "triangles": 6182,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3081,
+      "edges": 9273,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6182
+      ],
+      "net_signed_volume_mm3": 553.13426395911,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        [
+          134.43910217285156,
+          12.802886962890625,
+          6.199999809265137
+        ]
+      ],
+      "extent_mm": [
+        134.43910217285156,
+        12.802886962890618,
+        6.199999809265137
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "10_OTAEndA.stl",
+      "sha256": "560a11f059bf2b13ba57ea5ec91ae7bb38b3804fe5d8df236784460b5275592f",
+      "encoding": "binary",
+      "triangles": 2352,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 1168,
+      "edges": 3528,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        2352
+      ],
+      "net_signed_volume_mm3": 1066.9111957653229,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          1.7763568394002505e-15,
+          3.552713678800501e-15,
+          0.0
+        ],
+        [
+          37.405250549316406,
+          33.72703552246094,
+          4.07125997543335
+        ]
+      ],
+      "extent_mm": [
+        37.405250549316406,
+        33.72703552246094,
+        4.07125997543335
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "11_OTAEndB.stl",
+      "sha256": "c08cced10e466f66421dc5d11d2032cc8fd4e3d5e58f237f39e40a7f74bb17ad",
+      "encoding": "binary",
+      "triangles": 2352,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 1168,
+      "edges": 3528,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        2352
+      ],
+      "net_signed_volume_mm3": 1066.9111003420649,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          7.105427357601002e-15,
+          3.552713678800501e-15,
+          0.0
+        ],
+        [
+          37.405250549316406,
+          33.72703552246094,
+          4.07125997543335
+        ]
+      ],
+      "extent_mm": [
+        37.4052505493164,
+        33.72703552246094,
+        4.07125997543335
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "12_OTASideFurnitureLeft.stl",
+      "sha256": "21e71036f143a665bcb1ff5a346ae91c4fa988467aca2f84c0dd98efc2d5d413",
+      "encoding": "binary",
+      "triangles": 19548,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9760,
+      "edges": 29322,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        19548
+      ],
+      "net_signed_volume_mm3": 191.0838075791714,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          -3.552713678800501e-15,
+          0.0
+        ],
+        [
+          136.78163146972656,
+          4.360000133514404,
+          1.600000023841858
+        ]
+      ],
+      "extent_mm": [
+        136.78163146972656,
+        4.360000133514408,
+        1.600000023841858
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "13_OTASideFurnitureRight.stl",
+      "sha256": "948d338b82d97913b43bf35b504baba9e84803a8d1e1236d6a07717308b08d61",
+      "encoding": "binary",
+      "triangles": 19548,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 9760,
+      "edges": 29322,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        19548
+      ],
+      "net_signed_volume_mm3": 191.08383471762667,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          136.78163146972656,
+          4.360000133514404,
+          1.600000023841858
+        ]
+      ],
+      "extent_mm": [
+        136.78163146972656,
+        4.360000133514404,
+        1.600000023841858
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "14_OTAStakeLeft01.stl",
+      "sha256": "06911b6d42532c17a59b68a102ed400ad3d0ce1b8dcf6b11d6a92e0fb4c1e259",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438147,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          7.105427357601002e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132805,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "15_OTAStakeLeft02.stl",
+      "sha256": "89cd3aa08e8bacf9e0cd26c4a6d8394a2322c3701532e95ac07f85fc68ffa740",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438147,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "16_OTAStakeLeft03.stl",
+      "sha256": "37dd16e165210bf3d0ae0e9aaca9e6a6fc94d5bab5aa685bcd05027449bb832c",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438545,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          -1.4210854715202004e-14
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.20000004768373
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "17_OTAStakeLeft04.stl",
+      "sha256": "63fe1577e4ed11c25a980b046978df6ed1a6d79c14dce10385cf634a1b43bf74",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438414,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          7.105427357601002e-15,
+          0.0,
+          -1.4210854715202004e-14
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132805,
+        0.8999999761581421,
+        1.20000004768373
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "18_OTAStakeLeft05.stl",
+      "sha256": "e046fe3fb493b99342622ce31b7e17d6e6aac01c223e8969773ac49b18165449",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443828,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          6.994405055138486e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132805,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "19_OTAStakeLeft06.stl",
+      "sha256": "dbb4f0c11d96b7a4d18b78209c89d61034f4b54b56f1b4bac82bb7d7ff5e964e",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438158,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          7.105427357601002e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132805,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "20_OTAStakeLeft07.stl",
+      "sha256": "cb69e527c8e9824eeb81b8d0338699422a835ab610683b5934da9eece55d1283",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443823,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "21_OTAStakeLeft08.stl",
+      "sha256": "be005d582698fc7e49c54c1a2654e4b56426352ca744eee2519a7d31644b12fc",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374438535,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          -1.4210854715202004e-14
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.20000004768373
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "22_OTAStakeLeft09.stl",
+      "sha256": "ad2e6db76e6d6e1fb4ab1df68a90149f3543327b49eb204cf79f2de0f8dc0583",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443845,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          7.105427357601002e-15,
+          0.0,
+          -1.4210854715202004e-14
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132805,
+        0.8999999761581421,
+        1.20000004768373
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "23_OTAStakeRight01.stl",
+      "sha256": "27314528eb31c74bafc63587e1b5b335f733fde5d0fa5e4900931ed6a54fd281",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443792,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          -1.1102230246251565e-16,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132812,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "24_OTAStakeRight02.stl",
+      "sha256": "eec3cad9662351f74448b31f36fdc34383ec35ca38986b46fccb3dbb533b2b0c",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443791,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.4416913763379853e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "25_OTAStakeRight03.stl",
+      "sha256": "035660b2a7301ab5a822feb3f8b7a44ab91743c7be2803715612fb2b377d29b1",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443793,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "26_OTAStakeRight04.stl",
+      "sha256": "7692182956b6e305588f2f1b1422a0ed0c1810c3f795df1c31192f4a414ca413",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374437938,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.4416913763379853e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "27_OTAStakeRight05.stl",
+      "sha256": "df54fadcd952131775e1ae28b3965a66d2f3afdcc9a8a4966a522f90527ceaea",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443795,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "28_OTAStakeRight06.stl",
+      "sha256": "16649e4a260759faf7867a2fe2941ebda0d28cf0f42c4f8dc766b0fed3c3aae1",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443779,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132812,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "29_OTAStakeRight07.stl",
+      "sha256": "539dcb3a4a7bb662c89c6eed83057d724f60bcd7ba030b266f7b1c00318f626a",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.064604374437902,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.552713678800501e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "30_OTAStakeRight08.stl",
+      "sha256": "27314528eb31c74bafc63587e1b5b335f733fde5d0fa5e4900931ed6a54fd281",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443792,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          -1.1102230246251565e-16,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.135696411132812,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "31_OTAStakeRight09.stl",
+      "sha256": "eec3cad9662351f74448b31f36fdc34383ec35ca38986b46fccb3dbb533b2b0c",
+      "encoding": "binary",
+      "triangles": 4552,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 2278,
+      "edges": 6828,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        4552
+      ],
+      "net_signed_volume_mm3": 26.06460437443791,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          3.4416913763379853e-15,
+          0.0,
+          0.0
+        ],
+        [
+          24.135696411132812,
+          0.8999999761581421,
+          1.2000000476837158
+        ]
+      ],
+      "extent_mm": [
+        24.13569641113281,
+        0.8999999761581421,
+        1.2000000476837158
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "32_TimberFloorInsertBody.stl",
+      "sha256": "66bdeff4213fa60821846fec83e5b749473ae83b80f9130661c7ebbf82787ee3",
+      "encoding": "binary",
+      "triangles": 1020,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 512,
+      "edges": 1530,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        1020
+      ],
+      "net_signed_volume_mm3": 2563.356006470842,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          136.78163146972656,
+          31.755380630493164,
+          0.6000000238418579
+        ]
+      ],
+      "extent_mm": [
+        136.78163146972656,
+        31.755380630493164,
+        0.6000000238418579
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "33_BufferALeft.stl",
+      "sha256": "2924edbe69afa182a18844620a0cffce22735f1cf0dfeee941f01e240b96772e",
+      "encoding": "binary",
+      "triangles": 6338,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3171,
+      "edges": 9507,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6338
+      ],
+      "net_signed_volume_mm3": 49.03684696722545,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.99737548828125,
+          5.99737548828125,
+          7.324146747589111
+        ]
+      ],
+      "extent_mm": [
+        5.99737548828125,
+        5.99737548828125,
+        7.324146747589111
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "34_BufferARight.stl",
+      "sha256": "2104b87e281ae6e30138721295a6930b703aaa5692e0309dcb958eb97e9c84a7",
+      "encoding": "binary",
+      "triangles": 6338,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3171,
+      "edges": 9507,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6338
+      ],
+      "net_signed_volume_mm3": 49.03684694627816,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.99737548828125,
+          5.99737548828125,
+          7.324146747589111
+        ]
+      ],
+      "extent_mm": [
+        5.99737548828125,
+        5.99737548828125,
+        7.324146747589111
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "35_BufferBLeft.stl",
+      "sha256": "96e2d42a178f438068ed75c7b442e3557f5d5c31205c776676b8feab38b353ca",
+      "encoding": "binary",
+      "triangles": 6338,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3171,
+      "edges": 9507,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6338
+      ],
+      "net_signed_volume_mm3": 49.036846970471196,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -4.436665271744929e-17
+        ],
+        [
+          5.99737548828125,
+          5.99737548828125,
+          7.324146747589111
+        ]
+      ],
+      "extent_mm": [
+        5.99737548828125,
+        5.99737548828125,
+        7.324146747589111
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "36_BufferBRight.stl",
+      "sha256": "c42bb8b21107668ab6fe71e15e4669142aa38d43e787eacfe76a4e61e1ccea50",
+      "encoding": "binary",
+      "triangles": 6338,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3171,
+      "edges": 9507,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        6338
+      ],
+      "net_signed_volume_mm3": 49.036846949523884,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -4.436665271744929e-17
+        ],
+        [
+          5.99737548828125,
+          5.99737548828125,
+          7.324146747589111
+        ]
+      ],
+      "extent_mm": [
+        5.99737548828125,
+        5.99737548828125,
+        7.324146747589111
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "37_DisplayScrewCouplingA.stl",
+      "sha256": "9842c28162139fe0cf0b5b45607901d673c5bea9f4ac5465e11cfd5fae5e102c",
+      "encoding": "binary",
+      "triangles": 11932,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 5964,
+      "edges": 17898,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        11932
+      ],
+      "net_signed_volume_mm3": 6.988524821247783,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          1.4210854715202004e-14,
+          3.552713678800501e-15
+        ],
+        [
+          2.549999952316284,
+          2.5,
+          10.100000381469727
+        ]
+      ],
+      "extent_mm": [
+        2.549999952316284,
+        2.499999999999986,
+        10.100000381469723
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "38_DisplayScrewCouplingB.stl",
+      "sha256": "3a65c3348ca7988b5a05ffda1bc83254d2a95a27442efe8abaf435d0a11dc0ba",
+      "encoding": "binary",
+      "triangles": 11932,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 5964,
+      "edges": 17898,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        11932
+      ],
+      "net_signed_volume_mm3": 6.988524948504402,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          4.263256414560601e-14,
+          1.4210854715202004e-14,
+          -5.329070518200751e-15
+        ],
+        [
+          2.549999952316284,
+          2.5,
+          10.100000381469727
+        ]
+      ],
+      "extent_mm": [
+        2.5499999523162415,
+        2.499999999999986,
+        10.100000381469732
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    },
+    {
+      "file": "39_OTAHandbrakeObservedLeft.stl",
+      "sha256": "92a65add27fb067f91ee9ecd325e75c2abb563ad349afadde36891a4212b1d04",
+      "encoding": "binary",
+      "triangles": 7106,
+      "manifest_triangle_count_matches": true,
+      "exact_welded_vertices": 3549,
+      "edges": 10659,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistently_oriented_edges": 0,
+      "watertight_edge_topology": true,
+      "connected_surface_components": 1,
+      "component_triangle_counts": [
+        7106
+      ],
+      "net_signed_volume_mm3": 5.075086063927217,
+      "outward_orientation": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          9.420000076293945,
+          9.0,
+          0.5600000023841858
+        ]
+      ],
+      "extent_mm": [
+        9.420000076293945,
+        9.0,
+        0.5600000023841858
+      ],
+      "manifest_extent_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "manifest_bounds_match": true,
+      "lowest_z_on_build_plane": true,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "expected_stl_count": 39,
+    "checked_stl_count": 39,
+    "all_meshes_pass": true,
+    "single_component_rule": "Each OTA T01 export is expected to have one closed surface component. Multiple shells require review; this light check does not classify enclosed voids."
+  }
+}

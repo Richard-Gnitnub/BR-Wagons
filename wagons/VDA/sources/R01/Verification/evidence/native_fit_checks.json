@@ -1,0 +1,278 @@
+{
+  "schema": "VDA-independent-verification-1",
+  "phase": "collisions",
+  "started_utc": "2026-11-25T02:10:38Z",
+  "master": "/workspace/scratch/727f1756eea4/output/VDA_R01/VDA_R01.FCStd",
+  "master_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+  "manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+  "manifest_geometry_sha256": "41b1badd4efaa6e708dff2ad0d7dcfc0e3b86cfbd566280c968bb309a7cab0e4",
+  "validator_sha256": "da08e1ddef25f227b69524ea1273760af00dfbb9c8c4d3554d73a90355a9ba08",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "method": "Stock FreeCAD and Part only; no builder imports; saved solids measured directly.",
+  "checks": [
+    {
+      "name": "Physical component pairs do not overlap",
+      "status": "PASS",
+      "total_pairs": 300,
+      "exact_boolean_pairs": 38,
+      "bbox_rejected_pairs": 262,
+      "tolerance_mm3": 1e-05,
+      "failures": [],
+      "scope": "Physical printable components only. Coupons and bought reference symbols excluded; face contacts allowed."
+    },
+    {
+      "name": "Assumed wheel axle and flange envelopes are clear",
+      "status": "PASS",
+      "failures": [],
+      "assumptions": {
+        "wheel_diameter_mm": 11.5,
+        "axle_length_mm": 24.5,
+        "shaft_diameter_mm": 2,
+        "wheel_width_mm": 2.5,
+        "wheel_back_to_back_mm": 14.5,
+        "flange_radial_addition_mm": 1,
+        "flange_thickness_mm": 0.6
+      },
+      "limitation": "PS34 nominal wheel diameter and axle length are candidates; flange profile, back-to-back and pinpoint taper have not been measured. Cylinders are conservative assumed rotating envelopes, not a physical running test."
+    },
+    {
+      "name": "Brake-pack-only nominal axle entry paths are clear",
+      "status": "PASS",
+      "results": [
+        {
+          "brake_pack": "A",
+          "shaft_diameter_mm": 2,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.699999997034098,
+          "status": "PASS"
+        },
+        {
+          "brake_pack": "B",
+          "shaft_diameter_mm": 2,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.6999999970341051,
+          "status": "PASS"
+        }
+      ],
+      "method": "Continuous analytic swept cylinder, not sampled positions.",
+      "assembly_sequence": "Install wheelsets and bearings first; raise slotted brake packs from below; attach floor pads with removable tacks. Detach packs before servicing wheelsets.",
+      "limitation": "Checks only nominal shaft against brake pack during that relative motion. Actual shaft, bearing, adhesive and physical installation/removal trials NOT RUN."
+    },
+    {
+      "name": "Eight nominal bought cap heads clear physical components",
+      "status": "PASS",
+      "body_head_count": 4,
+      "bearing_head_count": 4,
+      "results": [
+        {
+          "envelope": "Body cap 1",
+          "centre_xy_mm": [
+            -54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 2",
+          "centre_xy_mm": [
+            -54.0,
+            12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 3",
+          "centre_xy_mm": [
+            54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Body cap 4",
+          "centre_xy_mm": [
+            54.0,
+            12.6
+          ],
+          "base_z_mm": 13.2849081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.14999999999999858
+        },
+        {
+          "envelope": "Bearing cap 1",
+          "centre_xy_mm": [
+            -38.219816,
+            -11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 2",
+          "centre_xy_mm": [
+            -38.219816,
+            11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 3",
+          "centre_xy_mm": [
+            44.719816,
+            -11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 4",
+          "centre_xy_mm": [
+            44.719816,
+            11.95
+          ],
+          "base_z_mm": 15.7349081364829,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        }
+      ],
+      "method": "Cylindrical bought-head envelopes located from final floor bore axes and counterbore roof planes; continuous solid intersection test.",
+      "limitation": "Nominal \u00d83\u00d71.6 mm cap heads. Actual hardware tolerances, screw lengths, tool access and physical assembly trials NOT RUN."
+    },
+    {
+      "name": "Delivered master remains byte-for-byte unchanged",
+      "status": "PASS",
+      "initial_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "final_sha256": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf"
+    },
+    {
+      "name": "Export manifest geometry remains unchanged during verification",
+      "status": "PASS",
+      "initial_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "final_manifest_sha256": "72230436068c9af11e7fb51c9c498000a846dbe5b84734fb15f0e56242b58b77",
+      "metadata_only_change": false
+    }
+  ],
+  "details": {
+    "running_envelopes": [
+      {
+        "envelope": "Axle_0",
+        "kind": "shaft",
+        "nearest_mm": 0.07499999703410509,
+        "nearest_component": "Bearing_Block_AL",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_0_-1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_A",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_0_-1",
+        "kind": "flange",
+        "nearest_mm": 1.7349081364829004,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_0_1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_A",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_0_1",
+        "kind": "flange",
+        "nearest_mm": 1.7349081364829004,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Axle_1",
+        "kind": "shaft",
+        "nearest_mm": 0.07499999808127172,
+        "nearest_component": "Bearing_Block_BR",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_1_-1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_B",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_1_-1",
+        "kind": "flange",
+        "nearest_mm": 1.7349081364829004,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_1_1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_B",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_1_1",
+        "kind": "flange",
+        "nearest_mm": 1.7349081364829004,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      }
+    ]
+  },
+  "physical_trials": {
+    "status": "NOT RUN",
+    "scope": [
+      "Slicer layer/support inspection",
+      "Physical resin and FDM prints",
+      "Cure and dimensional compensation",
+      "Actual bearing and wheel measurements",
+      "Bearing press fit and axle endplay",
+      "Rolling, curve and coupling trials"
+    ]
+  },
+  "status": "PASS",
+  "finished_utc": "2026-11-25T02:11:35Z"
+}

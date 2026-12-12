@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "3MF serialisation and exchange verification only; native geometry and original STL files unchanged.",
+  "native_sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "precision_hardening": {
+    "source_coordinates": "Exact binary STL float32 values; decimal preprocessing rounding removed.",
+    "xml_coordinate_significant_digits": 12,
+    "indexed_triangles": "Original facet order and topology retained.",
+    "all_source_float32_facets_identical_after_xml_readback": true,
+    "maximum_xml_coordinate_error_mm": 5.000089231543825e-11,
+    "meaning": "The decimal XML values round back to every original float32 coordinate exactly; the small reported decimal error is below float32 representation resolution."
+  },
+  "constructor_diagnosis": {
+    "finding": "The remaining prior FAIL was caused by the Mesh.Mesh(triangle_list) reconstruction route. The same failure occurs with untouched raw STL float32 facets before any XML serialisation.",
+    "body_stl_sha256": "191cbefd15b7d42b94e2e9304292c945a3fb8b712edd0af515c3eec94beefa21",
+    "controls": [
+      {
+        "method": "Stock Mesh.Mesh(path), unchanged binary STL",
+        "points": 953534,
+        "facets": 1907084,
+        "solid": true,
+        "nonmanifolds": false,
+        "components": 1,
+        "edge_counts_not_two": 0,
+        "unbalanced_edges": 0
+      },
+      {
+        "method": "Mesh.Mesh(raw STL float32 triangles.tolist()), no rounding or XML",
+        "points": 953538,
+        "facets": 1907084,
+        "solid": false,
+        "nonmanifolds": false,
+        "components": 1,
+        "edge_counts_not_two": 16,
+        "unbalanced_edges": 16
+      }
+    ],
+    "exact_unique_source_vertices": 953534,
+    "exact_indexed_source_triangles_equal_original": true,
+    "resolution": "Use the genuine stock FreeCAD 3MF file importer and audit XML indexed edge incidence/orientation directly. No geometry repair, tolerance relaxation or suppression of a failed native importer was used."
+  },
+  "executed_verification": {
+    "native_3mf_import_method": "FreeCAD Mesh.Mesh(3MF path)",
+    "native_3mf_probe": "evidence/verification_source/native_3mf_import_probe.json",
+    "native_3mf_probe_sha256": "64b1dba3671435eb3b70e741864d44ea374a041b80566c88ba994295f3403c59",
+    "probe_execution": "An inline /usr/bin/python3 process imported FreeCAD then Mesh, read each of the three final files with Mesh.Mesh(str(path)), and recorded isSolid(), hasNonManifolds(), countComponents(), CountPoints, CountFacets and the current file SHA256.",
+    "independent_xml_command": "/usr/bin/python3 source/validate_vbb.py --three-mf-only --three-mf-import-evidence /workspace/scratch/7d41c1e27b9f/work_vbb_r02/mesh_precision/native_3mf_import.json",
+    "reuse_basis": "The importer results were retained only after verifying each current 3MF SHA256; XML topology, winding and exact source-facet identity checks ran in the final validator invocation.",
+    "future_portable_recheck": "/usr/bin/python3 source/validate_vbb.py --three-mf-only (imports the actual 3MF files afresh when no retained probe is supplied).",
+    "stl_basis": "All 27 earlier independent stock STL-reader checks retained after confirming each current source STL SHA256 unchanged.",
+    "acceptance_tolerances": "No existing threshold changed. Added exact source-facet identity and native 3MF component/facet count checks.",
+    "exact_executed_probe_source": "evidence/verification_source/native_3mf_import_probe.py",
+    "exact_executed_probe_source_sha256": "8aea5d1a778346582e6726efa1da8beb782a65bcda21dcd9bbb4929870b5d253",
+    "packaged_evidence_replay_command": "/usr/bin/python3 source/validate_vbb.py --three-mf-only --three-mf-import-evidence evidence/verification_source/native_3mf_import_probe.json"
+  },
+  "final_3mf": [
+    {
+      "file": "exports/VBB_R02_fdm_plate_01.3mf",
+      "sha256": "3a747c5ea59643d44757b04b6bbbac0da6408877d14827d961a91342a8ad757a",
+      "mesh_objects": 6,
+      "native_import": {
+        "file": "VBB_R02_fdm_plate_01.3mf",
+        "sha256": "3a747c5ea59643d44757b04b6bbbac0da6408877d14827d961a91342a8ad757a",
+        "import_method": "FreeCAD Mesh.Mesh(3MF path)",
+        "solid": true,
+        "nonmanifolds": false,
+        "components": 6,
+        "points": 33308,
+        "facets": 66656,
+        "seconds": 0.71478802600177,
+        "basis": "Retained executed stock 3MF file-import probe; current file SHA256 verified unchanged.",
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "file": "exports/VBB_R02_resin_plate_01.3mf",
+      "sha256": "60a4148bd39a230ea6cd016c475ea34db6fdf3005ac355a26abd7ad759a0f146",
+      "mesh_objects": 19,
+      "native_import": {
+        "file": "VBB_R02_resin_plate_01.3mf",
+        "sha256": "60a4148bd39a230ea6cd016c475ea34db6fdf3005ac355a26abd7ad759a0f146",
+        "import_method": "FreeCAD Mesh.Mesh(3MF path)",
+        "solid": true,
+        "nonmanifolds": false,
+        "components": 19,
+        "points": 1927694,
+        "facets": 3855484,
+        "seconds": 37.976682609994896,
+        "basis": "Retained executed stock 3MF file-import probe; current file SHA256 verified unchanged.",
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "file": "exports/VBB_R02_resin_plate_02.3mf",
+      "sha256": "fc9c41b21c8606e80e60ff188424e9d2b56c122ddf71e201abf017c2c1e019d1",
+      "mesh_objects": 2,
+      "native_import": {
+        "file": "VBB_R02_resin_plate_02.3mf",
+        "sha256": "fc9c41b21c8606e80e60ff188424e9d2b56c122ddf71e201abf017c2c1e019d1",
+        "import_method": "FreeCAD Mesh.Mesh(3MF path)",
+        "solid": true,
+        "nonmanifolds": false,
+        "components": 2,
+        "points": 768,
+        "facets": 1528,
+        "seconds": 0.007792928001435939,
+        "basis": "Retained executed stock 3MF file-import probe; current file SHA256 verified unchanged.",
+        "passed": true
+      },
+      "passed": true
+    }
+  ],
+  "native_current": true,
+  "source_stl_count": 27,
+  "xml_mesh_count": 27,
+  "failed_trial_records": "Preserved outside the release under work_vbb_r02/mesh_precision; they are superseded and are not current PASS evidence.",
+  "verifier_sources": {
+    "source/prepare_mesh_layouts.py": "98e12fd5ec54b761f55ab752c121226b6a271998e7e963c5423d9de2b0916d02",
+    "source/validate_vbb.py": "0ddc06ebb40ddfe9c82ce3e4f2f6ca88beca7724cebedc4a2959f748823cbbdb"
+  }
+}

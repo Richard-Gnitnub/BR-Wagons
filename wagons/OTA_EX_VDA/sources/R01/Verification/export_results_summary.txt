@@ -1,0 +1,41 @@
+OTA EX-VDA R01 — FINAL ACTUAL EXPORT READBACK
+
+Overall: PASS. Native master and build manifest preserved: PASS.
+FreeCAD 1.0.0; OpenCascade 7.8.1.
+
+DELIVERED GEOMETRY
+65 individually separated print STL files: PASS.
+65 assembled-coordinate printed-part meshes: PASS.
+93 hardware/representative timber reference meshes: PASS for geometry only; DO NOT PRINT.
+67 STEP files: 65 individual printed parts, coupons and options; one 56-solid empty vehicle assembly; one separate hardware-reference assembly. Every actual file reopened with Part.read and passed its millimetre declaration, solid validity, count, bounds and volume checks.
+6 geometry-only 3MF files: five resin layouts and one FDM layout. Every actual ZIP/XML inspection and stock FreeCAD Mesh readback passed.
+
+MEASURED RESULTS
+Print STL facets: 456,832.
+Maximum print STL/native volume difference: 0.089715% (Hydraulic_Buffer_AR), required below 0.5%.
+Maximum print STL/native bounding-coordinate difference: 0.003714367 mm (Structural_Floor), required below 0.02 mm.
+Maximum STEP bounding-coordinate difference: 8.00071120466e-12 mm. These are numerical exchange comparisons, not manufacturing-accuracy claims.
+
+Actual empty printed-assembly STEP length: 147.637795276 mm.
+Actual empty printed-assembly STEP overall width: 35.328083990 mm, agreeing with 2692/76.2 mm.
+Its vertical bounds are Z=1.150000000 to 48.596430446 mm above the rail datum. The lower bound excludes bought wheels; this is not the entire physical wagon's vertical envelope.
+
+MESH TARGETS
+Resin: 0.005 mm absolute linear deflection; 2 degrees explicitly converted to radians; Relative=False.
+FDM: 0.01 mm absolute linear deflection; 5 degrees explicitly converted to radians; Relative=False.
+Requested deflections are meshing targets, not independently measured global surface-error bounds.
+
+LAYOUTS
+Resin: 200 x 125 x 235 mm envelope, 10 mm per bed edge and 20 mm TOTAL between part bounds, allowing 10 mm PER SIDE for later support planning. A 6 mm height allowance is reserved, but no support geometry is present.
+FDM: 256 x 256 x 256 mm envelope, 5 mm per bed edge and 5 mm TOTAL between part bounds.
+Transformed bounds, non-overlap, separation, object/facet counts and volumes passed on actual readback.
+
+LIMITS
+The 3MF files contain geometry only. Supports, exposure/material/layer settings, slicer preparation and all physical printing, fit and running trials are NOT RUN. A global mesh self-intersection search was NOT RUN; native validity, closedness, component count, edge manifoldness, winding, corrupted facets, signed volumes and bounds were checked. No mesh repair was applied. Reference hardware and timber are DO NOT PRINT.
+
+WARNING AND REVISION RECORD
+Earlier export passes are archived as superseded evidence. Expanded hardware checks prompted native air-pipe reliefs in two disc-brake bracket regions and the distributor. A complete printed-envelope check then prompted inward reel placement and a flush number panel. Every final export was regenerated from the width-corrected master and reopened.
+The earlier optional UCX VFS socket diagnostic was suppressed using process-local UCX_VFS_ENABLE=n before FreeCAD import. The final log has no warning/error/failure matches and the process exited 0. No geometry or mesh was changed to suppress that runtime diagnostic.
+
+Native SHA-256: 111d1a3b420a4e441ebad0963423efa02065a17799af342093184dc3e3921d25
+Build manifest SHA-256: 67943bf5a0dca8db63460f5bb4c7c390f2614c1527fd561bc52f3371b3e1def3

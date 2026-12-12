@@ -1,0 +1,56 @@
+{
+  "cover_figure": {
+    "file": "renders/BR_SDA_R01_Loaded.png",
+    "height_mm": 93,
+    "caption": "<b>Figure 1.</b> SDA 460920 with a representative reconstruction of the photographed steel stack. The slab assembly lifts out as a single unit."
+  },
+  "prototype": "Paul Bartlett's Rotherham photograph shows SDA 460920 with a dull red-brown fixed end, dark rust-brown running gear, pale solebar patches and short fittings where the dropsides once sat. Uprights appear at all three near-side bolster stations. The load shows dark lower steel pieces and paler upper edges or pieces. British Rail's SD001A Issue 1 gives the conversion dimensions for the Shildon SPA underframe and three reclaimed BDA bolsters.",
+  "evidence_limits": "The catalogue identifies SDA 460920. The photograph leaves the small legends, precise sockets, packing and restraints uncertain. The identity lettering is reconstructed. The model uses six straight stanchions on the diagram's broad setting and a lift-out stack based on the visible load.",
+  "assembly_figure": {
+    "file": "renders/BR_SDA_R01_Exploded.png",
+    "height_mm": 78,
+    "crop": [0, 0.12, 1, 0.88],
+    "caption": "<b>Figure 2.</b> From top to bottom, the lift-out slab pack, stanchions, three bolsters, floor and fixed ends, then the running gear. Use the exploded view to orient each layer during dry assembly."
+  },
+  "print_files": "Print from the organised STL parts in <b>stl/</b> or use the laid-out <b>3mf/</b> plates. The plates carry geometry and positions. Set printer, material and supports in the slicer.",
+  "process": [
+    ["Resin", "Print the deck and solebars, fixed ends, detail, bolsters, posts, load and SDA fit coupons. Keep supports off the mating faces, pins and bores."],
+    ["Bambu X1C", "Print the split bearing carriers, coupling mounts and swing arms. Bambu Studio diagnostics used a 0.2 mm nozzle, 0.08 mm layers and Generic PETG HF. Measure the coupons after cooling."],
+    ["Purchased parts", "Trial OO metal wheelsets near Ø12.49 mm at the tread, with 26.00 mm over the pinpoints and 14.50 mm back-to-back. Match the brass cups and chosen coupling heads to the carrier and pocket coupons."]
+  ],
+  "assembly": [
+    ["Print the coupons.", "Use the same material, orientation and cure as the adjoining parts. Keep paint and adhesive out of the seats and bores."],
+    ["Fit the running gear.", "Assemble the axle carriers, bearings and wheelsets. Confirm both axles turn freely, fit the brake details, then repeat the spin test through the available endfloat. Fit the heads and check that each moves freely and centres."],
+    ["Square the body.", "Fit each combined end and headstock to the deck and solebars. Sight along the solebars and gauge the buffer centres on straight, level track before securing the assemblies."],
+    ["Seat the three bolsters.", "Dry-fit each bolster against its deck seat. Check that the three bearing faces share a plane and leave the alternative sockets clear."],
+    ["Fit the stanchions and load.", "Fit the stanchions in the selected socket pairings. Lower the steel slab pack vertically onto its locators. Lift the pack vertically to return the wagon to empty service."]
+  ],
+  "interface_figure": {
+    "file": "renders/BR_SDA_R01_Deck.png",
+    "height_mm": 83,
+    "caption": "<b>Figure 3.</b> Deck and three bolster stations from the native CAD geometry. Each bolster has a row of sockets. The outboard pair carries the stanchions in the delivered setting."
+  },
+  "coupons": [
+    ["Bolster seat", "Each 2.15 × 3.00 mm key has 0.20 mm total clearance on each axis and seats 0.75 mm into the deck. The bolster should sit flush and resist rocking."],
+    ["Stanchion socket", "The Ø0.95 mm peg enters a nominal Ø1.12 mm socket. Check that the post presses in by hand, stands upright and withdraws freely."],
+    ["Load locators", "The Ø0.95 mm locators use nominal Ø1.20 mm seats with 0.86 mm engagement. The packing must reach all three bolster faces. Refit the load several times and check for rocking or binding."]
+  ],
+  "edits": [
+    "Open <b>cad/BR_SDA_R01.FCStd</b> in FreeCAD and save a working copy. X runs along the wagon, Y across it and Z up from rail height. The origin lies midway between the axles. Toggle <b>Optional load</b> and <b>Removable stanchions</b> to change the assembled state. Hide the assembled parts before switching on <b>Exploded</b>. Use the display colours and lettering for paint and decals.",
+    "Edit the yellow cells on <b>SDA conversion dimensions</b>. The station values set the bolsters. <b>KeyClear</b>, <b>SocketClear</b> and <b>LocatorClear</b> set the printable fits. To move post A1 to inner socket option 4, set <b>PostA1Y</b> to <b>=-(Clear4+PostThickness)/2</b> and its offset to zero. Recompute and check the fit and load clearance."
+  ],
+  "datums": "In OO, the outer bolster centres sit at X ±43.766 mm. The width over the bolsters is 31.234 mm and the top of a stanchion is 32.336 mm above rail. The inset in SD001A shows five paired clear spans of 30.000, 25.328, 20.656, 15.984 and 9.659 mm, plus a centre position.",
+  "running_limits": "Candidate means the case clears the digital geometry screen. At the nominal offsets and with 0.25 mm compression per end, all three pairings clear the steady curves from 505 mm and the immediate reversals from 900 mm. Immediate reversals at 505, 572 and 600 mm lose buffer registration. The SDA–BDA pair also exceeds the SDA coupling's ±15° yaw target through 600 mm on these reversals. With the shorter 1.25 mm offsets on SDA/SPA ends, only the 1,200 mm tests clear both routes on SDA–SDA and SDA–SPA. See the running assessment for hardware assumptions and the mixed BDA case.",
+  "trials": [
+    "Measure wheelset back-to-back and axial play. Gauge both buffer pairs and coupling travel on straight track. The SDA's nominal pulling face lies 3.25 mm beyond its buffers. Seat and remove the load several times.",
+    "Run an empty wagon on straight track first. Couple each pair and test in both directions under pull and light propulsion. Repeat with the load in place where the geometry screen permits it.",
+    "Start reversals at 1,200 mm. Proceed only through digitally cleared arrangements. Stop if a wheel lifts, the buffers start to override, a coupling reaches its stop or the load moves."
+  ],
+  "sources": [
+    ["Paul Bartlett's catalogue, SDA 460920 at Rotherham, 26 February 1989", "https://paulbartlett.zenfolio.com/brsparevenueconvert/h24018b2b"],
+    ["The same photograph in LTSV Profile 31", "https://www.ltsv.com/rd/photos_other/P1037S.jpg"],
+    ["LTSV Profile 31, SPA Plate Wagons", "https://www.ltsv.com/w_profile_031.php"],
+    ["LTSV number record for 460920", "https://www.ltsv.com/rd/number_detail.php?id=WA-460920"],
+    ["British Rail SD001A Issue 1, Vehicle Diagram Book 320, Part 4, PDF page 10", "https://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf#page=10"]
+  ]
+}

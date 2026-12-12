@@ -1,0 +1,52 @@
+TT reference mesh audit — VEA Vanwide
+Internal measurements, 24 November 2026
+
+SOURCE AND SCOPE
+The three STL files in reference/tt_source are the user supplied evidence, unchanged. STL has no units. Coordinates below are interpreted as millimetres as suggested by nominal TT geometry; source design scale is not embedded. Meshes are not mutually assembled. X is vehicle length, Y width, Z upward.
+
+DIMENSIONAL ANCHOR
+Body plain end planes: x = -29.50105095 and +15.00778389, separation 44.50883484.
+Chassis outer headstock planes: x = -37.56238556 and +6.94644976, separation 44.50883532.
+For independently sourced prototype 17 ft 6 in = 5334 mm, OO = 70 mm. Calibrate these planes with 70/44.50883532 = 1.57272145. This corresponds to ~1:119.84 source scale and agrees with nominal TT 1:120 within ~0.13%.
+The complete body bbox is 47.22143555 long because it includes projecting end vents; this is not body length. A blind bbox scale would be wrong.
+Measured bearing cap centres: x=-27.94498460 and x=-2.67095061; z=-21.42812729. Separation=25.27403399; anchor-scaled OO=39.7490 (vs 40.000 for a 10 ft prototype wheelbase). Correct this minor source discrepancy during reconstruction.
+
+REFERENCE POSITIONS / OO VALUES AFTER HEADSTOCK ANCHOR
+Body centre X=-7.24663353; centre Y=58.01674843.
+Chassis centre X=-15.30796790; centre Y=59.32737541.
+Body plain end length 44.508835 TT -> 70.0000 OO.
+Body plain side skin planes Y=47.752026/68.281471; width20.529445 TT ->32.2871 OO.
+Roof X ends -29.87095070/+15.37768364; length45.248634 ->71.1635 OO.
+Roof edge Y=47.051926/68.981575; width21.929649 ->34.4892 OO, excluding small rainstrip/gutter protrusions.
+Side panel base Z=-9.3818121; top/eaveZ=7.9803743; height17.3621864 ->27.3059 OO.
+Roof crown Z=11.2156248; height above panelbase20.5974369 ->32.3940 OO.
+Crown above panel eave3.2352505 ->5.0881 OO.
+Outer roof edges Z=8.137261; sagitta crown-to-outeredge3.078364 ->4.8414 OO.
+Source roof crown thickness and sidewall:1.8495 TT ->2.90875 OO. This is a manufacturing choice of the supplied mesh, not a prototype thickness, and far heavier than required for a finescale resin skin.
+
+ROOF SECTION
+The native source was tessellated coarsely. A mid-length section x=-7.21563353 (offset from exact seam to avoid coincident triangles) gives two circular half-arcs and a short flat crown. Left arc best-fit centre [Y57.708614, Z-8.725266], radius19.9408744 TT, sampled max radial residual ~0.000032 TT. Right mirrors about Y58.01675. Flat crown Y57.7085..58.3250 has width0.6165 TT (=0.9696 OO). Do not describe this as a single perfect circular prototype section; it is the supplied model's construction. A smooth reconstructed section should be judged against photos, with source as shape guidance.
+Section data and plots: body_mid_section.csv, TT_body_sections.png.
+
+SIDE DOORS AND HARDWARE
+Central seam at x=-7.24663, source seam face boundaries x=-7.28362/-7.20964, width0.07398 TT ->0.11635 OO.
+Door slab outer extents x=-19.19317/+4.69990, total23.89307 TT ->37.57714 OO. Each half width18.78857 OO.
+Door flat central panels x=-18.872591/+4.3793235, total23.2519145 TT ->36.56878 OO. This is not proof of the actual loading clear opening. A sourced 9 ft opening should govern the new model, with structural surrounds allowed outside it.
+Door outer corner/post reference x=-20.05627/+5.56300, separation25.61927 TT ->40.29198 OO. This includes surrounding structure and must not be mistaken for loading opening width.
+Door face upperZ7.15426 and baseZ-9.38181:16.53607 TT ->26.0066 OO.
+Long vertical operating rod centres x=-15.697616/+1.204348; offsets±8.450982 TT from body centre ->±13.29104 OO. Rod diameter approximately0.3699 TT ->0.58175 OO (may be exaggerated).
+Door pull handle centres x=-13.59658/-0.89668, offsets±6.34995 TT ->±9.98670 OO. Distinguish pull handles from lock rods.
+Diagonal outer panel braces are visible as broad triangular plates/seams in source and in the inspected prototype photograph. Preserve their orientation (upper outer corner to lower inner jamb), not generic rectangular van framing.
+
+END DETAIL
+Source has 16 horizontal corrugation centres: lower eight Z=-7.324745,-6.373573,-5.422402,-4.471230,-3.520059,-2.568888,-1.617716,-0.666545; upper five full-width atZ0.936355,2.015230,3.094105,4.172980,5.2518555; upper three split around vent atZ6.1102235,6.9733235,7.8364235. Central horizontal riveted strip is aroundZ0.21247. These describe the supplied mesh only. Verify count and pitch with photography rather than adopt automatically.
+The end vent is a blank/projecting rectangular hood in the STL; it needs louvre/hood detailing appropriate to selected prototype.
+
+MESH HEALTH
+Body:213160 triangles;106474 unique vertices;zero boundary edges;52 nonmanifold edges;9 connected components. One main component plus8 small negative-signed-volume closed slivers near upper eaves. Its topology is not a clean single manifold printable shell.
+Chassis:56768 triangles;28226 unique vertices;one component;zero boundary and nonmanifold edges.
+Buffer:7328 triangles;3666 unique vertices;one component;zero boundary and nonmanifold edges.
+These are topology checks, not an exhaustive triangle self-intersection check, wall thickness proof or physical print validation.
+
+ACTUAL GEOMETRY INSPECTION
+TT_reference_audit_views.png renders the supplied triangles in side/end/oblique views, not generated imagery. Coarse roof faceting is clearly visible in oblique view. The underframe contains recognisable leaf springs, axlebox plates and brake equipment and is useful appearance evidence, but wheelbase calibration and running hardware interfaces need independent controls.

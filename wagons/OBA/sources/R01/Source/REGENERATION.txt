@@ -1,0 +1,109 @@
+BR OBA R01 — reproducible construction and verification
+
+ORDINARY NATIVE EDITS
+Open BR_OBA_R01.FCStd in FreeCAD. Save a working copy before changing it.
+Edit the yellow values in Parameters, then use ordinary Recompute. Derived
+values contain expressions. The stock native features and same-document links
+remain editable without these Python files or any custom proxy.
+
+Show only one presentation group at a time: Assembled, Exploded,
+RaisedStanchions or StaticLoading. Authoritative component definitions are
+grouped by module. Construction contains their native feature history.
+Coupons and OptionalParts are separate. BoughtHardware includes geometry
+references for metal wheels/bearings and formed wire; those are not print parts.
+The static loading door is an alternative to L2, not an additional fitted door.
+
+TESTED RUNTIME
+FreeCAD 1.0.0 with OpenCASCADE 7.8.1, stock Part, Sketcher, Spreadsheet,
+Mesh and MeshPart modules. The executable /usr/bin/python3 matches the installed
+FreeCAD libraries in the supplied environment; the default python3 interpreter
+can differ. Run these CAD scripts with the interpreter built for your FreeCAD.
+For another installation, adjust the FreeCAD library path or use its matched
+command-line Python environment. Do not run a CLI script containing os._exit
+by pasting it into an already open GUI session.
+
+CAD CONSTRUCTION
+Run from a working copy of the project, not an accepted donor directory:
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/build_oba.py
+
+For a clean independent reconstruction into a new directory:
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/build_oba.py --output-dir ../BR_OBA_R01_Regenerated
+
+The clean command builds the native model and manifest from source. It does
+not copy photographs, artwork, reports or accepted donor geometry into that
+directory. No donor FCStd is required by the construction code.
+
+SAVED APPEARANCE
+After a successful native build in a working copy:
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/configure_oba_view.py BR_OBA_R01.FCStd --manifest records/build_manifest.json --evidence records/view_configuration.json
+
+This saves stock view colours, module visibility and an orthographic camera.
+The runtime could not create an OpenGL viewport. Its reported saved-metadata
+checks are separate from visual GUI opening; GUI visual inspection is NOT RUN.
+The CPU-rendered views below use actual exported vertices instead.
+
+EXPORT AND ACTUAL READBACK
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/export_oba.py --reference-step
+
+This writes individual manufacturing STEP/STL, a printable assembly STEP,
+a bought-hardware reference STEP, a complete display assembly STEP including
+references, and geometry-only 3MF layouts. It then reopens the actual files.
+The 3MFs contain no supports, resin settings, slices or toolpaths.
+To rerun only the readback against unchanged inputs:
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/export_oba.py --phase verify
+
+The script compares native and manifest hashes; export again after changing
+either input. Part.export does not correctly export nested App::Links in the
+tested runtime, so exchange export uses native Shape.exportStep for individual
+parts and temporary unsaved exchange carriers for the assembly. Those carriers
+are not saved into the editable FCStd. No geometry-repair pass is applied.
+
+INDEPENDENT CHECKS
+These scripts do not import the construction or export routines they test.
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_new_oba.py --phase baseline --report records/independent_native_final.json
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_new_oba.py --phase edits --report records/independent_edits_final.json
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_service_access.py --report records/independent_service_final.json
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_service_access.py --only-yaw --report records/independent_yaw_final.json
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_exports_independent.py --report records/independent_exports_final.json
+
+For independent 3MF readback, install the lib3mf Python binding (2.5.0 was
+tested) in the interpreter used below, then run:
+
+    python3 source/verify_3mf_independent.py exports/3mf/*.3mf --export-manifest records/export_manifest.json --root . --report records/independent_3mf_final.json
+
+To compare the freshly regenerated native file with the delivered model:
+
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/verify_new_oba.py --phase compare --fresh-model ../BR_OBA_R01_Regenerated/BR_OBA_R01.FCStd --fresh-manifest ../BR_OBA_R01_Regenerated/records/build_manifest.json --report records/independent_regeneration_final.json
+
+All physical printing, measured hardware fit, assembly, transfer application,
+durability and track-running tests remain NOT RUN until performed. Sampled
+service and yaw checks do not establish a continuous swept-volume proof.
+
+VIEWS, ARTWORK AND DOCUMENTS
+Python dependencies: numpy, Pillow, ReportLab and fontTools where used.
+The CPU renderer also uses g++ and Inkscape. Document fonts are URW Nimbus Sans
+from fonts-urw-base35, used as an explicit substitute, not Rail Alphabet.
+The helper programmes use paths relative to this project. Current commands:
+
+    python3 source/make_livery.py
+    python3 source/make_wire_templates.py
+    python3 source/render_oba.py
+    python3 source/make_records.py
+    QT_QPA_PLATFORM=offscreen /usr/bin/python3 source/run_curve_assessment.py
+    python3 source/make_guide.py
+
+Render the guide and template PDFs with pdftoppm and inspect every page after
+changing them. Populate records/guide_verification_input.json only from actual
+completed reports; absent tests must stay NOT RUN. Rebuild the checksums and
+archive only after the native file, exports, views and reports are final.
+
+PROTECTED DONORS
+The seven named accepted release packages and their native models were inspected
+read-only. Donor hashes and inspection records are in records/donors. The build
+uses newly constructed OBA geometry; it does not overwrite or require a donor.

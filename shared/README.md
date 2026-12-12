@@ -12,3 +12,7 @@ the actual fit and role.
 
 Historical SPA donor copies remain with their original deliveries. Source reuse in an old package does not
 establish a qualified, independently adoptable component.
+
+A wagon with dependencies must have its exact revision set recorded as `component_revisions` in its trusted
+verification policy. The corresponding policy needs geometry and manufacturing checks for the actual adopted
+interfaces. A historical import with no compatible policy cannot change revision or adopt a component.

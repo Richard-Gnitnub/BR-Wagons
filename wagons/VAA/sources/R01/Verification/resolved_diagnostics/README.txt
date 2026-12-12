@@ -1,0 +1,1 @@
+Initial carrier-floor coupon authoring added a unitless 2 to a length. Corrected to 2 mm in build_vaa.py. The complete native build then exited0 with all35 components valid; see build_native.log. This was an authoring error, not a mesh warning. It does not persist in the delivered model.

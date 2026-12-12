@@ -1,0 +1,1749 @@
+{
+  "status": "PASS",
+  "source": "source/OCA_T05_Accepted_Native_Source.FCStd",
+  "source_sha256": "f982030e305fdca5d8b8e80f0d7472d242e1f9475ebb35754bca0854a33652ef",
+  "output": "source/OCA_T05_Side_Corrected_R02.FCStd",
+  "output_sha256": "1e072793cb0b41c7f336fa3ee2768f3cc491217e037d922b31fc6acda8533510",
+  "method": "Remove old door-only dependencies; preserve every non-door root dependency; rebuild native door roots and mirrors only.",
+  "side_module_sha256": "2ea97a3b3645a89d67b793e52c54818305bb246eb14ea7b3e6303e13d5b26027",
+  "modified_parameter_inputs": {
+    "BodySkinOuterY": {
+      "before": "=BodyInsideWidth / 2 + DoorWallThickness",
+      "after": "=BodyInsideWidth / 2 + BodySheetAllowance"
+    },
+    "BodyHingeProjection": {
+      "before": "=BodySideProjection * 0.72",
+      "after": "=BodySideProjection - 0.02 mm"
+    },
+    "StructuralDeckWidth": {
+      "before": "=BodyInsideWidth + 2 * DoorWallThickness",
+      "after": "=BodyInsideWidth + 2 * BodyRetainedSeatThickness"
+    }
+  },
+  "new_parameter_aliases": [
+    "BodyChainMajor",
+    "BodyChainMinor",
+    "BodyChainRelief",
+    "BodyChainStock",
+    "BodyFloorRebateTop",
+    "BodyHingeBarrelDiameter",
+    "BodyHingePinDiameter",
+    "BodyHingePivotRise",
+    "BodyPrintedInnerY",
+    "BodyReceiverDrop",
+    "BodyReceiverFixingDiameter",
+    "BodyReceiverHeight",
+    "BodyReceiverWidth",
+    "BodyRetainedSeatThickness",
+    "BodyRibTopChamfer",
+    "BodySheetAllowance",
+    "BodyTopRailFold"
+  ],
+  "retained_end_seat_expression_changes": [
+    {
+      "object": "BodyEndWallPositive",
+      "property": ".Placement.Base.y",
+      "before": "-(Parameters.BodyInsideWidth + 2 * Parameters.DoorWallThickness) / 2",
+      "after": "-(Parameters.BodyInsideWidth + 2 * Parameters.BodyRetainedSeatThickness) / 2"
+    },
+    {
+      "object": "BodyEndWallPositive",
+      "property": "Width",
+      "before": "Parameters.BodyInsideWidth + 2 * Parameters.DoorWallThickness",
+      "after": "Parameters.BodyInsideWidth + 2 * Parameters.BodyRetainedSeatThickness"
+    }
+  ],
+  "removed_object_count": 237,
+  "protected_object_count": 2315,
+  "protected_geometry": [
+    {
+      "name": "MainFrame",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 5586.327014017871,
+        "bounds_mm": [
+          -68.56955380577428,
+          68.56955380577428,
+          -16.47769028871391,
+          16.47769028871391,
+          8.0,
+          16.434120734908134
+        ],
+        "brep_sha256": "50f80ab58ddf1040537f8ab783bec9f04356a9cf266dcfaea9c70e8634c1939c"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 5586.327014017871,
+        "bounds_mm": [
+          -68.56955380577428,
+          68.56955380577428,
+          -16.47769028871391,
+          16.47769028871391,
+          8.0,
+          16.434120734908134
+        ],
+        "brep_sha256": "28548fa6017b1ac97111e0f64dcd24187368eefbbb4b3a71aa1e7bd6592d05c7"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "FixedCarrier",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 764.0103849773848,
+        "bounds_mm": [
+          -49.46981627296588,
+          -33.46981627296588,
+          -14.700000000000001,
+          14.700000000000001,
+          9.6,
+          13.400000000000002
+        ],
+        "brep_sha256": "452f0f15ed3e4f62c00fd474abb67e206aa5fdacd12a141bffd3799c69e9a2de"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 764.0103849773848,
+        "bounds_mm": [
+          -49.46981627296588,
+          -33.46981627296588,
+          -14.700000000000001,
+          14.700000000000001,
+          9.6,
+          13.400000000000002
+        ],
+        "brep_sha256": "dd4229c40c7d8c9cca59afca68210dac3eaa9500e09f0cb5c20f7ca2bef99628"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "RockingCarrier",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 949.4602535836261,
+        "bounds_mm": [
+          33.46981627296588,
+          49.46981627296588,
+          -14.700000000000001,
+          14.700000000000001,
+          8.0,
+          13.400000000000002
+        ],
+        "brep_sha256": "25f9af7c3322551ff858dd11dc6b4f445629a12017cb5db3facc74dd9338e2a1"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 949.4602535836261,
+        "bounds_mm": [
+          33.46981627296588,
+          49.46981627296588,
+          -14.700000000000001,
+          14.700000000000001,
+          8.0,
+          13.400000000000002
+        ],
+        "brep_sha256": "a49c8403f3076c4a440016d284beea47193aab40264f1d13d764c95b9b1ecd53"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "FixedLeftBearingHolder",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177823948657,
+        "bounds_mm": [
+          -52.76282907485811,
+          -30.17680347107366,
+          -14.750000000000002,
+          -10.299999899999996,
+          3.8,
+          11.999999999999998
+        ],
+        "brep_sha256": "cf0ac6fb9cdb4bb84b68005884cad64e8f239d673f8b13561907cbcc5f4215d4"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177823948717,
+        "bounds_mm": [
+          -52.76282907485811,
+          -30.17680347107366,
+          -14.750000000000002,
+          -10.299999899999964,
+          3.8,
+          12.00000000000004
+        ],
+        "brep_sha256": "7d0b12fedb8721f685e2aab6798302ef2b6c1f0ed54cd76eb592a992e295d551"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "FixedRightBearingHolder",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177824045123,
+        "bounds_mm": [
+          -52.76282907485811,
+          -30.17680347107366,
+          10.299999899999984,
+          14.750000000000002,
+          3.8,
+          12.000000000000027
+        ],
+        "brep_sha256": "6580e0cbd6ca8294168b2609b30defcd79951f075ac132e66483df4a296abb90"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.8617782404513,
+        "bounds_mm": [
+          -52.76282907485811,
+          -30.17680347107366,
+          10.299999900000016,
+          14.750000000000002,
+          3.8,
+          12.000000000000052
+        ],
+        "brep_sha256": "9e23bf87694af866fdc576b33d70125c6ebab6ea836f158379d97b176b33a809"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "RockerLeftBearingHolder",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.8617782394862,
+        "bounds_mm": [
+          30.176803471073654,
+          52.762829074858104,
+          -14.750000000000002,
+          -10.299999899999996,
+          3.8,
+          12.00000000000005
+        ],
+        "brep_sha256": "0f6c7fe9f95e0f1e891961fa5fdef1e4413318e9dbff58b7315a8770dd879532"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177823948702,
+        "bounds_mm": [
+          30.176803471073654,
+          52.762829074858104,
+          -14.750000000000002,
+          -10.299999899999946,
+          3.8,
+          12.00000000000004
+        ],
+        "brep_sha256": "5bb4c30fb60217b132524643c20ea015b3fd07f71888aff8f6265918aaef550a"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "RockerRightBearingHolder",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177824045117,
+        "bounds_mm": [
+          30.176803471073654,
+          52.762829074858104,
+          10.299999899999984,
+          14.750000000000002,
+          3.8,
+          12.000000000000027
+        ],
+        "brep_sha256": "ce83798e51800f88600f04a1046808e38242b9e4c178ef5747559611680ec052"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 146.86177824045137,
+        "bounds_mm": [
+          30.176803471073654,
+          52.762829074858104,
+          10.299999900000033,
+          14.750000000000002,
+          3.8,
+          12.000000000000055
+        ],
+        "brep_sha256": "992f8125850f1ec7d2a0d81d270b259ebd6da3ab9b50590235dbf57d8235422a"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SolebarLeft",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 570.1633330394966,
+        "bounds_mm": [
+          -67.21955390577426,
+          67.21955380577427,
+          -16.60000010000001,
+          -10.4,
+          2.3,
+          15.234120734908137
+        ],
+        "brep_sha256": "15fc44df9e0b448139fd44c14302273cc533623c1928b8a1ba685e2b18d862c0"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 570.1633330394968,
+        "bounds_mm": [
+          -67.21955390577426,
+          67.21955380577427,
+          -16.60000010000001,
+          -10.399999999999999,
+          2.299999999999992,
+          15.234120734908139
+        ],
+        "brep_sha256": "9eb37d077217c4a29a99137b705729c146b9ffa879d709f4d7cd0472cc199f28"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SolebarRight",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 570.1633330394966,
+        "bounds_mm": [
+          -67.21955380577427,
+          67.21955390577426,
+          10.4,
+          16.600000100000006,
+          2.3,
+          15.234120734908139
+        ],
+        "brep_sha256": "025ec433189f3d5a8b8d48dfb5188117a61ba6091a98a2a9abe36a5fcbfccd35"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 570.1633330394961,
+        "bounds_mm": [
+          -67.21955380577427,
+          67.21955390577426,
+          10.4,
+          16.600000100000006,
+          2.299999999999992,
+          15.234120734908139
+        ],
+        "brep_sha256": "8b99d5a80a33c84e0a12144728a03862b7745e69477122f73f2b8f3dd380e4b4"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "BodyEndA",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 682.8066843707379,
+        "bounds_mm": [
+          -69.84081364829396,
+          -65.76955380577428,
+          -16.86351706036747,
+          16.863517060367467,
+          10.599999999999998,
+          28.910761154855653
+        ],
+        "brep_sha256": "1216f11d8968c004ca865a3db3659861e392cc695c9ceed2b0531d98894b558f"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 682.8066843707527,
+        "bounds_mm": [
+          -69.84081364829396,
+          -65.76955380577428,
+          -16.863517060367457,
+          16.8635170603675,
+          10.6,
+          28.910761154855653
+        ],
+        "brep_sha256": "ebafaa494ae9e14a94f8734cb8614d731ee06b0b70b45cac284225a9e7290be6"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "BodyEndB",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 682.8066843707371,
+        "bounds_mm": [
+          65.76955380577428,
+          69.84081364829396,
+          -16.86351706036747,
+          16.86351706036747,
+          10.599999999999996,
+          28.910761154855653
+        ],
+        "brep_sha256": "8d561110e08175248783db13ed60bb07c96a0c2892ad2d1ba30dd34308ab7cab"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 682.8066843707516,
+        "bounds_mm": [
+          65.76955380577428,
+          69.84081364829396,
+          -16.863517060367457,
+          16.8635170603675,
+          10.6,
+          28.910761154855653
+        ],
+        "brep_sha256": "86da850c87aed2e09c4077151ba46b3145441b670a003050ce34b29c5986cb7f"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "TimberFloorInsertBody",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 2569.2656887180497,
+        "bounds_mm": [
+          -68.39081364829397,
+          68.39081364829397,
+          -15.877690288713907,
+          15.877690288713907,
+          16.434120734908134,
+          17.034120734908136
+        ],
+        "brep_sha256": "6bf44c58d0825eb2e749dd03f30f6353977ed9db46694e7b4505f97ddad2d888"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 2569.2656887180497,
+        "bounds_mm": [
+          -68.39081364829397,
+          68.39081364829397,
+          -15.877690288713907,
+          15.877690288713907,
+          16.434120734908134,
+          17.034120734908136
+        ],
+        "brep_sha256": "ea4e31a5b7a3ee1a6611782debcfe425bc73c3e85ac33dad4d99618bd7633fb1"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "WheelsetReferenceA",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 659.9606519249149,
+        "bounds_mm": [
+          -48.06981627296588,
+          -34.86981627296588,
+          -13.0,
+          13.0,
+          -0.5999999999999996,
+          12.6
+        ],
+        "brep_sha256": "cc7266e94025ce1383586d49e07c66dbf4b5fdfdeba604fb2c017019cc83b7b5"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 659.960651924915,
+        "bounds_mm": [
+          -48.06981627296588,
+          -34.86981627296588,
+          -13.0,
+          13.0,
+          -0.5999999999999996,
+          12.6
+        ],
+        "brep_sha256": "f5d290b37f3bcf870b0672c01fb4ade83c51b3ee28a86741cca1fbe88fc83931"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "WheelsetReferenceB",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 659.9606519249149,
+        "bounds_mm": [
+          34.86981627296588,
+          48.06981627296588,
+          -13.0,
+          13.0,
+          -0.5999999999999996,
+          12.6
+        ],
+        "brep_sha256": "46d372ef11f4bacaf7269bc03258f3d6a3bf4545542186aaee16573a8fe1986c"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 659.960651924915,
+        "bounds_mm": [
+          34.86981627296588,
+          48.06981627296588,
+          -13.0,
+          13.0,
+          -0.5999999999999996,
+          12.6
+        ],
+        "brep_sha256": "ea7da55434992d5444ae732b49d7b1c9f337d7a412f7a7eee8bf57b4b6c8c9c8"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "RockerPinReference",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 69.11503837897543,
+        "bounds_mm": [
+          30.46981627296588,
+          52.46981627296588,
+          -1.0,
+          1.0,
+          9.0,
+          11.0
+        ],
+        "brep_sha256": "63dac1943b2332855c8e30d346aea26305e3bff505c08de1dde10c9101c4ebbc"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 69.11503837897544,
+        "bounds_mm": [
+          30.46981627296588,
+          52.46981627296588,
+          -1.0,
+          1.0,
+          9.0,
+          11.000000000000005
+        ],
+        "brep_sha256": "befb05bb8c1cc22377e84cdc5960714aa97ebedaede089057a9319ea467fae2f"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderBoltReferenceAL1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754967,
+        "bounds_mm": [
+          -42.96981627296588,
+          -39.96981627296588,
+          -13.8,
+          -10.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "5dd9957fa8674f17f4c92707bfe9e93f9f75a0d577b6781fb85da245a4741edd"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754967,
+        "bounds_mm": [
+          -42.96981627296588,
+          -39.96981627296588,
+          -13.8,
+          -10.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "04f76bd7bea16e32de98ae990b49cfd199b3ea90270173c73874e7a77cf138f8"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderNutReferenceAL1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391748,
+        "bounds_mm": [
+          -43.317337134372686,
+          -39.62229541155907,
+          -13.900000000000002,
+          -10.7,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "0b7e52546ba52c0cd1f4611dd7fe9760c23ddba3ee59de050afd33c0934b3241"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391748,
+        "bounds_mm": [
+          -43.317337134372686,
+          -39.62229541155907,
+          -13.900000000000002,
+          -10.7,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "51fbeed260244f3e83eb3e6bc183cea1b52d43841e58a3bfe8eaf9c4b34dd9e9"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderBoltReferenceAR1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          -42.96981627296588,
+          -39.96981627296588,
+          10.8,
+          13.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "617b718c84e74122e7206b55697fce3b0652244a5126b33212b9817318b8fa55"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          -42.96981627296588,
+          -39.96981627296588,
+          10.8,
+          13.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "fdb2c12a8059cac44dc06f1decc4fdeb15b8e0bf2ca58dc2bc7de64d7325df53"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderNutReferenceAR1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391746,
+        "bounds_mm": [
+          -43.317337134372686,
+          -39.62229541155907,
+          10.7,
+          13.900000000000002,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "b9eff7dcace96e01212bd2d94a173b86ca48e308306f8ac13f76f0dccbcff475"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391746,
+        "bounds_mm": [
+          -43.317337134372686,
+          -39.62229541155907,
+          10.7,
+          13.900000000000002,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "0ccf0f4806b1d09e949ff087790e42b9a86bbd40ac980d4371e369af750e9003"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderBoltReferenceBL1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          39.96981627296588,
+          42.96981627296588,
+          -13.8,
+          -10.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "75c9809b907f38ca9f858ab07fb4d09805ff32d3cc777797e7f490deae42bdfc"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          39.96981627296588,
+          42.96981627296588,
+          -13.8,
+          -10.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "432a1bf26a02bc230bd3aa30d705265bcf1aea8bf1451354046fa75c03e80c72"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderNutReferenceBL1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391744,
+        "bounds_mm": [
+          39.62229541155907,
+          43.317337134372686,
+          -13.900000000000002,
+          -10.7,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "f28e09a8ed5ad7c83f2855474f058db79d1181167998c9abd5920f513768f29a"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391746,
+        "bounds_mm": [
+          39.62229541155907,
+          43.317337134372686,
+          -13.900000000000002,
+          -10.7,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "ae43ee13cf0aa4fc172d521a8696e4b14969f603fb8c32859803369b3f054e65"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderBoltReferenceBR1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          39.96981627296588,
+          42.96981627296588,
+          10.8,
+          13.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "0237c3007799a400b6bf5c3005d1ce48b9785d9527721f5630c363caa5026f52"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754965,
+        "bounds_mm": [
+          39.96981627296588,
+          42.96981627296588,
+          10.8,
+          13.8,
+          8.4,
+          13.4
+        ],
+        "brep_sha256": "045708f9710882d195c503fd9fd2467fe2dd2a6d810391547847ce8bab5c4620"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "HolderNutReferenceBR1",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391746,
+        "bounds_mm": [
+          39.62229541155907,
+          43.317337134372686,
+          10.7,
+          13.900000000000002,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "6e48e30107861e419fee2cc5982866a9e193fe3c73d27cae4b95e8c2c53eeb0c"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391748,
+        "bounds_mm": [
+          39.62229541155907,
+          43.317337134372686,
+          10.7,
+          13.900000000000002,
+          8.799999999999999,
+          10.1
+        ],
+        "brep_sha256": "ba89fd3b717239386d7f4a2bccad767f39188153a63136f3fd71b13ce820ff1b"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "FixedBoltReferenceL",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 23.038346126325138,
+        "bounds_mm": [
+          -43.46981627296588,
+          -39.46981627296588,
+          -5.8,
+          -1.7999999999999998,
+          10.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "023dd22c9294995626b8a29ce4536f5b9e9c001e944b8732c3a68b966c8459ff"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 23.038346126325138,
+        "bounds_mm": [
+          -43.46981627296588,
+          -39.46981627296588,
+          -5.8,
+          -1.7999999999999998,
+          10.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "c13e03da2ff1d6deca78e1dda52d55f2191fda4a4eb480a07bf063f5bd144eac"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "FixedBoltReferenceR",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 23.038346126325138,
+        "bounds_mm": [
+          -43.46981627296588,
+          -39.46981627296588,
+          1.7999999999999998,
+          5.8,
+          10.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "4c94b099ac784af8accb153aab2d9ca31b1984774ab2661782d3be5d2457fdfd"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 23.038346126325138,
+        "bounds_mm": [
+          -43.46981627296588,
+          -39.46981627296588,
+          1.7999999999999998,
+          5.8,
+          10.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "d5657d573110ec890ec14e1faf6ed0411856f842d026c98809b5501453b27ec6"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeBoltReferenceAL",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          -21.5,
+          -18.5,
+          -14.6,
+          -11.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "396464697f2eba6aadd2a23784566e6222055aa3b6459fad37e4e7c9eda54115"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          -21.5,
+          -18.5,
+          -14.6,
+          -11.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "cf3bd9d6ce3506f6e8247863447c71a1a9197c6ccdee2337cc088f4fb9144821"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeNutReferenceAL",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          -21.847520861406803,
+          -18.152479138593197,
+          -14.700000000000001,
+          -11.5,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "bb2f9b7db45b062968d85a03059b137ae47e53656fc3f1f2ed746088ab179878"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          -21.847520861406803,
+          -18.152479138593197,
+          -14.700000000000001,
+          -11.5,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "c1243e2988e212b1df7dbcb99a17ddce85014b58dcf0886a9184ea3be282e1ca"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeBoltReferenceAR",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754972,
+        "bounds_mm": [
+          -21.5,
+          -18.5,
+          11.6,
+          14.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "2051978fb3cad9066bc03f30c932b309d372368be9b7756a68d3c98448cef834"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.643789571754972,
+        "bounds_mm": [
+          -21.5,
+          -18.5,
+          11.6,
+          14.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "e4f614cf29d7e9c89848f177f098d297f4341aa6f9b15eddedd0a26090ffbe51"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeNutReferenceAR",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          -21.847520861406803,
+          -18.152479138593197,
+          11.499999999999998,
+          14.7,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "4265681ad468ba1bbdd317380dd2317dfd4cdc7f81d7293f2092324e65005e45"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          -21.847520861406803,
+          -18.152479138593197,
+          11.499999999999998,
+          14.7,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "10f7dda1440c1c27bad77ce76daf17d8a0a2500fba78cecdfa0d453b72f32089"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeBoltReferenceBL",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          18.5,
+          21.5,
+          -14.6,
+          -11.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "74acab3610c264d08d7e09a54babd85b1f748de0057cef60c3950961b8ca4e6c"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          18.5,
+          21.5,
+          -14.6,
+          -11.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "84cc4f8c62c30d9d98cea64e5324454113cc56cf1c6aedd1e42b354c65a4e970"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeNutReferenceBL",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          18.152479138593197,
+          21.847520861406803,
+          -14.700000000000001,
+          -11.5,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "6f533d3e82f658bbb194f97d8b64bd7765e4b035ea9566c02eecebae53aa9320"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.91472508739174,
+        "bounds_mm": [
+          18.152479138593197,
+          21.847520861406803,
+          -14.700000000000001,
+          -11.5,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "9f25f4a6ba40295fe3c51503b788f14d642cf1935337a41a468ffe910f1c61da"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeBoltReferenceBR",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          18.5,
+          21.5,
+          11.6,
+          14.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "48f5b2c7dab7350afb79a6b626af4b4e5bff81735949cc55e87246dff72db9ca"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 11.64378957175497,
+        "bounds_mm": [
+          18.5,
+          21.5,
+          11.6,
+          14.6,
+          11.434120734908134,
+          16.434120734908134
+        ],
+        "brep_sha256": "8dc0b1a5bd2224b839690bb356c0af492af68611bab7c9b90fc263eeec614a30"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "SideframeNutReferenceBR",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.914725087391743,
+        "bounds_mm": [
+          18.152479138593197,
+          21.847520861406803,
+          11.499999999999998,
+          14.7,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "61939826f8d931adadab2cffe4c8ea225b386ace4bc3928e83b300b7d948bdb7"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8.91472508739174,
+        "bounds_mm": [
+          18.152479138593197,
+          21.847520861406803,
+          11.499999999999998,
+          14.7,
+          12.6,
+          13.9
+        ],
+        "brep_sha256": "30f2cd14ea8211ee3175f9039c266748281c97577c6ce47f23f380731032147e"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "BearingFitCoupon",
+      "before": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 2687.160537837827,
+        "bounds_mm": [
+          -29.0,
+          29.0,
+          28.0,
+          40.0,
+          0.0,
+          4.0
+        ],
+        "brep_sha256": "e43faca24468a89e6d61e0725822b2e48f1e41966134308ec3fe6f19edf842c5"
+      },
+      "after": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 2687.160537837827,
+        "bounds_mm": [
+          -29.0,
+          29.0,
+          28.0,
+          40.0,
+          0.0,
+          4.0
+        ],
+        "brep_sha256": "9622313b3527f33391dd80bcb326a294b07a7bfdc0cec10018e6047e78da977e"
+      },
+      "exact_brep_equal": false,
+      "symmetric_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "status": "PASS"
+    }
+  ],
+  "revised_doors": [
+    {
+      "name": "BodyDoorLeftA",
+      "type": "Part::Mirroring",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 362.16166198163415,
+      "bounds_mm": [
+        -68.41081374829398,
+        -20.403490713648292,
+        -16.86351716036746,
+        -15.577690188713891,
+        14.934120634908139,
+        28.910761254855654
+      ],
+      "brep_sha256": "c4d3cc769bc4b2c1e229aca565773254e7bc0069cb824c0d3f43a6396250ba87"
+    },
+    {
+      "name": "BodyDoorLeftB",
+      "type": "Part::Mirroring",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 286.303221298016,
+      "bounds_mm": [
+        -18.7434909136483,
+        18.743490913648316,
+        -16.863517160367454,
+        -15.577690188713893,
+        14.934120634908139,
+        28.910761254855657
+      ],
+      "brep_sha256": "0e29a5b4c744b2bf2db70f6e5e14f2136acff0712a38581ec894a25ebf6278cb"
+    },
+    {
+      "name": "BodyDoorLeftC",
+      "type": "Part::Mirroring",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 362.1616619816344,
+      "bounds_mm": [
+        20.403490713648296,
+        68.41081374829398,
+        -16.86351716036746,
+        -15.57769018871389,
+        14.934120634908139,
+        28.91076125485567
+      ],
+      "brep_sha256": "c9a80f483879d1b37d4fe39e8c9ed07b254e137c28f6135a2a61eaee93ad2c2d"
+    },
+    {
+      "name": "BodyDoorRightA",
+      "type": "Part::Mirroring",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 362.16166198163415,
+      "bounds_mm": [
+        -68.41081374829398,
+        -20.403490713648296,
+        15.577690188713897,
+        16.86351716036746,
+        14.934120634908139,
+        28.91076125485566
+      ],
+      "brep_sha256": "14431bb4d1d25cb2f65e4d1eb89aec22932f3b55c4003b0064c81a68e18a78f2"
+    },
+    {
+      "name": "BodyDoorRightB",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 286.303221298016,
+      "bounds_mm": [
+        -18.7434909136483,
+        18.743490913648316,
+        15.577690188713897,
+        16.863517160367454,
+        14.934120634908139,
+        28.910761254855654
+      ],
+      "brep_sha256": "568dc98e9f4a937074729ad132c4275dcfcf4adce16ada8de6f0e97b6e3dade3"
+    },
+    {
+      "name": "BodyDoorRightC",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 362.1616619816343,
+      "bounds_mm": [
+        20.403490713648296,
+        68.41081374829398,
+        15.577690188713898,
+        16.86351716036746,
+        14.934120634908139,
+        28.91076125485566
+      ],
+      "brep_sha256": "86cff5c4c669c2b1b5dad17de215c422ceef58ab542c310d595caf6fad572305"
+    }
+  ],
+  "revised_posts": [
+    {
+      "name": "BodyStanchionRightA",
+      "retained_core_lost_volume_mm3": 0.0,
+      "added_receiver_volume_mm3": 0.14679594451713585,
+      "shape": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 17.868438782469486,
+        "bounds_mm": [
+          -20.6234908136483,
+          -18.523490813648298,
+          15.34776902887139,
+          16.863517060367453,
+          13.934120734908136,
+          28.910761154855642
+        ],
+        "brep_sha256": "25379e12d321590e5bd8c4b04fcb879ed24fa78d89db37ad847c77b6c94855f4"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "BodyStanchionLeftB",
+      "retained_core_lost_volume_mm3": 0.0,
+      "added_receiver_volume_mm3": 0.1467959445171349,
+      "shape": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 17.868438782469457,
+        "bounds_mm": [
+          18.523490813648298,
+          20.6234908136483,
+          -16.863517060367453,
+          -15.34776902887139,
+          13.934120734908136,
+          28.910761154855642
+        ],
+        "brep_sha256": "44e1ae24704723ba930a05994a8bf6c0a350f4444fb5d569d700618918cf7df4"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "BodyStanchionLeftA",
+      "retained_core_lost_volume_mm3": 0.0,
+      "added_receiver_volume_mm3": 0.14679594451713507,
+      "shape": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 17.868438782469457,
+        "bounds_mm": [
+          -20.6234908136483,
+          -18.523490813648298,
+          -16.863517060367453,
+          -15.34776902887139,
+          13.934120734908136,
+          28.910761154855642
+        ],
+        "brep_sha256": "4d7a14fbd308ba902aad700e256746d1e5f58f138dc81c6ffdb0cd58818abb12"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "BodyStanchionRightB",
+      "retained_core_lost_volume_mm3": 0.0,
+      "added_receiver_volume_mm3": 0.14679594451713568,
+      "shape": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 17.868438782469486,
+        "bounds_mm": [
+          18.523490813648298,
+          20.6234908136483,
+          15.34776902887139,
+          16.863517060367453,
+          13.934120734908136,
+          28.910761154855642
+        ],
+        "brep_sha256": "9f274bfaae2a872b4a7afcdb5ea3166c27e147dd518e4e8d3f515a2f40c24eef"
+      },
+      "status": "PASS"
+    }
+  ],
+  "parameter_rows": {
+    "Scale": 2,
+    "PrototypeWheelbase": 3,
+    "PrototypeFrameLength": 4,
+    "PrototypeBodyWidth": 5,
+    "PrototypeFloorHeight": 6,
+    "PrototypeBufferHeight": 7,
+    "PrototypeBufferSpacing": 8,
+    "Wheelbase": 9,
+    "FrameLength": 10,
+    "TestDeckWidth": 11,
+    "FloorTop": 12,
+    "BufferHeight": 13,
+    "BufferSpacing": 14,
+    "DeckThickness": 15,
+    "DeckUnderside": 16,
+    "WheelDiameter": 17,
+    "AxleHeight": 18,
+    "FlangeDiameter": 19,
+    "WheelBackToBack": 20,
+    "WheelWidth": 21,
+    "FlangeWidth": 22,
+    "AxleLength": 23,
+    "AxleDiameter": 24,
+    "AxleEndplay": 25,
+    "CupEffectiveDepth": 26,
+    "BearingMouthSpacing": 27,
+    "BearingPocketDiameter": 28,
+    "BearingPocketDepth": 29,
+    "BearingFlangePocketDiameter": 30,
+    "BearingFlangePocketDepth": 31,
+    "HolderWidth": 32,
+    "HolderLength": 33,
+    "HolderBottom": 34,
+    "HolderCornerRadius": 35,
+    "CoverKeyLength": 36,
+    "CoverKeyHeight": 37,
+    "CoverKeyDepth": 38,
+    "CoverKeyClearance": 39,
+    "CarrierBottom": 40,
+    "CarrierThickness": 41,
+    "CarrierTop": 42,
+    "CarrierLength": 43,
+    "CarrierEdgeMargin": 44,
+    "HolderFixInset": 45,
+    "HolderFixY": 46,
+    "HolderScrewDiameter": 47,
+    "HolderScrewClearance": 48,
+    "HolderScrewHeadDiameter": 49,
+    "HolderScrewLength": 50,
+    "CountersinkDiameter": 51,
+    "CountersinkDepth": 52,
+    "HolderNutAF": 53,
+    "HolderNutDepth": 54,
+    "HolderNutBottom": 55,
+    "HolderKeyLength": 56,
+    "HolderKeyWidth": 57,
+    "HolderKeyHeight": 58,
+    "HolderKeyClearance": 59,
+    "HolderKeyRecessDepth": 60,
+    "ScrewClearance": 61,
+    "NutAF": 62,
+    "NutDepth": 63,
+    "AdjustmentTravel": 64,
+    "CarrierWidth": 65,
+    "WheelWindowLength": 66,
+    "WheelWindowInnerY": 67,
+    "WheelWindowOuterY": 68,
+    "PivotHeight": 69,
+    "PivotPinDiameter": 70,
+    "PivotFrameHole": 71,
+    "PivotCarrierHole": 72,
+    "PivotEarGap": 73,
+    "PivotEarThickness": 74,
+    "RockerKeelWidth": 75,
+    "RockerKeelBottom": 76,
+    "StopY": 77,
+    "StopGap": 78,
+    "StopOffsetX": 79,
+    "FixedScrewY": 80,
+    "SolebarThickness": 81,
+    "SolebarDeepBottom": 82,
+    "SolebarRaisedBottom": 83,
+    "SolebarReliefLength": 84,
+    "SolebarRampLength": 85,
+    "BondingLedgeWidth": 86,
+    "BondingLedgeThickness": 87,
+    "HeadstockThickness": 88,
+    "HeadstockBottom": 89,
+    "HeadstockCorner": 90,
+    "FrameJointGap": 91,
+    "BufferPilotDiameter": 92,
+    "FutureFixingInset": 93,
+    "HardwareAccessDiameter": 94,
+    "SpringSpan": 95,
+    "SpringSag": 96,
+    "SpringTipRise": 97,
+    "LeafThickness": 98,
+    "LeafGap": 99,
+    "LeafDepth": 100,
+    "SuspensionPlateDepth": 101,
+    "SuspensionLinkDepth": 102,
+    "AxleboxFaceDepth": 103,
+    "AxleboxCapDiameter": 104,
+    "BracketClearance": 105,
+    "HolderAnchorWidth": 106,
+    "HolderAnchorBottom": 107,
+    "NutEntryWidth": 108,
+    "SpringInnerY": 109,
+    "SpringEyeInnerY": 110,
+    "SpringLinkInnerY": 111,
+    "SpringLinkThickness": 112,
+    "SpringLinkSpacing": 113,
+    "AxleboxLipDepth": 114,
+    "AxleboxLidDepth": 115,
+    "HornOpening": 116,
+    "HornRearY": 117,
+    "HornPlateDepth": 118,
+    "HornKeeperTop": 119,
+    "SideframeMountX": 120,
+    "SideframeMountY": 121,
+    "SideframeMountBottom": 122,
+    "SideframeNutBottom": 123,
+    "SideframeNutDepth": 124,
+    "PrototypeBodyInsideWidth": 125,
+    "PrototypeStanchionInsideWidth": 126,
+    "PrototypeBodyInsideLength": 127,
+    "PrototypeBodyTop": 128,
+    "PrototypeDoorApertureOuter": 129,
+    "PrototypeDoorApertureMiddle": 130,
+    "BodyOverallWidth": 131,
+    "BodyInsideWidth": 132,
+    "BodyStanchionInsideWidth": 133,
+    "BodyInsideLength": 134,
+    "BodyTop": 135,
+    "BodyDoorApertureOuter": 136,
+    "BodyDoorApertureMiddle": 137,
+    "BodyStanchionBayWidth": 138,
+    "BodyStanchionCentreX": 139,
+    "BodyStanchionWidth": 140,
+    "BodyStanchionInnerY": 141,
+    "BodyDoorSeam": 142,
+    "DoorWallThickness": 143,
+    "EndWallThickness": 144,
+    "BodyDoorBottom": 145,
+    "BodySkinOuterY": 146,
+    "BodySideProjection": 147,
+    "BodyTopRailHeight": 148,
+    "BodyLowerRailHeight": 149,
+    "BodyRailRadius": 150,
+    "BodyRibWidth": 151,
+    "BodyRibLeg": 152,
+    "BodyEdgeRibInset": 153,
+    "BodyPostFlange": 154,
+    "BodyPostWeb": 155,
+    "BodyHingeWidth": 156,
+    "BodyHingeDrop": 157,
+    "BodyHingeHeight": 158,
+    "BodyHingeProjection": 159,
+    "BodyCatchCollarDiameter": 160,
+    "BodyCatchPinDiameter": 161,
+    "BodyCatchCutback": 162,
+    "BodyCatchProjection": 163,
+    "BodyEndUprightY": 164,
+    "BodyEndUprightWidth": 165,
+    "BodyEndUprightLeg": 166,
+    "BodyEndProjection": 167,
+    "BodyEndTopRailHeight": 168,
+    "BodyEndCornerWidth": 169,
+    "BodyEndToeHeight": 170,
+    "BodyMiddleLeafWidth": 171,
+    "BodyOuterLeafWidth": 172,
+    "FloorInsertThickness": 173,
+    "FloorEdgeClearance": 174,
+    "FloorStanchionClearance": 175,
+    "FloorInsertLength": 176,
+    "FloorInsertWidth": 177,
+    "FloorPlankPitch": 178,
+    "FloorGrooveWidth": 179,
+    "FloorGrooveDepth": 180,
+    "FloorPlankAngle": 181,
+    "FloorGrooveCount": 182,
+    "FloorGrooveToolSpan": 183,
+    "StructuralDeckWidth": 184,
+    "StructuralDeckTop": 185,
+    "FixedMountHeadDiameter": 186,
+    "FixedMountCountersinkDiameter": 187,
+    "FixedMountCountersinkDepth": 188,
+    "FixedMountScrewLength": 189,
+    "T04FrameWebInnerY": 190,
+    "T04FrameWebThickness": 191,
+    "T04FrameFlangeOuterY": 192,
+    "T04FrameLipThickness": 193,
+    "T04FrameDepth": 194,
+    "T04FrameDeepBottom": 195,
+    "T04FrameRaisedBottom": 196,
+    "T04FrameReliefHalf": 197,
+    "T04FrameRampRun": 198,
+    "T04FrameRibThickness": 199,
+    "T04FrameHornUpperHalf": 200,
+    "T04FrameHornFootHalf": 201,
+    "T04FrameHornTop": 202,
+    "T04FrameHornBraceThickness": 203,
+    "T04FrameHornPostInnerX": 204,
+    "T04FrameHornPostWidth": 205,
+    "T04FrameKeeperThickness": 206,
+    "T04FrameGuideDepth": 207,
+    "T04FrameHangerInnerY": 208,
+    "T04FrameHangerDepth": 209,
+    "T04FrameHangerTop": 210,
+    "T04FrameHangerArmBottom": 211,
+    "T04FrameHangerArmTop": 212,
+    "T04FrameLowerPinX": 213,
+    "T04FrameLowerPinZ": 214,
+    "T04FrameCleatWidth": 215,
+    "T04FrameMountOffsetX": 216,
+    "T04FrameMountY": 217,
+    "T04FrameMountLength": 218,
+    "T04FrameMountWidth": 219,
+    "T04FrameMountBottom": 220,
+    "T04FrameMountHole": 221,
+    "T04FrameMountNutAF": 222,
+    "T04FrameMountNutBottom": 223,
+    "T04FrameMountNutDepth": 224,
+    "T04FrameMountNutEntryWidth": 225,
+    "BodySheetAllowance": 226,
+    "BodyPrintedInnerY": 227,
+    "BodyFloorRebateTop": 228,
+    "BodyTopRailFold": 229,
+    "BodyRibTopChamfer": 230,
+    "BodyHingeBarrelDiameter": 231,
+    "BodyHingePinDiameter": 232,
+    "BodyHingePivotRise": 233,
+    "BodyChainMajor": 234,
+    "BodyChainMinor": 235,
+    "BodyChainStock": 236,
+    "BodyChainRelief": 237,
+    "BodyReceiverWidth": 238,
+    "BodyReceiverHeight": 239,
+    "BodyReceiverDrop": 240,
+    "BodyReceiverFixingDiameter": 241,
+    "BodyRetainedSeatThickness": 242
+  },
+  "source_file_unchanged": true,
+  "post_build_correction_record": "native_hinge_correction.json",
+  "final_output_sha256": "4edab5d7c4222312c4011e9924409351ce0e8ab34a6a4cc275c6051b15fe4103",
+  "output_sha256_scope": "Initial side build before the explicitly recorded hinge-overlap correction",
+  "post_build_correction_records": [
+    "native_hinge_correction.json",
+    "native_floor_correction.json"
+  ]
+}

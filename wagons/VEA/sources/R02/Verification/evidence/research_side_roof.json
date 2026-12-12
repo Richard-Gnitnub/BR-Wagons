@@ -1,0 +1,1139 @@
+{
+  "task": "R02 VEA Vanwide side and roof fine-detail comparison",
+  "date": "2026-11-24",
+  "scope": "Prototype evidence and corrections only; no CAD modifications performed.",
+  "preserved_anchors_mm": {
+    "headstocks": 70.0,
+    "wheelbase": 40.0,
+    "rail_to_crown": 47.28346456692913
+  },
+  "sources": [
+    {
+      "id": "BR_VE001B",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "page": 52,
+      "basis": "Labelled dimensions are authoritative. The unlabelled outline is schematic, not a precision fabrication drawing."
+    },
+    {
+      "id": "John1987",
+      "url": "https://www.flickr.com/photos/johndedman/53480103577",
+      "image_url": "https://live.staticflickr.com/65535/53480103577_5cd1c0f2f9_h.jpg",
+      "file": "work/r02/230079_JohnDedman_19870409_1456.jpg",
+      "size_px": [
+        1456,
+        896
+      ],
+      "identity": "VEA 230079, Salisbury, 9 April 1987",
+      "credit": "John Dedman; all rights reserved. Analysis reference; do not redistribute without permission."
+    },
+    {
+      "id": "Steve1983",
+      "url": "https://www.modelrailways.co.uk/directory/vehicledetails/3142985/vea_vanwide_van",
+      "file": "research_vea/230038_SteveJones_198303.jpg",
+      "size_px": [
+        920,
+        565
+      ],
+      "identity": "VEA 230038, Duddeston, March 1983",
+      "credit": "Steve Jones, credited on the source page."
+    },
+    {
+      "id": "B783739",
+      "url": "https://commons.wikimedia.org/wiki/File:217_No.B783739.jpg",
+      "file": "work/r02/reference/B783739_HughLlewelyn_CC_BY_SA_2.jpg",
+      "size_px": [
+        6000,
+        4000
+      ],
+      "credit": "hugh llewelyn, CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "use_limit": "Shared body construction only. Do not copy the vacuum-braked chassis or preserved-condition damage into the VEA model."
+    },
+    {
+      "id": "B783717",
+      "url": "https://commons.wikimedia.org/wiki/File:217_No.B783717_-_32693874097.jpg",
+      "file": "work/r02/reference/B783717_HughLlewelyn_CC_BY_SA_2.jpg",
+      "size_px": [
+        3872,
+        2592
+      ],
+      "credit": "hugh llewelyn, CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "use_limit": "Shared body construction only. Do not copy the vacuum-braked chassis or preserved-condition damage into the VEA model."
+    }
+  ],
+  "method": {
+    "x_anchor": "Side-plane endpoints normalised to the accepted 70 mm headstock/plain-body length.",
+    "z_anchor": "Side plane normalised to the inherited R01 Z = 16.0–41.55 mm. Photo-derived vertical values are proportion estimates, cross-checked against the BR 24.934 mm doorway height and the second VEA photograph.",
+    "perspective": "Four-point planar homography only. Projecting handles and rods remain affected by parallax.",
+    "uncertainty": "Typically ±0.3–0.5 mm OO for positions, and up to ±0.35 mm for feature widths. The recorded numerical coordinates do not imply prototype survey accuracy at that precision.",
+    "symmetry": "Use the observed centreline to remove the approximately 0.2–0.7 mm residual horizontal framing offset before deriving symmetric positions.",
+    "priority": "Construction and shape corrections have stronger support than exact depths. Relief depths remain engineering choices."
+  },
+  "traces": {
+    "John1987": {
+      "photo": "/workspace/scratch/35f263e58b56/work/r02/230079_JohnDedman_19870409_1456.jpg",
+      "side_plane_corners_photo_px": [
+        [
+          350.0,
+          180.0
+        ],
+        [
+          1276.0,
+          191.0
+        ],
+        [
+          1278.0,
+          550.0
+        ],
+        [
+          354.0,
+          625.0
+        ]
+      ],
+      "side_plane_corners_model_mm": [
+        [
+          -35.0,
+          41.55
+        ],
+        [
+          35.0,
+          41.55
+        ],
+        [
+          35.0,
+          16.0
+        ],
+        [
+          -35.0,
+          16.0
+        ]
+      ],
+      "homography_photo_to_model": [
+        [
+          0.06361425624809741,
+          -0.0004514645390715047,
+          -54.788902041881045
+        ],
+        [
+          -0.007452358240705383,
+          -0.0534751718019024,
+          50.94085806972979
+        ],
+        [
+          -0.00019462716663235153,
+          -1.6890851863275336e-06,
+          1.0
+        ]
+      ],
+      "features": {
+        "left_jamb_top": {
+          "photo_px": [
+            608,
+            184
+          ],
+          "model_xz_mm": [
+            -18.374533923644684,
+            41.49333205884393
+          ]
+        },
+        "left_jamb_bottom": {
+          "photo_px": [
+            614,
+            608
+          ],
+          "model_xz_mm": [
+            -18.197554837354563,
+            15.750593934848014
+          ]
+        },
+        "right_jamb_top": {
+          "photo_px": [
+            1107,
+            191
+          ],
+          "model_xz_mm": [
+            19.823198306767107,
+            41.413287098928066
+          ]
+        },
+        "right_jamb_bottom": {
+          "photo_px": [
+            1111,
+            566
+          ],
+          "model_xz_mm": [
+            19.967736629097,
+            15.833076004860795
+          ]
+        },
+        "centre_top": {
+          "photo_px": [
+            870,
+            188
+          ],
+          "model_xz_mm": [
+            0.566775091111051,
+            41.432759262749855
+          ]
+        },
+        "centre_bottom": {
+          "photo_px": [
+            877,
+            581
+          ],
+          "model_xz_mm": [
+            0.8915519671795124,
+            16.09993016335176
+          ]
+        },
+        "left_rod_top": {
+          "photo_px": [
+            681,
+            197
+          ],
+          "model_xz_mm": [
+            -13.327394237351472,
+            40.74515948268966
+          ]
+        },
+        "left_rod_bottom": {
+          "photo_px": [
+            685,
+            594
+          ],
+          "model_xz_mm": [
+            -13.262805253342519,
+            16.25518457515792
+          ]
+        },
+        "right_rod_top": {
+          "photo_px": [
+            1044,
+            202
+          ],
+          "model_xz_mm": [
+            14.480412300394244,
+            40.62763302786957
+          ]
+        },
+        "right_rod_bottom": {
+          "photo_px": [
+            1047,
+            556
+          ],
+          "model_xz_mm": [
+            14.540940858930819,
+            16.856878750727233
+          ]
+        },
+        "upper_left_recess_tl": {
+          "photo_px": [
+            636,
+            351
+          ],
+          "model_xz_mm": [
+            -16.546708327979616,
+            31.3277902346653
+          ]
+        },
+        "upper_left_recess_br": {
+          "photo_px": [
+            699,
+            386
+          ],
+          "model_xz_mm": [
+            -12.158876609667352,
+            29.06305806767368
+          ]
+        },
+        "upper_right_recess_tl": {
+          "photo_px": [
+            1030,
+            339
+          ],
+          "model_xz_mm": [
+            13.243111832489172,
+            31.46190198827081
+          ]
+        },
+        "upper_right_recess_br": {
+          "photo_px": [
+            1083,
+            373
+          ],
+          "model_xz_mm": [
+            17.673269122757965,
+            29.069289943377306
+          ]
+        },
+        "lower_left_recess_tl": {
+          "photo_px": [
+            640,
+            536
+          ],
+          "model_xz_mm": [
+            -16.37189073350962,
+            20.02057261478445
+          ]
+        },
+        "lower_left_recess_br": {
+          "photo_px": [
+            702,
+            574
+          ],
+          "model_xz_mm": [
+            -12.048710998075062,
+            17.41015279496049
+          ]
+        },
+        "lower_right_recess_tl": {
+          "photo_px": [
+            1032,
+            509
+          ],
+          "model_xz_mm": [
+            13.31756790336448,
+            20.082002697067608
+          ]
+        },
+        "lower_right_recess_br": {
+          "photo_px": [
+            1087,
+            541
+          ],
+          "model_xz_mm": [
+            17.923908130224877,
+            17.66299567396052
+          ]
+        },
+        "upper_left_handle_top": {
+          "photo_px": [
+            736,
+            329
+          ],
+          "model_xz_mm": [
+            -9.480674651115757,
+            32.5422019457635
+          ]
+        },
+        "upper_left_handle_bottom": {
+          "photo_px": [
+            741,
+            398
+          ],
+          "model_xz_mm": [
+            -9.15721963382255,
+            28.225105631853
+          ]
+        },
+        "lower_left_handle_top": {
+          "photo_px": [
+            741,
+            516
+          ],
+          "model_xz_mm": [
+            -9.221668498708526,
+            20.85070730963143
+          ]
+        },
+        "lower_left_handle_bottom": {
+          "photo_px": [
+            746,
+            580
+          ],
+          "model_xz_mm": [
+            -8.89466284053751,
+            16.82515842231109
+          ]
+        },
+        "upper_right_handle_top": {
+          "photo_px": [
+            998,
+            328
+          ],
+          "model_xz_mm": [
+            10.61842977889199,
+            32.2445206823574
+          ]
+        },
+        "upper_right_handle_bottom": {
+          "photo_px": [
+            1002,
+            391
+          ],
+          "model_xz_mm": [
+            10.911112181282865,
+            28.054399565441333
+          ]
+        },
+        "lower_right_handle_top": {
+          "photo_px": [
+            1002,
+            500
+          ],
+          "model_xz_mm": [
+            10.852414885612525,
+            20.812332759840032
+          ]
+        },
+        "lower_right_handle_bottom": {
+          "photo_px": [
+            1007,
+            560
+          ],
+          "model_xz_mm": [
+            11.229276396706883,
+            16.798446675220692
+          ]
+        },
+        "left_lock_chain_hasp": {
+          "photo_px": [
+            643,
+            490
+          ],
+          "model_xz_mm": [
+            -16.13926298102571,
+            22.820983459025367
+          ]
+        },
+        "left_lock_rod_clamp": {
+          "photo_px": [
+            684,
+            476
+          ],
+          "model_xz_mm": [
+            -13.268713200173499,
+            23.54225339279931
+          ]
+        },
+        "right_lock_rod_clamp": {
+          "photo_px": [
+            1045,
+            458
+          ],
+          "model_xz_mm": [
+            14.426530973308811,
+            23.448797928053875
+          ]
+        },
+        "right_lock_chain_hasp": {
+          "photo_px": [
+            1082,
+            471
+          ],
+          "model_xz_mm": [
+            17.535848929379583,
+            22.432412113530223
+          ]
+        },
+        "centre_plate_low": {
+          "photo_px": [
+            870,
+            226
+          ],
+          "model_xz_mm": [
+            0.5461567292999034,
+            38.988564193053804
+          ]
+        },
+        "diagonal_left_bottom": {
+          "photo_px": [
+            595,
+            608
+          ],
+          "model_xz_mm": [
+            -19.4899198427821,
+            15.844970377335725
+          ]
+        },
+        "diagonal_left_top": {
+          "photo_px": [
+            355,
+            190
+          ],
+          "model_xz_mm": [
+            -34.700290383585575,
+            40.97952327313255
+          ]
+        },
+        "diagonal_right_bottom": {
+          "photo_px": [
+            1113,
+            565
+          ],
+          "model_xz_mm": [
+            20.14081221938012,
+            15.890214732955444
+          ]
+        },
+        "diagonal_right_top": {
+          "photo_px": [
+            1267,
+            214
+          ],
+          "model_xz_mm": [
+            34.14632053479313,
+            39.9112893233461
+          ]
+        }
+      },
+      "note": "Horizontal coordinates anchored to70mm, vertical coordinates assume inherited25.55mm plain side height; metric inference not independent metrology."
+    },
+    "Steve1983": {
+      "photo": "/workspace/scratch/35f263e58b56/research_vea/230038_SteveJones_198303.jpg",
+      "side_plane_corners_photo_px": [
+        [
+          292.0,
+          97.0
+        ],
+        [
+          843.0,
+          105.0
+        ],
+        [
+          845.0,
+          376.0
+        ],
+        [
+          294.0,
+          390.0
+        ]
+      ],
+      "side_plane_corners_model_mm": [
+        [
+          -35.0,
+          41.55
+        ],
+        [
+          35.0,
+          41.55
+        ],
+        [
+          35.0,
+          16.0
+        ],
+        [
+          -35.0,
+          16.0
+        ]
+      ],
+      "homography_photo_to_model": [
+        [
+          0.1176271332044118,
+          -0.0008367774236416088,
+          -67.93259985414895
+        ],
+        [
+          -0.004228209470416322,
+          -0.08383501166788232,
+          49.33374968324374
+        ],
+        [
+          -0.00013108395081430133,
+          1.8622520989933846e-06,
+          1.0
+        ]
+      ],
+      "features": {
+        "centre_top": {
+          "photo_px": [
+            579,
+            102
+          ],
+          "model_xz_mm": [
+            0.0953799679708578,
+            41.47437283620817
+          ]
+        },
+        "centre_bottom": {
+          "photo_px": [
+            583,
+            385
+          ],
+          "model_xz_mm": [
+            0.3482216042028179,
+            15.78740953393432
+          ]
+        },
+        "left_rod_top": {
+          "photo_px": [
+            469,
+            112
+          ],
+          "model_xz_mm": [
+            -13.69849767512866,
+            40.438880269319434
+          ]
+        },
+        "left_rod_bottom": {
+          "photo_px": [
+            470,
+            373
+          ],
+          "model_xz_mm": [
+            -13.800628245066656,
+            17.1188221376006
+          ]
+        },
+        "right_rod_top": {
+          "photo_px": [
+            695,
+            116
+          ],
+          "model_xz_mm": [
+            15.092949325914889,
+            40.33634525069677
+          ]
+        },
+        "right_rod_bottom": {
+          "photo_px": [
+            695,
+            369
+          ],
+          "model_xz_mm": [
+            14.852382462381028,
+            16.996811472884826
+          ]
+        },
+        "upper_left_recess_tl": {
+          "photo_px": [
+            445,
+            213
+          ],
+          "model_xz_mm": [
+            -16.736393835217864,
+            31.415412869232874
+          ]
+        },
+        "upper_left_recess_br": {
+          "photo_px": [
+            480,
+            239
+          ],
+          "model_xz_mm": [
+            -12.449341015941956,
+            29.084715280485003
+          ]
+        },
+        "upper_right_recess_tl": {
+          "photo_px": [
+            689,
+            212
+          ],
+          "model_xz_mm": [
+            14.213175952748484,
+            31.47806263917719
+          ]
+        },
+        "upper_right_recess_br": {
+          "photo_px": [
+            716,
+            240
+          ],
+          "model_xz_mm": [
+            17.745161737408576,
+            28.883977187848565
+          ]
+        },
+        "lower_left_recess_tl": {
+          "photo_px": [
+            446,
+            344
+          ],
+          "model_xz_mm": [
+            -16.72588801344226,
+            19.750769585269943
+          ]
+        },
+        "lower_left_recess_br": {
+          "photo_px": [
+            482,
+            370
+          ],
+          "model_xz_mm": [
+            -12.315571621946951,
+            17.36179664215459
+          ]
+        },
+        "lower_right_recess_tl": {
+          "photo_px": [
+            690,
+            337
+          ],
+          "model_xz_mm": [
+            14.225903670706076,
+            19.956374720964803
+          ]
+        },
+        "lower_right_recess_br": {
+          "photo_px": [
+            718,
+            363
+          ],
+          "model_xz_mm": [
+            17.89178031271473,
+            17.50113168035836
+          ]
+        },
+        "upper_left_handle_top": {
+          "photo_px": [
+            502,
+            198
+          ],
+          "model_xz_mm": [
+            -9.683077107601497,
+            32.75520685094558
+          ]
+        },
+        "upper_left_handle_bottom": {
+          "photo_px": [
+            507,
+            248
+          ],
+          "model_xz_mm": [
+            -9.104007928041058,
+            28.2643471882028
+          ]
+        },
+        "lower_left_handle_top": {
+          "photo_px": [
+            503,
+            330
+          ],
+          "model_xz_mm": [
+            -9.674214725833298,
+            20.907070624233633
+          ]
+        },
+        "lower_left_handle_bottom": {
+          "photo_px": [
+            506,
+            376
+          ],
+          "model_xz_mm": [
+            -9.340927711611169,
+            16.773100940297216
+          ]
+        },
+        "upper_right_handle_top": {
+          "photo_px": [
+            660,
+            198
+          ],
+          "model_xz_mm": [
+            10.43452591254461,
+            32.76652666280216
+          ]
+        },
+        "upper_right_handle_bottom": {
+          "photo_px": [
+            663,
+            247
+          ],
+          "model_xz_mm": [
+            10.779367567859945,
+            28.26682907165382
+          ]
+        },
+        "lower_right_handle_top": {
+          "photo_px": [
+            660,
+            324
+          ],
+          "model_xz_mm": [
+            10.316504063130274,
+            21.202103577588666
+          ]
+        },
+        "lower_right_handle_bottom": {
+          "photo_px": [
+            663,
+            368
+          ],
+          "model_xz_mm": [
+            10.665905475984376,
+            17.158637749357748
+          ]
+        }
+      },
+      "note": "Independent second photograph, perspective corrected to70mm, side-height25.55 assumption. Lowerresolution increasesuncertainty; noexactmanufacturingdimensionclaim."
+    }
+  },
+  "findings": [
+    {
+      "id": "S01",
+      "feature": "Recessed rectangular door pockets",
+      "priority": "high",
+      "confidence": "high construction form; medium dimensions",
+      "observation": "Both revenue-era VEA photographs show shallow formed pockets, slightly rounded internally, with only a thin rim. R01 substitutes proud 0.36 mm open rectangular frames, creating ladder-like fittings. Pockets lie outward of operating rod centrelines.",
+      "r01": {
+        "pocket_centre_abs_x_mm": 14.04,
+        "outer_width_mm": 4.1,
+        "outer_height_mm": 2.1,
+        "inner_width_mm": 3.46,
+        "inner_height_mm": 1.46,
+        "frame_projection_mm": 0.36,
+        "lower_frame_bottom_z_mm": 18.4,
+        "upper_frame_bottom_z_mm": 28.6
+      },
+      "recommended": {
+        "centre_abs_x_mm": 15.0,
+        "mouth_width_mm": 4.2,
+        "mouth_height_mm": 2.35,
+        "corner_radius_mm": 0.3,
+        "recess_depth_mm": [
+          0.25,
+          0.35
+        ],
+        "rim_relief_mm": [
+          0.08,
+          0.1
+        ],
+        "rim_width_mm": [
+          0.1,
+          0.18
+        ],
+        "upper_centre_z_mm": 30.25,
+        "lower_centre_z_mm": 18.8,
+        "construction": "Closed-bottom rounded recess in the 0.9 mm skin, with an optional thin surrounding lip. Retain at least 0.55 mm skin behind a 0.35 mm recess. Remove the raised frame and its large feet."
+      },
+      "uncertainty_mm": {
+        "position_x": 0.4,
+        "position_z": 0.3,
+        "width": 0.35,
+        "height": 0.25
+      },
+      "evidence": [
+        "John trace UL pocket x[-16.55,-12.16], Z [29.06,31.33]; UR x[13.24,17.67], Z [29.07,31.46]. Recentring observed seam about +0.7 yields symmetric centre near ±14.9.",
+        "John lower pockets Z 17.41..20.08; Steve lower 17.36..19.96.",
+        "B783739 high-resolution image shows rounded, press-formed inset and very thin outer rim."
+      ]
+    },
+    {
+      "id": "S02",
+      "feature": "Four projecting U handles per side",
+      "priority": "high",
+      "confidence": "high shape and length correction; medium exact size",
+      "observation": "R01 handles have a 3.0 mm straight grip and abrupt straight feet. Both VEA photographs show longer grips, rounded elbow bends and small flattened mounting tabs.",
+      "r01": {
+        "abs_x_mm": 10.5,
+        "upper_z_span_mm": [
+          28.9,
+          31.9
+        ],
+        "lower_z_span_mm": [
+          17.8,
+          20.8
+        ],
+        "diameter_mm": 0.32
+      },
+      "recommended": {
+        "abs_x_mm": 10.5,
+        "upper_overall_z_span_mm": [
+          28.2,
+          32.5
+        ],
+        "lower_overall_z_span_mm": [
+          16.85,
+          21.0
+        ],
+        "diameter_mm": 0.32,
+        "elbow_radius_mm": [
+          0.2,
+          0.3
+        ],
+        "small_mounting_tabs": "Two small low-relief flattened tabs, with one bolt at each end of each handle. Keep the existing maximum-width constraint; do not enlarge the overall envelope."
+      },
+      "uncertainty_mm": {
+        "height": 0.3,
+        "x": 0.4
+      },
+      "evidence": [
+        "John upper spans 28.05..32.54, lower 16.80..20.85.",
+        "Steve upper 28.26..32.77, lower 16.77..21.20.",
+        "B783739 close-up clearly shows smoothly bent metal handles and oval/flattened bolted ends."
+      ]
+    },
+    {
+      "id": "S03",
+      "feature": "Operating rods, cranks and locking furniture",
+      "priority": "high",
+      "confidence": "high construction; medium dimensions; low chain detail dimensions",
+      "observation": "Main R01 rod positions are broadly correct. The real rods bend outwards at both ends towards compact offset bearing/hinge blocks; they do not terminate on the same rod centreline. Lower-middle chains/hasps are visible in both VEA photographs.",
+      "r01": {
+        "abs_x_mm": 14.04,
+        "rod_diameter_mm": 0.45,
+        "rod_z_span_mm": [
+          16.8,
+          40.9
+        ],
+        "bracket_z_mm": [
+          17.0,
+          23.0,
+          40.35
+        ]
+      },
+      "recommended": {
+        "retain_abs_x_mm": 14.04,
+        "rod_diameter_mm": [
+          0.38,
+          0.4
+        ],
+        "rod_z_span_mm": [
+          16.8,
+          40.7
+        ],
+        "end_crank_outward_offset_mm": [
+          0.8,
+          1.1
+        ],
+        "end_bend_radius_mm": [
+          0.18,
+          0.25
+        ],
+        "end_hinge_body_height_mm": [
+          0.7,
+          0.9
+        ],
+        "end_hinge_diameter_mm": [
+          0.6,
+          0.7
+        ],
+        "locking_furniture_z_mm": [
+          22.4,
+          23.6
+        ],
+        "chain_note": "Add a restrained low-relief chain/hasp representation or provision for fine wire. Do not invent functional locking gear; chain routing varies and survival remains untested."
+      },
+      "evidence": [
+        "John rods approximately X -13.3 and+14.5 before recentering; Steve-13.7 and+15.0. This supports keeping ±14.04 within photo uncertainty.",
+        "Hires B783739 clearly shows 90-degree cranks into offset top and bottom hinge pins.",
+        "John lock-chain positions at X -16.1, Z 22.8 andx17.5, Z 22.4, with rod clamp around Z 23.5."
+      ]
+    },
+    {
+      "id": "S04",
+      "feature": "Fixed-panel diagonal straps",
+      "priority": "high",
+      "confidence": "high raised strap; medium width; manufacturing relief assumption",
+      "observation": "R01 has a 0.22 mm incised diagonal line. The detailed preserved Vanwide photographs show an approximately 1 mm model-width flat raised steel strap with occasional bolts. VEA 230038 shows the same light/dark double edge; 230079 is consistent.",
+      "recommended": {
+        "strap_width_normal_to_axis_mm": 1.0,
+        "acceptable_width_mm": [
+          0.8,
+          1.2
+        ],
+        "strap_relief_mm": [
+          0.1,
+          0.14
+        ],
+        "centreline_endpoints_right_xz_mm": [
+          [
+            34.1,
+            41.3
+          ],
+          [
+            19.2,
+            16.5
+          ]
+        ],
+        "left": "Mirror about X = 0.",
+        "fasteners": "A sparse sequence on the strap, not a dense line. About 4–5 visible intervals in high-resolution preserved evidence; precise count is not asserted for each VEA.",
+        "construction": "Remove engraved seam and add a thin connected flat strap. Use prototype-oriented overlap at the upper corner and lower jamb."
+      },
+      "evidence": [
+        "work/r02/B783717_diagonal_crop.png visually resolves the broad raised strip and scattered bolts.",
+        "John original left strap from[355,190]to[595,608]photo px; right from[1267,214]to[1113,565], upper right partially shadowed.",
+        "Do not copy preserved paint variations, dents or damage."
+      ]
+    },
+    {
+      "id": "S05",
+      "feature": "Side corner plates and the mid-height splice",
+      "priority": "medium-high",
+      "confidence": "high splice construction; medium dimensions",
+      "observation": "R01 uses one full-height linear tapered plate. Real corners show upper and lower pieces meeting at the end-sheet mid-height lap, with a short horizontal riveted return onto the side. Their taper is not one uninterrupted plane.",
+      "recommended": {
+        "lap_z_mm": 29.6,
+        "lap_height_mm": [
+          0.45,
+          0.6
+        ],
+        "lap_return_width_mm": [
+          2.8,
+          3.3
+        ],
+        "plate_relief_mm": [
+          0.1,
+          0.14
+        ],
+        "illustrative_right_upper_polygon_xz_mm": [
+          [
+            34.95,
+            41.5
+          ],
+          [
+            33.9,
+            41.5
+          ],
+          [
+            31.9,
+            29.7
+          ],
+          [
+            34.95,
+            29.7
+          ]
+        ],
+        "illustrative_right_lower_polygon_xz_mm": [
+          [
+            34.95,
+            29.7
+          ],
+          [
+            32.1,
+            29.7
+          ],
+          [
+            30.8,
+            16.15
+          ],
+          [
+            34.95,
+            16.15
+          ]
+        ],
+        "note": "Polygons are photo-informed engineering estimates. Mirror for opposite end. Coordinate with end-panel lap height, not independently."
+      },
+      "evidence": [
+        "B783717 detailed left corner clearly shows the horizontal lap/step.",
+        "John 230079 side wrap appears at near X 354..400,Y 359..375; aligns with end-sheet seam.",
+        "Steve230038 likewise shows the near corner lap atapproximate side Z 29.5."
+      ]
+    },
+    {
+      "id": "S06",
+      "feature": "Door frame and meeting plates",
+      "priority": "medium",
+      "confidence": "high missing structure; medium-low exact frame widths",
+      "observation": "R01 large door faces are mostly blank with perimeter grooves. Hires B783739 shows a broad top frame, narrow centre stiles and bottom frame, with shallow plywood-panel boundaries. VEA photographs show corresponding horizontal lines and the upper triangular joining plates. R01 top triangle height 1.7 mm is too shallow compared with both VEA photographs.",
+      "recommended": {
+        "top_triangle_total_width_mm": [
+          4.5,
+          5.0
+        ],
+        "top_triangle_height_mm": [
+          2.2,
+          2.5
+        ],
+        "triangle_relief_mm": [
+          0.1,
+          0.14
+        ],
+        "triangle_bolts": "Separate left and right half-plates around centre seam, each with three or four restrained fasteners as visible.",
+        "door_panel_surface_step_mm": [
+          0.05,
+          0.1
+        ],
+        "upper_frame_band_height_mm": [
+          1.4,
+          1.8
+        ],
+        "lower_frame_band_height_mm": [
+          0.8,
+          1.1
+        ],
+        "centre_stile_width_each_mm": [
+          0.45,
+          0.7
+        ],
+        "note": "Use subtle inset field boundaries rather than raised generic angle framing. Retain main jamb and door seam positions unless independent datum review requires change."
+      },
+      "evidence": [
+        "John centre upper plate runs approximately photo [835,189]to[870,226]to[905,193], giving about 2.4 mm height.",
+        "Steve upper plate has matching proportions.",
+        "Preserved739 provides detailed construction morphology, not a new VEA livery identity."
+      ]
+    },
+    {
+      "id": "S07",
+      "feature": "Fastener relief",
+      "priority": "medium",
+      "confidence": "medium visual correction; relief is modelling allowance",
+      "observation": "R01 side bolt/rivet discs 0.28 mm diameter project 0.27 mm, giving a nearly diameter-high stud. Prototype photos show much lower heads.",
+      "recommended": {
+        "retain_head_diameter_mm": 0.28,
+        "relief_mm": [
+          0.1,
+          0.14
+        ],
+        "note": "Retain legibility after paint; do not assert that this relief is an exact measured prototype bolt thickness. Add omitted fittings selectively rather than globally increasing rivet count."
+      },
+      "evidence": [
+        "Hires739 body and door corner plate heads are squat domed/hex heads.",
+        "R01 source Side_Fixings uses 0.27 mm extrusion."
+      ]
+    },
+    {
+      "id": "R01",
+      "feature": "Main roof envelope and curvature",
+      "priority": "retain",
+      "confidence": "high crown datum; medium unlabelled section",
+      "observation": "No new primary evidence contradicts the 47.283 mm rail-to-crown datum. The photographs support a plain continuous curved roof, without gross segmentation. The original diagram is too schematic to justify a new compound profile or claims of sub-tenth-mm photographic accuracy.",
+      "recommended": {
+        "retain_rail_to_crown_mm": 47.28346456692913,
+        "retain_plain_roof_span_mm": 33.07086614173228,
+        "retain_inferred_eave_height_mm": 42.125984251968504,
+        "retain_analytical_arc": true,
+        "note": "Do not trace the sagging/damaged roof edge or moss texture on preserved B783739 into a clean revenue-era model."
+      },
+      "evidence": [
+        "BR VE001B labelled crown dimension 3603/76.2.",
+        "John 230079 roof is straight longitudinally with a shallow curved end section."
+      ]
+    },
+    {
+      "id": "R02",
+      "feature": "Door-runner fascia and dual roof-edge detail",
+      "priority": "high",
+      "confidence": "high presence and underweight R01 fascia; medium dimensions",
+      "observation": "John 230079 and Steve 230038 show a distinct continuous fascia below two fine longitudinal roof-edge lines. R01 has a 0.42 mm-high runner and only one outer cylindrical rainstrip.",
+      "recommended": {
+        "runner_fascia_height_mm": [
+          0.85,
+          0.95
+        ],
+        "runner_projection_mm": [
+          0.45,
+          0.6
+        ],
+        "retain_length_mm": 69.5,
+        "illustrative_runner_lower_z_mm": 40.85,
+        "outer_edge_bead_diameter_mm": 0.26,
+        "inner_rainstrip_offset_inboard_mm": [
+          0.8,
+          1.0
+        ],
+        "inner_rainstrip_length_mm": [
+          66.5,
+          67.5
+        ],
+        "inner_rainstrip_width_mm": [
+          0.25,
+          0.35
+        ],
+        "inner_rainstrip_relief_mm": [
+          0.1,
+          0.16
+        ],
+        "note": "Tie inner strip to the actual roof surface and maintain a clear visual separation from the fascia. Proposed heights and Z positions must be checked against the removable-roof joint before adoption."
+      },
+      "evidence": [
+        "John_eave_crop.png: red fascia, 16 px depth relative to a closed-door height of about 420 px, implies about 0.95 mm against the 24.934 mm doorway datum.",
+        "Upper blackstrip starts at photo X 376 while roof left edge approximately 347 and ends near X 1270 before the outer roof edge at about 1295; inferred end setback 1.5–2.0 mm.",
+        "Actual two adjacent lines should be represented by geometry, not arbitrary roof ribbing."
+      ]
+    }
+  ]
+}

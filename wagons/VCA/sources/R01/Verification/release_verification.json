@@ -1,0 +1,481 @@
+{
+  "schema": "VCA-release-verification-1",
+  "finished_utc": "2026-11-25T10:13:21Z",
+  "status": "DIGITAL CHECKS PASS; PROTOTYPE AND MANUFACTURING QUALIFICATIONS REMAIN",
+  "master": "VCA_R01.FCStd",
+  "master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "release_scope": "Digitally checked standard-production VCA reconstruction to BR VC010D, with a qualified Railfreight paint study informed by ADC 200480 in 2010. Exact earlier revenue identity/markings and literal Speedlink treatment are unresolved. Actual native desktop inspection is complete; slicing, physical fit and running remain NOT RUN.",
+  "counts": {
+    "vehicle_parts": 25,
+    "resin_vehicle_parts": 20,
+    "fdm_vehicle_parts": 5,
+    "coupons": 4,
+    "printable_stls": 29,
+    "step_solids": 25,
+    "geometry_only_3mf_files": 3,
+    "native_links": 56,
+    "native_sketches": 52,
+    "measured_parameter_controls": 7,
+    "defining_features": 23
+  },
+  "guide_checks": [
+    [
+      "Native solids / feature history",
+      "PASS",
+      "32 single valid component/reference solids; 52 constrained sketches; no custom proxy or external model link."
+    ],
+    [
+      "Native save, close, reopen / recompute",
+      "PASS",
+      "Corrected master reopens and recomputes. Earlier full forced recompute remains in the labelled diagnostic history."
+    ],
+    [
+      "Seven measured native controls",
+      "PASS",
+      "Each edited working document restores baseline geometry; assembled/exploded links follow the changes."
+    ],
+    [
+      "Dimensions and component fits",
+      "PASS",
+      "Original principal datums; no final physical-part overlap; 0.150 mm roof/body minimum gap."
+    ],
+    [
+      "Hardware envelopes / service paths",
+      "PASS - nominal",
+      "Assumed wheels, axles, heads and driver access; continuous wheelset/carrier and brake-pack paths. Actual bought hardware remains unmeasured."
+    ],
+    [
+      "Actual STEP / STL / 3MF reopening",
+      "PASS",
+      "25 STEP solids; 29 printable STLs; 3 geometry-only 3MF layouts. Closed/manifold meshes, orientation, volume and bounds checked."
+    ],
+    [
+      "Mesh intersection candidates",
+      "PASS",
+      "All flagged triangle pairs classify exactly disjoint. Raw FreeCAD flags and exact predicate controls are retained."
+    ],
+    [
+      "Donor preservation / reuse",
+      "PASS",
+      "360 recovered input files unchanged; nine native shapes and 21 retained interfaces match."
+    ],
+    [
+      "Reference / visual comparison",
+      "QUALIFIED",
+      "13 actual-mesh views and 23 defining features. Inferred side/end detail, fixing schedules and incomplete hidden routing remain explicit."
+    ],
+    [
+      "Actual native desktop inspection",
+      "PASS - stated scope",
+      "FreeCAD 1.0.0 opened the saved model without the builder; all-round, detail and exploded arrangements inspected. Master unchanged. GUI captures are logged as session-only; packaged views are mesh renders."
+    ],
+    [
+      "Slicing / physical / running trials",
+      "NOT RUN",
+      "No PreForm/Bambu slice approval, physical print, cured fit, actual bearing fit, bench assembly or layout running."
+    ]
+  ],
+  "native_check_count": 133,
+  "parameter_edits": [
+    {
+      "parameter": "WallThickness",
+      "old_cell": "=0.9 mm",
+      "new_value_mm": 1.0,
+      "elapsed_seconds": 342.6582579612732,
+      "measured_changes": [
+        {
+          "measurement": "wall_section_mm",
+          "before": 0.8999999999999986,
+          "after": 1.0000000000000036,
+          "delta": 0.10000000000000497,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "well_substrate_mm",
+          "before": 0.639999999999997,
+          "after": 0.7399999999999984,
+          "delta": 0.10000000000000142,
+          "expected_delta": 0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VCA_Body": 925.7703930203188
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "CentralOpening",
+      "old_cell": "=63.989501312336 mm",
+      "new_value_mm": 64.789501312336,
+      "elapsed_seconds": 372.63064098358154,
+      "measured_changes": [
+        {
+          "measurement": "door_span_mm",
+          "before": 65.28950131233596,
+          "after": 66.089501312336,
+          "delta": 0.8000000000000398,
+          "expected_delta": 0.8,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "sliding_well_centre_x_mm",
+          "before": -28.07448556430446,
+          "after": -28.418485564304476,
+          "delta": -0.3440000000000154,
+          "expected_delta": -0.34400000000000003,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VCA_Body": 6.59142749773855
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "LatchWellWidth",
+      "old_cell": "=3.8 mm",
+      "new_value_mm": 4.0,
+      "elapsed_seconds": 344.32587718963623,
+      "measured_changes": [
+        {
+          "measurement": "sliding_well_width_mm",
+          "before": 3.8000000000000007,
+          "after": 4.0,
+          "delta": 0.1999999999999993,
+          "expected_delta": 0.2,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "01_VCA_Body": -4.490400202235833
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "RoofRise",
+      "old_cell": "=5.59 mm",
+      "new_value_mm": 5.6899999999999995,
+      "elapsed_seconds": 337.65249156951904,
+      "measured_changes": [
+        {
+          "measurement": "roof_eave_z_mm",
+          "before": 42.170104986876645,
+          "after": 42.0701049868766,
+          "delta": -0.10000000000004405,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "roof_crown_z_mm",
+          "before": 49.16010498687664,
+          "after": 49.160104986876625,
+          "delta": -1.4210854715202004e-14,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "02_VCA_Roof": 9.028938311815182
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "JointClearance",
+      "old_cell": "=0.15 mm",
+      "new_value_mm": 0.2,
+      "elapsed_seconds": 757.2502958774567,
+      "measured_changes": [
+        {
+          "measurement": "roof_body_clearance_mm",
+          "before": 0.1499999999999696,
+          "after": 0.19999999999998863,
+          "delta": 0.05000000000001903,
+          "expected_delta": 0.05,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "floor_width_mm",
+          "before": 33.900000000000006,
+          "after": 33.800000000000004,
+          "delta": -0.10000000000000142,
+          "expected_delta": -0.1,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Structural_Floor": -19.740393700787536,
+        "02_VCA_Roof": -0.23856036812958337
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "HandbrakeLengthL",
+      "old_cell": "=44 mm",
+      "new_value_mm": 45.0,
+      "elapsed_seconds": 314.1183466911316,
+      "measured_changes": [
+        {
+          "measurement": "handbrake_left_xmax_mm",
+          "before": 60.0,
+          "after": 61.0,
+          "delta": 1.0,
+          "expected_delta": 1.0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        {
+          "measurement": "handbrake_right_volume_mm3",
+          "before": 14.489831180993397,
+          "after": 14.489831180993452,
+          "delta": 5.5067062021407764e-14,
+          "expected_delta": 0.0,
+          "tolerance": 1e-05,
+          "passed": true
+        }
+      ],
+      "affected_volume_deltas_mm3": {
+        "Handbrake_L": 0.23904934577790726
+      },
+      "opposite_handbrake_unchanged": true
+    },
+    {
+      "parameter": "Explode",
+      "old_cell": "1",
+      "elapsed_seconds": 316.28749203681946,
+      "measured_changes": [],
+      "affected_volume_deltas_mm3": {},
+      "opposite_handbrake_unchanged": true,
+      "new_value_dimensionless": 1.25,
+      "physical_geometry_differences": []
+    }
+  ],
+  "export_metrics": {
+    "total_printable_triangles": 1919760,
+    "max_relative_stl_volume_error": 0.0008967196028178458,
+    "max_stl_bbox_error_mm": 0.001489343643191532
+  },
+  "evidence": [
+    {
+      "path": "records/independent_verification.json",
+      "sha256": "5076df59636b850e510446344296be8fc3dcdbe7764f4e9ac8f13a654fe1b820"
+    },
+    {
+      "path": "records/independent_exports.json",
+      "sha256": "8cfc3da7e33f6a1758a9894b79e77ac0faf85d1c143a1836357c4c92295380e9"
+    },
+    {
+      "path": "records/chassis_interfaces.json",
+      "sha256": "345ad466740d97b753da4cb667b0db2bae15e60061757a09fe918115e5792eaa"
+    },
+    {
+      "path": "records/mesh_self_intersection_check.json",
+      "sha256": "bb1e53f142e049d775f1ea338a7e8124374d5497633c2e64f545f6857be8fa19"
+    },
+    {
+      "path": "records/donor_input_preservation.json",
+      "sha256": "fe559e752d6b5b4ed85d75e24927d5f609e7fa1df40e393335d263b9395c7a57"
+    },
+    {
+      "path": "records/view_configuration.json",
+      "sha256": "8a6bebfe9e1cf18a9487d8a75d56c31a8f6aeca856adbdf30b4c00fd7bcbccef"
+    },
+    {
+      "path": "records/independent_reference_review.json",
+      "sha256": "39303da940eb73f18bd793a7ef49876960b8fc6a1f25bceaf260ab00fbf1d337"
+    },
+    {
+      "path": "records/defining_feature_inventory.json",
+      "sha256": "2855ed943ba55d640e723fb8d1480f32adb0ee10e5d6dff057cc0e8b5a50a8e8"
+    },
+    {
+      "path": "records/runner_fit_correction.json",
+      "sha256": "95f02f791f3f39b44c2574cf1552c088649258bb8adb5425be3f014828cc8303"
+    },
+    {
+      "path": "records/source_record.json",
+      "sha256": "5c9689e1497950dc8d81827e13b7354c0d8942949681a682f9574d70c29d8cc7"
+    },
+    {
+      "path": "records/livery_record.json",
+      "sha256": "43294713acc0ab8525973599cc077fd7ce3da2c3557a0e308b3149fd2c3c7cec"
+    },
+    {
+      "path": "records/standard_application.json",
+      "sha256": "5249a65e5f732f81c969f1c8574c51add92a0105d52be090d2dd492b4004fb41"
+    },
+    {
+      "path": "records/build_manifest.json",
+      "sha256": "9fc54c049dd973670926646808161246cc64f78b43c10b89c4b4a825bc753ab5"
+    },
+    {
+      "path": "records/gui_inspection.json",
+      "sha256": "417d29f75d8af134daf6434118cd88763d3e2b53b91773112f4de8a834046411"
+    }
+  ],
+  "non_acceptance_claims": [
+    "No exact dated revenue-service livery certification",
+    "No literal Speedlink marking substantiation",
+    "No complete hidden brake-plumbing reconstruction",
+    "No demonstrated printer/material minimum feature size",
+    "No actual hardware dimensions or cured-fit approval",
+    "No slicer, printing or running trial"
+  ],
+  "gui_inspection": {
+    "schema": "VCA_R01_NATIVE_GUI_INSPECTION_1",
+    "status": "COMPLETED WITH RECORDED SCOPE",
+    "started_record_utc": "2026-11-25T09:47:49.358649+00:00",
+    "completed_utc": "2026-11-25T09:59:04.212771+00:00",
+    "native_application": "FreeCAD 1.0.0",
+    "platform": "Native Linux desktop via CUA/Sky",
+    "master": "../VCA_R01.FCStd",
+    "master_sha256_before": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "master_sha256_after": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+    "master_unchanged": true,
+    "method": "Launched the installed FreeCAD desktop application. Opened the saved native document using its file dialog without running build source. Inspected actual OpenGL-rendered geometry through desktop screenshots and existing tree groups. Closed the document and explicitly chose Discard.",
+    "build_script_run_for_opening": false,
+    "explicit_GUI_recompute_invoked": false,
+    "document_saved": false,
+    "views_inspected": [
+      "Assembled axonometric",
+      "Front side",
+      "Rear side",
+      "Right end",
+      "Left end",
+      "Roof plan",
+      "Underframe plan",
+      "Enlarged central door mechanisms",
+      "Isolated linked exploded arrangement",
+      "Restored assembled arrangement"
+    ],
+    "actions": [
+      "Opened the saved final FCStd through File > Open.",
+      "Used native standard-view controls for both sides, both ends, roof and underside.",
+      "Zoomed the side view to inspect the four recesses, operating shafts, handles, ribs and divisions.",
+      "Temporarily hid Assembled and Bought hardware reference groups and showed the existing Exploded group.",
+      "Inspected separated shell, roof, floor, solebar/suspension, buffers and brake representations.",
+      "Restored Assembled and Bought hardware references; hid Exploded.",
+      "Closed the document; clicked Discard on the save-changes prompt."
+    ],
+    "observations": [
+      "The saved native document loaded and rendered model geometry in FreeCAD 1.0.0. Initial loading remained at 82% for a period, then completed.",
+      "Two central leaves, four operating recesses per shown side, eight intermediate ribs, fine vertical strips, plain ends and arched roof were visible.",
+      "The native linked exploded arrangement displayed separated component geometry without requiring the build script.",
+      "The underframe showed the representative reservoir, actuator, pipe and running-gear arrangement; complete hidden brake routing remains unresolved.",
+      "The source and physical-fit qualifications recorded in the feature inventory remain unchanged."
+    ],
+    "colour_limitation": "Native face colours and default GUI lighting appear pale/white with simplified red patches; this inspection verifies geometry/display and linked arrangements, not a correct painted livery. Use the qualified placement sheet and explicitly labelled CPU colour studies for paint positions. GUI screenshots are not substituted for those colour studies.",
+    "scope_limits": [
+      "No GUI parameter-change trial or explicit recompute command was run in this bounded read-only inspection; separate headless numerical verification covers those checks.",
+      "End views were inspected at the displayed general scale; detailed head counts/types remain governed by the evidence inventory.",
+      "Bought-in hardware reference envelopes were visible in assembled views and hidden when isolating the exploded structural group.",
+      "No slicing, physical printing, cured fit, actual bearing fit or running trial was performed."
+    ],
+    "screenshot_method": "Genuine desktop screenshots returned by Sky get_screenshot; JPEG capture bytes hashed in the CUA runtime. SHA-256 implementation self-checked against the standard abc digest before use.",
+    "screenshots": [
+      {
+        "view": "assembled_axonometric",
+        "remote_filepath": "/tmp/15_1795600096108329920.jpg",
+        "bytes": 146464,
+        "sha256": "d5e0e23b48f35c7e2f254882b43487b8ddec9bcfbf8d18cb70839e900f05e3c6",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "side_front",
+        "remote_filepath": "/tmp/15_1795600169869486970.jpg",
+        "bytes": 152381,
+        "sha256": "178be9d2562a97bde7abfab800452ee9ccca1c26dc381d1b64de6f4e11226cd4",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "side_rear",
+        "remote_filepath": "/tmp/15_1795600225800994675.jpg",
+        "bytes": 152126,
+        "sha256": "a7709528436364094e75dbcfccd942dae94571179ba5777f732fa676df81ae3f",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "end_right",
+        "remote_filepath": "/tmp/15_1795600245689946735.jpg",
+        "bytes": 116234,
+        "sha256": "3a89dc9878cb5d2afac4c99306fb51093fe810d2d31458d2f0083cc749fb7d1a",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "end_left",
+        "remote_filepath": "/tmp/15_1795600259512477426.jpg",
+        "bytes": 115938,
+        "sha256": "ce91d2aa5279a9eed82536858c41deb2f599d7202b8cbba2063468efdf85dd0a",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "roof",
+        "remote_filepath": "/tmp/15_1795600277427880059.jpg",
+        "bytes": 114421,
+        "sha256": "68d72bd8d84ccb1f27b693335a1814e81d0ea562751b43c657acfa0039c6d4a4",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "underframe",
+        "remote_filepath": "/tmp/15_1795600282191652677.jpg",
+        "bytes": 128188,
+        "sha256": "1f11d422d44ba03f49d75071239009e954bbe419b8337b3e3953682bd9b6abbe",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "door_detail",
+        "remote_filepath": "/tmp/15_1795600294529669708.jpg",
+        "bytes": 207966,
+        "sha256": "6eda332a1b52301439249cedfadc1da6890ffc7332d02e6d4c954b20817be58e",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "exploded_isolated",
+        "remote_filepath": "/tmp/15_1795600382751647588.jpg",
+        "bytes": 148976,
+        "sha256": "0474394c347d4f597743c00dffdc41022b6967b387444520bc6ab316acca6078",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "assembled_restored",
+        "remote_filepath": "/tmp/15_1795600436846598680.jpg",
+        "bytes": 147066,
+        "sha256": "329bee33947fe7ea325bae237d38380fe421b31bf00d689ba5de1f14a50029a3",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "close_without_save_prompt",
+        "remote_filepath": "/tmp/15_1795600441818514272.jpg",
+        "bytes": 147772,
+        "sha256": "54a18a40c328461adf0a296374492cca66887110350c6104753937ed618e5ac5",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      },
+      {
+        "view": "document_closed",
+        "remote_filepath": "/tmp/15_1795600460831848871.jpg",
+        "bytes": 122061,
+        "sha256": "9a2c3a59c430a2eefa6f72306b177be2b4afdbb78147f78e4c117a627e1adde9",
+        "availability": "SESSION ONLY; remote CUA /tmp path is not mounted in the command environment; no local pack file"
+      }
+    ],
+    "screenshot_transfer": {
+      "status": "NOT AVAILABLE IN PACK",
+      "reason": "The CUA screenshot /tmp paths do not exist in the command container. One bounded native file-manager copy attempt failed because input remained routed to a FreeCAD X11 window whose AT-SPI provider was unavailable. No document reopening or repeated transfer attempts were made.",
+      "session_evidence": "Screenshots were emitted and visually inspected in the conversation; remote paths and byte hashes are retained above.",
+      "warning": "Delivered CPU PNGs remain labelled as CPU renders; they are not claimed as GUI captures."
+    },
+    "offscreen_scope": "This successful native desktop check is separate from the earlier offscreen configuration pass, which could not create its OpenGL context. view_configuration.json retains that narrower result."
+  },
+  "scope_of_mesh_diagnosis": "Candidate enumeration uses FreeCAD; each reported candidate is classified using exact arithmetic. This is not a separate exhaustive broad-phase mesh search.",
+  "performance_note": "Dense native fixing fields make body-affecting edits relatively slow. The 0.03 mm lower-runner correction recomputed in about 197 seconds in this environment."
+}

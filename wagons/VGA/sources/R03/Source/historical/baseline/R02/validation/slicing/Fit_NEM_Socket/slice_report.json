@@ -1,0 +1,329 @@
+{
+  "status": "SLICED_WITH_LIMITATIONS",
+  "input": {
+    "file": "/workspace/scratch/03fd4456826d/VGA_R02/exports/print/Fit_NEM_Socket.stl",
+    "sha256": "d74f2486f8d4ff16c818f39070e65393ad01d0be74e7c497094b86b4d1a84b69",
+    "facets": 84,
+    "bytes": 4284,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        7.94999885559082,
+        4.800000190734863,
+        3.3500003814697266
+      ]
+    ],
+    "extents_mm": [
+      7.94999885559082,
+      4.800000190734863,
+      3.3500003814697266
+    ]
+  },
+  "slicer": "PrusaSlicer-2.9.2+UNKNOWN based on Slic3r (with GUI support)",
+  "profile_sha256": "84f1b34a067b35cac0643fd0469c6ee78f497167b71807f5f90c30898ee4036e",
+  "print_frame": "Input is already in its intended print orientation; centred in XY and minimum Z moved onto the plate.",
+  "expected_stl_to_slicer_translation_mm": [
+    124.02500057220459,
+    125.59999990463257,
+    -0.0
+  ],
+  "requested_scale": 1.0,
+  "requested_rotation_degrees": [
+    0,
+    0,
+    0
+  ],
+  "settings": {
+    "nozzle_mm": 0.2,
+    "layer_mm": 0.08,
+    "support_mode": "all",
+    "brim_mm": 5.0,
+    "threads": 2,
+    "minimum_bead_width": "70%",
+    "minimum_feature_size": "25%",
+    "slice_closing_radius_mm": 0.005,
+    "gcode_resolution_mm": 0.001
+  },
+  "model_bounds_plus_brim_fit_256mm_build_volume": true,
+  "scope": "Actual generic PrusaSlicer diagnostic of this exact VGA R02 print export. Not Bambu Studio validation, printer-ready G-code or a physical print test.",
+  "limits": [
+    "Automatic support placement and removal are not physically qualified.",
+    "Absence of slicer warnings does not prove every overhang or thin detail will print.",
+    "Review local supports around apertures, tabs, grilles and the buffer head.",
+    "The 0.2 mm nozzle basis is the detailed-print basis; a 0.4 mm nozzle requires a separate profile and review."
+  ],
+  "info_run": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/03fd4456826d/tools/prusa/prusa_cli.py",
+      "--threads",
+      "2",
+      "--info",
+      "/workspace/scratch/03fd4456826d/VGA_R02/exports/print/Fit_NEM_Socket.stl"
+    ],
+    "returncode": 0,
+    "seconds": 0.26471140000012383,
+    "log": "model_info.log"
+  },
+  "slice_run": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/03fd4456826d/tools/prusa/prusa_cli.py",
+      "--load",
+      "/workspace/scratch/03fd4456826d/VGA_R02/validation/slicing/Fit_NEM_Socket/diagnostic_profile.ini",
+      "--threads",
+      "2",
+      "--loglevel",
+      "3",
+      "--center",
+      "128,128",
+      "--ensure-on-bed",
+      "--export-gcode",
+      "--output",
+      "/workspace/scratch/03fd4456826d/VGA_R02/validation/slicing/Fit_NEM_Socket/diagnostic.gcode",
+      "/workspace/scratch/03fd4456826d/VGA_R02/exports/print/Fit_NEM_Socket.stl"
+    ],
+    "returncode": 0,
+    "seconds": 0.4656858910002484,
+    "log": "slicing.log"
+  },
+  "diagnostic_messages": [
+    {
+      "log": "slicing.log",
+      "line": 20,
+      "text": "89 => Calculating overhanging perimeters"
+    }
+  ],
+  "actionable_slicer_messages": [],
+  "slicer_model_information": {
+    "size_x": "7.949999",
+    "size_y": "4.800000",
+    "size_z": "3.350000",
+    "min_x": "0.000000",
+    "min_y": "0.000000",
+    "min_z": "0.000000",
+    "max_x": "7.949999",
+    "max_y": "4.800000",
+    "max_z": "3.350000",
+    "number_of_facets": "84",
+    "manifold": "yes",
+    "number_of_parts": "1",
+    "volume": "85.416008"
+  },
+  "gcode": {
+    "sha256": "09433cc075a9fc7b11c800d0eadbb0c92d11ef8a4043e688883f38da553f081f",
+    "bytes": 163998,
+    "line_count": 6423,
+    "layer_markers": 42,
+    "layers_with_extrusion": 42,
+    "model_layers_with_extrusion": 42,
+    "support_layers_with_extrusion": 0,
+    "empty_marked_layers": [],
+    "empty_model_layers_between_first_and_last": [],
+    "model_layer_gap_basis": "Missing levels on the configured 0.08 mm model Z grid, ignoring interleaved support-only layer-change markers.",
+    "support_only_change_markers_between_model_layers": [],
+    "model_z_heights_mm": [
+      0.08,
+      0.16,
+      0.24,
+      0.32,
+      0.4,
+      0.48,
+      0.56,
+      0.64,
+      0.72,
+      0.8,
+      0.88,
+      0.96,
+      1.04,
+      1.12,
+      1.2,
+      1.28,
+      1.36,
+      1.44,
+      1.52,
+      1.6,
+      1.68,
+      1.76,
+      1.84,
+      1.92,
+      2.0,
+      2.08,
+      2.16,
+      2.24,
+      2.32,
+      2.4,
+      2.48,
+      2.56,
+      2.64,
+      2.72,
+      2.8,
+      2.88,
+      2.96,
+      3.04,
+      3.12,
+      3.2,
+      3.28,
+      3.36
+    ],
+    "first_model_layer_number": 1,
+    "last_model_layer_number": 42,
+    "first_model_change_marker_number": 1,
+    "last_model_change_marker_number": 42,
+    "extrusion_segments_by_role": {
+      "Skirt/Brim": 1297,
+      "Perimeter": 850,
+      "External perimeter": 479,
+      "Solid infill": 1234,
+      "Top solid infill": 131,
+      "Overhang perimeter": 11,
+      "Bridge infill": 53
+    },
+    "path_length_mm_by_role": {
+      "Skirt/Brim": 977.9005756762322,
+      "Perimeter": 1618.008052092406,
+      "External perimeter": 1280.2322052179113,
+      "Solid infill": 2082.965104906574,
+      "Top solid infill": 220.39631596630508,
+      "Overhang perimeter": 20.199999999999932,
+      "Bridge infill": 99.02600000000015
+    },
+    "all_extrusion_path_bounds_printer_mm": [
+      [
+        119.312,
+        120.836,
+        0.08
+      ],
+      [
+        136.737,
+        135.166,
+        3.36
+      ]
+    ],
+    "model_extrusion_path_bounds_printer_mm": [
+      [
+        124.135,
+        125.71,
+        0.08
+      ],
+      [
+        131.865,
+        130.29,
+        3.36
+      ]
+    ],
+    "all_extrusion_paths_within_256mm_bed_and_height": true,
+    "statistics_comments": [
+      "; filament used [mm] = 43.07",
+      "; filament used [cm3] = 0.10",
+      "; total filament used [g] = 0.00",
+      "; total filament used for wipe tower [g] = 0.00",
+      "; estimated printing time (normal mode) = 6m 24s",
+      "; estimated printing time (silent mode) = 6m 28s"
+    ],
+    "warning_comments": [],
+    "settings_confirmed": {
+      "nozzle_diameter": "0.2",
+      "layer_height": "0.08",
+      "first_layer_height": "0.08",
+      "brim_width": "5",
+      "support_material": "1",
+      "support_material_buildplate_only": "0",
+      "support_material_threshold": "45",
+      "max_print_height": "256",
+      "bed_shape": "0x0,256x0,256x256,0x256",
+      "min_bead_width": "70%",
+      "min_feature_size": "25%",
+      "slice_closing_radius": "0.005",
+      "gcode_resolution": "0.001",
+      "resolution": "0",
+      "extrusion_width": "0.22",
+      "temperature": "205",
+      "bed_temperature": "60"
+    },
+    "first_layer_segment_cache": "first_layer_paths.npz"
+  },
+  "input_unchanged": true,
+  "profile_application_check": {
+    "requested": {
+      "nozzle_diameter": "0.2",
+      "layer_height": "0.08",
+      "first_layer_height": "0.08",
+      "brim_width": "5",
+      "support_material": "1",
+      "support_material_buildplate_only": "0",
+      "support_material_threshold": "45",
+      "max_print_height": "256",
+      "bed_shape": "0x0,256x0,256x256,0x256",
+      "min_bead_width": "70%",
+      "min_feature_size": "25%",
+      "slice_closing_radius": "0.005",
+      "gcode_resolution": "0.001",
+      "resolution": "0",
+      "extrusion_width": "0.22",
+      "temperature": "205",
+      "bed_temperature": "60"
+    },
+    "observed": {
+      "nozzle_diameter": "0.2",
+      "layer_height": "0.08",
+      "first_layer_height": "0.08",
+      "brim_width": "5",
+      "support_material": "1",
+      "support_material_buildplate_only": "0",
+      "support_material_threshold": "45",
+      "max_print_height": "256",
+      "bed_shape": "0x0,256x0,256x256,0x256",
+      "min_bead_width": "70%",
+      "min_feature_size": "25%",
+      "slice_closing_radius": "0.005",
+      "gcode_resolution": "0.001",
+      "resolution": "0",
+      "extrusion_width": "0.22",
+      "temperature": "205",
+      "bed_temperature": "60"
+    },
+    "pass": true
+  },
+  "placement_observation": {
+    "source_minimum_z_mm": 0.0,
+    "expected_translation_z_mm": -0.0,
+    "observed_first_model_extrusion_z_mm": 0.08,
+    "observed_last_model_extrusion_z_mm": 3.36,
+    "source_model_height_mm": 3.3500003814697266,
+    "first_layer_at_requested_0p08_mm": true,
+    "observed_last_model_layer_within_two_layers_of_source_height": true,
+    "note": "Observed extrusion heights test the slicer placement; sub-nozzle source details may not produce extrusion."
+  },
+  "bounded_slice_checks_passed": true,
+  "layer_preview": {
+    "status": "RENDERED_FROM_ACTUAL_GCODE",
+    "image": "layer_previews.png",
+    "source_gcode_sha256": "09433cc075a9fc7b11c800d0eadbb0c92d11ef8a4043e688883f38da553f081f",
+    "input_sha256": "d74f2486f8d4ff16c818f39070e65393ad01d0be74e7c497094b86b4d1a84b69",
+    "selected_z_mm": [
+      0.08,
+      0.72,
+      1.36,
+      1.68,
+      2.08,
+      2.72,
+      3.36
+    ],
+    "extrusion_moves_by_z": {
+      "0.08": 1377,
+      "0.72": 97,
+      "1.36": 56,
+      "1.68": 51,
+      "2.08": 51,
+      "2.72": 85,
+      "3.36": 80
+    },
+    "coordinate_note": "Slicer XY centring translation removed for display only; same print orientation and physical millimetres.",
+    "limits": "Representative layers and toolpath centrelines only. These images need visual review and do not establish contour-by-contour retention or support removability."
+  }
+}

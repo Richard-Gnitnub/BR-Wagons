@@ -1,0 +1,95 @@
+BR OBA R01 - OBA FAMILY INTERFACE SPECIFICATION
+Revision: OBA_UF_R01. Units: model millimetres. Scale: 1:76.2.
+
+AUTHORITY AND DATUMS
+The native FCStd and current parameter inventory define these interfaces.
+X is longitudinal, Y transverse, Z above rail. Origin is the vehicle centre
+at rail top. End A is negative X; Side L is negative Y. Principal values:
+FrameLength 137.139; Wheelbase 82.940;
+DeckHeight 16.903; BufferHeight 13.780.
+The chosen 12 mm wheel is a hardware adjustment. Do not lower the published
+body or buffer datums merely because the prototype wheel scales to 12.493 mm.
+
+MODULE BOUNDARIES
+Primary_Chassis carries structural loads and remains rigid without body or load.
+Solebars and headstocks are independent visible definitions. Cosmetic springs
+and axleboxes are separate from removable functional bearing carriers. Brake
+equipment has independent positions; body and conversion equipment must not
+silently determine the running bearing geometry.
+
+BEARING/CARRIER INTERFACE
+Axle stations X=+/-Wheelbase/2; model axle height=WheelDiameter/2.
+Four carrier fixing axes use X=axle station+CarrierFixOffsetX (currently
+3.300) and Y=+/-CarrierFixY (12.800).
+Bearing mouths are separated by 22.400 TOTAL.
+WPY54 nominal cup body 2.00 x 2.25; flange 3.15 x 0.25 mm. Current body allowance
+is 0.050 DIAMETRAL; flange allowance
+0.100 DIAMETRAL; depth relief
+0.050 TOTAL. Actual cup cones and axle tips
+must establish final span and end float. Service access is part of this interface.
+
+BODY/DECK INTERFACE
+Deck fasteners X=+/-29.000, Y=+/-8.000.
+General joint allowance 0.150 PER SIDE; post fit
+0.150 PER SIDE. End tongues are 3.000 wide,
+1.500 deep and 2.800 high, with transverse
+centres at Y=+/-8.000. These are assembly choices,
+not claims of prototype steel sections. A derivative may retain the frame
+while replacing body interfaces, but must document that revision and recheck
+full floor/carrier removal envelopes rather than seated fit alone.
+
+InsideLength follows FrameLength minus 0.787402 mm, preserving the published
+60 mm prototype difference. Baseline inner end faces are 136.351706 mm apart.
+EndPosition equals InsideLength/2 + EndThickness. The 0.75 mm resin panels
+therefore put their outer faces 0.356299 mm beyond each headstock, with external
+framing a further 0.65 mm outboard. This is a manufacturing allowance chosen
+to preserve the internal length and published height. FloorLength is
+InsideLength minus two JointClearances: 136.051706 mm at baseline.
+The locating tongues are concealed below the deck. Small inner end root
+blocks remain visible at deck level; they are model-strengthening allowances,
+not evidence of prototype brackets in the selected 1988 condition.
+
+Six separate turnover timbers use open-top U-shaped pivot-pin seats: nominal
+0.68 mm slot width and 0.85 mm axial extent. They lift vertically for removal.
+BolsterLift is a removal-study offset, not an accepted deployed position.
+The precise prototype stations, recesses and pivots remain inferred.
+
+The lifting-loop cap uses a 2.05 x 1.05 mm manufacturing envelope, retaining
+0.30 mm edge material around the 0.45 mm wire holes. Fine visible section
+gauges remain photographic/manufacturing estimates; this is not a surveyed
+prototype cap. Confirm the actual metal wire and cured-hole fit on coupons.
+These enlarged caps obstruct deck withdrawal while the inner posts remain
+fitted. The required service sequence removes all six inner posts with their
+wire hoops before removing the deck. Do not permanently glue the inner posts.
+
+COUPLINGS AND BUFFERS
+Buffer centres 22.493 apart, height
+13.780 above rail; nominal head diameter
+5.997. Self-contained prototype buffer type.
+NEM aperture roof 8.5 mm above rail; aperture 3.2 x 1.75, length 7.1 mm.
+Pivot setback 10.0 mm from headstock; pocket front setback 0.7 mm. Pivot gap
+0.15 TOTAL. Pocket plus chosen head requires its own curve/height/service test.
+Do not confuse aperture roof, aperture centre and coupling knuckle centre.
+
+PRESENTATION AND EXPORT
+Authoritative definitions feed assembled/exploded/static configuration links.
+Explosion offsets are presentation only. Export source definitions, not
+duplicate assembled/exploded instances. Bought references are not resin parts.
+Geometry-only 3MF is not a slicer job. Keep the manifest and part IDs stable.
+RaisedStanchions uses shared definitions with an additional static extension.
+StaticLoading substitutes one tongue-free L2 door in a 95-degree pose. It
+requires a support jig. Neither arrangement proves a working mechanism.
+
+FUTURE PROJECTS, NOT BUILT OR ACCEPTED IN R01
+OBA-derived ZDA Bass; ZCA Sea Urchin; OTA-F timber carrier; Plasmor OBA;
+Plasmor PNA; RRA runner; ZEA Bream; BNFL PFA; OEA hooded wagon;
+ZRA departmental hooded wagon. Each needs an individual/date selection,
+conversion drawings, body and equipment changes, interface compatibility
+review and its own release verification. Existing Bass R02 is OCA-derived
+DC112006; it is not an OBA-derived Bass geometry authority.
+
+KNOWN LIMITS
+Body/floor width and fine section dimensions remain inferred. The exact six
+turnover-bolster stations, pivots and recess geometry are not verified by a
+works GA. Opposite-side 1988 markings and hidden equipment routes remain open.
+This is a reusable production-OBA foundation, not acceptance of future variants.

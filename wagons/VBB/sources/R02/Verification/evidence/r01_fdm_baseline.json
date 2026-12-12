@@ -1,0 +1,428 @@
+{
+  "purpose": "Recorded R01 FDM baseline permits repeating the scoped comparison when the preserved sibling R01 package is unavailable. These are recorded validated measurements, not a new R01 inspection.",
+  "r01_native_sha256": "a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6",
+  "r01_validation_sha256": "ec42c14482d55bd318426ae29d682a29e3845767ad179e01b09efd2f4c0ce218",
+  "r01_validation_bound_native_sha256": "a75c3d386d543324e328e36d7dc0d68a9aec608de7542023eca12c5959504bf6",
+  "r01_build_manifest_sha256": "88dcd9f2476c35c11a90bc126c7cbef341771fa706b448f6735cd20356b4836b",
+  "r01_slice_summary_sha256": "1eef13e4129ad72bb6cdadbfd50ba4f8220bcf525e026fc1a61e26558108fc50",
+  "meshing": {
+    "linear_mm": 0.005,
+    "angular_degrees": 2,
+    "relative": false
+  },
+  "native_parts": {
+    "Structural_Floor": {
+      "name": "FloorAndPipeSeats",
+      "label": "Structural_Floor | flat floor, bearing fixings and bought-wire seats",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6661.358355851951,
+      "bbox": [
+        -65.801312335958,
+        -16.950000000000003,
+        12.6692913385827,
+        65.801312335958,
+        16.950000000000003,
+        15.6692913385827
+      ]
+    },
+    "Bearing_Block_AL": {
+      "name": "BearingBlockAL",
+      "label": "Bearing_Block_AL | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804118,
+      "bbox": [
+        -43.702624671916006,
+        -14.4,
+        4.05,
+        -36.752624671916,
+        -10.999999999999998,
+        14.169291338582706
+      ]
+    },
+    "Bearing_Block_AR": {
+      "name": "BearingBlockAR",
+      "label": "Bearing_Block_AR | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804107,
+      "bbox": [
+        -43.702624671916006,
+        10.999999999999998,
+        4.05,
+        -36.752624671916,
+        14.4,
+        14.169291338582706
+      ]
+    },
+    "Bearing_Block_BL": {
+      "name": "BearingBlockBL",
+      "label": "Bearing_Block_BL | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804118,
+      "bbox": [
+        39.302624671916,
+        -14.4,
+        4.05,
+        46.252624671916,
+        -10.999999999999998,
+        14.169291338582708
+      ]
+    },
+    "Bearing_Block_BR": {
+      "name": "BearingBlockBR",
+      "label": "Bearing_Block_BR | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804107,
+      "bbox": [
+        39.302624671916,
+        10.999999999999998,
+        4.05,
+        46.252624671916,
+        14.4,
+        14.169291338582708
+      ]
+    },
+    "Bearing_Fit_Coupon": {
+      "name": "BearingTrialCoupon",
+      "label": "Bearing_Fit_Coupon | three trial bearing seats; NOT an assembly part",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 709.5317065821351,
+      "bbox": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ]
+    }
+  },
+  "manifest_parts": {
+    "Structural_Floor": {
+      "id": "Structural_Floor",
+      "process": "fdm",
+      "description": "flat floor, bearing fixings and bought-wire seats",
+      "explode": [
+        0,
+        0,
+        -17
+      ],
+      "object_name": "FloorAndPipeSeats",
+      "volume_mm3": 6661.358355851951,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        -65.801312335958,
+        -16.950000000000003,
+        12.669291338582676,
+        65.801312335958,
+        16.950000000000003,
+        15.669291338582676
+      ],
+      "triangles": 36780,
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        180
+      ],
+      "print_translation": [
+        -0.0,
+        -0.0,
+        15.669291338582678
+      ],
+      "stl": "exports/fdm/Structural_Floor.stl",
+      "assembly_stl": "evidence/render_meshes/Structural_Floor_assembly.stl"
+    },
+    "Bearing_Block_AL": {
+      "id": "Bearing_Block_AL",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        -4,
+        -18,
+        -7
+      ],
+      "object_name": "BearingBlockAL",
+      "volume_mm3": 154.3213491480409,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        -43.70262467191601,
+        -14.4,
+        4.05,
+        -36.75262467191601,
+        -11.0,
+        14.169291338582678
+      ],
+      "triangles": 5304,
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        90
+      ],
+      "print_translation": [
+        40.22762467191601,
+        9.10964566929134,
+        14.4
+      ],
+      "stl": "exports/fdm/Bearing_Block_AL.stl",
+      "assembly_stl": "evidence/render_meshes/Bearing_Block_AL_assembly.stl"
+    },
+    "Bearing_Block_AR": {
+      "id": "Bearing_Block_AR",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        -4,
+        18,
+        -7
+      ],
+      "object_name": "BearingBlockAR",
+      "volume_mm3": 154.32134914804078,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        -43.70262467191601,
+        11.0,
+        4.05,
+        -36.75262467191601,
+        14.4,
+        14.169291338582678
+      ],
+      "triangles": 5304,
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        -90
+      ],
+      "print_translation": [
+        40.22762467191601,
+        -9.10964566929134,
+        14.4
+      ],
+      "stl": "exports/fdm/Bearing_Block_AR.stl",
+      "assembly_stl": "evidence/render_meshes/Bearing_Block_AR_assembly.stl"
+    },
+    "Bearing_Block_BL": {
+      "id": "Bearing_Block_BL",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        4,
+        -18,
+        -7
+      ],
+      "object_name": "BearingBlockBL",
+      "volume_mm3": 154.3213491480409,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        39.30262467191601,
+        -14.4,
+        4.05,
+        46.25262467191601,
+        -11.0,
+        14.16929133858268
+      ],
+      "triangles": 5304,
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        90
+      ],
+      "print_translation": [
+        -42.77762467191601,
+        9.109645669291341,
+        14.4
+      ],
+      "stl": "exports/fdm/Bearing_Block_BL.stl",
+      "assembly_stl": "evidence/render_meshes/Bearing_Block_BL_assembly.stl"
+    },
+    "Bearing_Block_BR": {
+      "id": "Bearing_Block_BR",
+      "process": "fdm",
+      "description": "removable hidden bought-bearing block",
+      "explode": [
+        4,
+        18,
+        -7
+      ],
+      "object_name": "BearingBlockBR",
+      "volume_mm3": 154.32134914804078,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        39.30262467191601,
+        11.0,
+        4.05,
+        46.25262467191601,
+        14.4,
+        14.16929133858268
+      ],
+      "triangles": 5304,
+      "print_rotation_axis_angle": [
+        1,
+        0,
+        0,
+        -90
+      ],
+      "print_translation": [
+        -42.77762467191601,
+        -9.109645669291341,
+        14.4
+      ],
+      "stl": "exports/fdm/Bearing_Block_BR.stl",
+      "assembly_stl": "evidence/render_meshes/Bearing_Block_BR_assembly.stl"
+    },
+    "Bearing_Fit_Coupon": {
+      "id": "Bearing_Fit_Coupon",
+      "process": "fdm",
+      "description": "three trial bearing seats; NOT an assembly part",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "coupon": true,
+      "object_name": "BearingTrialCoupon",
+      "volume_mm3": 709.531706582135,
+      "solids": 1,
+      "valid": true,
+      "bbox": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ],
+      "triangles": 8660,
+      "print_rotation_axis_angle": null,
+      "print_translation": [
+        -0.0,
+        -44.0,
+        -0.0
+      ],
+      "stl": "exports/fdm/Bearing_Fit_Coupon.stl",
+      "assembly_stl": "evidence/render_meshes/Bearing_Fit_Coupon_assembly.stl"
+    }
+  },
+  "slice_parts": {
+    "Structural_Floor": {
+      "name": "Structural_Floor",
+      "status": "PASS",
+      "input_sha256": "df2c0041e70346a925b3762199bd59a9b410788e189027126e1f8ba2d98743a0",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 25,
+      "brim_mm": 0.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Structural_Floor_slice.json",
+      "layer_preview": "Structural_Floor_layers.png"
+    },
+    "Bearing_Block_AL": {
+      "name": "Bearing_Block_AL",
+      "status": "PASS",
+      "input_sha256": "88b7c0b1fd1c203f9b947a0ea768ffcb7161b3db3131768790933f974865b511",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_AL_slice.json",
+      "layer_preview": "Bearing_Block_AL_layers.png"
+    },
+    "Bearing_Block_AR": {
+      "name": "Bearing_Block_AR",
+      "status": "PASS",
+      "input_sha256": "215a38e4c3cafdf1eb3aaf0e236f52bdaa03de02acdfed16764dd2677ce34619",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_AR_slice.json",
+      "layer_preview": "Bearing_Block_AR_layers.png"
+    },
+    "Bearing_Block_BL": {
+      "name": "Bearing_Block_BL",
+      "status": "PASS",
+      "input_sha256": "6394e2c6e0bae60a3a27d21e080463c848f1554eacb4e4a7c008ed088b4a8e00",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_BL_slice.json",
+      "layer_preview": "Bearing_Block_BL_layers.png"
+    },
+    "Bearing_Block_BR": {
+      "name": "Bearing_Block_BR",
+      "status": "PASS",
+      "input_sha256": "3477ac404504dce6309814fb7fa5eee27c567ded9e4190e8be92fc81dd8e5a31",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 28,
+      "brim_mm": 3.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Block_BR_slice.json",
+      "layer_preview": "Bearing_Block_BR_layers.png"
+    },
+    "Bearing_Fit_Coupon": {
+      "name": "Bearing_Fit_Coupon",
+      "status": "PASS",
+      "input_sha256": "80c155de9fd2fd8be956d6ae76511fa4c9b25eb976cee4bcb9a429eb6820722e",
+      "input_matches_report": true,
+      "profile_matches_report": true,
+      "layers": 33,
+      "brim_mm": 0.0,
+      "warnings": [],
+      "empty_layers": [],
+      "report": "Bearing_Fit_Coupon_slice.json",
+      "layer_preview": "Bearing_Fit_Coupon_layers.png"
+    }
+  },
+  "slicer": "PrusaSlicer 2.9.2",
+  "source_settings": {
+    "printer_envelope_mm": [
+      256,
+      256,
+      256
+    ],
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.12,
+    "material": "Generic PLA; not a calibrated Bambu material preset",
+    "temperature_c": 210,
+    "bed_c": 60,
+    "perimeters": 4,
+    "supports": false,
+    "xy_compensation_mm": 0,
+    "elephant_foot_compensation_mm": 0
+  },
+  "not_run": [
+    "Bambu Studio machine-qualified slicing",
+    "Resin slicing/supports/drainage/layer review in PreForm",
+    "Physical print, dimensional calibration, tapped screw fit, bearing fit, axle endplay and track running"
+  ],
+  "warning_resolution": "The initial four bearing-block runs without a brim warned Low bed adhesion. A 3 mm brim removed those warnings; original warning logs are retained. Floor and coupon needed no brim in this diagnostic."
+}

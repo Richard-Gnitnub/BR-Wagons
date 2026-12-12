@@ -1,0 +1,67 @@
+{
+  "model_sha256": "61ee508e918d963ba4feb0bdf1551ab6369c497c5fa22427dbd491fd37586568",
+  "digital_checks_pass": true,
+  "native_single_solid_definitions": 17,
+  "assembled_occurrences": 25,
+  "exploded_occurrences": 25,
+  "save_close_reopen_pass": true,
+  "native_parameter_tests": [
+    {
+      "alias": "Wheelbase",
+      "original_mm": 65.6167979,
+      "edited_mm": 66.6167979,
+      "pass": true
+    },
+    {
+      "alias": "TankDiameter",
+      "original_mm": 35.43307087,
+      "edited_mm": 35.633070870000005,
+      "pass": true
+    },
+    {
+      "alias": "TankWall",
+      "original_mm": 1.0,
+      "edited_mm": 1.2,
+      "pass": true
+    },
+    {
+      "alias": "BearingBore",
+      "original_mm": 2.0,
+      "edited_mm": 2.1,
+      "pass": true
+    },
+    {
+      "alias": "JointClearance",
+      "original_mm": 0.15,
+      "edited_mm": 0.2,
+      "pass": true
+    },
+    {
+      "alias": "ExplodeGap",
+      "original_mm": 20.0,
+      "edited_mm": 25.0,
+      "pass": true
+    }
+  ],
+  "stl_definitions": 17,
+  "stl_total_triangles": 341912,
+  "stl_topology_defects": 0,
+  "maximum_stl_volume_error_percent": 0.08262857031149387,
+  "step_component_files": 17,
+  "step_assembly_solids": 25,
+  "step_pass": true,
+  "accepted_static_contacts": 1,
+  "unaccepted_functional_collisions": 0,
+  "standalone_coupon": "Included as a physical definition and STL/STEP, intentionally absent from assembled/exploded views.",
+  "not_performed": [
+    "Resin/FDM slicing and support validation",
+    "Physical print or fit testing",
+    "Validation against a specifically identified resin printer/material calibration",
+    "All combinations of parameter changes"
+  ],
+  "notes": [
+    "STEP comparison uses the sum of imported solid volumes. Raw OCCT compound integration discrepancy is retained in the detailed report.",
+    "The ellipsoidal end-cap STEP exceeds the strict numerical volume allowance by a small amount but both native-minus-STEP and STEP-minus-native Boolean differences are empty; geometric equivalence passed.",
+    "Raw contact measurements remain unchanged. The sole residual 0.00619 mm static ramp contact was explicitly accepted under a 0.01 mm threshold."
+  ]
+}

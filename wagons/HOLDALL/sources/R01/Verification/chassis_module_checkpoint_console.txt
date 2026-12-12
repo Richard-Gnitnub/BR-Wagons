@@ -1,0 +1,114 @@
+{
+  "source_module_sha256": "43dffacf24d96e9f33047663844e67a4df209e9a019e25579499f2c76e2584c3",
+  "scope": "Standalone chassis subsystem; not the integrated Holdall assembly, export or physical verification. Analytic optimalBoundingBox(False,False) is used for dimensional restoration.",
+  "resolved_findings": [
+    {
+      "finding": "Native torus Boolean reported volume differs by0.0000886171mm3 after restore",
+      "diagnosis": "Native two-way BRep subtraction volume is0.0mm3, analytic dimensions within0.000000166mm; volume integration changed with recomputed topology.",
+      "resolution": "Report analytic dimensional bounds and native two-way BRep difference separately; do not loosen dimensional tolerance or repair geometry."
+    },
+    {
+      "finding": "Ordinary BoundBox changed by0.0001769127mm on one convex buffer after recompute",
+      "diagnosis": "Two-way native BRep difference was0.0mm3; analytic optimal bounds changed only1.42e-13mm. This was a cached/tessellated bound artefact, not a native surface change.",
+      "resolution": "Use analytic optimalBoundingBox with triangulation disabled for dimensional comparisons."
+    },
+    {
+      "finding": "Initial nominal air wire intersected right splice by2.3096304mm3",
+      "resolution": "Added explicit0.75mm open guide channel to right splice; no wire/part intersections remain."
+    }
+  ],
+  "retention_washer_checks": [
+    {
+      "end": "A",
+      "washer_top_z_mm": 10.85,
+      "washer_bottom_z_mm": 10.549999999999999,
+      "bogie_underside_z_mm": 11.0,
+      "total_axial_gap_mm": 0.15000000000000036,
+      "washer_floor_overlap_mm3": 0.0,
+      "shoulder_contact_distance_mm": 0.0,
+      "status": "PASS"
+    },
+    {
+      "end": "B",
+      "washer_top_z_mm": 10.85,
+      "washer_bottom_z_mm": 10.549999999999999,
+      "bogie_underside_z_mm": 11.0,
+      "total_axial_gap_mm": 0.15000000000000036,
+      "washer_floor_overlap_mm3": 0.0,
+      "shoulder_contact_distance_mm": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "physical_pairs": 120,
+  "positive_clashes": [],
+  "air_wire_clashes": [],
+  "parameter_edits": [
+    {
+      "parameter": "FrameLength",
+      "trial_mm": 258.1679790026247,
+      "measured_mm": 255.36797900262468,
+      "expected_mm": 255.36797900262468,
+      "changed_definitions": 13,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "BogieCentres",
+      "trial_mm": 196.48818897637796,
+      "measured_mm": 196.48818897637796,
+      "expected_mm": 196.48818897637796,
+      "changed_definitions": 8,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "JointClearance",
+      "trial_mm": 0.2,
+      "measured_mm": 3.6,
+      "expected_mm": 3.6,
+      "changed_definitions": 10,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "parameter": "PivotAxialPlay",
+      "trial_mm": 0.25,
+      "measured_mm": 10.75,
+      "expected_mm": 10.75,
+      "changed_definitions": 5,
+      "invalid": [],
+      "same_document_restoration": {
+        "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+        "maximum_reported_volume_delta_mm3": 4.637556116904307e-09,
+        "volume_integration_checks": [],
+        "status": "PASS"
+      },
+      "status": "PASS"
+    }
+  ],
+  "restore_save_close_reopen": {
+    "maximum_analytic_bound_delta_mm": 1.5631940186722204e-13,
+    "maximum_reported_volume_delta_mm3": 4.637570327759022e-09,
+    "volume_integration_checks": [],
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

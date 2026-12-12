@@ -1,0 +1,5959 @@
+{
+  "model": "Bass_ZDA_R02",
+  "scope": "Appearance and descriptive-metadata continuity bridge against the final corrected geometry; no long parameter edit trial repeated.",
+  "original_native_validation": {
+    "path": "/workspace/scratch/10e6b04ea8c9/output/Bass_ZDA_R02/native_floor_correction.json",
+    "sha256": "3a0302cb76f6fe52d5ac832695f972d6e8782384eb2c6b4faefd2f88634f1a1e",
+    "status": "PASS",
+    "verified_master_sha256": "02a18ec58d33a0bcd6e5ec56823d63f08db0ef89e1d3a637397703d80ad76ab1"
+  },
+  "pre_appearance_master": {
+    "path": "/workspace/scratch/10e6b04ea8c9/output/Bass_ZDA_R02/source/Bass_ZDA_R02_Before_Presentation.FCStd",
+    "sha256": "02a18ec58d33a0bcd6e5ec56823d63f08db0ef89e1d3a637397703d80ad76ab1",
+    "working_copy": "/workspace/scratch/10e6b04ea8c9/work/Bass_R02_preappearance_check.FCStd"
+  },
+  "post_appearance_master": {
+    "path": "/workspace/scratch/10e6b04ea8c9/output/Bass_ZDA_R02/Bass_ZDA_R02.FCStd",
+    "sha256_before_read": "6e1f44ad8b94f0975f0a85601ec84bb541fd0ab99d781600c2378df9fd8a3a48",
+    "sha256_after_read": "6e1f44ad8b94f0975f0a85601ec84bb541fd0ab99d781600c2378df9fd8a3a48"
+  },
+  "restored_parameter_trial_copy": {
+    "path": "None",
+    "sha256": null,
+    "role": "Additional geometry comparison; the exact hashed pre-appearance master is the primary continuity baseline."
+  },
+  "runtime": {
+    "freecad": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "occt": "7.8.1"
+  },
+  "checks": [
+    {
+      "check": "Pre-appearance baseline matches completed independent validation",
+      "status": "PASS",
+      "expected_sha256": "02a18ec58d33a0bcd6e5ec56823d63f08db0ef89e1d3a637397703d80ad76ab1",
+      "actual_sha256": "02a18ec58d33a0bcd6e5ec56823d63f08db0ef89e1d3a637397703d80ad76ab1"
+    },
+    {
+      "check": "Parameter sheet contents and aliases unchanged",
+      "status": "PASS",
+      "cell_counts": {
+        "Parameters": 726,
+        "Bass": 126
+      },
+      "changed_cells": [],
+      "current_contents": {
+        "Parameters": {
+          "A1": {
+            "content": "'OCA T05 \u2014 all lengths in mm",
+            "alias": null
+          },
+          "B1": {
+            "content": "'VALUE",
+            "alias": null
+          },
+          "C1": {
+            "content": "'STATUS / PURPOSE",
+            "alias": null
+          },
+          "A2": {
+            "content": "'Scale",
+            "alias": null
+          },
+          "B2": {
+            "content": "76.2",
+            "alias": "Scale"
+          },
+          "C2": {
+            "content": "'OO: prototype millimetres / 76.2",
+            "alias": null
+          },
+          "A3": {
+            "content": "'PrototypeWheelbase",
+            "alias": null
+          },
+          "B3": {
+            "content": "=6320 mm",
+            "alias": "PrototypeWheelbase"
+          },
+          "C3": {
+            "content": "'BR OC001A Issue 1, Lot 4014",
+            "alias": null
+          },
+          "A4": {
+            "content": "'PrototypeFrameLength",
+            "alias": null
+          },
+          "B4": {
+            "content": "=10450 mm",
+            "alias": "PrototypeFrameLength"
+          },
+          "C4": {
+            "content": "'BR OC001A: length over headstocks",
+            "alias": null
+          },
+          "A5": {
+            "content": "'PrototypeBodyWidth",
+            "alias": null
+          },
+          "B5": {
+            "content": "=2570 mm",
+            "alias": "PrototypeBodyWidth"
+          },
+          "C5": {
+            "content": "'BR OC001A: explicit OVERALL WIDTH, maximum body envelope",
+            "alias": null
+          },
+          "A6": {
+            "content": "'PrototypeFloorHeight",
+            "alias": null
+          },
+          "B6": {
+            "content": "=1298 mm",
+            "alias": "PrototypeFloorHeight"
+          },
+          "C6": {
+            "content": "'BR OC001A p17 reread: 1298, correcting inherited 1288 transcription",
+            "alias": null
+          },
+          "A7": {
+            "content": "'PrototypeBufferHeight",
+            "alias": null
+          },
+          "B7": {
+            "content": "=1060 mm",
+            "alias": "PrototypeBufferHeight"
+          },
+          "C7": {
+            "content": "'BR OC001A: buffer centre above rail",
+            "alias": null
+          },
+          "A8": {
+            "content": "'PrototypeBufferSpacing",
+            "alias": null
+          },
+          "B8": {
+            "content": "=1714 mm",
+            "alias": "PrototypeBufferSpacing"
+          },
+          "C8": {
+            "content": "'BR OC001A: buffer centre spacing",
+            "alias": null
+          },
+          "A9": {
+            "content": "'Wheelbase",
+            "alias": null
+          },
+          "B9": {
+            "content": "=PrototypeWheelbase / Scale",
+            "alias": "Wheelbase"
+          },
+          "C9": {
+            "content": "'Nominal 83 mm family; diagram yields 82.9396 mm",
+            "alias": null
+          },
+          "A10": {
+            "content": "'FrameLength",
+            "alias": null
+          },
+          "B10": {
+            "content": "=PrototypeFrameLength / Scale",
+            "alias": "FrameLength"
+          },
+          "C10": {
+            "content": "'Frame envelope over headstocks",
+            "alias": null
+          },
+          "A11": {
+            "content": "'TestDeckWidth",
+            "alias": null
+          },
+          "B11": {
+            "content": "=PrototypeBodyWidth / Scale",
+            "alias": "TestDeckWidth"
+          },
+          "C11": {
+            "content": "'Retained alias: headstock/body maximum width; structural deck is separate",
+            "alias": null
+          },
+          "A12": {
+            "content": "'FloorTop",
+            "alias": null
+          },
+          "B12": {
+            "content": "=PrototypeFloorHeight / Scale",
+            "alias": "FloorTop"
+          },
+          "C12": {
+            "content": "'Finished timber floor datum from corrected BR diagram",
+            "alias": null
+          },
+          "A13": {
+            "content": "'BufferHeight",
+            "alias": null
+          },
+          "B13": {
+            "content": "=PrototypeBufferHeight / Scale",
+            "alias": "BufferHeight"
+          },
+          "C13": {
+            "content": "'Buffer pilot centre, rail-top datum",
+            "alias": null
+          },
+          "A14": {
+            "content": "'BufferSpacing",
+            "alias": null
+          },
+          "B14": {
+            "content": "=PrototypeBufferSpacing / Scale",
+            "alias": "BufferSpacing"
+          },
+          "C14": {
+            "content": "'Buffer pilot spacing",
+            "alias": null
+          },
+          "A15": {
+            "content": "'DeckThickness",
+            "alias": null
+          },
+          "B15": {
+            "content": "=1.8 mm",
+            "alias": "DeckThickness"
+          },
+          "C15": {
+            "content": "'FDM engineering choice",
+            "alias": null
+          },
+          "A16": {
+            "content": "'DeckUnderside",
+            "alias": null
+          },
+          "B16": {
+            "content": "=FloorTop - DeckThickness",
+            "alias": "DeckUnderside"
+          },
+          "C16": {
+            "content": "'Derived rail-top datum",
+            "alias": null
+          },
+          "A17": {
+            "content": "'WheelDiameter",
+            "alias": null
+          },
+          "B17": {
+            "content": "=12 mm",
+            "alias": "WheelDiameter"
+          },
+          "C17": {
+            "content": "'Nominal bought wheel tread, not prototype new-wheel diameter",
+            "alias": null
+          },
+          "A18": {
+            "content": "'AxleHeight",
+            "alias": null
+          },
+          "B18": {
+            "content": "=WheelDiameter / 2",
+            "alias": "AxleHeight"
+          },
+          "C18": {
+            "content": "'Nominal tread contact at Z=0",
+            "alias": null
+          },
+          "A19": {
+            "content": "'FlangeDiameter",
+            "alias": null
+          },
+          "B19": {
+            "content": "=13.2 mm",
+            "alias": "FlangeDiameter"
+          },
+          "C19": {
+            "content": "'PROVISIONAL wheel envelope; measure chosen wheels",
+            "alias": null
+          },
+          "A20": {
+            "content": "'WheelBackToBack",
+            "alias": null
+          },
+          "B20": {
+            "content": "=14.5 mm",
+            "alias": "WheelBackToBack"
+          },
+          "C20": {
+            "content": "'Reference envelope only; set bought wheels to applicable track standard",
+            "alias": null
+          },
+          "A21": {
+            "content": "'WheelWidth",
+            "alias": null
+          },
+          "B21": {
+            "content": "=2.5 mm",
+            "alias": "WheelWidth"
+          },
+          "C21": {
+            "content": "'PROVISIONAL reference envelope, including flange width",
+            "alias": null
+          },
+          "A22": {
+            "content": "'FlangeWidth",
+            "alias": null
+          },
+          "B22": {
+            "content": "=0.6 mm",
+            "alias": "FlangeWidth"
+          },
+          "C22": {
+            "content": "'PROVISIONAL reference envelope",
+            "alias": null
+          },
+          "A23": {
+            "content": "'AxleLength",
+            "alias": null
+          },
+          "B23": {
+            "content": "=26 mm",
+            "alias": "AxleLength"
+          },
+          "C23": {
+            "content": "'Alan Gibson manufacturer catalogue nominal pinpoint length",
+            "alias": null
+          },
+          "A24": {
+            "content": "'AxleDiameter",
+            "alias": null
+          },
+          "B24": {
+            "content": "=2 mm",
+            "alias": "AxleDiameter"
+          },
+          "C24": {
+            "content": "'Alan Gibson manufacturer catalogue nominal shaft diameter",
+            "alias": null
+          },
+          "A25": {
+            "content": "'AxleEndplay",
+            "alias": null
+          },
+          "B25": {
+            "content": "=0.2 mm",
+            "alias": "AxleEndplay"
+          },
+          "C25": {
+            "content": "'Initial physical trial target; verify after assembly",
+            "alias": null
+          },
+          "A26": {
+            "content": "'CupEffectiveDepth",
+            "alias": null
+          },
+          "B26": {
+            "content": "=2.1 mm",
+            "alias": "CupEffectiveDepth"
+          },
+          "C26": {
+            "content": "'UNVERIFIED bearing mouth-to-effective-tip depth; adjust to measured bearing",
+            "alias": null
+          },
+          "A27": {
+            "content": "'BearingMouthSpacing",
+            "alias": null
+          },
+          "B27": {
+            "content": "=AxleLength + AxleEndplay - 2 * CupEffectiveDepth",
+            "alias": "BearingMouthSpacing"
+          },
+          "C27": {
+            "content": "'Does not assume axle tips lie at holder faces",
+            "alias": null
+          },
+          "A28": {
+            "content": "'BearingPocketDiameter",
+            "alias": null
+          },
+          "B28": {
+            "content": "=2.15 mm",
+            "alias": "BearingPocketDiameter"
+          },
+          "C28": {
+            "content": "'UNVERIFIED: for trial with nominal 2 mm bearing body; use coupon",
+            "alias": null
+          },
+          "A29": {
+            "content": "'BearingPocketDepth",
+            "alias": null
+          },
+          "B29": {
+            "content": "=2.8 mm",
+            "alias": "BearingPocketDepth"
+          },
+          "C29": {
+            "content": "'UNVERIFIED socket depth; measure bearing before printing holders",
+            "alias": null
+          },
+          "A30": {
+            "content": "'BearingFlangePocketDiameter",
+            "alias": null
+          },
+          "B30": {
+            "content": "=3.2 mm",
+            "alias": "BearingFlangePocketDiameter"
+          },
+          "C30": {
+            "content": "'UNVERIFIED flange pocket; use coupon",
+            "alias": null
+          },
+          "A31": {
+            "content": "'BearingFlangePocketDepth",
+            "alias": null
+          },
+          "B31": {
+            "content": "=0.4 mm",
+            "alias": "BearingFlangePocketDepth"
+          },
+          "C31": {
+            "content": "'UNVERIFIED flange recess; mouth assumed flush with holder inner face",
+            "alias": null
+          },
+          "A32": {
+            "content": "'HolderWidth",
+            "alias": null
+          },
+          "B32": {
+            "content": "=3.3 mm",
+            "alias": "HolderWidth"
+          },
+          "C32": {
+            "content": "'T04 lower bearing core depth; mouth to casting back",
+            "alias": null
+          },
+          "A33": {
+            "content": "'HolderLength",
+            "alias": null
+          },
+          "B33": {
+            "content": "=4.8 mm",
+            "alias": "HolderLength"
+          },
+          "C33": {
+            "content": "'T04 bearing anchor length along wagon",
+            "alias": null
+          },
+          "A34": {
+            "content": "'HolderBottom",
+            "alias": null
+          },
+          "B34": {
+            "content": "=3.8 mm",
+            "alias": "HolderBottom"
+          },
+          "C34": {
+            "content": "'Rail-top datum; model engineering",
+            "alias": null
+          },
+          "A35": {
+            "content": "'HolderCornerRadius",
+            "alias": null
+          },
+          "B35": {
+            "content": "=1.2 mm",
+            "alias": "HolderCornerRadius"
+          },
+          "C35": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A36": {
+            "content": "'CoverKeyLength",
+            "alias": null
+          },
+          "B36": {
+            "content": "=2 mm",
+            "alias": "CoverKeyLength"
+          },
+          "C36": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A37": {
+            "content": "'CoverKeyHeight",
+            "alias": null
+          },
+          "B37": {
+            "content": "=1.5 mm",
+            "alias": "CoverKeyHeight"
+          },
+          "C37": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A38": {
+            "content": "'CoverKeyDepth",
+            "alias": null
+          },
+          "B38": {
+            "content": "=0.8 mm",
+            "alias": "CoverKeyDepth"
+          },
+          "C38": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A39": {
+            "content": "'CoverKeyClearance",
+            "alias": null
+          },
+          "B39": {
+            "content": "=0.2 mm",
+            "alias": "CoverKeyClearance"
+          },
+          "C39": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A40": {
+            "content": "'CarrierBottom",
+            "alias": null
+          },
+          "B40": {
+            "content": "=11.4 mm",
+            "alias": "CarrierBottom"
+          },
+          "C40": {
+            "content": "'Rail-top datum; wheel apertures clear flanges",
+            "alias": null
+          },
+          "A41": {
+            "content": "'CarrierThickness",
+            "alias": null
+          },
+          "B41": {
+            "content": "=2 mm",
+            "alias": "CarrierThickness"
+          },
+          "C41": {
+            "content": "'FDM engineering choice",
+            "alias": null
+          },
+          "A42": {
+            "content": "'CarrierTop",
+            "alias": null
+          },
+          "B42": {
+            "content": "=CarrierBottom + CarrierThickness",
+            "alias": "CarrierTop"
+          },
+          "C42": {
+            "content": "'Derived",
+            "alias": null
+          },
+          "A43": {
+            "content": "'CarrierLength",
+            "alias": null
+          },
+          "B43": {
+            "content": "=16 mm",
+            "alias": "CarrierLength"
+          },
+          "C43": {
+            "content": "'Along wagon",
+            "alias": null
+          },
+          "A44": {
+            "content": "'CarrierEdgeMargin",
+            "alias": null
+          },
+          "B44": {
+            "content": "=0.5 mm",
+            "alias": "CarrierEdgeMargin"
+          },
+          "C44": {
+            "content": "'Material outside the adjustable countersink",
+            "alias": null
+          },
+          "A45": {
+            "content": "'HolderFixInset",
+            "alias": null
+          },
+          "B45": {
+            "content": "=0.35 mm",
+            "alias": "HolderFixInset"
+          },
+          "C45": {
+            "content": "'Inboard offset of upper fixing from lower core midpoint",
+            "alias": null
+          },
+          "A46": {
+            "content": "'HolderFixY",
+            "alias": null
+          },
+          "B46": {
+            "content": "=BearingMouthSpacing / 2 + HolderWidth / 2 - HolderFixInset",
+            "alias": "HolderFixY"
+          },
+          "C46": {
+            "content": "'Positive side fastener datum",
+            "alias": null
+          },
+          "A47": {
+            "content": "'HolderScrewDiameter",
+            "alias": null
+          },
+          "B47": {
+            "content": "=1.6 mm",
+            "alias": "HolderScrewDiameter"
+          },
+          "C47": {
+            "content": "'M1.6 bought holder fixing; not the fixed-carrier mounting",
+            "alias": null
+          },
+          "A48": {
+            "content": "'HolderScrewClearance",
+            "alias": null
+          },
+          "B48": {
+            "content": "=1.9 mm",
+            "alias": "HolderScrewClearance"
+          },
+          "C48": {
+            "content": "'M1.6 trial through-hole; hand-finish as needed",
+            "alias": null
+          },
+          "A49": {
+            "content": "'HolderScrewHeadDiameter",
+            "alias": null
+          },
+          "B49": {
+            "content": "=3 mm",
+            "alias": "HolderScrewHeadDiameter"
+          },
+          "C49": {
+            "content": "'Maximum head envelope: DIN 963 / DIN 965 M1.6 countersunk",
+            "alias": null
+          },
+          "A50": {
+            "content": "'HolderScrewLength",
+            "alias": null
+          },
+          "B50": {
+            "content": "=5 mm",
+            "alias": "HolderScrewLength"
+          },
+          "C50": {
+            "content": "'T04: one M1.6 x 5 per holder; overall length INCLUDES head",
+            "alias": null
+          },
+          "A51": {
+            "content": "'CountersinkDiameter",
+            "alias": null
+          },
+          "B51": {
+            "content": "=3.2 mm",
+            "alias": "CountersinkDiameter"
+          },
+          "C51": {
+            "content": "'Trial printed 90-degree countersink mouth",
+            "alias": null
+          },
+          "A52": {
+            "content": "'CountersinkDepth",
+            "alias": null
+          },
+          "B52": {
+            "content": "=(CountersinkDiameter - HolderScrewClearance) / 2",
+            "alias": "CountersinkDepth"
+          },
+          "C52": {
+            "content": "'90-degree countersink: 0.65 mm at defaults",
+            "alias": null
+          },
+          "A53": {
+            "content": "'HolderNutAF",
+            "alias": null
+          },
+          "B53": {
+            "content": "=3.3 mm",
+            "alias": "HolderNutAF"
+          },
+          "C53": {
+            "content": "'Trial pocket for M1.6 DIN 934 nut, actual AF 3.2 mm",
+            "alias": null
+          },
+          "A54": {
+            "content": "'HolderNutDepth",
+            "alias": null
+          },
+          "B54": {
+            "content": "=1.5 mm",
+            "alias": "HolderNutDepth"
+          },
+          "C54": {
+            "content": "'Trial pocket for M1.6 nut, actual thickness up to 1.3 mm",
+            "alias": null
+          },
+          "A55": {
+            "content": "'HolderNutBottom",
+            "alias": null
+          },
+          "B55": {
+            "content": "=8.6 mm",
+            "alias": "HolderNutBottom"
+          },
+          "C55": {
+            "content": "'Raised side-entry nut pocket; permits compact lower axlebox",
+            "alias": null
+          },
+          "A56": {
+            "content": "'HolderKeyLength",
+            "alias": null
+          },
+          "B56": {
+            "content": "=3.8 mm",
+            "alias": "HolderKeyLength"
+          },
+          "C56": {
+            "content": "'Anti-rotation locating tongue, along wagon",
+            "alias": null
+          },
+          "A57": {
+            "content": "'HolderKeyWidth",
+            "alias": null
+          },
+          "B57": {
+            "content": "=2.8 mm",
+            "alias": "HolderKeyWidth"
+          },
+          "C57": {
+            "content": "'Anti-rotation locating tongue, across wagon",
+            "alias": null
+          },
+          "A58": {
+            "content": "'HolderKeyHeight",
+            "alias": null
+          },
+          "B58": {
+            "content": "=0.6 mm",
+            "alias": "HolderKeyHeight"
+          },
+          "C58": {
+            "content": "'Integral tongue above core top",
+            "alias": null
+          },
+          "A59": {
+            "content": "'HolderKeyClearance",
+            "alias": null
+          },
+          "B59": {
+            "content": "=0.2 mm",
+            "alias": "HolderKeyClearance"
+          },
+          "C59": {
+            "content": "'Total width/length allowance in carrier recess",
+            "alias": null
+          },
+          "A60": {
+            "content": "'HolderKeyRecessDepth",
+            "alias": null
+          },
+          "B60": {
+            "content": "=0.8 mm",
+            "alias": "HolderKeyRecessDepth"
+          },
+          "C60": {
+            "content": "'Tongue has 0.2 mm roof clearance at defaults",
+            "alias": null
+          },
+          "A61": {
+            "content": "'ScrewClearance",
+            "alias": null
+          },
+          "B61": {
+            "content": "=2.3 mm",
+            "alias": "ScrewClearance"
+          },
+          "C61": {
+            "content": "'M2 FIXED-CARRIER mounting and future end fixing",
+            "alias": null
+          },
+          "A62": {
+            "content": "'NutAF",
+            "alias": null
+          },
+          "B62": {
+            "content": "=4.2 mm",
+            "alias": "NutAF"
+          },
+          "C62": {
+            "content": "'M2 FIXED-CARRIER nut pocket, across flats",
+            "alias": null
+          },
+          "A63": {
+            "content": "'NutDepth",
+            "alias": null
+          },
+          "B63": {
+            "content": "=1.8 mm",
+            "alias": "NutDepth"
+          },
+          "C63": {
+            "content": "'M2 FIXED-CARRIER captive nut pocket depth",
+            "alias": null
+          },
+          "A64": {
+            "content": "'AdjustmentTravel",
+            "alias": null
+          },
+          "B64": {
+            "content": "=0.6 mm",
+            "alias": "AdjustmentTravel"
+          },
+          "C64": {
+            "content": "'Total transverse travel of right bearing holder",
+            "alias": null
+          },
+          "A65": {
+            "content": "'CarrierWidth",
+            "alias": null
+          },
+          "B65": {
+            "content": "=2 * (HolderFixY + AdjustmentTravel / 2 + CountersinkDiameter / 2 + CarrierEdgeMargin)",
+            "alias": "CarrierWidth"
+          },
+          "C65": {
+            "content": "'Across wagon; independent of compact core width",
+            "alias": null
+          },
+          "A66": {
+            "content": "'WheelWindowLength",
+            "alias": null
+          },
+          "B66": {
+            "content": "=10.4 mm",
+            "alias": "WheelWindowLength"
+          },
+          "C66": {
+            "content": "'Along wagon; clearance aperture in each carrier",
+            "alias": null
+          },
+          "A67": {
+            "content": "'WheelWindowInnerY",
+            "alias": null
+          },
+          "B67": {
+            "content": "=6.6 mm",
+            "alias": "WheelWindowInnerY"
+          },
+          "C67": {
+            "content": "'Nearest edge to centreline; reference geometry",
+            "alias": null
+          },
+          "A68": {
+            "content": "'WheelWindowOuterY",
+            "alias": null
+          },
+          "B68": {
+            "content": "=10.7 mm",
+            "alias": "WheelWindowOuterY"
+          },
+          "C68": {
+            "content": "'Farthest edge from centreline; reference geometry",
+            "alias": null
+          },
+          "A69": {
+            "content": "'PivotHeight",
+            "alias": null
+          },
+          "B69": {
+            "content": "=10 mm",
+            "alias": "PivotHeight"
+          },
+          "C69": {
+            "content": "'Longitudinal rocker axis above rail",
+            "alias": null
+          },
+          "A70": {
+            "content": "'PivotPinDiameter",
+            "alias": null
+          },
+          "B70": {
+            "content": "=2 mm",
+            "alias": "PivotPinDiameter"
+          },
+          "C70": {
+            "content": "'Bought metal pin; nominal 22 mm cut length",
+            "alias": null
+          },
+          "A71": {
+            "content": "'PivotFrameHole",
+            "alias": null
+          },
+          "B71": {
+            "content": "=2 mm",
+            "alias": "PivotFrameHole"
+          },
+          "C71": {
+            "content": "'Hand-finish for retaining fit; glue one external end only if needed",
+            "alias": null
+          },
+          "A72": {
+            "content": "'PivotCarrierHole",
+            "alias": null
+          },
+          "B72": {
+            "content": "=2.2 mm",
+            "alias": "PivotCarrierHole"
+          },
+          "C72": {
+            "content": "'Hand-finish for free rocking; nominal print clearance",
+            "alias": null
+          },
+          "A73": {
+            "content": "'PivotEarGap",
+            "alias": null
+          },
+          "B73": {
+            "content": "=0.3 mm",
+            "alias": "PivotEarGap"
+          },
+          "C73": {
+            "content": "'Clearance each side of carrier, along wagon",
+            "alias": null
+          },
+          "A74": {
+            "content": "'PivotEarThickness",
+            "alias": null
+          },
+          "B74": {
+            "content": "=2 mm",
+            "alias": "PivotEarThickness"
+          },
+          "C74": {
+            "content": "'Printed support along wagon",
+            "alias": null
+          },
+          "A75": {
+            "content": "'RockerKeelWidth",
+            "alias": null
+          },
+          "B75": {
+            "content": "=5 mm",
+            "alias": "RockerKeelWidth"
+          },
+          "C75": {
+            "content": "'Central carrier bearing boss width",
+            "alias": null
+          },
+          "A76": {
+            "content": "'RockerKeelBottom",
+            "alias": null
+          },
+          "B76": {
+            "content": "=8 mm",
+            "alias": "RockerKeelBottom"
+          },
+          "C76": {
+            "content": "'Keeps 1 mm above 2 mm axle envelope",
+            "alias": null
+          },
+          "A77": {
+            "content": "'StopY",
+            "alias": null
+          },
+          "B77": {
+            "content": "=14 mm",
+            "alias": "StopY"
+          },
+          "C77": {
+            "content": "'Rocker stop contact datum across wagon",
+            "alias": null
+          },
+          "A78": {
+            "content": "'StopGap",
+            "alias": null
+          },
+          "B78": {
+            "content": "=0.5 mm",
+            "alias": "StopGap"
+          },
+          "C78": {
+            "content": "'Nominal rest clearance; approximately 2 degrees roll",
+            "alias": null
+          },
+          "A79": {
+            "content": "'StopOffsetX",
+            "alias": null
+          },
+          "B79": {
+            "content": "=3.5 mm",
+            "alias": "StopOffsetX"
+          },
+          "C79": {
+            "content": "'Moves stops clear of the new central holder screws and floor access",
+            "alias": null
+          },
+          "A80": {
+            "content": "'FixedScrewY",
+            "alias": null
+          },
+          "B80": {
+            "content": "=3.8 mm",
+            "alias": "FixedScrewY"
+          },
+          "C80": {
+            "content": "'Two fixed-carrier M2 screws across wagon",
+            "alias": null
+          },
+          "A81": {
+            "content": "'SolebarThickness",
+            "alias": null
+          },
+          "B81": {
+            "content": "=0.8 mm",
+            "alias": "SolebarThickness"
+          },
+          "C81": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A82": {
+            "content": "'SolebarDeepBottom",
+            "alias": null
+          },
+          "B82": {
+            "content": "=11.6 mm",
+            "alias": "SolebarDeepBottom"
+          },
+          "C82": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A83": {
+            "content": "'SolebarRaisedBottom",
+            "alias": null
+          },
+          "B83": {
+            "content": "=12.9 mm",
+            "alias": "SolebarRaisedBottom"
+          },
+          "C83": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A84": {
+            "content": "'SolebarReliefLength",
+            "alias": null
+          },
+          "B84": {
+            "content": "=23.5 mm",
+            "alias": "SolebarReliefLength"
+          },
+          "C84": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A85": {
+            "content": "'SolebarRampLength",
+            "alias": null
+          },
+          "B85": {
+            "content": "=2 mm",
+            "alias": "SolebarRampLength"
+          },
+          "C85": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A86": {
+            "content": "'BondingLedgeWidth",
+            "alias": null
+          },
+          "B86": {
+            "content": "=2.8 mm",
+            "alias": "BondingLedgeWidth"
+          },
+          "C86": {
+            "content": "'FDM assembly flange including web; not prototype section",
+            "alias": null
+          },
+          "A87": {
+            "content": "'BondingLedgeThickness",
+            "alias": null
+          },
+          "B87": {
+            "content": "=0.8 mm",
+            "alias": "BondingLedgeThickness"
+          },
+          "C87": {
+            "content": "'FDM glue ledge below floor",
+            "alias": null
+          },
+          "A88": {
+            "content": "'HeadstockThickness",
+            "alias": null
+          },
+          "B88": {
+            "content": "=1.2 mm",
+            "alias": "HeadstockThickness"
+          },
+          "C88": {
+            "content": "'FDM end plate; not verified prototype thickness",
+            "alias": null
+          },
+          "A89": {
+            "content": "'HeadstockBottom",
+            "alias": null
+          },
+          "B89": {
+            "content": "=10.6 mm",
+            "alias": "HeadstockBottom"
+          },
+          "C89": {
+            "content": "'INFERRED headstock lower middle from schematic GA",
+            "alias": null
+          },
+          "A90": {
+            "content": "'HeadstockCorner",
+            "alias": null
+          },
+          "B90": {
+            "content": "=2 mm",
+            "alias": "HeadstockCorner"
+          },
+          "C90": {
+            "content": "'INFERRED lower corner chamfer in end view",
+            "alias": null
+          },
+          "A91": {
+            "content": "'FrameJointGap",
+            "alias": null
+          },
+          "B91": {
+            "content": "=0.15 mm",
+            "alias": "FrameJointGap"
+          },
+          "C91": {
+            "content": "'Model dry-fit clearance at each solebar/headstock butt joint",
+            "alias": null
+          },
+          "A92": {
+            "content": "'BufferPilotDiameter",
+            "alias": null
+          },
+          "B92": {
+            "content": "=1 mm",
+            "alias": "BufferPilotDiameter"
+          },
+          "C92": {
+            "content": "'Location pilot ONLY; drill to suit chosen buffer later",
+            "alias": null
+          },
+          "A93": {
+            "content": "'FutureFixingInset",
+            "alias": null
+          },
+          "B93": {
+            "content": "=9 mm",
+            "alias": "FutureFixingInset"
+          },
+          "C93": {
+            "content": "'M2 future body/coupling provision; no NEM interface claimed",
+            "alias": null
+          },
+          "A94": {
+            "content": "'HardwareAccessDiameter",
+            "alias": null
+          },
+          "B94": {
+            "content": "=3.8 mm",
+            "alias": "HardwareAccessDiameter"
+          },
+          "C94": {
+            "content": "'Closed floor apertures for holder screws; not prototype floor detail",
+            "alias": null
+          },
+          "A95": {
+            "content": "'SpringSpan",
+            "alias": null
+          },
+          "B95": {
+            "content": "=18 mm",
+            "alias": "SpringSpan"
+          },
+          "C95": {
+            "content": "'Source reference leaf span, adapted at end eyes",
+            "alias": null
+          },
+          "A96": {
+            "content": "'SpringSag",
+            "alias": null
+          },
+          "B96": {
+            "content": "=0.55 mm",
+            "alias": "SpringSag"
+          },
+          "C96": {
+            "content": "'Source reference leaf end-to-centre drop; editable curved sketch",
+            "alias": null
+          },
+          "A97": {
+            "content": "'SpringTipRise",
+            "alias": null
+          },
+          "B97": {
+            "content": "=4.8 mm",
+            "alias": "SpringTipRise"
+          },
+          "C97": {
+            "content": "'Upper leaf tip above model axle centre; inferred",
+            "alias": null
+          },
+          "A98": {
+            "content": "'LeafThickness",
+            "alias": null
+          },
+          "B98": {
+            "content": "=0.3 mm",
+            "alias": "LeafThickness"
+          },
+          "C98": {
+            "content": "'Trial leaf band thickness; native curved solid",
+            "alias": null
+          },
+          "A99": {
+            "content": "'LeafGap",
+            "alias": null
+          },
+          "B99": {
+            "content": "=0.22 mm",
+            "alias": "LeafGap"
+          },
+          "C99": {
+            "content": "'Visible gap between source-led leaf bands",
+            "alias": null
+          },
+          "A100": {
+            "content": "'LeafDepth",
+            "alias": null
+          },
+          "B100": {
+            "content": "=2.85 mm",
+            "alias": "LeafDepth"
+          },
+          "C100": {
+            "content": "'Source-led spring depth increased 0.5 mm at front to conceal the hidden nut anchor",
+            "alias": null
+          },
+          "A101": {
+            "content": "'SuspensionPlateDepth",
+            "alias": null
+          },
+          "B101": {
+            "content": "=0.55 mm",
+            "alias": "SuspensionPlateDepth"
+          },
+          "C101": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A102": {
+            "content": "'SuspensionLinkDepth",
+            "alias": null
+          },
+          "B102": {
+            "content": "=0.95 mm",
+            "alias": "SuspensionLinkDepth"
+          },
+          "C102": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A103": {
+            "content": "'AxleboxFaceDepth",
+            "alias": null
+          },
+          "B103": {
+            "content": "=1.05 mm",
+            "alias": "AxleboxFaceDepth"
+          },
+          "C103": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A104": {
+            "content": "'AxleboxCapDiameter",
+            "alias": null
+          },
+          "B104": {
+            "content": "=2.2 mm",
+            "alias": "AxleboxCapDiameter"
+          },
+          "C104": {
+            "content": "'Circular lid diameter measured from the supplied model",
+            "alias": null
+          },
+          "A105": {
+            "content": "'BracketClearance",
+            "alias": null
+          },
+          "B105": {
+            "content": "=0.4 mm",
+            "alias": "BracketClearance"
+          },
+          "C105": {
+            "content": "'LEGACY \u2014 not used by T04; retained for comparison only",
+            "alias": null
+          },
+          "A106": {
+            "content": "'HolderAnchorWidth",
+            "alias": null
+          },
+          "B106": {
+            "content": "=4 mm",
+            "alias": "HolderAnchorWidth"
+          },
+          "C106": {
+            "content": "'T04 upper anchor spans inboard of bearing mouth",
+            "alias": null
+          },
+          "A107": {
+            "content": "'HolderAnchorBottom",
+            "alias": null
+          },
+          "B107": {
+            "content": "=8.3 mm",
+            "alias": "HolderAnchorBottom"
+          },
+          "C107": {
+            "content": "'Raised anchor clears the bought wheel envelope",
+            "alias": null
+          },
+          "A108": {
+            "content": "'NutEntryWidth",
+            "alias": null
+          },
+          "B108": {
+            "content": "=2 * HolderNutAF / sqrt(3) + 0.1 mm",
+            "alias": "NutEntryWidth"
+          },
+          "C108": {
+            "content": "'Entry passes flat-Y orientation of hex nut",
+            "alias": null
+          },
+          "A109": {
+            "content": "'SpringInnerY",
+            "alias": null
+          },
+          "B109": {
+            "content": "=11.6 mm",
+            "alias": "SpringInnerY"
+          },
+          "C109": {
+            "content": "'T04 source-led leaf inner face",
+            "alias": null
+          },
+          "A110": {
+            "content": "'SpringEyeInnerY",
+            "alias": null
+          },
+          "B110": {
+            "content": "=12.7 mm",
+            "alias": "SpringEyeInnerY"
+          },
+          "C110": {
+            "content": "'Rolled eyes clear the inboard fixed brackets during disassembly",
+            "alias": null
+          },
+          "A111": {
+            "content": "'SpringLinkInnerY",
+            "alias": null
+          },
+          "B111": {
+            "content": "=13.2 mm",
+            "alias": "SpringLinkInnerY"
+          },
+          "C111": {
+            "content": "'Moving lower links clear fixed inboard brackets",
+            "alias": null
+          },
+          "A112": {
+            "content": "'SpringLinkThickness",
+            "alias": null
+          },
+          "B112": {
+            "content": "=0.45 mm",
+            "alias": "SpringLinkThickness"
+          },
+          "C112": {
+            "content": "'Each of two transverse cheek plates",
+            "alias": null
+          },
+          "A113": {
+            "content": "'SpringLinkSpacing",
+            "alias": null
+          },
+          "B113": {
+            "content": "=0.8 mm",
+            "alias": "SpringLinkSpacing"
+          },
+          "C113": {
+            "content": "'Rear-face spacing between link cheeks",
+            "alias": null
+          },
+          "A114": {
+            "content": "'AxleboxLipDepth",
+            "alias": null
+          },
+          "B114": {
+            "content": "=0.22 mm",
+            "alias": "AxleboxLipDepth"
+          },
+          "C114": {
+            "content": "'Integral round casting rim projection",
+            "alias": null
+          },
+          "A115": {
+            "content": "'AxleboxLidDepth",
+            "alias": null
+          },
+          "B115": {
+            "content": "=0.23 mm",
+            "alias": "AxleboxLidDepth"
+          },
+          "C115": {
+            "content": "'Integral circular cover projection",
+            "alias": null
+          },
+          "A116": {
+            "content": "'HornOpening",
+            "alias": null
+          },
+          "B116": {
+            "content": "=5.6 mm",
+            "alias": "HornOpening"
+          },
+          "C116": {
+            "content": "'Fixed guide opening clears 4.8 mm moving casting",
+            "alias": null
+          },
+          "A117": {
+            "content": "'HornRearY",
+            "alias": null
+          },
+          "B117": {
+            "content": "=10.4 mm",
+            "alias": "HornRearY"
+          },
+          "C117": {
+            "content": "'Fixed horn plate behind the leaves; running-clearance adaptation",
+            "alias": null
+          },
+          "A118": {
+            "content": "'HornPlateDepth",
+            "alias": null
+          },
+          "B118": {
+            "content": "=0.6 mm",
+            "alias": "HornPlateDepth"
+          },
+          "C118": {
+            "content": "'Trial depth of fixed folded horn plates",
+            "alias": null
+          },
+          "A119": {
+            "content": "'HornKeeperTop",
+            "alias": null
+          },
+          "B119": {
+            "content": "=2.9 mm",
+            "alias": "HornKeeperTop"
+          },
+          "C119": {
+            "content": "'Allows rocking clearance below moving casting",
+            "alias": null
+          },
+          "A120": {
+            "content": "'SideframeMountX",
+            "alias": null
+          },
+          "B120": {
+            "content": "=20 mm",
+            "alias": "SideframeMountX"
+          },
+          "C120": {
+            "content": "'Two hidden removable sideframe mounts, either side of centre",
+            "alias": null
+          },
+          "A121": {
+            "content": "'SideframeMountY",
+            "alias": null
+          },
+          "B121": {
+            "content": "=13.1 mm",
+            "alias": "SideframeMountY"
+          },
+          "C121": {
+            "content": "'Positive-side M1.6 fixing centre",
+            "alias": null
+          },
+          "A122": {
+            "content": "'SideframeMountBottom",
+            "alias": null
+          },
+          "B122": {
+            "content": "=12.2 mm",
+            "alias": "SideframeMountBottom"
+          },
+          "C122": {
+            "content": "'Hidden mounting-boss underside",
+            "alias": null
+          },
+          "A123": {
+            "content": "'SideframeNutBottom",
+            "alias": null
+          },
+          "B123": {
+            "content": "=12.4 mm",
+            "alias": "SideframeNutBottom"
+          },
+          "C123": {
+            "content": "'Sideframe captive-nut pocket lower datum",
+            "alias": null
+          },
+          "A124": {
+            "content": "'SideframeNutDepth",
+            "alias": null
+          },
+          "B124": {
+            "content": "=1.5 mm",
+            "alias": "SideframeNutDepth"
+          },
+          "C124": {
+            "content": "'M1.6 nut pocket depth",
+            "alias": null
+          },
+          "A125": {
+            "content": "'PrototypeBodyInsideWidth",
+            "alias": null
+          },
+          "B125": {
+            "content": "=2435 mm",
+            "alias": "PrototypeBodyInsideWidth"
+          },
+          "C125": {
+            "content": "'BR OC001A: width between closed doors",
+            "alias": null
+          },
+          "A126": {
+            "content": "'PrototypeStanchionInsideWidth",
+            "alias": null
+          },
+          "B126": {
+            "content": "=2339 mm",
+            "alias": "PrototypeStanchionInsideWidth"
+          },
+          "C126": {
+            "content": "'BR OC001A: width between inward stanchion faces",
+            "alias": null
+          },
+          "A127": {
+            "content": "'PrototypeBodyInsideLength",
+            "alias": null
+          },
+          "B127": {
+            "content": "=10438 mm",
+            "alias": "PrototypeBodyInsideLength"
+          },
+          "C127": {
+            "content": "'BR OC001A: inside length",
+            "alias": null
+          },
+          "A128": {
+            "content": "'PrototypeBodyTop",
+            "alias": null
+          },
+          "B128": {
+            "content": "=2203 mm",
+            "alias": "PrototypeBodyTop"
+          },
+          "C128": {
+            "content": "'BR OC001A: top rail height above rail",
+            "alias": null
+          },
+          "A129": {
+            "content": "'PrototypeDoorApertureOuter",
+            "alias": null
+          },
+          "B129": {
+            "content": "=3595 mm",
+            "alias": "PrototypeDoorApertureOuter"
+          },
+          "C129": {
+            "content": "'BR OC001A: each outer loading aperture; not closed leaf width",
+            "alias": null
+          },
+          "A130": {
+            "content": "'PrototypeDoorApertureMiddle",
+            "alias": null
+          },
+          "B130": {
+            "content": "=2718 mm",
+            "alias": "PrototypeDoorApertureMiddle"
+          },
+          "C130": {
+            "content": "'BR OC001A: middle loading aperture; not closed leaf width",
+            "alias": null
+          },
+          "A131": {
+            "content": "'BodyOverallWidth",
+            "alias": null
+          },
+          "B131": {
+            "content": "=PrototypeBodyWidth / Scale",
+            "alias": "BodyOverallWidth"
+          },
+          "C131": {
+            "content": "'Maximum body and side-rail envelope",
+            "alias": null
+          },
+          "A132": {
+            "content": "'BodyInsideWidth",
+            "alias": null
+          },
+          "B132": {
+            "content": "=PrototypeBodyInsideWidth / Scale",
+            "alias": "BodyInsideWidth"
+          },
+          "C132": {
+            "content": "'Prototype nominal inner sheet datum; the model wall thickens inward from a separately estimated outer sheet datum",
+            "alias": null
+          },
+          "A133": {
+            "content": "'BodyStanchionInsideWidth",
+            "alias": null
+          },
+          "B133": {
+            "content": "=PrototypeStanchionInsideWidth / Scale",
+            "alias": "BodyStanchionInsideWidth"
+          },
+          "C133": {
+            "content": "'Inward post faces",
+            "alias": null
+          },
+          "A134": {
+            "content": "'BodyInsideLength",
+            "alias": null
+          },
+          "B134": {
+            "content": "=PrototypeBodyInsideLength / Scale",
+            "alias": "BodyInsideLength"
+          },
+          "C134": {
+            "content": "'Inside end-wall faces above the floor",
+            "alias": null
+          },
+          "A135": {
+            "content": "'BodyTop",
+            "alias": null
+          },
+          "B135": {
+            "content": "=PrototypeBodyTop / Scale",
+            "alias": "BodyTop"
+          },
+          "C135": {
+            "content": "'Top of body rail, including all connected fittings",
+            "alias": null
+          },
+          "A136": {
+            "content": "'BodyDoorApertureOuter",
+            "alias": null
+          },
+          "B136": {
+            "content": "=PrototypeDoorApertureOuter / Scale",
+            "alias": "BodyDoorApertureOuter"
+          },
+          "C136": {
+            "content": "'Drawing outer aperture datum",
+            "alias": null
+          },
+          "A137": {
+            "content": "'BodyDoorApertureMiddle",
+            "alias": null
+          },
+          "B137": {
+            "content": "=PrototypeDoorApertureMiddle / Scale",
+            "alias": "BodyDoorApertureMiddle"
+          },
+          "C137": {
+            "content": "'Drawing middle aperture datum",
+            "alias": null
+          },
+          "A138": {
+            "content": "'BodyStanchionBayWidth",
+            "alias": null
+          },
+          "B138": {
+            "content": "=(BodyInsideLength - 2 * BodyDoorApertureOuter - BodyDoorApertureMiddle) / 2",
+            "alias": "BodyStanchionBayWidth"
+          },
+          "C138": {
+            "content": "'Drawing space between aperture dimension lines; not physical post width",
+            "alias": null
+          },
+          "A139": {
+            "content": "'BodyStanchionCentreX",
+            "alias": null
+          },
+          "B139": {
+            "content": "=(BodyDoorApertureMiddle + BodyStanchionBayWidth) / 2",
+            "alias": "BodyStanchionCentreX"
+          },
+          "C139": {
+            "content": "'Centres of the two post bays on each side",
+            "alias": null
+          },
+          "A140": {
+            "content": "'BodyStanchionWidth",
+            "alias": null
+          },
+          "B140": {
+            "content": "=1.5 mm",
+            "alias": "BodyStanchionWidth"
+          },
+          "C140": {
+            "content": "'Physical narrow post width from supplied mesh; editable source-led detail",
+            "alias": null
+          },
+          "A141": {
+            "content": "'BodyStanchionInnerY",
+            "alias": null
+          },
+          "B141": {
+            "content": "=BodyStanchionInsideWidth / 2",
+            "alias": "BodyStanchionInnerY"
+          },
+          "C141": {
+            "content": "'Positive side inward post face",
+            "alias": null
+          },
+          "A142": {
+            "content": "'BodyDoorSeam",
+            "alias": null
+          },
+          "B142": {
+            "content": "=0.08 mm",
+            "alias": "BodyDoorSeam"
+          },
+          "C142": {
+            "content": "'Model assembly seam at each closed leaf end",
+            "alias": null
+          },
+          "A143": {
+            "content": "'DoorWallThickness",
+            "alias": null
+          },
+          "B143": {
+            "content": "=0.5 mm",
+            "alias": "DoorWallThickness"
+          },
+          "C143": {
+            "content": "'Model adaptation: door skin thickens inward; exterior sheet datum remains fixed",
+            "alias": null
+          },
+          "A144": {
+            "content": "'EndWallThickness",
+            "alias": null
+          },
+          "B144": {
+            "content": "=0.6 mm",
+            "alias": "EndWallThickness"
+          },
+          "C144": {
+            "content": "'Model adaptation: end wall thickness",
+            "alias": null
+          },
+          "A145": {
+            "content": "'BodyDoorBottom",
+            "alias": null
+          },
+          "B145": {
+            "content": "=FloorTop - 0.4 mm",
+            "alias": "BodyDoorBottom"
+          },
+          "C145": {
+            "content": "'Source-led lower door rail datum",
+            "alias": null
+          },
+          "A146": {
+            "content": "'BodySkinOuterY",
+            "alias": null
+          },
+          "B146": {
+            "content": "=BodyInsideWidth / 2 + BodySheetAllowance",
+            "alias": "BodySkinOuterY"
+          },
+          "C146": {
+            "content": "'Outward sheet datum independent of manufacturing wall thickness",
+            "alias": null
+          },
+          "A147": {
+            "content": "'BodySideProjection",
+            "alias": null
+          },
+          "B147": {
+            "content": "=BodyOverallWidth / 2 - BodySkinOuterY",
+            "alias": "BodySideProjection"
+          },
+          "C147": {
+            "content": "'Full exterior channel/rail depth within drawing maximum width",
+            "alias": null
+          },
+          "A148": {
+            "content": "'BodyTopRailHeight",
+            "alias": null
+          },
+          "B148": {
+            "content": "=1.6 mm",
+            "alias": "BodyTopRailHeight"
+          },
+          "C148": {
+            "content": "'Source side top rail height",
+            "alias": null
+          },
+          "A149": {
+            "content": "'BodyLowerRailHeight",
+            "alias": null
+          },
+          "B149": {
+            "content": "=0.8 mm",
+            "alias": "BodyLowerRailHeight"
+          },
+          "C149": {
+            "content": "'Source lower door rail height",
+            "alias": null
+          },
+          "A150": {
+            "content": "'BodyRailRadius",
+            "alias": null
+          },
+          "B150": {
+            "content": "=0.1 mm",
+            "alias": "BodyRailRadius"
+          },
+          "C150": {
+            "content": "'Source top rail corner radius; native curved sketch",
+            "alias": null
+          },
+          "A151": {
+            "content": "'BodyRibWidth",
+            "alias": null
+          },
+          "B151": {
+            "content": "=1.6 mm",
+            "alias": "BodyRibWidth"
+          },
+          "C151": {
+            "content": "'Source open channel overall width along wagon",
+            "alias": null
+          },
+          "A152": {
+            "content": "'BodyRibLeg",
+            "alias": null
+          },
+          "B152": {
+            "content": "=0.3 mm",
+            "alias": "BodyRibLeg"
+          },
+          "C152": {
+            "content": "'Source open channel leg thickness",
+            "alias": null
+          },
+          "A153": {
+            "content": "'BodyEdgeRibInset",
+            "alias": null
+          },
+          "B153": {
+            "content": "=2.25 mm",
+            "alias": "BodyEdgeRibInset"
+          },
+          "C153": {
+            "content": "'Source-led channel centre inset; closed leaf adapted to drawing",
+            "alias": null
+          },
+          "A154": {
+            "content": "'BodyPostFlange",
+            "alias": null
+          },
+          "B154": {
+            "content": "=0.3 mm",
+            "alias": "BodyPostFlange"
+          },
+          "C154": {
+            "content": "'Model/source-led narrow channel flange thickness",
+            "alias": null
+          },
+          "A155": {
+            "content": "'BodyPostWeb",
+            "alias": null
+          },
+          "B155": {
+            "content": "=0.5 mm",
+            "alias": "BodyPostWeb"
+          },
+          "C155": {
+            "content": "'Model connecting web thickness",
+            "alias": null
+          },
+          "A156": {
+            "content": "'BodyHingeWidth",
+            "alias": null
+          },
+          "B156": {
+            "content": "=1 mm",
+            "alias": "BodyHingeWidth"
+          },
+          "C156": {
+            "content": "'Source lower hinge/strap silhouette width; non-working detail",
+            "alias": null
+          },
+          "A157": {
+            "content": "'BodyHingeDrop",
+            "alias": null
+          },
+          "B157": {
+            "content": "=1.7 mm",
+            "alias": "BodyHingeDrop"
+          },
+          "C157": {
+            "content": "'Source-led hinge relief below lower door edge",
+            "alias": null
+          },
+          "A158": {
+            "content": "'BodyHingeHeight",
+            "alias": null
+          },
+          "B158": {
+            "content": "=3 mm",
+            "alias": "BodyHingeHeight"
+          },
+          "C158": {
+            "content": "'Source hinge/strap visible height",
+            "alias": null
+          },
+          "A159": {
+            "content": "'BodyHingeProjection",
+            "alias": null
+          },
+          "B159": {
+            "content": "=BodySideProjection - 0.02 mm",
+            "alias": "BodyHingeProjection"
+          },
+          "C159": {
+            "content": "'Upper hinge strap projection from outer sheet to accepted outer tail face",
+            "alias": null
+          },
+          "A160": {
+            "content": "'BodyCatchCollarDiameter",
+            "alias": null
+          },
+          "B160": {
+            "content": "=0.84 mm",
+            "alias": "BodyCatchCollarDiameter"
+          },
+          "C160": {
+            "content": "'RAIB Fig 4 collar form; inferred model diameter",
+            "alias": null
+          },
+          "A161": {
+            "content": "'BodyCatchPinDiameter",
+            "alias": null
+          },
+          "B161": {
+            "content": "=0.45 mm",
+            "alias": "BodyCatchPinDiameter"
+          },
+          "C161": {
+            "content": "'RAIB Fig 4 upper securing pin; inferred model diameter",
+            "alias": null
+          },
+          "A162": {
+            "content": "'BodyCatchCutback",
+            "alias": null
+          },
+          "B162": {
+            "content": "=1.2 mm",
+            "alias": "BodyCatchCutback"
+          },
+          "C162": {
+            "content": "'Source/photo-led interruption in the outer top rail at each pin",
+            "alias": null
+          },
+          "A163": {
+            "content": "'BodyCatchProjection",
+            "alias": null
+          },
+          "B163": {
+            "content": "=BodySideProjection * 0.94",
+            "alias": "BodyCatchProjection"
+          },
+          "C163": {
+            "content": "'Pin relief kept within overall width",
+            "alias": null
+          },
+          "A164": {
+            "content": "'BodyEndUprightY",
+            "alias": null
+          },
+          "B164": {
+            "content": "=6.15 mm",
+            "alias": "BodyEndUprightY"
+          },
+          "C164": {
+            "content": "'Supplied mesh end upright centre; source-led detail",
+            "alias": null
+          },
+          "A165": {
+            "content": "'BodyEndUprightWidth",
+            "alias": null
+          },
+          "B165": {
+            "content": "=2.1 mm",
+            "alias": "BodyEndUprightWidth"
+          },
+          "C165": {
+            "content": "'Supplied mesh end upright channel width",
+            "alias": null
+          },
+          "A166": {
+            "content": "'BodyEndUprightLeg",
+            "alias": null
+          },
+          "B166": {
+            "content": "=0.3 mm",
+            "alias": "BodyEndUprightLeg"
+          },
+          "C166": {
+            "content": "'Source end upright channel legs",
+            "alias": null
+          },
+          "A167": {
+            "content": "'BodyEndProjection",
+            "alias": null
+          },
+          "B167": {
+            "content": "=0.75 mm",
+            "alias": "BodyEndProjection"
+          },
+          "C167": {
+            "content": "'End stiffener projection; source form compressed for model",
+            "alias": null
+          },
+          "A168": {
+            "content": "'BodyEndTopRailHeight",
+            "alias": null
+          },
+          "B168": {
+            "content": "=0.7 mm",
+            "alias": "BodyEndTopRailHeight"
+          },
+          "C168": {
+            "content": "'Source end top rail height",
+            "alias": null
+          },
+          "A169": {
+            "content": "'BodyEndCornerWidth",
+            "alias": null
+          },
+          "B169": {
+            "content": "=2.5 mm",
+            "alias": "BodyEndCornerWidth"
+          },
+          "C169": {
+            "content": "'Source-led end corner post width across wagon",
+            "alias": null
+          },
+          "A170": {
+            "content": "'BodyEndToeHeight",
+            "alias": null
+          },
+          "B170": {
+            "content": "=1.7 mm",
+            "alias": "BodyEndToeHeight"
+          },
+          "C170": {
+            "content": "'Source sloping end upright toe height",
+            "alias": null
+          },
+          "A171": {
+            "content": "'BodyMiddleLeafWidth",
+            "alias": null
+          },
+          "B171": {
+            "content": "=2 * (BodyStanchionCentreX - BodyStanchionWidth / 2 - BodyDoorSeam)",
+            "alias": "BodyMiddleLeafWidth"
+          },
+          "C171": {
+            "content": "'Physical closed middle leaf; distinct from loading aperture",
+            "alias": null
+          },
+          "A172": {
+            "content": "'BodyOuterLeafWidth",
+            "alias": null
+          },
+          "B172": {
+            "content": "=BodyInsideLength / 2 - BodyStanchionCentreX - BodyStanchionWidth / 2 - 2 * BodyDoorSeam",
+            "alias": "BodyOuterLeafWidth"
+          },
+          "C172": {
+            "content": "'Physical closed outer leaf",
+            "alias": null
+          },
+          "A173": {
+            "content": "'FloorInsertThickness",
+            "alias": null
+          },
+          "B173": {
+            "content": "=0.6 mm",
+            "alias": "FloorInsertThickness"
+          },
+          "C173": {
+            "content": "'T05 loose insert thickness; model manufacturing choice",
+            "alias": null
+          },
+          "A174": {
+            "content": "'FloorEdgeClearance",
+            "alias": null
+          },
+          "B174": {
+            "content": "=0.1 mm",
+            "alias": "FloorEdgeClearance"
+          },
+          "C174": {
+            "content": "'Per-edge clearance to the inner doors and end walls; trial fit",
+            "alias": null
+          },
+          "A175": {
+            "content": "'FloorStanchionClearance",
+            "alias": null
+          },
+          "B175": {
+            "content": "=0.1 mm",
+            "alias": "FloorStanchionClearance"
+          },
+          "C175": {
+            "content": "'Clearance on each face of the four inward-stanchion reliefs",
+            "alias": null
+          },
+          "A176": {
+            "content": "'FloorInsertLength",
+            "alias": null
+          },
+          "B176": {
+            "content": "=BodyInsideLength - 2 * FloorEdgeClearance",
+            "alias": "FloorInsertLength"
+          },
+          "C176": {
+            "content": "'Insert length between the end walls, with clearance",
+            "alias": null
+          },
+          "A177": {
+            "content": "'FloorInsertWidth",
+            "alias": null
+          },
+          "B177": {
+            "content": "=2 * BodyPrintedInnerY - 2 * FloorEdgeClearance",
+            "alias": "FloorInsertWidth"
+          },
+          "C177": {
+            "content": "'R02 lift-out floor fits printed inner door faces; original post notches and .10 mm clearance retained",
+            "alias": null
+          },
+          "A178": {
+            "content": "'FloorPlankPitch",
+            "alias": null
+          },
+          "B178": {
+            "content": "=3 mm",
+            "alias": "FloorPlankPitch"
+          },
+          "C178": {
+            "content": "'Approximate spacing from the supplied model; prototype spacing unverified",
+            "alias": null
+          },
+          "A179": {
+            "content": "'FloorGrooveWidth",
+            "alias": null
+          },
+          "B179": {
+            "content": "=0.2 mm",
+            "alias": "FloorGrooveWidth"
+          },
+          "C179": {
+            "content": "'Trial printable seam width; not a prototype timber joint measurement",
+            "alias": null
+          },
+          "A180": {
+            "content": "'FloorGrooveDepth",
+            "alias": null
+          },
+          "B180": {
+            "content": "=0.12 mm",
+            "alias": "FloorGrooveDepth"
+          },
+          "C180": {
+            "content": "'Shallow decorative seam; leaves a continuous insert below",
+            "alias": null
+          },
+          "A181": {
+            "content": "'FloorPlankAngle",
+            "alias": null
+          },
+          "B181": {
+            "content": "=0 deg",
+            "alias": "FloorPlankAngle"
+          },
+          "C181": {
+            "content": "'0 deg gives transverse planks; 90 deg gives longitudinal planks; orientation unverified",
+            "alias": null
+          },
+          "A182": {
+            "content": "'FloorGrooveCount",
+            "alias": null
+          },
+          "B182": {
+            "content": "=max(2; floor((abs(cos(FloorPlankAngle)) * FloorInsertLength + abs(sin(FloorPlankAngle)) * FloorInsertWidth) / FloorPlankPitch))",
+            "alias": "FloorGrooveCount"
+          },
+          "C182": {
+            "content": "'Native pattern occurrence count, recalculated from pitch and direction",
+            "alias": null
+          },
+          "A183": {
+            "content": "'FloorGrooveToolSpan",
+            "alias": null
+          },
+          "B183": {
+            "content": "=abs(sin(FloorPlankAngle)) * FloorInsertLength + abs(cos(FloorPlankAngle)) * FloorInsertWidth + 2 mm",
+            "alias": "FloorGrooveToolSpan"
+          },
+          "C183": {
+            "content": "'Full seam span across the insert, including safe cutter overrun",
+            "alias": null
+          },
+          "A184": {
+            "content": "'StructuralDeckWidth",
+            "alias": null
+          },
+          "B184": {
+            "content": "=BodyInsideWidth + 2 * BodyRetainedSeatThickness",
+            "alias": "StructuralDeckWidth"
+          },
+          "C184": {
+            "content": "'Deck beneath the door skins; not the maximum rail envelope",
+            "alias": null
+          },
+          "A185": {
+            "content": "'StructuralDeckTop",
+            "alias": null
+          },
+          "B185": {
+            "content": "=FloorTop - FloorInsertThickness",
+            "alias": "StructuralDeckTop"
+          },
+          "C185": {
+            "content": "'Recessed support below the lift-out timber floor",
+            "alias": null
+          },
+          "A186": {
+            "content": "'FixedMountHeadDiameter",
+            "alias": null
+          },
+          "B186": {
+            "content": "=4 mm",
+            "alias": "FixedMountHeadDiameter"
+          },
+          "C186": {
+            "content": "'Provisional maximum M2 countersunk head envelope",
+            "alias": null
+          },
+          "A187": {
+            "content": "'FixedMountCountersinkDiameter",
+            "alias": null
+          },
+          "B187": {
+            "content": "=4.2 mm",
+            "alias": "FixedMountCountersinkDiameter"
+          },
+          "C187": {
+            "content": "'Model recess with 0.2 mm diametral head allowance",
+            "alias": null
+          },
+          "A188": {
+            "content": "'FixedMountCountersinkDepth",
+            "alias": null
+          },
+          "B188": {
+            "content": "=(FixedMountCountersinkDiameter - ScrewClearance) / 2",
+            "alias": "FixedMountCountersinkDepth"
+          },
+          "C188": {
+            "content": "'90-degree countersink depth",
+            "alias": null
+          },
+          "A189": {
+            "content": "'FixedMountScrewLength",
+            "alias": null
+          },
+          "B189": {
+            "content": "=6 mm",
+            "alias": "FixedMountScrewLength"
+          },
+          "C189": {
+            "content": "'M2 x 6 countersunk fixing; overall length includes head",
+            "alias": null
+          },
+          "A190": {
+            "content": "'T04FrameWebInnerY",
+            "alias": null
+          },
+          "B190": {
+            "content": "=15.05 mm",
+            "alias": "T04FrameWebInnerY"
+          },
+          "C190": {
+            "content": "'T04 running-clearance adaptation; source channel is narrower",
+            "alias": null
+          },
+          "A191": {
+            "content": "'T04FrameWebThickness",
+            "alias": null
+          },
+          "B191": {
+            "content": "=0.6 mm",
+            "alias": "T04FrameWebThickness"
+          },
+          "C191": {
+            "content": "'Trial printed web; source solid web is not a prototype section dimension",
+            "alias": null
+          },
+          "A192": {
+            "content": "'T04FrameFlangeOuterY",
+            "alias": null
+          },
+          "B192": {
+            "content": "=16.6 mm",
+            "alias": "T04FrameFlangeOuterY"
+          },
+          "C192": {
+            "content": "'Adapted channel outside; within the 33.727 mm body envelope",
+            "alias": null
+          },
+          "A193": {
+            "content": "'T04FrameLipThickness",
+            "alias": null
+          },
+          "B193": {
+            "content": "=0.4 mm",
+            "alias": "T04FrameLipThickness"
+          },
+          "C193": {
+            "content": "'FDM adaptation of the source 0.30 mm channel lips",
+            "alias": null
+          },
+          "A194": {
+            "content": "'T04FrameDepth",
+            "alias": null
+          },
+          "B194": {
+            "content": "=3.7 mm",
+            "alias": "T04FrameDepth"
+          },
+          "C194": {
+            "content": "'Depth measured from the supplied model, not the prototype",
+            "alias": null
+          },
+          "A195": {
+            "content": "'T04FrameDeepBottom",
+            "alias": null
+          },
+          "B195": {
+            "content": "=DeckUnderside - T04FrameDepth",
+            "alias": "T04FrameDeepBottom"
+          },
+          "C195": {
+            "content": "'Source channel depth applied below the T04 deck",
+            "alias": null
+          },
+          "A196": {
+            "content": "'T04FrameRaisedBottom",
+            "alias": null
+          },
+          "B196": {
+            "content": "=13.1 mm",
+            "alias": "T04FrameRaisedBottom"
+          },
+          "C196": {
+            "content": "'Axle-bay height adapted for the T04 mechanism",
+            "alias": null
+          },
+          "A197": {
+            "content": "'T04FrameReliefHalf",
+            "alias": null
+          },
+          "B197": {
+            "content": "=11.25 mm",
+            "alias": "T04FrameReliefHalf"
+          },
+          "C197": {
+            "content": "'Axle-bay half-length traced from the supplied model",
+            "alias": null
+          },
+          "A198": {
+            "content": "'T04FrameRampRun",
+            "alias": null
+          },
+          "B198": {
+            "content": "=T04FrameRaisedBottom - T04FrameDeepBottom",
+            "alias": "T04FrameRampRun"
+          },
+          "C198": {
+            "content": "'Preserves approximately 45-degree lower channel transitions",
+            "alias": null
+          },
+          "A199": {
+            "content": "'T04FrameRibThickness",
+            "alias": null
+          },
+          "B199": {
+            "content": "=0.4 mm",
+            "alias": "T04FrameRibThickness"
+          },
+          "C199": {
+            "content": "'FDM adaptation of source 0.30 mm vertical stiffeners",
+            "alias": null
+          },
+          "A200": {
+            "content": "'T04FrameHornUpperHalf",
+            "alias": null
+          },
+          "B200": {
+            "content": "=7.3 mm",
+            "alias": "T04FrameHornUpperHalf"
+          },
+          "C200": {
+            "content": "'Source horn-plate outer top offset from the axle",
+            "alias": null
+          },
+          "A201": {
+            "content": "'T04FrameHornFootHalf",
+            "alias": null
+          },
+          "B201": {
+            "content": "=3.5 mm",
+            "alias": "T04FrameHornFootHalf"
+          },
+          "C201": {
+            "content": "'Source horn-plate foot offset from the axle",
+            "alias": null
+          },
+          "A202": {
+            "content": "'T04FrameHornTop",
+            "alias": null
+          },
+          "B202": {
+            "content": "=10.8 mm",
+            "alias": "T04FrameHornTop"
+          },
+          "C202": {
+            "content": "'Lower fixed W-plate top; places the visible plate behind the spring",
+            "alias": null
+          },
+          "A203": {
+            "content": "'T04FrameHornBraceThickness",
+            "alias": null
+          },
+          "B203": {
+            "content": "=0.6 mm",
+            "alias": "T04FrameHornBraceThickness"
+          },
+          "C203": {
+            "content": "'Hidden horizontal brace below the carrier; model mechanism addition",
+            "alias": null
+          },
+          "A204": {
+            "content": "'T04FrameHornPostInnerX",
+            "alias": null
+          },
+          "B204": {
+            "content": "=12 mm",
+            "alias": "T04FrameHornPostInnerX"
+          },
+          "C204": {
+            "content": "'Hidden post starts outside the moving links and carrier",
+            "alias": null
+          },
+          "A205": {
+            "content": "'T04FrameHornPostWidth",
+            "alias": null
+          },
+          "B205": {
+            "content": "=0.6 mm",
+            "alias": "T04FrameHornPostWidth"
+          },
+          "C205": {
+            "content": "'Slim hidden post; model mechanism addition",
+            "alias": null
+          },
+          "A206": {
+            "content": "'T04FrameKeeperThickness",
+            "alias": null
+          },
+          "B206": {
+            "content": "=0.6 mm",
+            "alias": "T04FrameKeeperThickness"
+          },
+          "C206": {
+            "content": "'Trial printed keeper; its top uses HornKeeperTop for roll clearance",
+            "alias": null
+          },
+          "A207": {
+            "content": "'T04FrameGuideDepth",
+            "alias": null
+          },
+          "B207": {
+            "content": "=0.2 mm",
+            "alias": "T04FrameGuideDepth"
+          },
+          "C207": {
+            "content": "'Visible folded-guide relief; source-led outline with trial print depth",
+            "alias": null
+          },
+          "A208": {
+            "content": "'T04FrameHangerInnerY",
+            "alias": null
+          },
+          "B208": {
+            "content": "=11.5 mm",
+            "alias": "T04FrameHangerInnerY"
+          },
+          "C208": {
+            "content": "'Fixed brackets sit behind the separate moving link cheeks",
+            "alias": null
+          },
+          "A209": {
+            "content": "'T04FrameHangerDepth",
+            "alias": null
+          },
+          "B209": {
+            "content": "=0.7 mm",
+            "alias": "T04FrameHangerDepth"
+          },
+          "C209": {
+            "content": "'Adapted fixed bracket thickness; outer face at Y12.2",
+            "alias": null
+          },
+          "A210": {
+            "content": "'T04FrameHangerTop",
+            "alias": null
+          },
+          "B210": {
+            "content": "=T04FrameRaisedBottom + 0.4 mm",
+            "alias": "T04FrameHangerTop"
+          },
+          "C210": {
+            "content": "'Upper fixed hanger shape remains independent of the lower W plate",
+            "alias": null
+          },
+          "A211": {
+            "content": "'T04FrameHangerArmBottom",
+            "alias": null
+          },
+          "B211": {
+            "content": "=14.05 mm",
+            "alias": "T04FrameHangerArmBottom"
+          },
+          "C211": {
+            "content": "'Hidden transverse joining arms clear the carrier at full rock",
+            "alias": null
+          },
+          "A212": {
+            "content": "'T04FrameHangerArmTop",
+            "alias": null
+          },
+          "B212": {
+            "content": "=DeckUnderside - T04FrameLipThickness",
+            "alias": "T04FrameHangerArmTop"
+          },
+          "C212": {
+            "content": "'Joins the fixed channel below the top flange",
+            "alias": null
+          },
+          "A213": {
+            "content": "'T04FrameLowerPinX",
+            "alias": null
+          },
+          "B213": {
+            "content": "=10.4 mm",
+            "alias": "T04FrameLowerPinX"
+          },
+          "C213": {
+            "content": "'Source lower link pivot offset from the axle",
+            "alias": null
+          },
+          "A214": {
+            "content": "'T04FrameLowerPinZ",
+            "alias": null
+          },
+          "B214": {
+            "content": "=AxleHeight + SpringTipRise - 2.5 mm * sqrt(3) / 2",
+            "alias": "T04FrameLowerPinZ"
+          },
+          "C214": {
+            "content": "'Matches the moving module: source 2.5 mm pin pitch at 60 degrees",
+            "alias": null
+          },
+          "A215": {
+            "content": "'T04FrameCleatWidth",
+            "alias": null
+          },
+          "B215": {
+            "content": "=0.8 mm",
+            "alias": "T04FrameCleatWidth"
+          },
+          "C215": {
+            "content": "'Short folded cleat width measured from the source model",
+            "alias": null
+          },
+          "A216": {
+            "content": "'T04FrameMountOffsetX",
+            "alias": null
+          },
+          "B216": {
+            "content": "=SideframeMountX",
+            "alias": "T04FrameMountOffsetX"
+          },
+          "C216": {
+            "content": "'Two removable sideframe mounts per side; model mechanism addition",
+            "alias": null
+          },
+          "A217": {
+            "content": "'T04FrameMountY",
+            "alias": null
+          },
+          "B217": {
+            "content": "=SideframeMountY",
+            "alias": "T04FrameMountY"
+          },
+          "C217": {
+            "content": "'Hidden mount screw centre across the wagon",
+            "alias": null
+          },
+          "A218": {
+            "content": "'T04FrameMountLength",
+            "alias": null
+          },
+          "B218": {
+            "content": "=5.2 mm",
+            "alias": "T04FrameMountLength"
+          },
+          "C218": {
+            "content": "'Mount boss length along the wagon",
+            "alias": null
+          },
+          "A219": {
+            "content": "'T04FrameMountWidth",
+            "alias": null
+          },
+          "B219": {
+            "content": "=4.4 mm",
+            "alias": "T04FrameMountWidth"
+          },
+          "C219": {
+            "content": "'Mount boss reaches Y15.3 to overlap the channel web",
+            "alias": null
+          },
+          "A220": {
+            "content": "'T04FrameMountBottom",
+            "alias": null
+          },
+          "B220": {
+            "content": "=SideframeMountBottom",
+            "alias": "T04FrameMountBottom"
+          },
+          "C220": {
+            "content": "'Hidden boss lower face; upper face meets DeckUnderside",
+            "alias": null
+          },
+          "A221": {
+            "content": "'T04FrameMountHole",
+            "alias": null
+          },
+          "B221": {
+            "content": "=HolderScrewClearance",
+            "alias": "T04FrameMountHole"
+          },
+          "C221": {
+            "content": "'M1.6 mounting screw clearance; hand-finish for the printed fit",
+            "alias": null
+          },
+          "A222": {
+            "content": "'T04FrameMountNutAF",
+            "alias": null
+          },
+          "B222": {
+            "content": "=HolderNutAF",
+            "alias": "T04FrameMountNutAF"
+          },
+          "C222": {
+            "content": "'Trial captive pocket for the mounting M1.6 nut",
+            "alias": null
+          },
+          "A223": {
+            "content": "'T04FrameMountNutBottom",
+            "alias": null
+          },
+          "B223": {
+            "content": "=SideframeNutBottom",
+            "alias": "T04FrameMountNutBottom"
+          },
+          "C223": {
+            "content": "'Inboard nut-entry pocket lower face",
+            "alias": null
+          },
+          "A224": {
+            "content": "'T04FrameMountNutDepth",
+            "alias": null
+          },
+          "B224": {
+            "content": "=SideframeNutDepth",
+            "alias": "T04FrameMountNutDepth"
+          },
+          "C224": {
+            "content": "'Nut pocket reaches Z13.9; model mechanism addition",
+            "alias": null
+          },
+          "A225": {
+            "content": "'T04FrameMountNutEntryWidth",
+            "alias": null
+          },
+          "B225": {
+            "content": "=NutEntryWidth",
+            "alias": "T04FrameMountNutEntryWidth"
+          },
+          "C225": {
+            "content": "'Inboard entry clears the hexagon across its X corners",
+            "alias": null
+          },
+          "A226": {
+            "content": "'BodySheetAllowance",
+            "alias": null
+          },
+          "B226": {
+            "content": "=0.1 mm",
+            "alias": "BodySheetAllowance"
+          },
+          "C226": {
+            "content": "'Estimated 7.62 mm prototype-equivalent sheet allowance; not a measured steel gauge",
+            "alias": null
+          },
+          "A227": {
+            "content": "'BodyPrintedInnerY",
+            "alias": null
+          },
+          "B227": {
+            "content": "=BodySkinOuterY - DoorWallThickness",
+            "alias": "BodyPrintedInnerY"
+          },
+          "C227": {
+            "content": "'Inward face of resin wall; narrower than prototype nominal interior",
+            "alias": null
+          },
+          "A228": {
+            "content": "'BodyFloorRebateTop",
+            "alias": null
+          },
+          "B228": {
+            "content": "=FloorTop + 0.05 mm",
+            "alias": "BodyFloorRebateTop"
+          },
+          "C228": {
+            "content": "'Local inward-wall rebate clears the preserved floor and retains its 0.10 mm edge clearance",
+            "alias": null
+          },
+          "A229": {
+            "content": "'BodyTopRailFold",
+            "alias": null
+          },
+          "B229": {
+            "content": "=0.3 mm",
+            "alias": "BodyTopRailFold"
+          },
+          "C229": {
+            "content": "'Model thickness of photographed folded top rail; exact steel section unmeasured",
+            "alias": null
+          },
+          "A230": {
+            "content": "'BodyRibTopChamfer",
+            "alias": null
+          },
+          "B230": {
+            "content": "=0.4 mm",
+            "alias": "BodyRibTopChamfer"
+          },
+          "C230": {
+            "content": "'Photo-led mitred upper channel tips; drop and run are estimated",
+            "alias": null
+          },
+          "A231": {
+            "content": "'BodyHingeBarrelDiameter",
+            "alias": null
+          },
+          "B231": {
+            "content": "=0.65 mm",
+            "alias": "BodyHingeBarrelDiameter"
+          },
+          "C231": {
+            "content": "'Visible OCA family-photo hinge eye/barrel interpretation, adjusted for resin; not an exact measured dimension",
+            "alias": null
+          },
+          "A232": {
+            "content": "'BodyHingePinDiameter",
+            "alias": null
+          },
+          "B232": {
+            "content": "=0.32 mm",
+            "alias": "BodyHingePinDiameter"
+          },
+          "C232": {
+            "content": "'Visible hinge pin interpretation, adjusted for resin; non-working detail, not an exact measured dimension",
+            "alias": null
+          },
+          "A233": {
+            "content": "'BodyHingePivotRise",
+            "alias": null
+          },
+          "B233": {
+            "content": "=1.05 mm",
+            "alias": "BodyHingePivotRise"
+          },
+          "C233": {
+            "content": "'Estimated upper hinge pivot height above lower door edge",
+            "alias": null
+          },
+          "A234": {
+            "content": "'BodyChainMajor",
+            "alias": null
+          },
+          "B234": {
+            "content": "=0.6 mm",
+            "alias": "BodyChainMajor"
+          },
+          "C234": {
+            "content": "'Oval chain relief overall length; practical model estimate",
+            "alias": null
+          },
+          "A235": {
+            "content": "'BodyChainMinor",
+            "alias": null
+          },
+          "B235": {
+            "content": "=0.36 mm",
+            "alias": "BodyChainMinor"
+          },
+          "C235": {
+            "content": "'Oval chain relief overall width; practical model estimate",
+            "alias": null
+          },
+          "A236": {
+            "content": "'BodyChainStock",
+            "alias": null
+          },
+          "B236": {
+            "content": "=0.12 mm",
+            "alias": "BodyChainStock"
+          },
+          "C236": {
+            "content": "'Supported embossed chain border; requires resin detail coupon, not a free chain",
+            "alias": null
+          },
+          "A237": {
+            "content": "'BodyChainRelief",
+            "alias": null
+          },
+          "B237": {
+            "content": "=0.18 mm",
+            "alias": "BodyChainRelief"
+          },
+          "C237": {
+            "content": "'Supported chain extrusion depth, including 0.03 mm embedding",
+            "alias": null
+          },
+          "A238": {
+            "content": "'BodyReceiverWidth",
+            "alias": null
+          },
+          "B238": {
+            "content": "=2.1 mm",
+            "alias": "BodyReceiverWidth"
+          },
+          "C238": {
+            "content": "'Estimated lower post receiver face width from OCA family photograph",
+            "alias": null
+          },
+          "A239": {
+            "content": "'BodyReceiverHeight",
+            "alias": null
+          },
+          "B239": {
+            "content": "=1.3 mm",
+            "alias": "BodyReceiverHeight"
+          },
+          "C239": {
+            "content": "'Estimated lower post receiver face height; preserved post station and inner interfaces",
+            "alias": null
+          },
+          "A240": {
+            "content": "'BodyReceiverDrop",
+            "alias": null
+          },
+          "B240": {
+            "content": "=1.2 mm",
+            "alias": "BodyReceiverDrop"
+          },
+          "C240": {
+            "content": "'Estimated receiver centre below floor",
+            "alias": null
+          },
+          "A241": {
+            "content": "'BodyReceiverFixingDiameter",
+            "alias": null
+          },
+          "B241": {
+            "content": "=0.28 mm",
+            "alias": "BodyReceiverFixingDiameter"
+          },
+          "C241": {
+            "content": "'Non-working visible fixing-head relief; model estimate",
+            "alias": null
+          },
+          "A242": {
+            "content": "'BodyRetainedSeatThickness",
+            "alias": null
+          },
+          "B242": {
+            "content": "=0.5 mm",
+            "alias": "BodyRetainedSeatThickness"
+          },
+          "C242": {
+            "content": "'Accepted T05 structural deck/end seat allowance; independent of revised inward resin door wall",
+            "alias": null
+          }
+        },
+        "Bass": {
+          "A1": {
+            "content": "'BASS DC112006 - MODEL mm",
+            "alias": null
+          },
+          "B1": {
+            "content": "'VALUE",
+            "alias": null
+          },
+          "C1": {
+            "content": "'EVIDENCE / EDITING RANGE",
+            "alias": null
+          },
+          "A2": {
+            "content": "'BufferProjection",
+            "alias": null
+          },
+          "B2": {
+            "content": "=520 mm / Parameters.Scale",
+            "alias": "BufferProjection"
+          },
+          "C2": {
+            "content": "'BR OC001A: 520 mm from headstock face to head front.",
+            "alias": null
+          },
+          "A3": {
+            "content": "'BufferMountX",
+            "alias": null
+          },
+          "B3": {
+            "content": "=Parameters.BodyInsideLength / 2 + Parameters.EndWallThickness",
+            "alias": "BufferMountX"
+          },
+          "C3": {
+            "content": "'Retained T05 outer end/apron face; buffer base seats here without cutting the accepted end.",
+            "alias": null
+          },
+          "A4": {
+            "content": "'BufferAvailableProjection",
+            "alias": null
+          },
+          "B4": {
+            "content": "=Parameters.FrameLength / 2 + BufferProjection - BufferMountX",
+            "alias": "BufferAvailableProjection"
+          },
+          "C4": {
+            "content": "'Shorten concealed barrel mounting length to preserve diagram head front and T05 end thickness.",
+            "alias": null
+          },
+          "A5": {
+            "content": "'BufferHeadDiameter",
+            "alias": null
+          },
+          "B5": {
+            "content": "=457 mm / Parameters.Scale",
+            "alias": "BufferHeadDiameter"
+          },
+          "C5": {
+            "content": "'BR OC001A hydraulic buffer head diameter.",
+            "alias": null
+          },
+          "A6": {
+            "content": "'BufferHeadThickness",
+            "alias": null
+          },
+          "B6": {
+            "content": "=0.45 mm",
+            "alias": "BufferHeadThickness"
+          },
+          "C6": {
+            "content": "'Model thickness; rear shoulder and barrel dimensions photographically inferred.",
+            "alias": null
+          },
+          "A7": {
+            "content": "'BufferBarrelDiameter",
+            "alias": null
+          },
+          "B7": {
+            "content": "=2.8 mm",
+            "alias": "BufferBarrelDiameter"
+          },
+          "C7": {
+            "content": "'Photographic estimate; native turned geometry.",
+            "alias": null
+          },
+          "A8": {
+            "content": "'BufferRodDiameter",
+            "alias": null
+          },
+          "B8": {
+            "content": "=1.75 mm",
+            "alias": "BufferRodDiameter"
+          },
+          "C8": {
+            "content": "'Photographic estimate; nominal solid display buffer, not sprung.",
+            "alias": null
+          },
+          "A9": {
+            "content": "'BufferPinDiameter",
+            "alias": null
+          },
+          "B9": {
+            "content": "=0.8 mm",
+            "alias": "BufferPinDiameter"
+          },
+          "C9": {
+            "content": "'0.2 mm diametral clearance in inherited 1.0 mm pilot; physical fit untested.",
+            "alias": null
+          },
+          "A10": {
+            "content": "'BufferPinLength",
+            "alias": null
+          },
+          "B10": {
+            "content": "=0.8 mm",
+            "alias": "BufferPinLength"
+          },
+          "C10": {
+            "content": "'Locating pin; adhesive fit. Source headstock unchanged.",
+            "alias": null
+          },
+          "A11": {
+            "content": "'HandbrakeX",
+            "alias": null
+          },
+          "B11": {
+            "content": "=8.7 mm",
+            "alias": "HandbrakeX"
+          },
+          "C11": {
+            "content": "'DC112006 near-side guard station from projective photo trace; +/-1.2 mm; far side diagonal inference.",
+            "alias": null
+          },
+          "A12": {
+            "content": "'HandbrakeLow",
+            "alias": null
+          },
+          "B12": {
+            "content": "=4.9 mm",
+            "alias": "HandbrakeLow"
+          },
+          "C12": {
+            "content": "'DC112006 photo-derived guard bottom, +/-1.2 mm above rail.",
+            "alias": null
+          },
+          "A13": {
+            "content": "'HandbrakeHeight",
+            "alias": null
+          },
+          "B13": {
+            "content": "=10 mm",
+            "alias": "HandbrakeHeight"
+          },
+          "C13": {
+            "content": "'DC112006 guard height, +/-1.2 mm; ratchet guard and grip, not an access ladder.",
+            "alias": null
+          },
+          "A14": {
+            "content": "'HandbrakeWidth",
+            "alias": null
+          },
+          "B14": {
+            "content": "=3.5 mm",
+            "alias": "HandbrakeWidth"
+          },
+          "C14": {
+            "content": "'Photo estimate of lever and guide envelope.",
+            "alias": null
+          },
+          "A15": {
+            "content": "'HandbrakeStock",
+            "alias": null
+          },
+          "B15": {
+            "content": "=0.38 mm",
+            "alias": "HandbrakeStock"
+          },
+          "C15": {
+            "content": "'Resin grip/guide stock; wire/etched replacement remains possible.",
+            "alias": null
+          },
+          "A16": {
+            "content": "'HandbrakeOuterY",
+            "alias": null
+          },
+          "B16": {
+            "content": "=17.25 mm",
+            "alias": "HandbrakeOuterY"
+          },
+          "C16": {
+            "content": "'Model bracket projection beyond wagon body.",
+            "alias": null
+          },
+          "A17": {
+            "content": "'HandbrakePivotOffsetX",
+            "alias": null
+          },
+          "B17": {
+            "content": "=-11.7 mm",
+            "alias": "HandbrakePivotOffsetX"
+          },
+          "C17": {
+            "content": "'R02 short crank pivot, relative to guard; approximately +/-1.5 mm from Mossend photograph and OCA family close-up.",
+            "alias": null
+          },
+          "A18": {
+            "content": "'HandbrakePivotOffsetZ",
+            "alias": null
+          },
+          "B18": {
+            "content": "=4.7 mm",
+            "alias": "HandbrakePivotOffsetZ"
+          },
+          "C18": {
+            "content": "'R02 short crank pivot, relative to guard bottom; approximately +/-1.5 mm.",
+            "alias": null
+          },
+          "A19": {
+            "content": "'HandbrakePivotDiameter",
+            "alias": null
+          },
+          "B19": {
+            "content": "=1.1 mm",
+            "alias": "HandbrakePivotDiameter"
+          },
+          "C19": {
+            "content": "'Visible round pivot/boss: photograph-informed modelling estimate, not measured hardware.",
+            "alias": null
+          },
+          "A20": {
+            "content": "'DetailRelief",
+            "alias": null
+          },
+          "B20": {
+            "content": "=0.15 mm",
+            "alias": "DetailRelief"
+          },
+          "C20": {
+            "content": "'Short supported embossed bolt relief; model manufacturing choice.",
+            "alias": null
+          },
+          "A21": {
+            "content": "'DetailBoltDiameter",
+            "alias": null
+          },
+          "B21": {
+            "content": "=0.42 mm",
+            "alias": "DetailBoltDiameter"
+          },
+          "C21": {
+            "content": "'Small bolt head appearance estimate, not surveyed.",
+            "alias": null
+          },
+          "A22": {
+            "content": "'DrawhookStock",
+            "alias": null
+          },
+          "B22": {
+            "content": "=0.6 mm",
+            "alias": "DrawhookStock"
+          },
+          "C22": {
+            "content": "'Dummy resin drawhook; fit bought metal screw/3-link couplings for operation.",
+            "alias": null
+          },
+          "A23": {
+            "content": "'DrawhookProjection",
+            "alias": null
+          },
+          "B23": {
+            "content": "=3.2 mm",
+            "alias": "DrawhookProjection"
+          },
+          "C23": {
+            "content": "'Photo-led dummy outline; no coupling standard or strength claim.",
+            "alias": null
+          },
+          "A24": {
+            "content": "'AirReservoirRadius",
+            "alias": null
+          },
+          "B24": {
+            "content": "=1.45 mm",
+            "alias": "AirReservoirRadius"
+          },
+          "C24": {
+            "content": "'Inferred visible central reservoir envelope; not complete plumbing.",
+            "alias": null
+          },
+          "A25": {
+            "content": "'AirReservoirLength",
+            "alias": null
+          },
+          "B25": {
+            "content": "=8 mm",
+            "alias": "AirReservoirLength"
+          },
+          "C25": {
+            "content": "'Inferred from centre close-up; model envelope.",
+            "alias": null
+          },
+          "A26": {
+            "content": "'AirReservoirX",
+            "alias": null
+          },
+          "B26": {
+            "content": "=-6 mm",
+            "alias": "AirReservoirX"
+          },
+          "C26": {
+            "content": "'Concealed geometry inference; keep clear of accepted cassettes.",
+            "alias": null
+          },
+          "A27": {
+            "content": "'AirReservoirZ",
+            "alias": null
+          },
+          "B27": {
+            "content": "=10.5 mm",
+            "alias": "AirReservoirZ"
+          },
+          "C27": {
+            "content": "'Inferred; bracket mounts to underside of structural deck.",
+            "alias": null
+          },
+          "A28": {
+            "content": "'ExplodeBody",
+            "alias": null
+          },
+          "B28": {
+            "content": "=24 mm",
+            "alias": "ExplodeBody"
+          },
+          "C28": {
+            "content": "'Presentation only; separates body parts without changing physical parts.",
+            "alias": null
+          },
+          "A29": {
+            "content": "'ExplodeFloor",
+            "alias": null
+          },
+          "B29": {
+            "content": "=38 mm",
+            "alias": "ExplodeFloor"
+          },
+          "C29": {
+            "content": "'Presentation only; lift-out floor offset.",
+            "alias": null
+          },
+          "A30": {
+            "content": "'HoseDiameter",
+            "alias": null
+          },
+          "B30": {
+            "content": "=0.65 mm",
+            "alias": "HoseDiameter"
+          },
+          "C30": {
+            "content": "'Model manufacturing choice; exposed resin hose, replace with 0.5-0.7 mm wire if preferred.",
+            "alias": null
+          },
+          "A31": {
+            "content": "'HoseXOffset",
+            "alias": null
+          },
+          "B31": {
+            "content": "=1.2 mm",
+            "alias": "HoseXOffset"
+          },
+          "C31": {
+            "content": "'Photographic interpretation: hose projection from outer apron; adjustable.",
+            "alias": null
+          },
+          "A32": {
+            "content": "'HoseY",
+            "alias": null
+          },
+          "B32": {
+            "content": "=3.8 mm",
+            "alias": "HoseY"
+          },
+          "C32": {
+            "content": "'Assumed air cock offset from wagon centre; opposite end reversed.",
+            "alias": null
+          },
+          "A33": {
+            "content": "'HoseLow",
+            "alias": null
+          },
+          "B33": {
+            "content": "=4.6 mm",
+            "alias": "HoseLow"
+          },
+          "C33": {
+            "content": "'Approximate hanging hose bottom; not an operational coupling clearance.",
+            "alias": null
+          },
+          "A34": {
+            "content": "'HoseCurveRadius",
+            "alias": null
+          },
+          "B34": {
+            "content": "=0.9 mm",
+            "alias": "HoseCurveRadius"
+          },
+          "C34": {
+            "content": "'Nominal hanging loop centreline radius; 0.65 mm hose stock.",
+            "alias": null
+          },
+          "A35": {
+            "content": "'HoseStockRadius",
+            "alias": null
+          },
+          "B35": {
+            "content": "=HoseDiameter / 2",
+            "alias": "HoseStockRadius"
+          },
+          "C35": {
+            "content": "'Derived circular hose stock radius.",
+            "alias": null
+          },
+          "A36": {
+            "content": "'WireDiameter",
+            "alias": null
+          },
+          "B36": {
+            "content": "=0.3 mm",
+            "alias": "WireDiameter"
+          },
+          "C36": {
+            "content": "'Optional end fitting wire model; nominal 0.35 mm hand-drilled pilot. Physical fit untested.",
+            "alias": null
+          },
+          "A37": {
+            "content": "'WireStandOff",
+            "alias": null
+          },
+          "B37": {
+            "content": "=0.45 mm",
+            "alias": "WireStandOff"
+          },
+          "C37": {
+            "content": "'Optional end fitting model stand-off from outer end skin; estimated handle geometry.",
+            "alias": null
+          },
+          "A38": {
+            "content": "'ValveBlockLength",
+            "alias": null
+          },
+          "B38": {
+            "content": "=3.4 mm",
+            "alias": "ValveBlockLength"
+          },
+          "C38": {
+            "content": "'Unsurveyed underfloor distributor enclosure appearance allowance.",
+            "alias": null
+          },
+          "A39": {
+            "content": "'ValveBlockWidth",
+            "alias": null
+          },
+          "B39": {
+            "content": "=2.3 mm",
+            "alias": "ValveBlockWidth"
+          },
+          "C39": {
+            "content": "'Unsurveyed appearance envelope, clear of running mechanism.",
+            "alias": null
+          },
+          "A40": {
+            "content": "'ValveBlockHeight",
+            "alias": null
+          },
+          "B40": {
+            "content": "=1.8 mm",
+            "alias": "ValveBlockHeight"
+          },
+          "C40": {
+            "content": "'Unsurveyed appearance envelope.",
+            "alias": null
+          },
+          "A41": {
+            "content": "'ValveX",
+            "alias": null
+          },
+          "B41": {
+            "content": "=7 mm",
+            "alias": "ValveX"
+          },
+          "C41": {
+            "content": "'Underfloor position inferred, not a brake schematic.",
+            "alias": null
+          },
+          "A42": {
+            "content": "'ValveY",
+            "alias": null
+          },
+          "B42": {
+            "content": "=-3.5 mm",
+            "alias": "ValveY"
+          },
+          "C42": {
+            "content": "'Underfloor position inferred; assembly clearance verified digitally.",
+            "alias": null
+          }
+        }
+      }
+    },
+    {
+      "check": "All 34 manufactured and 25 reference BReps unchanged",
+      "status": "PASS",
+      "manufactured_count": 34,
+      "reference_count": 25,
+      "identical_serialisation_count": 59,
+      "parts": {
+        "MainFrame": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "11869d2d9e9d9621fcd3b4ce4e50fa607ceddcdb2db4e74a6ed3bf10344d1ddb",
+          "after_brep_sha256": "11869d2d9e9d9621fcd3b4ce4e50fa607ceddcdb2db4e74a6ed3bf10344d1ddb",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "FixedCarrier": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "8e906eda208d347c5fcb0fac9bb4ef2aff7d00025b957066f4a016910497c675",
+          "after_brep_sha256": "8e906eda208d347c5fcb0fac9bb4ef2aff7d00025b957066f4a016910497c675",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "RockingCarrier": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "131dd95d5554eda88c607681ed61082df22dcd33cb27b9756a979416e10a4b57",
+          "after_brep_sha256": "131dd95d5554eda88c607681ed61082df22dcd33cb27b9756a979416e10a4b57",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "FixedLeftBearingHolder": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "f19ca24e95c9c2cab336cde73aabafd2a91c786c3f9ee0fede478082e2a032f3",
+          "after_brep_sha256": "f19ca24e95c9c2cab336cde73aabafd2a91c786c3f9ee0fede478082e2a032f3",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "FixedRightBearingHolder": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "24dc4a5bcfcb9288f343d0254735ef202a277d228148e54df6d839c556dd03b9",
+          "after_brep_sha256": "24dc4a5bcfcb9288f343d0254735ef202a277d228148e54df6d839c556dd03b9",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "RockerLeftBearingHolder": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4c507453604400dc8b6379646bdb2708ff44b82996199369a245711355b76e32",
+          "after_brep_sha256": "4c507453604400dc8b6379646bdb2708ff44b82996199369a245711355b76e32",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "RockerRightBearingHolder": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "513eccefddaadd94fb51621e65c71d4dc92d302d23e9eda148b05ecde69c43cd",
+          "after_brep_sha256": "513eccefddaadd94fb51621e65c71d4dc92d302d23e9eda148b05ecde69c43cd",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SolebarLeft": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "d83ded6c97a7cec352709ebda3c9d8a7e66e3ccfbd1f564ade163d087b76a521",
+          "after_brep_sha256": "d83ded6c97a7cec352709ebda3c9d8a7e66e3ccfbd1f564ade163d087b76a521",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SolebarRight": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "8a95c48b0c4c24797aaee4825e15572c9e0a6e119d04b73c4142fe7e2a380142",
+          "after_brep_sha256": "8a95c48b0c4c24797aaee4825e15572c9e0a6e119d04b73c4142fe7e2a380142",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorLeftA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "91e237a36c37f8f175393176cfbf8d5eb9026dfe378b5f8490570aebca597967",
+          "after_brep_sha256": "91e237a36c37f8f175393176cfbf8d5eb9026dfe378b5f8490570aebca597967",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorLeftB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "5d28a9aaf8f01d1014e10c177c71b0dd33f76bedbffc7ba581e1473cdc107850",
+          "after_brep_sha256": "5d28a9aaf8f01d1014e10c177c71b0dd33f76bedbffc7ba581e1473cdc107850",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorLeftC": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "563b4a83e256a981ed764272d97e58c80221fc9232e85b7d712a84f22102b2bf",
+          "after_brep_sha256": "563b4a83e256a981ed764272d97e58c80221fc9232e85b7d712a84f22102b2bf",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorRightA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4bf6a71beae0f8a74541f7f627ae2dec0ffe4b18907085a2bc4dfa4d9bc92171",
+          "after_brep_sha256": "4bf6a71beae0f8a74541f7f627ae2dec0ffe4b18907085a2bc4dfa4d9bc92171",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorRightB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1b84d4be077c58100cd53fe0f5c1e671e7c531fcf7ad25837f0c4cea413f6e29",
+          "after_brep_sha256": "1b84d4be077c58100cd53fe0f5c1e671e7c531fcf7ad25837f0c4cea413f6e29",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyDoorRightC": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "21859cb183441ad0e5be3bb3760d416497bd6a9e5fe25b857fe191ee54fabf9e",
+          "after_brep_sha256": "21859cb183441ad0e5be3bb3760d416497bd6a9e5fe25b857fe191ee54fabf9e",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyStanchionLeftA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "e11337a5acaf6333979df904634905e71465502734acd4669122a20c4ec603d8",
+          "after_brep_sha256": "e11337a5acaf6333979df904634905e71465502734acd4669122a20c4ec603d8",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyStanchionLeftB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "388207f15eca9c044980834ff32401194b322ec522bee2ac1a2361c4a31bf308",
+          "after_brep_sha256": "388207f15eca9c044980834ff32401194b322ec522bee2ac1a2361c4a31bf308",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyStanchionRightA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "67ab3ce77db117864d31802752eab14043045228a422e96da16a086c6a01bcd0",
+          "after_brep_sha256": "67ab3ce77db117864d31802752eab14043045228a422e96da16a086c6a01bcd0",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyStanchionRightB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "f8558f734dc8afcef072c5d330c601e6a4b7883df75c46941eac380eaee376be",
+          "after_brep_sha256": "f8558f734dc8afcef072c5d330c601e6a4b7883df75c46941eac380eaee376be",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyEndA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "3d8038ed64f2f46f9136e93132720a6e0cc00e6f61af943bbfdf6893a9a67bc8",
+          "after_brep_sha256": "3d8038ed64f2f46f9136e93132720a6e0cc00e6f61af943bbfdf6893a9a67bc8",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "BodyEndB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "3d856b60d0a55f0f02574546339462e5c1a89e7e2e1b3d35a15804748eae4133",
+          "after_brep_sha256": "3d856b60d0a55f0f02574546339462e5c1a89e7e2e1b3d35a15804748eae4133",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "TimberFloorInsertBody": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "9763b24ffc43e6f13f32f1ed0729234cb9e3004c83ca8ab0f517242ba64528b2",
+          "after_brep_sha256": "9763b24ffc43e6f13f32f1ed0729234cb9e3004c83ca8ab0f517242ba64528b2",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HydraulicBufferBR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "cc3a819bce5862e5593583011b83e252ee96187ff04a1679b0f98a1d968f0c3a",
+          "after_brep_sha256": "cc3a819bce5862e5593583011b83e252ee96187ff04a1679b0f98a1d968f0c3a",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HydraulicBufferBL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "91b74757a9b3cf4a4d403de674e7448e6625d9dcff1556929120c3d0b0993205",
+          "after_brep_sha256": "91b74757a9b3cf4a4d403de674e7448e6625d9dcff1556929120c3d0b0993205",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HydraulicBufferAR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "906f88031f47454ec1c2494a533a108fbe0e2f0712f2f845506c8dca617f9c2b",
+          "after_brep_sha256": "906f88031f47454ec1c2494a533a108fbe0e2f0712f2f845506c8dca617f9c2b",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HydraulicBufferAL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1baf33566b42e4e6482da8f17b72fe5b6139e7116eb0de1590b657ab180043d8",
+          "after_brep_sha256": "1baf33566b42e4e6482da8f17b72fe5b6139e7116eb0de1590b657ab180043d8",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HandbrakeAssemblyRight": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "8a621a82bbe4a0d674da47b05df7e2d7b7dff34cad5191773300dbafa2ea9d04",
+          "after_brep_sha256": "8a621a82bbe4a0d674da47b05df7e2d7b7dff34cad5191773300dbafa2ea9d04",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HandbrakeAssemblyLeft": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "7a14b292c3cb11545f46b8212a1c234809a7822cdfe6c16b779197a4ec78ce4f",
+          "after_brep_sha256": "7a14b292c3cb11545f46b8212a1c234809a7822cdfe6c16b779197a4ec78ce4f",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "DummyDrawhookB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4c3ef2c94de678f0dbdac72fc9879f72cc977007e776adfa9b602200d9d8bfcb",
+          "after_brep_sha256": "4c3ef2c94de678f0dbdac72fc9879f72cc977007e776adfa9b602200d9d8bfcb",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "DummyDrawhookA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "39254727b3969f21ad89f4dd2f1acb1a708f2fa5881148f453985d6ce51e09ec",
+          "after_brep_sha256": "39254727b3969f21ad89f4dd2f1acb1a708f2fa5881148f453985d6ce51e09ec",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "AirReservoirAssembly": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "2478e44656db34141d70a993a32a3d2ec55264ed7e6756b7839605874d01f77e",
+          "after_brep_sha256": "2478e44656db34141d70a993a32a3d2ec55264ed7e6756b7839605874d01f77e",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "AirHoseB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "abf67a7d6f56b9204376766e937482b638b76f05641dc0e546baaf3e25573947",
+          "after_brep_sha256": "abf67a7d6f56b9204376766e937482b638b76f05641dc0e546baaf3e25573947",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "AirHoseA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4bb900611267281a7f60ed8e2d8c5f95a03ebe9abd4d2ab2d8b0b66decc3b22d",
+          "after_brep_sha256": "4bb900611267281a7f60ed8e2d8c5f95a03ebe9abd4d2ab2d8b0b66decc3b22d",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "DistributorAssembly": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "0e36d7339b5c9e600836e59b3bbebb2d5a7f2a51e53f1efb3bb864794b703e87",
+          "after_brep_sha256": "0e36d7339b5c9e600836e59b3bbebb2d5a7f2a51e53f1efb3bb864794b703e87",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WheelsetReferenceA": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4957969022436c1c20e3a7063080c6d567d1edae15efbcda5fd6fac67c4d36d6",
+          "after_brep_sha256": "4957969022436c1c20e3a7063080c6d567d1edae15efbcda5fd6fac67c4d36d6",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WheelsetReferenceB": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1cf02832114230e5197ee725878e4442e8842d8efa5d0ed9d5cdfd4c4ff5bb01",
+          "after_brep_sha256": "1cf02832114230e5197ee725878e4442e8842d8efa5d0ed9d5cdfd4c4ff5bb01",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "RockerPinReference": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1d739954c83373ea4a644072eec25551d4ca180ba15e8501e97c5fb1bbc7baf1",
+          "after_brep_sha256": "1d739954c83373ea4a644072eec25551d4ca180ba15e8501e97c5fb1bbc7baf1",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderBoltReferenceAL1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "9420d1d785b5e58c934934bb7f06558bf94a476741e92cf64938da70b1fb5535",
+          "after_brep_sha256": "9420d1d785b5e58c934934bb7f06558bf94a476741e92cf64938da70b1fb5535",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderNutReferenceAL1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "c53bc8df33d82173c10e7d2aa2e893a7eb9c4a37097f1826333c5e470949a049",
+          "after_brep_sha256": "c53bc8df33d82173c10e7d2aa2e893a7eb9c4a37097f1826333c5e470949a049",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderBoltReferenceAR1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "4e47263cb39b58c6fe753a816c2123181bfa67be99de44c64618b86f7ab417e1",
+          "after_brep_sha256": "4e47263cb39b58c6fe753a816c2123181bfa67be99de44c64618b86f7ab417e1",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderNutReferenceAR1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1e87634d295a2b405ff74d0fcb55f7caa270afaa336f3c61c2d112c443580f69",
+          "after_brep_sha256": "1e87634d295a2b405ff74d0fcb55f7caa270afaa336f3c61c2d112c443580f69",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderBoltReferenceBL1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "fed5f9f18063af48f153efcde23af2edcebaf1347f8933fbd00536b70581d19c",
+          "after_brep_sha256": "fed5f9f18063af48f153efcde23af2edcebaf1347f8933fbd00536b70581d19c",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderNutReferenceBL1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1e61490f5af3511306f593e6cc0c4cc1fc1a8acf32e8b52f75de9e0ca4c142c0",
+          "after_brep_sha256": "1e61490f5af3511306f593e6cc0c4cc1fc1a8acf32e8b52f75de9e0ca4c142c0",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderBoltReferenceBR1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "416ddf1dc214057ffde2dec08391870750f6b5676cbe590d9598bd6fec357194",
+          "after_brep_sha256": "416ddf1dc214057ffde2dec08391870750f6b5676cbe590d9598bd6fec357194",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "HolderNutReferenceBR1": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "6b9733de574c6d1db1c42cfe73417313f5be3de121822ad05670dd8025a50237",
+          "after_brep_sha256": "6b9733de574c6d1db1c42cfe73417313f5be3de121822ad05670dd8025a50237",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "FixedBoltReferenceL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "17f2e7a16e795a5b9945b831dd8f50e7bcca3056fd2eb7037a5c92478b2f116c",
+          "after_brep_sha256": "17f2e7a16e795a5b9945b831dd8f50e7bcca3056fd2eb7037a5c92478b2f116c",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "FixedBoltReferenceR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "cbb8349d3b84b99d27630dd83843ecaef923fd59e85d0809890d65b4db8fb333",
+          "after_brep_sha256": "cbb8349d3b84b99d27630dd83843ecaef923fd59e85d0809890d65b4db8fb333",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeBoltReferenceAL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "0e84f7f6f0f003e8c9c1f6770bc5703810584343d26b73e831294ee6d21fe7e1",
+          "after_brep_sha256": "0e84f7f6f0f003e8c9c1f6770bc5703810584343d26b73e831294ee6d21fe7e1",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeNutReferenceAL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "6426bad6809086ddca1d4dc4c28a605dfa9e90b464822e2d49ed1f30b07d9594",
+          "after_brep_sha256": "6426bad6809086ddca1d4dc4c28a605dfa9e90b464822e2d49ed1f30b07d9594",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeBoltReferenceAR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "f065aeba8ea6d9d45024fe51e513fe9777eba197679b0577daa7f6d78417d768",
+          "after_brep_sha256": "f065aeba8ea6d9d45024fe51e513fe9777eba197679b0577daa7f6d78417d768",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeNutReferenceAR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "26218ab878db2e4fd062f5d1edcb839316a62eab8b8adbf753050d8f32eee474",
+          "after_brep_sha256": "26218ab878db2e4fd062f5d1edcb839316a62eab8b8adbf753050d8f32eee474",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeBoltReferenceBL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "c02d56a49534bb607091ffe7462d93856c97d3c3f6bd3be155a5d4426d679e13",
+          "after_brep_sha256": "c02d56a49534bb607091ffe7462d93856c97d3c3f6bd3be155a5d4426d679e13",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeNutReferenceBL": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "e32a60e5010a39845afe118d62f8593827141251bcc71eaf586dcb384c317c9c",
+          "after_brep_sha256": "e32a60e5010a39845afe118d62f8593827141251bcc71eaf586dcb384c317c9c",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeBoltReferenceBR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "0a57976819ef642143f5ba0e3987039c49bd59a3cd62b45c7893fc8e73378d05",
+          "after_brep_sha256": "0a57976819ef642143f5ba0e3987039c49bd59a3cd62b45c7893fc8e73378d05",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "SideframeNutReferenceBR": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "f851e33b45f2268b013da32e3be7f4893d33983841a0ef210e89b1f89a8e247f",
+          "after_brep_sha256": "f851e33b45f2268b013da32e3be7f4893d33983841a0ef210e89b1f89a8e247f",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WireGrabAHorizontal": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "6d96ad0ed73934358c82b3485dcd584e3beddaa15c46252ac693a1ef152bd49c",
+          "after_brep_sha256": "6d96ad0ed73934358c82b3485dcd584e3beddaa15c46252ac693a1ef152bd49c",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WireGrabAVertical": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "9c60ab28b58976bc501c7323a50da6cd88fb932a762f1e77c609f8afb1add415",
+          "after_brep_sha256": "9c60ab28b58976bc501c7323a50da6cd88fb932a762f1e77c609f8afb1add415",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WireGrabBHorizontal": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "1c5111ada6592698f709bb618300cec3e249b158bc59739b50faa3671877aedb",
+          "after_brep_sha256": "1c5111ada6592698f709bb618300cec3e249b158bc59739b50faa3671877aedb",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        },
+        "WireGrabBVertical": {
+          "serialisation_identical": true,
+          "before_brep_sha256": "824abd021b6a87eb563ff00224fe4bb17c6111814e830968ab34d3011744c52d",
+          "after_brep_sha256": "824abd021b6a87eb563ff00224fe4bb17c6111814e830968ab34d3011744c52d",
+          "symmetric_difference_mm3": 0.0,
+          "volume_delta_mm3": 0.0,
+          "maximum_bound_change_mm": 0.0,
+          "current_valid": true,
+          "current_solids": 1
+        }
+      }
+    },
+    {
+      "check": "Native object types and expression dependencies unchanged",
+      "status": "PASS",
+      "object_count": 3038,
+      "changed_objects": []
+    },
+    {
+      "check": "Linked targets and placements unchanged",
+      "status": "PASS",
+      "count": 118,
+      "changed_links": [],
+      "current_links": {
+        "Assembled_MainFrame": {
+          "target": "MainFrame",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_MainFrame": {
+          "target": "MainFrame",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_FixedCarrier": {
+          "target": "FixedCarrier",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_FixedCarrier": {
+          "target": "FixedCarrier",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_RockingCarrier": {
+          "target": "RockingCarrier",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_RockingCarrier": {
+          "target": "RockingCarrier",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_FixedLeftBearingHolder": {
+          "target": "FixedLeftBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_FixedLeftBearingHolder": {
+          "target": "FixedLeftBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_FixedRightBearingHolder": {
+          "target": "FixedRightBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_FixedRightBearingHolder": {
+          "target": "FixedRightBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_RockerLeftBearingHolder": {
+          "target": "RockerLeftBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_RockerLeftBearingHolder": {
+          "target": "RockerLeftBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_RockerRightBearingHolder": {
+          "target": "RockerRightBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_RockerRightBearingHolder": {
+          "target": "RockerRightBearingHolder",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SolebarLeft": {
+          "target": "SolebarLeft",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SolebarLeft": {
+          "target": "SolebarLeft",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SolebarRight": {
+          "target": "SolebarRight",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SolebarRight": {
+          "target": "SolebarRight",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorLeftA": {
+          "target": "BodyDoorLeftA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorLeftA": {
+          "target": "BodyDoorLeftA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorLeftB": {
+          "target": "BodyDoorLeftB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorLeftB": {
+          "target": "BodyDoorLeftB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorLeftC": {
+          "target": "BodyDoorLeftC",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorLeftC": {
+          "target": "BodyDoorLeftC",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorRightA": {
+          "target": "BodyDoorRightA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorRightA": {
+          "target": "BodyDoorRightA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorRightB": {
+          "target": "BodyDoorRightB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorRightB": {
+          "target": "BodyDoorRightB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyDoorRightC": {
+          "target": "BodyDoorRightC",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyDoorRightC": {
+          "target": "BodyDoorRightC",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyStanchionLeftA": {
+          "target": "BodyStanchionLeftA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyStanchionLeftA": {
+          "target": "BodyStanchionLeftA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyStanchionLeftB": {
+          "target": "BodyStanchionLeftB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyStanchionLeftB": {
+          "target": "BodyStanchionLeftB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyStanchionRightA": {
+          "target": "BodyStanchionRightA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyStanchionRightA": {
+          "target": "BodyStanchionRightA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyStanchionRightB": {
+          "target": "BodyStanchionRightB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyStanchionRightB": {
+          "target": "BodyStanchionRightB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            10.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyEndA": {
+          "target": "BodyEndA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyEndA": {
+          "target": "BodyEndA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_BodyEndB": {
+          "target": "BodyEndB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_BodyEndB": {
+          "target": "BodyEndB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_TimberFloorInsertBody": {
+          "target": "TimberFloorInsertBody",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_TimberFloorInsertBody": {
+          "target": "TimberFloorInsertBody",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            38.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HydraulicBufferBR": {
+          "target": "HydraulicBufferBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HydraulicBufferBR": {
+          "target": "HydraulicBufferBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HydraulicBufferBL": {
+          "target": "HydraulicBufferBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HydraulicBufferBL": {
+          "target": "HydraulicBufferBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HydraulicBufferAR": {
+          "target": "HydraulicBufferAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HydraulicBufferAR": {
+          "target": "HydraulicBufferAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HydraulicBufferAL": {
+          "target": "HydraulicBufferAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HydraulicBufferAL": {
+          "target": "HydraulicBufferAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HandbrakeAssemblyRight": {
+          "target": "HandbrakeAssemblyRight",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HandbrakeAssemblyRight": {
+          "target": "HandbrakeAssemblyRight",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HandbrakeAssemblyLeft": {
+          "target": "HandbrakeAssemblyLeft",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HandbrakeAssemblyLeft": {
+          "target": "HandbrakeAssemblyLeft",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            -24.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_DummyDrawhookB": {
+          "target": "DummyDrawhookB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_DummyDrawhookB": {
+          "target": "DummyDrawhookB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_DummyDrawhookA": {
+          "target": "DummyDrawhookA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_DummyDrawhookA": {
+          "target": "DummyDrawhookA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_AirReservoirAssembly": {
+          "target": "AirReservoirAssembly",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_AirReservoirAssembly": {
+          "target": "AirReservoirAssembly",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            -12.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_AirHoseB": {
+          "target": "AirHoseB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_AirHoseB": {
+          "target": "AirHoseB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_AirHoseA": {
+          "target": "AirHoseA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_AirHoseA": {
+          "target": "AirHoseA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_DistributorAssembly": {
+          "target": "DistributorAssembly",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_DistributorAssembly": {
+          "target": "DistributorAssembly",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            -12.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WheelsetReferenceA": {
+          "target": "WheelsetReferenceA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WheelsetReferenceA": {
+          "target": "WheelsetReferenceA",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WheelsetReferenceB": {
+          "target": "WheelsetReferenceB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WheelsetReferenceB": {
+          "target": "WheelsetReferenceB",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_RockerPinReference": {
+          "target": "RockerPinReference",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_RockerPinReference": {
+          "target": "RockerPinReference",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderBoltReferenceAL1": {
+          "target": "HolderBoltReferenceAL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderBoltReferenceAL1": {
+          "target": "HolderBoltReferenceAL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderNutReferenceAL1": {
+          "target": "HolderNutReferenceAL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderNutReferenceAL1": {
+          "target": "HolderNutReferenceAL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderBoltReferenceAR1": {
+          "target": "HolderBoltReferenceAR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderBoltReferenceAR1": {
+          "target": "HolderBoltReferenceAR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderNutReferenceAR1": {
+          "target": "HolderNutReferenceAR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderNutReferenceAR1": {
+          "target": "HolderNutReferenceAR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderBoltReferenceBL1": {
+          "target": "HolderBoltReferenceBL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderBoltReferenceBL1": {
+          "target": "HolderBoltReferenceBL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderNutReferenceBL1": {
+          "target": "HolderNutReferenceBL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderNutReferenceBL1": {
+          "target": "HolderNutReferenceBL1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderBoltReferenceBR1": {
+          "target": "HolderBoltReferenceBR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderBoltReferenceBR1": {
+          "target": "HolderBoltReferenceBR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_HolderNutReferenceBR1": {
+          "target": "HolderNutReferenceBR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_HolderNutReferenceBR1": {
+          "target": "HolderNutReferenceBR1",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_FixedBoltReferenceL": {
+          "target": "FixedBoltReferenceL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_FixedBoltReferenceL": {
+          "target": "FixedBoltReferenceL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_FixedBoltReferenceR": {
+          "target": "FixedBoltReferenceR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_FixedBoltReferenceR": {
+          "target": "FixedBoltReferenceR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeBoltReferenceAL": {
+          "target": "SideframeBoltReferenceAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeBoltReferenceAL": {
+          "target": "SideframeBoltReferenceAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeNutReferenceAL": {
+          "target": "SideframeNutReferenceAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeNutReferenceAL": {
+          "target": "SideframeNutReferenceAL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeBoltReferenceAR": {
+          "target": "SideframeBoltReferenceAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeBoltReferenceAR": {
+          "target": "SideframeBoltReferenceAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeNutReferenceAR": {
+          "target": "SideframeNutReferenceAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeNutReferenceAR": {
+          "target": "SideframeNutReferenceAR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeBoltReferenceBL": {
+          "target": "SideframeBoltReferenceBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeBoltReferenceBL": {
+          "target": "SideframeBoltReferenceBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeNutReferenceBL": {
+          "target": "SideframeNutReferenceBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeNutReferenceBL": {
+          "target": "SideframeNutReferenceBL",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeBoltReferenceBR": {
+          "target": "SideframeBoltReferenceBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeBoltReferenceBR": {
+          "target": "SideframeBoltReferenceBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_SideframeNutReferenceBR": {
+          "target": "SideframeNutReferenceBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_SideframeNutReferenceBR": {
+          "target": "SideframeNutReferenceBR",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WireGrabAHorizontal": {
+          "target": "WireGrabAHorizontal",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WireGrabAHorizontal": {
+          "target": "WireGrabAHorizontal",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WireGrabAVertical": {
+          "target": "WireGrabAVertical",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WireGrabAVertical": {
+          "target": "WireGrabAVertical",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            -24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WireGrabBHorizontal": {
+          "target": "WireGrabBHorizontal",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WireGrabBHorizontal": {
+          "target": "WireGrabBHorizontal",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Assembled_WireGrabBVertical": {
+          "target": "WireGrabBVertical",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "Exploded_WireGrabBVertical": {
+          "target": "WireGrabBVertical",
+          "link_transform": true,
+          "placement_xyz_mm": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "placement_rotation_quaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "check": "Current recompute and sketch constraints",
+      "status": "PASS",
+      "native_errors": [],
+      "sketch_count": 225,
+      "underconstrained": []
+    },
+    {
+      "check": "Input native files and independent record unchanged by continuity check",
+      "status": "PASS"
+    }
+  ],
+  "method": "Read/recompute both masters without saving; compare all manufactured/reference BRep serialisations, parameters and aliases, object types and expressions, sketches, and link targets/placements. Confirm input hashes remain unchanged.",
+  "elapsed_seconds": 10.977,
+  "overall_status": "PASS",
+  "pass_count": 7,
+  "fail_count": 0,
+  "carry_forward": "The original20-check native run was performed on earlier R02 bytes. Native hinge and floor correction records, their bounded continuity records, and the six-check hinge and seven-check floor control tests connect that run to the final corrected geometry. This appearance/metadata pass proves that the final presentation retains that corrected geometry, controls and links; it is not a claim that the original20 checks were rerun on the final file.",
+  "validation_lineage": [
+    {
+      "path": "verification_native_independent.json",
+      "sha256": "c2a154021686eed5cf4f609fe62c0b3569d8c56ea67212b49774fd0db94711a8",
+      "purpose": "Original20-check run on the initial R02 native bytes",
+      "status": "PASS",
+      "recorded_check_count": 20
+    },
+    {
+      "path": "native_hinge_correction.json",
+      "sha256": "a4a44f94a312ad10eea64fbcbd155ca67a3afef3a44f4d9e319d82945bb76f64",
+      "purpose": "Native non-working hinge overlap correction; external shape retained",
+      "status": "PASS",
+      "recorded_check_count": 0
+    },
+    {
+      "path": "verification_native_correction_continuity.json",
+      "sha256": "e9ff0824e3cd97a6e5177cf4ce44457bcdffbd20f82c976430f8d6172ef196f2",
+      "purpose": "Bounded continuity after hinge correction",
+      "status": "PASS",
+      "recorded_check_count": 6
+    },
+    {
+      "path": "evidence/Hinge_Parameter_Check_R02.json",
+      "sha256": "336fe8f8b26e7467c6a71efaeaafbc5b480609f096945c4361e21b1a7f2aaa14",
+      "purpose": "Six-check repaired hinge parameter edit and restoration",
+      "status": "PASS",
+      "recorded_check_count": 6
+    },
+    {
+      "path": "native_floor_correction.json",
+      "sha256": "3a0302cb76f6fe52d5ac832695f972d6e8782384eb2c6b4faefd2f88634f1a1e",
+      "purpose": "Native floor narrowing and final corrected-geometry baseline",
+      "status": "PASS",
+      "recorded_check_count": 0
+    },
+    {
+      "path": "evidence/Floor_Access_Check_R02.json",
+      "sha256": "3ecb64aba5d135d15cd3b60e1b259dcc141f4f64634b0346772db507e9fc0d22",
+      "purpose": "Seven-check complete extraction path and dependent floor-width control",
+      "status": "PASS",
+      "recorded_check_count": 7
+    },
+    {
+      "path": "native_final_metadata_update.json",
+      "sha256": "317b9cb18ecdbae47a6351674ff1423bafe96274346c59ff7e8c8e1d1d70a3ec",
+      "purpose": "Final ReadMe text changes only",
+      "status": "PASS",
+      "recorded_check_count": 0
+    }
+  ],
+  "final_part_count_metadata_check": {
+    "printed_count": 34,
+    "revised_count": 13,
+    "unchanged_count": 21,
+    "revised_parts": [
+      "BodyDoorLeftA",
+      "BodyDoorLeftB",
+      "BodyDoorLeftC",
+      "BodyDoorRightA",
+      "BodyDoorRightB",
+      "BodyDoorRightC",
+      "BodyStanchionLeftA",
+      "BodyStanchionLeftB",
+      "BodyStanchionRightA",
+      "BodyStanchionRightB",
+      "TimberFloorInsertBody",
+      "HandbrakeAssemblyLeft",
+      "HandbrakeAssemblyRight"
+    ],
+    "native_documents": [
+      {
+        "file": "Bass_ZDA_R02.FCStd",
+        "sha256": "6e1f44ad8b94f0975f0a85601ec84bb541fd0ab99d781600c2378df9fd8a3a48",
+        "preserved": "21 of 34 R01 manufactured parts remain geometrically unchanged. R02 revises six doors, four lower post receivers, two handbrakes and the separate lift-out floor. The floor is 0.80 mm narrower and follows the inward printed walls, retaining its post notches, length, thickness and drawing floor height. Frame, ends/headstocks, running gear and other fittings retain their R01 geometry.",
+        "inference": "Sheet allowance, hinge/catch/receiver dimensions and the visible short crank/pivot boss are photograph-led estimates with resin allowances. The inboard brake shaft and its support are omitted. Crank topology and two lower bars follow P1/P3. Small buffer sections, hose bends, valve enclosure and concealed brake plumbing remain approximate; no full hidden brake mechanism is claimed.",
+        "counts_match": true
+      },
+      {
+        "file": "Bass_ZDA_R02_Exploded.FCStd",
+        "sha256": "124c5bf4c6daa47ccc8a0e95d3a28f0d86007d665f8a9ec945a990243970b92b",
+        "preserved": "21 of 34 R01 manufactured parts remain geometrically unchanged. R02 revises six doors, four lower post receivers, two handbrakes and the separate lift-out floor. The floor is 0.80 mm narrower and follows the inward printed walls, retaining its post notches, length, thickness and drawing floor height. Frame, ends/headstocks, running gear and other fittings retain their R01 geometry.",
+        "inference": "Sheet allowance, hinge/catch/receiver dimensions and the visible short crank/pivot boss are photograph-led estimates with resin allowances. The inboard brake shaft and its support are omitted. Crank topology and two lower bars follow P1/P3. Small buffer sections, hose bends, valve enclosure and concealed brake plumbing remain approximate; no full hidden brake mechanism is claimed.",
+        "counts_match": true
+      }
+    ],
+    "text_documents": {
+      "README.txt": true,
+      "Completed_Brief.txt": true
+    },
+    "status": "PASS"
+  }
+}

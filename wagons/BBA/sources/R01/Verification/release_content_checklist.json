@@ -1,0 +1,293 @@
+{
+  "schema": "BR-BBA-R01-final-content-checklist-1",
+  "prepared_utc": "2026-11-27T19:19:16.054227+00:00",
+  "status": "PASS",
+  "scope": "Completed documentary consistency review of the actual final PDF, supporting records, release summary and deliverable map. Historical acceptance remains FAIL and physical tests remain NOT RUN; final archive verification is external.",
+  "native_sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+  "source_review": [
+    {
+      "file": "source/generate_reports.py",
+      "sha256": "705bbffb0df1a7de2e01517f3451220554b8eea6b5cd31452687d40f3c06fc1d"
+    },
+    {
+      "file": "source/report_content.py",
+      "sha256": "96107c18af2c58d892f7261526c9ca48d9cc2af21077369574facc83151914c8"
+    },
+    {
+      "file": "source/build_release_inventory.py",
+      "sha256": "a5e3c158638c41d00949521d0293ededd135749963e0c4cd04d0432a0113a616"
+    },
+    {
+      "file": "README.txt",
+      "sha256": "73e59b079adb0a5b8cb6c3587a1ed2b6e26e54247ad1730e06ab0fa6fcb10585"
+    },
+    {
+      "file": "docs/Outstanding_Checks.txt",
+      "sha256": "eee8ad6029a95e45aaf9d955ddc8c1ea57b356fcad0004f211801b8e041a8683"
+    },
+    {
+      "file": "docs/Verification_Method_and_Limits.txt",
+      "sha256": "159105d7196cf61ab96bae34590b373b53307f9860df5c0b122e019e30ad689e"
+    },
+    {
+      "file": "docs/Regeneration_Instructions.txt",
+      "sha256": "2a62f7c3f72d892a1aa5553f5763f68dd0c4ed29722aa3018a7096319e5d77f4"
+    }
+  ],
+  "items": [
+    {
+      "id": "FCC-01",
+      "topic": "Release status boundaries",
+      "evidence": [
+        "README.txt",
+        "docs/Release_Status.txt",
+        "records/release_summary.json",
+        "docs/BR_BBA_R01_Engineering_Guide.pdf"
+      ],
+      "acceptance_requirement": "Digital PASS has a stated scope. Requested 1987–89 individual completion remains FAIL. Physical printing, curing, fit, assembly, paint, servicing and running remain NOT RUN. No overall historical or manufacturing acceptance is implied.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-02",
+      "topic": "Working identity and examined sources",
+      "evidence": [
+        "records/prototype_identity.json",
+        "references/source_register.csv",
+        "docs/Prototype_and_Evidence.txt"
+      ],
+      "acceptance_requirement": "910570 remains the working identity: Ashford lot 3959, built 1980. Its examined individual photograph dates from 9 September 1980 at Ebbw Junction and was a small authorised reprint. The number comes from the caption. The 1988 context views do not identify this wagon. BB001B/BB001F chronology remains unresolved.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-03",
+      "topic": "Drawing examination and dimensional basis",
+      "evidence": [
+        "records/dimensions_evidence.csv",
+        "references/source_register.csv"
+      ],
+      "acceptance_requirement": "The BR BB001B Issue 2 and Craig BB001B drawings were actually examined; F-S-7452/F-S-7465 were not obtained. The baseline uses 15,240 mm over headstocks, 16,480 mm over buffers, 620 mm projection per end, 11,126 mm pivot spacing and 2,000 mm wheelbase. Evidence categories, calibration, uncertainty and manufacturing adjustments remain distinct.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-04",
+      "topic": "Final native and source bindings",
+      "evidence": [
+        "records/native_verification.json",
+        "records/parameter_verification.json",
+        "records/section_measurements.json",
+        "records/regeneration_verification.json",
+        "records/regeneration_source_scope.json"
+      ],
+      "acceptance_requirement": "All final-native acceptance records bind the dd1ba7 master. The nine native-authoring module hashes match the executed regeneration. Later ancillary verifier and report edits are distinguished from that frozen execution snapshot.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-05",
+      "topic": "Presentation baseline correction and actual restoration",
+      "evidence": [
+        "records/native_presentation_trial_reassessment.json",
+        "records/native_presentation_checks.json",
+        "docs/Verification_Method_and_Limits.txt"
+      ],
+      "acceptance_requirement": "Preserve the raw FAIL and genuine old executed checker. All 108 immediate before/during presentation signatures match; the two earlier coil volume drifts have separate native Boolean evidence. Actual edited-native restoration, saving, closing and reopening passed for six inputs, four full placements and four geometry metrics. Do not claim that the earlier eight-change core trial document was itself reopened.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-06",
+      "topic": "Curve sweep and final amendment",
+      "evidence": [
+        "records/curve_clearance_assessment.json",
+        "records/curve_scope_equivalence.json",
+        "records/curve_replay_validation.json",
+        "records/running_clearance_findings.txt"
+      ],
+      "acceptance_requirement": "The 35 yaw, 10 coupling and two service states were measured on the 2114 snapshot. The targeted final dd1 amendment proves moving-solid equivalence, headstock material removal and fresh hose-envelope clearance. It retains the measured 0.228021824 mm limiting gap. Do not claim a new full sweep or blanket final geometry identity.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-07",
+      "topic": "Conditional coupling candidate and adverse buffer results",
+      "evidence": [
+        "records/kadee_17_gap_assessment.json",
+        "records/kadee_17_gap_findings.txt",
+        "docs/Manufacturing_and_Assembly.txt"
+      ],
+      "acceptance_requirement": "Kadee No.17 remains a fit candidate. The 14.22 mm spacing depends on assumed shoulder seating. The separate 24-case screen has 13 PASS and 11 FAIL: all six constant-curve cases pass; 11 of 18 reverse cases lose projected overlap; no native buffer solids intersect. The VBA donor has no working NEM interface. Physical head fit, retention and running remain NOT RUN.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-08",
+      "topic": "Retention, support and servicing",
+      "evidence": [
+        "records/section_measurements.json",
+        "docs/Manufacturing_and_Assembly.txt",
+        "source/report_content.py"
+      ],
+      "acceptance_requirement": "M1.6 retention uses shoulder/washer top Z11.45 mm and bolster underside Z11.60 mm, giving 0.15 mm TOTAL axial freedom. The 3.20/3.00 mm bore/shoulder gives 0.20 mm diametral, 0.10 mm radial clearance. End A uses two side pads; end B uses central support and a 0.25 mm vertical side gap. Wheel removal requires both carrier screws to be removed while supporting unsecured nuts, then lateral withdrawal beyond the pinpoints. Closed adjustment slots alone cannot provide removal travel.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-09",
+      "topic": "Native controls and editing",
+      "evidence": [
+        "records/parameter_usage_audit.json",
+        "records/parameter_usage.csv",
+        "README.txt"
+      ],
+      "acceptance_requirement": "There are 140 aliases: 126 yellow direct inputs, eight blue formula cells and six grey fields. The six informational aliases plus LengthOverBuffers and InsideLength are the eight non-driving values. Formula propagation and ordinary FreeCAD recompute are described accurately; no custom proxy is needed.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-10",
+      "topic": "Hardware and FBT6 manufacturing assumptions",
+      "evidence": [
+        "references/manufacturing_sources.csv",
+        "records/materials_list.csv",
+        "records/fbt6_sideframe_review.json"
+      ],
+      "acceptance_requirement": "Dapol external dimensions are 12.5 mm tread, 26 mm pinpoints and 14.4 +/-0.1 mm back-to-back. MU23 external dimensions are 2 mm body, 3 mm flange and supplier-listed 2.5 mm length; flange inclusion and cone geometry remain unmeasured. FBT6A geometry is new. Stationary cosmetic discs, 0.45 mm wheel gaps, 0.50 mm sideframe backing, 0.36 mm coil wire and 0.24 mm turn gaps remain explicit modelling or manufacturing choices. A later TEA comparator does not prove the selected BBA condition.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-11",
+      "topic": "Named thin sections and real process risks",
+      "evidence": [
+        "records/section_measurements.json",
+        "docs/Outstanding_Checks.txt",
+        "records/manufacturing_schedule.csv"
+      ],
+      "acceptance_requirement": "The 0.65 mm stake pilot leaves about 0.31476 mm walls; optional 0.50 mm stake wire is not installed. The approximately 0.00735 mm mesh/core gap is an inadequate practical allowance and requires coupon-led adjustment. Named-section measurements are not a global thickness or strength certification.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-12",
+      "topic": "Manufacture, bought references and geometry-only layouts",
+      "evidence": [
+        "records/manufacturing_record_qa.json",
+        "records/manufacturing_export_consistency.json",
+        "records/export_manifest.json"
+      ],
+      "acceptance_requirement": "Print orientations and process settings remain candidates. Form Studio 1 ownership, tank and installed material are unconfirmed; X1C installed nozzle/profile are not invented. Every fit states per-side, radial, diametral or total convention. Reference meshes are not print instructions. Geometry-only 3MF contains no supports, rafts, toolpaths or validated slicer profile.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-13",
+      "topic": "Donor compatibility and preservation",
+      "evidence": [
+        "records/component_provenance.csv",
+        "records/provenance/COMPATIBILITY_REVIEW.md",
+        "records/provenance/donor_preservation.json"
+      ],
+      "acceptance_requirement": "Donor methods may be adapted; no unsupported physical donor geometry is claimed as compatible. Holdall WU83 geometry was rejected for FBT6A. Twelve retrieved inputs and five accepted masters have preserved hashes. A search yielding no match is not proof that another model does not exist.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-14",
+      "topic": "Lettering, livery and image rights",
+      "evidence": [
+        "artwork/Confirmed_Identity_Content.svg",
+        "artwork/Provisional_Livery_Sheet.svg",
+        "artwork/Lettering_Placement_Candidates.csv",
+        "references/source_register.csv"
+      ],
+      "acceptance_requirement": "Only the BBA and 910570 text content is confirmed. Typeface, size, colour, placement and requested-period livery remain provisional. No invented load/tare/maintenance panels or mirrored undocumented markings appear. External photographs and drawings remain linked references. Actual-model views are not calibrated photographic overlays.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-15",
+      "topic": "Actual final exports and rendered-view provenance",
+      "evidence": [
+        "records/export_verification.json",
+        "records/render_provenance.json",
+        "records/render_visual_review.json",
+        "records/report_generation_qa.json"
+      ],
+      "acceptance_requirement": "Actual export bytes, readback and all final native illustrations bind the dd1 master. Coil mesh warnings receive individual investigation without repair. Bounded assembled-STEP readback is explained accurately. Each illustration in the final PDF must match the final rendered-view provenance hash.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-16",
+      "topic": "Final guide readability and provenance",
+      "evidence": [
+        "docs/BR_BBA_R01_Engineering_Guide.pdf",
+        "docs/BR_BBA_R01_Engineering_Guide.txt",
+        "records/report_generation_qa.json"
+      ],
+      "acceptance_requirement": "Render and inspect all final PDF pages. No text, tables or figures are clipped. No placeholders, draft warnings or stale counts remain. PDF text matches the shared content. Main status, identity, bogie/retention, coupling, verification, export and source pages have accurate captions and visible limits.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-17",
+      "topic": "Reproduction commands and portable evidence",
+      "evidence": [
+        "docs/Regeneration_Instructions.txt",
+        "docs/BR_BBA_R01_Engineering_Guide.pdf",
+        "verification_inputs/curve_checked/README.txt"
+      ],
+      "acceptance_requirement": "Reproduction commands address the intended output root and configure display before freezing final verification/export hashes. They have no unprovided scratch dependencies. The curve snapshot and edited presentation trial are clearly verification evidence, not production models. The reassessment can replay from archived inputs after transient cleanup.",
+      "final_artifact_review": "PASS"
+    },
+    {
+      "id": "FCC-18",
+      "topic": "Twenty-two requested deliverables and archive boundary",
+      "evidence": [
+        "docs/Deliverable_Map.txt",
+        "records/deliverable_inventory.csv",
+        "docs/Release_Status.txt"
+      ],
+      "acceptance_requirement": "The map contains exactly 22 requested items. Historical identity and lettering acceptance remain FAIL despite the delivered records/artwork. Items 21 and 22 have empty internal acceptance status with an explicit external delivery-audit reference. Do not claim finished ZIP verification before the root agent executes the actual archive check.",
+      "final_artifact_review": "PASS"
+    }
+  ],
+  "pre_generation_followups": [
+    {
+      "id": "FCC-N01",
+      "owner": "donor_audit",
+      "status": "RESOLVED",
+      "finding": "Guide page19 should briefly identify the separately authenticated presentation-baseline reassessment and actual subsequent restoration, rather than leaving the corrected old-checker boundary implicit.",
+      "resolution": "Confirmed in final PDF and its source; standalone regeneration recipe aligned."
+    },
+    {
+      "id": "FCC-N02",
+      "owner": "donor_audit",
+      "status": "RESOLVED",
+      "finding": "Guide page23 condensed commands build a different output root then call default-root checks; make target roots explicit and include display configuration before hash freezing, or defer clearly to the complete regeneration recipe.",
+      "resolution": "Confirmed in final PDF and its source; standalone regeneration recipe aligned."
+    }
+  ],
+  "final_guide_sha256": "f9d68dae530877cf76b8926d571fc718cf3c285e3bfe2b8088bc9ee826470278",
+  "completed_utc": "2026-11-27T20:08:35.943494+00:00",
+  "release_status_sha256": "2567898d5fa0f065d0bb93d49e0d4392236774c3802b7fc06c4141c58d174d9b",
+  "release_summary_sha256": "3f729cd6334ed24b30240687d6c5cc24c6ac8c1f472f2ddc2b20660c2a2b853e",
+  "final_content_audit_file": "records/release_content_audit.json",
+  "final_source_review": [
+    {
+      "file": "source/generate_reports.py",
+      "sha256": "13fb9a5b0bdc74ea08f26ec4f941de1b7b694eb31a829454d10d3871909043d2"
+    },
+    {
+      "file": "source/report_content.py",
+      "sha256": "96107c18af2c58d892f7261526c9ca48d9cc2af21077369574facc83151914c8"
+    },
+    {
+      "file": "source/build_release_inventory.py",
+      "sha256": "49f4ca9c7e18d75d6cdc26cf2043469e9c986272500a40ec479f85d5a26ac703"
+    },
+    {
+      "file": "README.txt",
+      "sha256": "73e59b079adb0a5b8cb6c3587a1ed2b6e26e54247ad1730e06ab0fa6fcb10585"
+    },
+    {
+      "file": "docs/Outstanding_Checks.txt",
+      "sha256": "eee8ad6029a95e45aaf9d955ddc8c1ea57b356fcad0004f211801b8e041a8683"
+    },
+    {
+      "file": "docs/Verification_Method_and_Limits.txt",
+      "sha256": "159105d7196cf61ab96bae34590b373b53307f9860df5c0b122e019e30ad689e"
+    },
+    {
+      "file": "docs/Regeneration_Instructions.txt",
+      "sha256": "6e2aaddfe2a157ecb44b5f5c23c6ad237f7eb358cc0ef4acdf892d1bfcfb06a6"
+    }
+  ]
+}

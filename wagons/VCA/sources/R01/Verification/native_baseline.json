@@ -1,0 +1,4852 @@
+{
+  "schema": "VCA-independent-verification-1",
+  "phase": "baseline",
+  "started_utc": "2026-11-25T09:15:39Z",
+  "master": "/workspace/scratch/537606fb3b41/VCA_R01/VCA_R01.FCStd",
+  "master_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+  "manifest_sha256": "9fc54c049dd973670926646808161246cc64f78b43c10b89c4b4a825bc753ab5",
+  "manifest_geometry_sha256": "6c21801479e8c91e455190660906aa128fea4dd108968ed49368f3ac2bc466b5",
+  "validator_sha256": "fe59008597358050a35a18bee802c43698c629888197caf3148ec4042d52a91c",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "method": "Stock FreeCAD and Part only; no builder imports; saved solids measured directly.",
+  "checks": [
+    {
+      "name": "Saved master single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "name": "Saved master feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "Saved master assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "name": "Final master geometry matches export manifest using analytic bounds",
+      "status": "PASS",
+      "component_count": 32,
+      "differences": [],
+      "maximum_manifest_bound_delta_mm": 0.0,
+      "per_component_bound_delta_mm": {
+        "01_VCA_Body": 0.0,
+        "02_VCA_Roof": 0.0,
+        "91_VCA_BodyJointCoupon": 0.0,
+        "92_VCA_RoofJointCoupon": 0.0,
+        "Bearing_Block_AL": 0.0,
+        "Bearing_Block_AR": 0.0,
+        "Bearing_Block_BL": 0.0,
+        "Bearing_Block_BR": 0.0,
+        "Structural_Floor": 0.0,
+        "Solebar_L": 0.0,
+        "Solebar_R": 0.0,
+        "Suspension_AL": 0.0,
+        "Suspension_AR": 0.0,
+        "Suspension_BL": 0.0,
+        "Suspension_BR": 0.0,
+        "Headstock_A": 0.0,
+        "Hydraulic_Buffer_AL": 0.0,
+        "Hydraulic_Buffer_AR": 0.0,
+        "Headstock_B": 0.0,
+        "Hydraulic_Buffer_BL": 0.0,
+        "Hydraulic_Buffer_BR": 0.0,
+        "Disc_Brakes_A": 0.0,
+        "Disc_Brakes_B": 0.0,
+        "Handbrake_L": 0.0,
+        "Handbrake_R": 0.0,
+        "Air_Reservoir": 0.0,
+        "Brake_Cylinder": 0.0,
+        "Bearing_Fit_Coupon": 0.0,
+        "90_VCA_ResinDetailCoupon": 0.0,
+        "Screw_Coupling_A_REFERENCE": 0.0,
+        "Screw_Coupling_B_REFERENCE": 0.0,
+        "Air_Pipe_REFERENCE": 0.0
+      },
+      "bounds_tolerance_mm": 0.001,
+      "volume_tolerance_mm3": 1e-05,
+      "method": "Actual solids use optimalBoundingBox(False,False). Manifest boxes may retain prior triangulation; allow 1 micrometre only for this local comparison, not for dimensions or collisions."
+    },
+    {
+      "name": "Native sketches fully constrained",
+      "status": "PASS",
+      "count": 52,
+      "unconstrained": []
+    },
+    {
+      "name": "Self-contained native construction",
+      "status": "PASS",
+      "custom_proxies": [],
+      "bare_frozen_print_objects": [],
+      "external_links": [],
+      "object_type_counts": {
+        "Spreadsheet::Sheet": 1,
+        "App::DocumentObjectGroup": 7,
+        "Part::Box": 385,
+        "Part::Cylinder": 435,
+        "Part::MultiFuse": 60,
+        "Part::Common": 61,
+        "Sketcher::SketchObject": 52,
+        "Part::Extrusion": 52,
+        "Part::Cut": 96,
+        "Part::Prism": 20,
+        "Part::Sphere": 8,
+        "Part::Torus": 2,
+        "App::Link": 56
+      }
+    },
+    {
+      "name": "Ordinary recompute single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "name": "Ordinary recompute feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "Ordinary recompute assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "name": "Ordinary recompute preserves saved geometry",
+      "status": "PASS",
+      "elapsed_seconds": 28.993256330490112,
+      "differences": [],
+      "force_all_features": false
+    },
+    {
+      "name": "Saved copy reopened single valid solids",
+      "status": "PASS",
+      "component_count": 32,
+      "failures": []
+    },
+    {
+      "name": "Saved copy reopened feature states",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "Saved copy reopened assembled and exploded links",
+      "status": "PASS",
+      "linked_component_count": 28,
+      "failures": []
+    },
+    {
+      "name": "Save close reopen preserves geometry",
+      "status": "PASS",
+      "differences": [],
+      "trial_file": "/workspace/scratch/537606fb3b41/vca_native_verification_work/final_baseline/native_recompute_reopen.FCStd"
+    },
+    {
+      "name": "Principal dimensions from actual geometry",
+      "status": "PASS",
+      "dimensions": [
+        {
+          "name": "Over headstock structural planes",
+          "measured_mm": 134.00262467191607,
+          "expected_mm": 134.002624671916,
+          "delta_mm": 5.684341886080802e-14,
+          "tolerance_mm": 1e-05,
+          "method": "Opposed final-solid structural planar faces over 1 mm\u00b2; small fixing caps excluded from the datum",
+          "status": "PASS"
+        },
+        {
+          "name": "Over buffers",
+          "measured_mm": 147.6509186351706,
+          "expected_mm": 147.6509186351706,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Extreme convex faces of all four final buffer solids",
+          "status": "PASS"
+        },
+        {
+          "name": "Wheelbase",
+          "measured_mm": 83.00524934,
+          "expected_mm": 83.00524934383202,
+          "delta_mm": -3.832013817373081e-09,
+          "tolerance_mm": 1e-05,
+          "method": "Centres of final bearing-cup cylindrical faces",
+          "status": "PASS"
+        },
+        {
+          "name": "Floor height",
+          "measured_mm": 15.669291338582676,
+          "expected_mm": 15.669291338582676,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Highest plane of final structural floor",
+          "status": "PASS"
+        },
+        {
+          "name": "Roof crown above rail",
+          "measured_mm": 49.16010498687664,
+          "expected_mm": 49.16010498687664,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Highest surface of final roof solid",
+          "status": "PASS"
+        },
+        {
+          "name": "Overall roof width",
+          "measured_mm": 35.32808398950131,
+          "expected_mm": 35.32808398950131,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Lateral extrema of final roof solid",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer centre height",
+          "measured_mm": 13.832020997375327,
+          "expected_mm": 13.832020997375327,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Axes of four final buffer-head cylinders",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer centre spacing",
+          "measured_mm": 22.49343832020997,
+          "expected_mm": 22.49343832020997,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Transverse axes of final buffer-head cylinders",
+          "status": "PASS"
+        },
+        {
+          "name": "Buffer head diameter",
+          "measured_mm": 5.997375328083989,
+          "expected_mm": 5.997375328083989,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Final head cylindrical face, not the parameter cell",
+          "status": "PASS"
+        },
+        {
+          "name": "Closed-door outer division span",
+          "measured_mm": 65.28950131233596,
+          "expected_mm": 65.28950131233596,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Final-solid outer groove centres include the recorded estimated overlap at both outer edges",
+          "status": "PASS"
+        },
+        {
+          "name": "Doorway width represented by the closed leaves",
+          "measured_mm": 63.98950131233596,
+          "expected_mm": 63.98950131233595,
+          "delta_mm": 7.105427357601002e-15,
+          "tolerance_mm": 1e-05,
+          "method": "Measured closed-door division span minus the explicit estimated overlaps; the cosmetic doors do not open",
+          "status": "PASS"
+        },
+        {
+          "name": "Doorway height represented by the meeting seam",
+          "measured_mm": 26.16797900262467,
+          "expected_mm": 26.16797900262467,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Final-solid central seam opening plus its deliberate 0.16 mm top and bottom end margins; not a physical open aperture",
+          "status": "PASS"
+        },
+        {
+          "name": "Nominal model wheel envelope",
+          "measured_mm": 12.5,
+          "expected_mm": 12.5,
+          "delta_mm": 0.0,
+          "tolerance_mm": 1e-05,
+          "method": "Saved bought-envelope cylindrical surfaces; documented 952/76.2 = 12.493438 mm, rounded by +0.006562 mm for the candidate wheel. Actual wheelset remains unmeasured",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "Roof to body minimum clearance",
+      "status": "PASS",
+      "actual_mm": 0.1499999999999696,
+      "expected_mm": 0.15,
+      "method": "OpenCascade exact minimum distance between final solids"
+    },
+    {
+      "name": "Four body-floor screw holes share axes",
+      "status": "PASS",
+      "body_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "floor_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "expected_centres_mm": [
+        [
+          -54.0,
+          -12.6
+        ],
+        [
+          -54.0,
+          12.6
+        ],
+        [
+          54.0,
+          -12.6
+        ],
+        [
+          54.0,
+          12.6
+        ]
+      ],
+      "nominal_diameter_mm": 1.8,
+      "physical_hardware_fit": "NOT RUN"
+    },
+    {
+      "name": "Critical sections and interface spot checks",
+      "status": "PASS",
+      "checks": [
+        {
+          "feature": "Plain fixed-panel shell wall",
+          "measured_mm": 0.8999999999999986,
+          "expected_mm": 0.9,
+          "tolerance_mm": 1e-05,
+          "method": "Final body intersection at X50.333, Z floor+10.123; clear of seams, ribs and fixing heads",
+          "status": "PASS"
+        },
+        {
+          "feature": "Remaining substrate behind sliding well",
+          "measured_mm": 0.639999999999997,
+          "expected_mm": 0.6400000000000001,
+          "tolerance_mm": 1e-05,
+          "method": "Final body line across first left-side well back near its upper edge, clear of operating fittings",
+          "status": "PASS"
+        },
+        {
+          "feature": "Radial roof wall at crown",
+          "measured_mm": 0.8000000000000043,
+          "expected_mm": 0.8,
+          "tolerance_mm": 1e-05,
+          "method": "Final roof intersection at X0,Y0",
+          "status": "PASS"
+        },
+        {
+          "feature": "Roof minimum mating clearance",
+          "measured_mm": 0.1499999999999696,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Exact final-solid minimum distance",
+          "status": "PASS"
+        },
+        {
+          "feature": "Buffer peg/socket radial clearance",
+          "measured_mm": 0.15000000000000002,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Final cylindrical socket and peg radii",
+          "status": "PASS"
+        },
+        {
+          "feature": "Captive nut per-flat allowance",
+          "measured_mm": 0.1499999999999999,
+          "expected_mm": 0.15,
+          "tolerance_mm": 1e-05,
+          "method": "Final hex pocket flat-to-flat opening versus nominal 3.2 mm bought nut",
+          "status": "PASS"
+        },
+        {
+          "feature": "Static rotor to assumed rotating wheel gap",
+          "measured_mm": 0.9000000000000021,
+          "expected_mm": 0.9000000000000004,
+          "tolerance_mm": 1e-05,
+          "method": "Final rotor inner planar face versus assumed bought wheel outer plane Y9.75",
+          "status": "PASS"
+        },
+        {
+          "feature": "Rotor bore to nominal bearing-flange radial allowance",
+          "measured_mm": 0.09999999999999987,
+          "expected_mm": 0.1,
+          "tolerance_mm": 1e-05,
+          "method": "Final rotor bore radius versus model bearing-flange seat radius; actual bought flange unmeasured",
+          "status": "PASS"
+        }
+      ],
+      "scope": "Selected critical positions only; not a global wall-thickness or manufacturing capability audit.",
+      "physical_fit": "NOT RUN"
+    },
+    {
+      "name": "Physical component pairs do not overlap",
+      "status": "PASS",
+      "total_pairs": 300,
+      "exact_boolean_pairs": 37,
+      "bbox_rejected_pairs": 263,
+      "tolerance_mm3": 1e-05,
+      "failures": [],
+      "scope": "Physical printable components only. Coupons and bought reference symbols excluded; face contacts allowed."
+    },
+    {
+      "name": "Assumed wheel axle and flange envelopes are clear",
+      "status": "PASS",
+      "failures": [],
+      "assumptions": {
+        "wheel_diameter_mm": 12.5,
+        "axle_length_mm": 26.0,
+        "shaft_diameter_mm": 2.0,
+        "wheel_width_mm": 2.5,
+        "wheel_back_to_back_mm": 14.5,
+        "flange_radial_addition_mm": 0.6,
+        "flange_thickness_mm": 0.6
+      },
+      "limitation": "12.5 mm wheel diameter and 26 mm axle length are nominal candidates. Flange profile, back-to-back and pinpoint taper have not been measured. This is an assumed envelope check, not a physical running test or a complete wheel standard."
+    },
+    {
+      "name": "Brake-pack-only nominal axle entry paths are clear",
+      "status": "PASS",
+      "results": [
+        {
+          "brake_pack": "A",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.6999999980839888,
+          "status": "PASS"
+        },
+        {
+          "brake_pack": "B",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12,
+          "overlap_mm3": 0.0,
+          "minimum_slot_clearance_mm": 0.6999999980839959,
+          "status": "PASS"
+        }
+      ],
+      "method": "Continuous analytic swept cylinder, not sampled positions.",
+      "assembly_sequence": "Install wheelsets and bearings first; raise slotted brake packs from below; attach floor pads with removable tacks. Detach packs before servicing wheelsets.",
+      "limitation": "Checks only nominal shaft against brake pack during that relative motion. Actual shaft, bearing, adhesive and physical installation/removal trials NOT RUN."
+    },
+    {
+      "name": "Continuous nominal wheelset and carrier removal paths",
+      "status": "PASS",
+      "results": [
+        {
+          "axle": "A",
+          "downward_travel_mm": 16.0,
+          "moving_parts": [
+            "Bearing_Block_AL",
+            "Bearing_Block_AR"
+          ],
+          "detach_first": [
+            "Disc_Brakes_A"
+          ],
+          "exact_boolean_pairs": 4,
+          "intersections": [],
+          "status": "PASS"
+        },
+        {
+          "axle": "B",
+          "downward_travel_mm": 16.0,
+          "moving_parts": [
+            "Bearing_Block_BL",
+            "Bearing_Block_BR"
+          ],
+          "detach_first": [
+            "Disc_Brakes_B"
+          ],
+          "exact_boolean_pairs": 4,
+          "intersections": [],
+          "status": "PASS"
+        }
+      ],
+      "method": "Continuous analytic sweeps of assumed wheels, flanges and shaft plus larger-than-part carrier bounding prisms. No sampling of intermediate positions.",
+      "sequence": "Lift roof for screw access; detach the cosmetic disc unit; undo both bearing-carrier screws; lower the complete wheelset with both carriers. Reverse the path to install.",
+      "limitation": "Bought bearings, pinpoint shape, screw lengths, wires, glue and physical hand/tool manipulation remain unmeasured or NOT RUN. Coupling and hose reference symbols are not working hardware."
+    },
+    {
+      "name": "Eight nominal bought cap heads clear physical components",
+      "status": "PASS",
+      "body_head_count": 4,
+      "bearing_head_count": 4,
+      "results": [
+        {
+          "envelope": "Body cap 1",
+          "centre_xy_mm": [
+            -54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.219291338582675,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.4499999999999975
+        },
+        {
+          "envelope": "Body cap 2",
+          "centre_xy_mm": [
+            -54.0,
+            12.6
+          ],
+          "base_z_mm": 13.219291338582675,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.45000000000000107
+        },
+        {
+          "envelope": "Body cap 3",
+          "centre_xy_mm": [
+            54.0,
+            -12.6
+          ],
+          "base_z_mm": 13.219291338582675,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.45000000000000107
+        },
+        {
+          "envelope": "Body cap 4",
+          "centre_xy_mm": [
+            54.0,
+            12.6
+          ],
+          "base_z_mm": 13.219291338582675,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": 0.45000000000000107
+        },
+        {
+          "envelope": "Bearing cap 1",
+          "centre_xy_mm": [
+            -38.252625,
+            -12.7
+          ],
+          "base_z_mm": 15.669291338582676,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 2",
+          "centre_xy_mm": [
+            -38.252625,
+            12.7
+          ],
+          "base_z_mm": 15.669291338582676,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 3",
+          "centre_xy_mm": [
+            44.752625,
+            -12.7
+          ],
+          "base_z_mm": 15.669291338582676,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        },
+        {
+          "envelope": "Bearing cap 4",
+          "centre_xy_mm": [
+            44.752625,
+            12.7
+          ],
+          "base_z_mm": 15.669291338582676,
+          "head_diameter_mm": 3,
+          "head_height_mm": 1.6,
+          "intersections": [],
+          "nearest_suspension_mm": null
+        }
+      ],
+      "method": "Cylindrical bought-head envelopes located from final floor bore axes and counterbore roof planes; continuous solid intersection test.",
+      "limitation": "Nominal \u00d83\u00d71.6 mm cap heads. Actual hardware tolerances, screw lengths, physical tool access and assembly trials NOT RUN."
+    },
+    {
+      "name": "Nominal straight screwdriver access to eight fixings",
+      "status": "PASS",
+      "results": [
+        {
+          "fastener": "Body cap 1",
+          "approach": "below",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12.0,
+          "intersections": []
+        },
+        {
+          "fastener": "Body cap 2",
+          "approach": "below",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12.0,
+          "intersections": []
+        },
+        {
+          "fastener": "Body cap 3",
+          "approach": "below",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12.0,
+          "intersections": []
+        },
+        {
+          "fastener": "Body cap 4",
+          "approach": "below",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 12.0,
+          "intersections": []
+        },
+        {
+          "fastener": "Bearing cap 1",
+          "approach": "above after roof removal",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 36.89081364829392,
+          "intersections": []
+        },
+        {
+          "fastener": "Bearing cap 2",
+          "approach": "above after roof removal",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 36.89081364829392,
+          "intersections": []
+        },
+        {
+          "fastener": "Bearing cap 3",
+          "approach": "above after roof removal",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 36.89081364829392,
+          "intersections": []
+        },
+        {
+          "fastener": "Bearing cap 4",
+          "approach": "above after roof removal",
+          "shaft_diameter_mm": 2.0,
+          "travel_mm": 36.89081364829392,
+          "intersections": []
+        }
+      ],
+      "method": "Continuous cylindrical \u00d82 mm tool-shaft envelope along each screw axis, tested against final printable solids. Roof excluded for carrier screws.",
+      "limitation": "Actual driver shaft, bit and screw recess have not been measured. Hand clearance, working screw lengths and physical assembly remain NOT RUN."
+    },
+    {
+      "name": "Delivered master remains byte-for-byte unchanged",
+      "status": "PASS",
+      "initial_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+      "final_sha256": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0"
+    },
+    {
+      "name": "Export manifest geometry remains unchanged during verification",
+      "status": "PASS",
+      "initial_manifest_sha256": "9fc54c049dd973670926646808161246cc64f78b43c10b89c4b4a825bc753ab5",
+      "final_manifest_sha256": "9fc54c049dd973670926646808161246cc64f78b43c10b89c4b4a825bc753ab5",
+      "metadata_only_change": false
+    }
+  ],
+  "details": {
+    "Saved master_links": [
+      {
+        "id": "01_VCA_Body",
+        "source": "VCA_BodyShell",
+        "links": [
+          {
+            "name": "Assembled_01_VCA_Body",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_01_VCA_Body",
+            "volume_delta_mm3": -3.456079866737127e-11,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "02_VCA_Roof",
+        "source": "VCA_RemovableRoof",
+        "links": [
+          {
+            "name": "Assembled_02_VCA_Roof",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_02_VCA_Roof",
+            "volume_delta_mm3": -6.366462912410498e-12,
+            "max_bbox_delta_mm": 1.4210854715202004e-14,
+            "offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AL",
+        "source": "BearingBlockAL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AL",
+            "volume_delta_mm3": -8.526512829121202e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AR",
+        "source": "BearingBlockAR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AR",
+            "volume_delta_mm3": 2.842170943040401e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BL",
+        "source": "BearingBlockBL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BL",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BR",
+        "source": "BearingBlockBR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Structural_Floor",
+        "source": "FloorAndPipeSeats",
+        "links": [
+          {
+            "name": "Assembled_Structural_Floor",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Structural_Floor",
+            "volume_delta_mm3": 9.094947017729282e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_L",
+        "source": "DetailedSolebarL",
+        "links": [
+          {
+            "name": "Assembled_Solebar_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_L",
+            "volume_delta_mm3": 3.410605131648481e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_R",
+        "source": "DetailedSolebarR",
+        "links": [
+          {
+            "name": "Assembled_Solebar_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_R",
+            "volume_delta_mm3": 6.821210263296962e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AL",
+        "source": "SuspensionDetailAL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AL",
+            "volume_delta_mm3": 1.4210854715202004e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AR",
+        "source": "SuspensionDetailAR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AR",
+            "volume_delta_mm3": 9.947598300641403e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BL",
+        "source": "SuspensionDetailBL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BL",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BR",
+        "source": "SuspensionDetailBR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BR",
+            "volume_delta_mm3": 1.8474111129762605e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_A",
+        "source": "HeadstockA",
+        "links": [
+          {
+            "name": "Assembled_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AL",
+        "source": "HydraulicBufferAL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": -2.1316282072803006e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AR",
+        "source": "HydraulicBufferAR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": -6.394884621840902e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_B",
+        "source": "HeadstockB",
+        "links": [
+          {
+            "name": "Assembled_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BL",
+        "source": "HydraulicBufferBL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": -1.4210854715202004e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BR",
+        "source": "HydraulicBufferBR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_A",
+        "source": "DiscBrakeAssemblyA",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_A",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_B",
+        "source": "DiscBrakeAssemblyB",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_B",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_L",
+        "source": "HandbrakeDetailL",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_L",
+            "volume_delta_mm3": -3.552713678800501e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_R",
+        "source": "HandbrakeDetailR",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_R",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Reservoir",
+        "source": "ReservoirWithMounts",
+        "links": [
+          {
+            "name": "Assembled_Air_Reservoir",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Reservoir",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Brake_Cylinder",
+        "source": "AirBrakeCylinder",
+        "links": [
+          {
+            "name": "Assembled_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_A_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceA",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 8.881784197001252e-16,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_B_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceB",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": -1.7763568394002505e-15,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Pipe_REFERENCE",
+        "source": "AirBoughtPipeReference",
+        "links": [
+          {
+            "name": "Assembled_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": -4.973799150320701e-14,
+            "max_bbox_delta_mm": 9.999999406318238e-08,
+            "offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      }
+    ],
+    "Ordinary recompute_links": [
+      {
+        "id": "01_VCA_Body",
+        "source": "VCA_BodyShell",
+        "links": [
+          {
+            "name": "Assembled_01_VCA_Body",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_01_VCA_Body",
+            "volume_delta_mm3": -3.456079866737127e-11,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "02_VCA_Roof",
+        "source": "VCA_RemovableRoof",
+        "links": [
+          {
+            "name": "Assembled_02_VCA_Roof",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_02_VCA_Roof",
+            "volume_delta_mm3": -6.366462912410498e-12,
+            "max_bbox_delta_mm": 1.4210854715202004e-14,
+            "offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AL",
+        "source": "BearingBlockAL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AL",
+            "volume_delta_mm3": -8.526512829121202e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AR",
+        "source": "BearingBlockAR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AR",
+            "volume_delta_mm3": 2.842170943040401e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BL",
+        "source": "BearingBlockBL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BL",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BR",
+        "source": "BearingBlockBR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Structural_Floor",
+        "source": "FloorAndPipeSeats",
+        "links": [
+          {
+            "name": "Assembled_Structural_Floor",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Structural_Floor",
+            "volume_delta_mm3": 9.094947017729282e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_L",
+        "source": "DetailedSolebarL",
+        "links": [
+          {
+            "name": "Assembled_Solebar_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_L",
+            "volume_delta_mm3": 3.410605131648481e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_R",
+        "source": "DetailedSolebarR",
+        "links": [
+          {
+            "name": "Assembled_Solebar_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_R",
+            "volume_delta_mm3": 6.821210263296962e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AL",
+        "source": "SuspensionDetailAL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AL",
+            "volume_delta_mm3": 1.4210854715202004e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AR",
+        "source": "SuspensionDetailAR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AR",
+            "volume_delta_mm3": 9.947598300641403e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BL",
+        "source": "SuspensionDetailBL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BL",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BR",
+        "source": "SuspensionDetailBR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BR",
+            "volume_delta_mm3": 1.8474111129762605e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_A",
+        "source": "HeadstockA",
+        "links": [
+          {
+            "name": "Assembled_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AL",
+        "source": "HydraulicBufferAL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": -2.1316282072803006e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AR",
+        "source": "HydraulicBufferAR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": -6.394884621840902e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_B",
+        "source": "HeadstockB",
+        "links": [
+          {
+            "name": "Assembled_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BL",
+        "source": "HydraulicBufferBL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": -1.4210854715202004e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BR",
+        "source": "HydraulicBufferBR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_A",
+        "source": "DiscBrakeAssemblyA",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_A",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_B",
+        "source": "DiscBrakeAssemblyB",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_B",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_L",
+        "source": "HandbrakeDetailL",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_L",
+            "volume_delta_mm3": -3.552713678800501e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_R",
+        "source": "HandbrakeDetailR",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_R",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Reservoir",
+        "source": "ReservoirWithMounts",
+        "links": [
+          {
+            "name": "Assembled_Air_Reservoir",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Reservoir",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Brake_Cylinder",
+        "source": "AirBrakeCylinder",
+        "links": [
+          {
+            "name": "Assembled_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_A_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceA",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 8.881784197001252e-16,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_B_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceB",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": -1.7763568394002505e-15,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Pipe_REFERENCE",
+        "source": "AirBoughtPipeReference",
+        "links": [
+          {
+            "name": "Assembled_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": -4.973799150320701e-14,
+            "max_bbox_delta_mm": 9.999999406318238e-08,
+            "offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      }
+    ],
+    "Saved copy reopened_links": [
+      {
+        "id": "01_VCA_Body",
+        "source": "VCA_BodyShell",
+        "links": [
+          {
+            "name": "Assembled_01_VCA_Body",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_01_VCA_Body",
+            "volume_delta_mm3": -3.456079866737127e-11,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "02_VCA_Roof",
+        "source": "VCA_RemovableRoof",
+        "links": [
+          {
+            "name": "Assembled_02_VCA_Roof",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_02_VCA_Roof",
+            "volume_delta_mm3": -6.366462912410498e-12,
+            "max_bbox_delta_mm": 1.4210854715202004e-14,
+            "offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              48.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AL",
+        "source": "BearingBlockAL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AL",
+            "volume_delta_mm3": -8.526512829121202e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_AR",
+        "source": "BearingBlockAR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_AR",
+            "volume_delta_mm3": 2.842170943040401e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              -4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BL",
+        "source": "BearingBlockBL",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BL",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              -18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Bearing_Block_BR",
+        "source": "BearingBlockBR",
+        "links": [
+          {
+            "name": "Assembled_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Bearing_Block_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "intended_offset_mm": [
+              4.0,
+              18.0,
+              -7.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Structural_Floor",
+        "source": "FloorAndPipeSeats",
+        "links": [
+          {
+            "name": "Assembled_Structural_Floor",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Structural_Floor",
+            "volume_delta_mm3": 9.094947017729282e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              -17.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_L",
+        "source": "DetailedSolebarL",
+        "links": [
+          {
+            "name": "Assembled_Solebar_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_L",
+            "volume_delta_mm3": 3.410605131648481e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Solebar_R",
+        "source": "DetailedSolebarR",
+        "links": [
+          {
+            "name": "Assembled_Solebar_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Solebar_R",
+            "volume_delta_mm3": 6.821210263296962e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              22.0,
+              -6.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AL",
+        "source": "SuspensionDetailAL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AL",
+            "volume_delta_mm3": 1.4210854715202004e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_AR",
+        "source": "SuspensionDetailAR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_AR",
+            "volume_delta_mm3": 9.947598300641403e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BL",
+        "source": "SuspensionDetailBL",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BL",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              -31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Suspension_BR",
+        "source": "SuspensionDetailBR",
+        "links": [
+          {
+            "name": "Assembled_Suspension_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Suspension_BR",
+            "volume_delta_mm3": 1.8474111129762605e-13,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              31.0,
+              -8.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_A",
+        "source": "HeadstockA",
+        "links": [
+          {
+            "name": "Assembled_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              -24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AL",
+        "source": "HydraulicBufferAL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AL",
+            "volume_delta_mm3": -2.1316282072803006e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_AR",
+        "source": "HydraulicBufferAR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_AR",
+            "volume_delta_mm3": -6.394884621840902e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              -36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Headstock_B",
+        "source": "HeadstockB",
+        "links": [
+          {
+            "name": "Assembled_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Headstock_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              24.0,
+              0.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BL",
+        "source": "HydraulicBufferBL",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BL",
+            "volume_delta_mm3": -1.4210854715202004e-14,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              -3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Hydraulic_Buffer_BR",
+        "source": "HydraulicBufferBR",
+        "links": [
+          {
+            "name": "Assembled_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Hydraulic_Buffer_BR",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 3.552713678800501e-15,
+            "offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "intended_offset_mm": [
+              36.0,
+              3.0,
+              -2.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_A",
+        "source": "DiscBrakeAssemblyA",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_A",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_A",
+            "volume_delta_mm3": -1.1368683772161603e-13,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              -5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Disc_Brakes_B",
+        "source": "DiscBrakeAssemblyB",
+        "links": [
+          {
+            "name": "Assembled_Disc_Brakes_B",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Disc_Brakes_B",
+            "volume_delta_mm3": 5.684341886080802e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "intended_offset_mm": [
+              5.0,
+              0.0,
+              -25.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_L",
+        "source": "HandbrakeDetailL",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_L",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_L",
+            "volume_delta_mm3": -3.552713678800501e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Handbrake_R",
+        "source": "HandbrakeDetailR",
+        "links": [
+          {
+            "name": "Assembled_Handbrake_R",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Handbrake_R",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              27.0,
+              -5.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Reservoir",
+        "source": "ReservoirWithMounts",
+        "links": [
+          {
+            "name": "Assembled_Air_Reservoir",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Reservoir",
+            "volume_delta_mm3": -4.263256414560601e-14,
+            "max_bbox_delta_mm": 1.7763568394002505e-15,
+            "offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              -5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Brake_Cylinder",
+        "source": "AirBrakeCylinder",
+        "links": [
+          {
+            "name": "Assembled_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Brake_Cylinder",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              5.0,
+              -28.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_A_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceA",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_A_REFERENCE",
+            "volume_delta_mm3": 8.881784197001252e-16,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              -31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Screw_Coupling_B_REFERENCE",
+        "source": "BoughtScrewCouplingReferenceB",
+        "links": [
+          {
+            "name": "Assembled_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Screw_Coupling_B_REFERENCE",
+            "volume_delta_mm3": -1.7763568394002505e-15,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "intended_offset_mm": [
+              31.0,
+              0.0,
+              -10.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      },
+      {
+        "id": "Air_Pipe_REFERENCE",
+        "source": "AirBoughtPipeReference",
+        "links": [
+          {
+            "name": "Assembled_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": 0.0,
+            "max_bbox_delta_mm": 0.0,
+            "offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          },
+          {
+            "name": "Exploded_Air_Pipe_REFERENCE",
+            "volume_delta_mm3": -4.973799150320701e-14,
+            "max_bbox_delta_mm": 9.999999406318238e-08,
+            "offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "intended_offset_mm": [
+              0.0,
+              4.5,
+              -32.0
+            ],
+            "placement_delta_mm": 0.0,
+            "follows_source": true
+          }
+        ]
+      }
+    ],
+    "baseline_components": {
+      "01_VCA_Body": {
+        "object_name": "VCA_BodyShell",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 9540.657251900859,
+        "bbox_mm": [
+          -67.90131233595801,
+          -17.62,
+          15.669291338582674,
+          67.90131233595801,
+          17.620000000000005,
+          48.21010498687667
+        ]
+      },
+      "02_VCA_Roof": {
+        "object_name": "VCA_RemovableRoof",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 4160.996936150173,
+        "bbox_mm": [
+          -67.251312335958,
+          -17.664041994750654,
+          42.170104986876645,
+          67.251312335958,
+          17.664041994750654,
+          49.16010498687664
+        ]
+      },
+      "91_VCA_BodyJointCoupon": {
+        "object_name": "_1_VCA_BodyJointCoupon",
+        "type_id": "Part::Common",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1767.1680316971022,
+        "bbox_mm": [
+          53.001312335958005,
+          -17.560000000000002,
+          15.669291338582674,
+          67.90131233595801,
+          17.560000000000006,
+          48.21010498687667
+        ]
+      },
+      "92_VCA_RoofJointCoupon": {
+        "object_name": "_2_VCA_RoofJointCoupon",
+        "type_id": "Part::Common",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 467.6017985969029,
+        "bbox_mm": [
+          53.001312335958,
+          -17.664041994750658,
+          42.170104986876645,
+          67.251312335958,
+          17.664041994750654,
+          49.16010498687667
+        ]
+      },
+      "Bearing_Block_AL": {
+        "object_name": "BearingBlockAL",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 154.3213491480409,
+        "bbox_mm": [
+          -43.70262467191601,
+          -14.4,
+          4.05,
+          -36.75262467191601,
+          -11.0,
+          14.169291338582678
+        ]
+      },
+      "Bearing_Block_AR": {
+        "object_name": "BearingBlockAR",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 154.32134914804078,
+        "bbox_mm": [
+          -43.70262467191601,
+          11.0,
+          4.05,
+          -36.75262467191601,
+          14.4,
+          14.169291338582678
+        ]
+      },
+      "Bearing_Block_BL": {
+        "object_name": "BearingBlockBL",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 154.3213491480409,
+        "bbox_mm": [
+          39.30262467191601,
+          -14.4,
+          4.05,
+          46.25262467191601,
+          -11.0,
+          14.16929133858268
+        ]
+      },
+      "Bearing_Block_BR": {
+        "object_name": "BearingBlockBR",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 154.32134914804078,
+        "bbox_mm": [
+          39.30262467191601,
+          11.0,
+          4.05,
+          46.25262467191601,
+          14.4,
+          14.16929133858268
+        ]
+      },
+      "Structural_Floor": {
+        "object_name": "FloorAndPipeSeats",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 6651.603101862977,
+        "bbox_mm": [
+          -65.801312335958,
+          -16.950000000000003,
+          12.794291338582676,
+          65.801312335958,
+          16.950000000000003,
+          15.669291338582676
+        ]
+      },
+      "Solebar_L": {
+        "object_name": "DetailedSolebarL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 310.68936794937963,
+        "bbox_mm": [
+          -65.651312335958,
+          -16.95,
+          10.769291338582676,
+          65.651312335958,
+          -15.299999999999997,
+          14.169291338582676
+        ]
+      },
+      "Solebar_R": {
+        "object_name": "DetailedSolebarR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 310.6893679493786,
+        "bbox_mm": [
+          -65.651312335958,
+          15.299999999999999,
+          10.769291338582676,
+          65.651312335958,
+          16.950000000000003,
+          14.169291338582676
+        ]
+      },
+      "Suspension_AL": {
+        "object_name": "SuspensionDetailAL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 110.21336894225941,
+        "bbox_mm": [
+          -56.00262467191601,
+          -16.680000000000003,
+          4.35,
+          -27.00262467191601,
+          -14.549999999999997,
+          14.169291338582676
+        ]
+      },
+      "Suspension_AR": {
+        "object_name": "SuspensionDetailAR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 110.21336884096837,
+        "bbox_mm": [
+          -56.00262467191601,
+          14.55,
+          4.35,
+          -27.00262467191601,
+          16.680000000000003,
+          14.169291338582676
+        ]
+      },
+      "Suspension_BL": {
+        "object_name": "SuspensionDetailBL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 110.21336894226037,
+        "bbox_mm": [
+          27.00262467191601,
+          -16.680000000000003,
+          4.35,
+          56.00262467191601,
+          -14.549999999999997,
+          14.169291338582676
+        ]
+      },
+      "Suspension_BR": {
+        "object_name": "SuspensionDetailBR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 110.21336884096932,
+        "bbox_mm": [
+          27.00262467191601,
+          14.55,
+          4.35,
+          56.00262467191601,
+          16.680000000000003,
+          14.169291338582676
+        ]
+      },
+      "Headstock_A": {
+        "object_name": "HeadstockA",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 198.04756954083658,
+        "bbox_mm": [
+          -67.10131233595801,
+          -17.099999999999994,
+          10.6,
+          -65.801312335958,
+          17.099999999999994,
+          15.669291338582676
+        ]
+      },
+      "Hydraulic_Buffer_AL": {
+        "object_name": "HydraulicBufferAL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 46.10830826166438,
+        "bbox_mm": [
+          -73.8254593175853,
+          -14.245406824146981,
+          10.833333333333332,
+          -66.101312335958,
+          -8.24803149606299,
+          16.830708661417322
+        ]
+      },
+      "Hydraulic_Buffer_AR": {
+        "object_name": "HydraulicBufferAR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 46.10830826166441,
+        "bbox_mm": [
+          -73.8254593175853,
+          8.24803149606299,
+          10.833333333333332,
+          -66.101312335958,
+          14.245406824146981,
+          16.830708661417322
+        ]
+      },
+      "Headstock_B": {
+        "object_name": "HeadstockB",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 198.04756954083658,
+        "bbox_mm": [
+          65.801312335958,
+          -17.099999999999994,
+          10.6,
+          67.10131233595801,
+          17.099999999999994,
+          15.669291338582676
+        ]
+      },
+      "Hydraulic_Buffer_BL": {
+        "object_name": "HydraulicBufferBL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 46.108308133713166,
+        "bbox_mm": [
+          66.101312335958,
+          -14.245406824146981,
+          10.833333333333307,
+          73.8254593175853,
+          -8.24803149606299,
+          16.830708661417358
+        ]
+      },
+      "Hydraulic_Buffer_BR": {
+        "object_name": "HydraulicBufferBR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 46.10830813371316,
+        "bbox_mm": [
+          66.101312335958,
+          8.24803149606299,
+          10.833333333333307,
+          73.8254593175853,
+          14.245406824146981,
+          16.830708661417358
+        ]
+      },
+      "Disc_Brakes_A": {
+        "object_name": "DiscBrakeAssemblyA",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 44.51043228862129,
+        "bbox_mm": [
+          -46.10262467191601,
+          -11.6,
+          1.6500000000000004,
+          -33.40262467191601,
+          11.6,
+          14.169291338582676
+        ]
+      },
+      "Disc_Brakes_B": {
+        "object_name": "DiscBrakeAssemblyB",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 44.510432288621175,
+        "bbox_mm": [
+          36.90262467191601,
+          -11.6,
+          1.6500000000000004,
+          49.60262467191601,
+          11.6,
+          14.169291338582676
+        ]
+      },
+      "Handbrake_L": {
+        "object_name": "HandbrakeDetailL",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 14.489831180993413,
+        "bbox_mm": [
+          15.35,
+          -17.35,
+          5.35,
+          60.0,
+          -16.1,
+          14.169291338582676
+        ]
+      },
+      "Handbrake_R": {
+        "object_name": "HandbrakeDetailR",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 14.489831180993397,
+        "bbox_mm": [
+          -60.0,
+          16.1,
+          5.35,
+          -15.35,
+          17.350000000000005,
+          14.169291338582676
+        ]
+      },
+      "Air_Reservoir": {
+        "object_name": "ReservoirWithMounts",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 80.70543534238804,
+        "bbox_mm": [
+          -11.8,
+          -4.0,
+          8.25,
+          -8.200000000000001,
+          4.0,
+          14.169291338582676
+        ]
+      },
+      "Brake_Cylinder": {
+        "object_name": "AirBrakeCylinder",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 41.63392295019581,
+        "bbox_mm": [
+          10.0,
+          -1.5,
+          8.7,
+          18.7,
+          1.5,
+          14.169291338582676
+        ]
+      },
+      "Bearing_Fit_Coupon": {
+        "object_name": "BearingTrialCoupon",
+        "type_id": "Part::Cut",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 709.531706582135,
+        "bbox_mm": [
+          -10.5,
+          39.5,
+          0.0,
+          10.5,
+          48.5,
+          4.0
+        ]
+      },
+      "90_VCA_ResinDetailCoupon": {
+        "object_name": "VCA_ResinDetailCoupon",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 564.782351559434,
+        "bbox_mm": [
+          -15.0,
+          -7.5,
+          0.0,
+          15.0,
+          7.5,
+          4.1899999999999995
+        ]
+      },
+      "Screw_Coupling_A_REFERENCE": {
+        "object_name": "BoughtScrewCouplingReferenceA",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 5.064435784822379,
+        "bbox_mm": [
+          -69.851312335958,
+          -1.0000001,
+          5.932020997375327,
+          -66.351312335958,
+          1.0000001,
+          14.982020997375328
+        ]
+      },
+      "Screw_Coupling_B_REFERENCE": {
+        "object_name": "BoughtScrewCouplingReferenceB",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 5.064435719579892,
+        "bbox_mm": [
+          66.351312335958,
+          -1.0000001,
+          5.932020997375327,
+          69.851312335958,
+          1.0000001,
+          14.982020997375328
+        ]
+      },
+      "Air_Pipe_REFERENCE": {
+        "object_name": "AirBoughtPipeReference",
+        "type_id": "Part::MultiFuse",
+        "null": false,
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 35.2769808215081,
+        "bbox_mm": [
+          -69.776312435958,
+          4.224999899999999,
+          8.5,
+          69.776312435958,
+          4.775000100000001,
+          13.944291438582676
+        ]
+      }
+    },
+    "principal_datums": [
+      {
+        "name": "Over headstock structural planes",
+        "measured_mm": 134.00262467191607,
+        "expected_mm": 134.002624671916,
+        "delta_mm": 5.684341886080802e-14,
+        "tolerance_mm": 1e-05,
+        "method": "Opposed final-solid structural planar faces over 1 mm\u00b2; small fixing caps excluded from the datum",
+        "status": "PASS"
+      },
+      {
+        "name": "Over buffers",
+        "measured_mm": 147.6509186351706,
+        "expected_mm": 147.6509186351706,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Extreme convex faces of all four final buffer solids",
+        "status": "PASS"
+      },
+      {
+        "name": "Wheelbase",
+        "measured_mm": 83.00524934,
+        "expected_mm": 83.00524934383202,
+        "delta_mm": -3.832013817373081e-09,
+        "tolerance_mm": 1e-05,
+        "method": "Centres of final bearing-cup cylindrical faces",
+        "status": "PASS"
+      },
+      {
+        "name": "Floor height",
+        "measured_mm": 15.669291338582676,
+        "expected_mm": 15.669291338582676,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Highest plane of final structural floor",
+        "status": "PASS"
+      },
+      {
+        "name": "Roof crown above rail",
+        "measured_mm": 49.16010498687664,
+        "expected_mm": 49.16010498687664,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Highest surface of final roof solid",
+        "status": "PASS"
+      },
+      {
+        "name": "Overall roof width",
+        "measured_mm": 35.32808398950131,
+        "expected_mm": 35.32808398950131,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Lateral extrema of final roof solid",
+        "status": "PASS"
+      },
+      {
+        "name": "Buffer centre height",
+        "measured_mm": 13.832020997375327,
+        "expected_mm": 13.832020997375327,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Axes of four final buffer-head cylinders",
+        "status": "PASS"
+      },
+      {
+        "name": "Buffer centre spacing",
+        "measured_mm": 22.49343832020997,
+        "expected_mm": 22.49343832020997,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Transverse axes of final buffer-head cylinders",
+        "status": "PASS"
+      },
+      {
+        "name": "Buffer head diameter",
+        "measured_mm": 5.997375328083989,
+        "expected_mm": 5.997375328083989,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Final head cylindrical face, not the parameter cell",
+        "status": "PASS"
+      },
+      {
+        "name": "Closed-door outer division span",
+        "measured_mm": 65.28950131233596,
+        "expected_mm": 65.28950131233596,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Final-solid outer groove centres include the recorded estimated overlap at both outer edges",
+        "status": "PASS"
+      },
+      {
+        "name": "Doorway width represented by the closed leaves",
+        "measured_mm": 63.98950131233596,
+        "expected_mm": 63.98950131233595,
+        "delta_mm": 7.105427357601002e-15,
+        "tolerance_mm": 1e-05,
+        "method": "Measured closed-door division span minus the explicit estimated overlaps; the cosmetic doors do not open",
+        "status": "PASS"
+      },
+      {
+        "name": "Doorway height represented by the meeting seam",
+        "measured_mm": 26.16797900262467,
+        "expected_mm": 26.16797900262467,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Final-solid central seam opening plus its deliberate 0.16 mm top and bottom end margins; not a physical open aperture",
+        "status": "PASS"
+      },
+      {
+        "name": "Nominal model wheel envelope",
+        "measured_mm": 12.5,
+        "expected_mm": 12.5,
+        "delta_mm": 0.0,
+        "tolerance_mm": 1e-05,
+        "method": "Saved bought-envelope cylindrical surfaces; documented 952/76.2 = 12.493438 mm, rounded by +0.006562 mm for the candidate wheel. Actual wheelset remains unmeasured",
+        "status": "PASS"
+      }
+    ],
+    "critical_spot_checks": [
+      {
+        "feature": "Plain fixed-panel shell wall",
+        "measured_mm": 0.8999999999999986,
+        "expected_mm": 0.9,
+        "tolerance_mm": 1e-05,
+        "method": "Final body intersection at X50.333, Z floor+10.123; clear of seams, ribs and fixing heads",
+        "status": "PASS"
+      },
+      {
+        "feature": "Remaining substrate behind sliding well",
+        "measured_mm": 0.639999999999997,
+        "expected_mm": 0.6400000000000001,
+        "tolerance_mm": 1e-05,
+        "method": "Final body line across first left-side well back near its upper edge, clear of operating fittings",
+        "status": "PASS"
+      },
+      {
+        "feature": "Radial roof wall at crown",
+        "measured_mm": 0.8000000000000043,
+        "expected_mm": 0.8,
+        "tolerance_mm": 1e-05,
+        "method": "Final roof intersection at X0,Y0",
+        "status": "PASS"
+      },
+      {
+        "feature": "Roof minimum mating clearance",
+        "measured_mm": 0.1499999999999696,
+        "expected_mm": 0.15,
+        "tolerance_mm": 1e-05,
+        "method": "Exact final-solid minimum distance",
+        "status": "PASS"
+      },
+      {
+        "feature": "Buffer peg/socket radial clearance",
+        "measured_mm": 0.15000000000000002,
+        "expected_mm": 0.15,
+        "tolerance_mm": 1e-05,
+        "method": "Final cylindrical socket and peg radii",
+        "status": "PASS"
+      },
+      {
+        "feature": "Captive nut per-flat allowance",
+        "measured_mm": 0.1499999999999999,
+        "expected_mm": 0.15,
+        "tolerance_mm": 1e-05,
+        "method": "Final hex pocket flat-to-flat opening versus nominal 3.2 mm bought nut",
+        "status": "PASS"
+      },
+      {
+        "feature": "Static rotor to assumed rotating wheel gap",
+        "measured_mm": 0.9000000000000021,
+        "expected_mm": 0.9000000000000004,
+        "tolerance_mm": 1e-05,
+        "method": "Final rotor inner planar face versus assumed bought wheel outer plane Y9.75",
+        "status": "PASS"
+      },
+      {
+        "feature": "Rotor bore to nominal bearing-flange radial allowance",
+        "measured_mm": 0.09999999999999987,
+        "expected_mm": 0.1,
+        "tolerance_mm": 1e-05,
+        "method": "Final rotor bore radius versus model bearing-flange seat radius; actual bought flange unmeasured",
+        "status": "PASS"
+      }
+    ],
+    "internal_dimensions_scope": {
+      "documented_inside_length_mm": 128.16272965879264,
+      "documented_inside_width_mm": 33.07086614173228,
+      "status": "NOT APPLICABLE",
+      "reason": "The delivered shell is an external appearance model with manufacturing wall thickness and captive-nut feet. These prototype cargo-space dimensions are recorded as evidence, not claimed as reproduced internal clearances."
+    },
+    "running_envelopes": [
+      {
+        "envelope": "Axle_0",
+        "kind": "shaft",
+        "nearest_mm": 0.07499999808399593,
+        "nearest_component": "Bearing_Block_AL",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_0_-1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_A",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_0_-1",
+        "kind": "flange",
+        "nearest_mm": 1.069291338582678,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_0_1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_A",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_0_1",
+        "kind": "flange",
+        "nearest_mm": 1.069291338582678,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Axle_1",
+        "kind": "shaft",
+        "nearest_mm": 0.07499999876047483,
+        "nearest_component": "Bearing_Block_BR",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_1_-1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_B",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_1_-1",
+        "kind": "flange",
+        "nearest_mm": 1.0692913385826746,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      },
+      {
+        "envelope": "Wheel_1_1",
+        "kind": "wheel",
+        "nearest_mm": 0.3000000000000007,
+        "nearest_component": "Disc_Brakes_B",
+        "intersections": []
+      },
+      {
+        "envelope": "Flange_1_1",
+        "kind": "flange",
+        "nearest_mm": 1.0692913385826746,
+        "nearest_component": "Structural_Floor",
+        "intersections": []
+      }
+    ]
+  },
+  "gui_inspection": {
+    "status": "NOT RUN",
+    "scope": "This script is headless; actual GUI inspection has a separate record."
+  },
+  "physical_trials": {
+    "status": "NOT RUN",
+    "scope": [
+      "Slicer layer/support inspection",
+      "Physical resin and FDM prints",
+      "Cure and dimensional compensation",
+      "Actual bearing and wheel measurements",
+      "Bearing press fit and axle endplay",
+      "Rolling, curve and coupling trials"
+    ]
+  },
+  "status": "PASS",
+  "finished_utc": "2026-11-25T09:31:42Z"
+}

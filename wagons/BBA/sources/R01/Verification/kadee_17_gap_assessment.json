@@ -1,0 +1,1036 @@
+{
+  "schema": "BBA-R01-conditional-coupler-gap-1",
+  "created_utc": "2026-11-27T18:18:21Z",
+  "status": "FAIL",
+  "status_scope": "Conservative rigid buffer clearance and face-overlap criterion across all named scenarios; not physical coupler performance",
+  "assessment_execution": "PASS",
+  "candidate": "Two Kadee No.17 NEM heads",
+  "maker_reach_mm": 7.11,
+  "prescribed_gap_mm": 14.22,
+  "assumption": "Two 7.11 mm pulling-face-to-dovetail-shoulder reaches imply a 14.22 mm straight buffer-plane gap only if both shoulders locate at the current buffer-plane socket entries. Actual seating and paired engagement are unmeasured; no matching coupling-head CAD is supplied. For the VBA comparison this is a prescribed buffer-plane gap only: the donor has no working NEM pocket.",
+  "source": "https://kadee.com/17-ho-scale-nem-362-european-style-couplers-short-7-11mm-280-inch-932",
+  "physical_coupler_seating_retention_running": "NOT RUN",
+  "source_native": {
+    "file": "BR_BBA_R01.FCStd",
+    "sha256": "dd1ba7d49fc42bbd40e1fe0bda1c61d8c1cb1662269263206383cc319cba8995",
+    "opened_as_FreeCAD_document": false,
+    "preserved": true
+  },
+  "source_files": [
+    {
+      "file": "source/assess_kadee_gap.py",
+      "sha256": "c5f7628c3bf4c2766da1b513118020d9e021a89285b494df64def942564a7307"
+    },
+    {
+      "file": "source/curve_assessment.py",
+      "sha256": "854740e35a7da16970afca87c9c01137b49621829200160c90d256815ecd15e5"
+    }
+  ],
+  "reference_records": [
+    {
+      "file": "records/bba_curve_reference/reference.json",
+      "sha256": "613d11d0d5c5d4211226159617a90295969455f9cbb1879592fadc5890ae251c"
+    },
+    {
+      "file": "records/parameter_inventory.csv",
+      "sha256": "1796c7259939135286ee905bd888ab101761144978efeeb71e6d3d204006a707"
+    },
+    {
+      "file": "records/vba_curve_reference/reference.json",
+      "sha256": "e1d3057085dc4ae61bc535960d84b55af8b0a8c5f7ca918ef927bd0ebf0d999a"
+    }
+  ],
+  "geometry_inputs": [
+    {
+      "file": "records/bba_curve_reference/BufferAssemblyAL.brep",
+      "sha256": "b58fa28fc7c2cca7674e37ac5714ea1c22133c742d3815605df5d44a866a4d2e",
+      "source_archive_member": "BufferAssemblyAL.Shape.brp",
+      "source_object": "BufferAssemblyAL",
+      "assembly_link": "Inst_Asm_BC01_Buffer_AL",
+      "identity_placements_and_unit_scale": "PASS",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1,
+      "source_bounds_mm": [
+        -108.13648293963254,
+        -14.382020997375328,
+        10.782020997375326,
+        -99.15,
+        -8.282020997375326,
+        16.882020997375328
+      ],
+      "volume_mm3": 55.884753004394426
+    },
+    {
+      "file": "records/bba_curve_reference/BufferAssemblyAR.brep",
+      "sha256": "4602d4614fb28eb8b1ed41d7b3c462bf9fa2c4b8673173a318cae64b69ea6a14",
+      "source_archive_member": "BufferAssemblyAR.Shape.brp",
+      "source_object": "BufferAssemblyAR",
+      "assembly_link": "Inst_Asm_BC01_Buffer_AR",
+      "identity_placements_and_unit_scale": "PASS",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1,
+      "source_bounds_mm": [
+        -108.13648293963254,
+        8.282020997375326,
+        10.782020997375326,
+        -99.15,
+        14.382020997375328,
+        16.882020997375328
+      ],
+      "volume_mm3": 55.884753004394426
+    },
+    {
+      "file": "records/bba_curve_reference/BufferAssemblyBL.brep",
+      "sha256": "f263530c811d5b911e829d303dcd79dc41e3889152643a71d163b484ac387c64",
+      "source_archive_member": "BufferAssemblyBL.Shape.brp",
+      "source_object": "BufferAssemblyBL",
+      "assembly_link": "Inst_Asm_BC01_Buffer_BL",
+      "identity_placements_and_unit_scale": "PASS",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1,
+      "source_bounds_mm": [
+        99.15,
+        -14.382020997375328,
+        10.782020997375326,
+        108.13648293963254,
+        -8.282020997375326,
+        16.882020997375328
+      ],
+      "volume_mm3": 55.884753004394426
+    },
+    {
+      "file": "records/bba_curve_reference/BufferAssemblyBR.brep",
+      "sha256": "09a4fb72ad28ebe1d575a99b6862538881d34ba44c16730e7c2e4afd45c2efe2",
+      "source_archive_member": "BufferAssemblyBR.Shape.brp",
+      "source_object": "BufferAssemblyBR",
+      "assembly_link": "Inst_Asm_BC01_Buffer_BR",
+      "identity_placements_and_unit_scale": "PASS",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1,
+      "source_bounds_mm": [
+        99.15,
+        8.282020997375326,
+        10.782020997375326,
+        108.13648293963254,
+        14.382020997375328,
+        16.882020997375328
+      ],
+      "volume_mm3": 55.884753004394426
+    },
+    {
+      "file": "records/vba_curve_reference/HydraulicBufferAL.brep",
+      "sha256": "e5577aaf10360ba3e28ea4f3439799b2fbfbe4b8a0a32d44ccb27c399c5d8053",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1
+    },
+    {
+      "file": "records/vba_curve_reference/HydraulicBufferAR.brep",
+      "sha256": "74b873793b36fcb810fbbdb3821d18622c0340e47aa2d8fd41e348f84cafdbf3",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1
+    },
+    {
+      "file": "records/vba_curve_reference/HydraulicBufferBL.brep",
+      "sha256": "62508aa0e805b077af3687e0e915e2e40ad07d59fc927cb9a3985b7842bd2500",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1
+    },
+    {
+      "file": "records/vba_curve_reference/HydraulicBufferBR.brep",
+      "sha256": "d3a0de5cb16c2b2d1235e419a44e38600606e6fb0f36d4b2869cbea2067f1c2a",
+      "status": "PASS",
+      "shape_valid": true,
+      "solids": 1
+    }
+  ],
+  "peer_reference": {
+    "source_native_sha256": "36488bac283ceacd5d988916b6e699c667cdf2bb8650aef1bcd82364e145686a",
+    "coupling_interface": "NOT APPLICABLE: schematic screw-coupling references, no working NEM interface in donor",
+    "live_native_read": "NOT RUN: supplied native buffer extracts used"
+  },
+  "models": [
+    {
+      "name": "BR BBA R01",
+      "span": 146.01049868766404,
+      "length": 216.2729658792651,
+      "buffer_spacing": 22.664041994750654,
+      "buffer_radius": 3.0500000000000007
+    },
+    {
+      "name": "VBA 200586 R01 actual donor",
+      "span": 83.00524934383202,
+      "length": 147.6509186351706,
+      "buffer_spacing": 22.49343832020997,
+      "buffer_radius": 2.998687664041995
+    }
+  ],
+  "methods": {
+    "pose": "Unchanged circular/reverse support-chord and gap solvers imported from curve_assessment.py",
+    "geometry": "Actual saved BBA buffer BREP members extracted byte-for-byte from the delivered native archive; identity definition/link placements and unit scales checked; valid single solids and measured bounds cross-checked against parameters. Checksum-verified native VBA BREP extracts.",
+    "criterion": "Established buffer projection and native common-volume method. PASS requires no overlap/collision indication and projected lateral overlap at both corresponding buffer faces.",
+    "material_intersection_threshold_mm3": 1e-05,
+    "reverse_curve": "Immediate curvature reversal with no intervening straight; mean face-centre X stations -50, 0 and +50 mm",
+    "exclusions": "No actual coupling-head CAD, slack, latching, centring, buffer compression, suspension, wheel/rail dynamics, transition or turnout calculation."
+  },
+  "counts": {
+    "scenarios": 24,
+    "passed": 13,
+    "failed": 11
+  },
+  "scenarios": [
+    {
+      "radius_mm": 600.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000000022,
+      "lateral_face_centre_offset_mm": -3.730349362740526e-14,
+      "body_angle_difference_deg": 21.928989800273353,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 18.530715817497306,
+          "conservative_face_edge_gap_mm": 17.370491772164886,
+          "lateral_centre_offset_mm": -3.730349362740526e-14,
+          "projected_face_overlap_mm": 5.988645937491383
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 9.90928418250274,
+          "conservative_face_edge_gap_mm": 8.74906013717032,
+          "lateral_centre_offset_mm": -3.7969627442180354e-14,
+          "projected_face_overlap_mm": 5.988645937491382
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000008238,
+      "lateral_face_centre_offset_mm": 9.325718929646621,
+      "body_angle_difference_deg": 9.444474347965755,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 16.08582426678905,
+          "conservative_face_edge_gap_mm": 15.5836398801735,
+          "lateral_centre_offset_mm": 9.32571892964662,
+          "projected_face_overlap_mm": -3.2464253159247445
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.35417573322743,
+          "conservative_face_edge_gap_mm": 11.85199134661188,
+          "lateral_centre_offset_mm": 9.325718929646623,
+          "projected_face_overlap_mm": -3.246425315924748
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999997704,
+      "lateral_face_centre_offset_mm": 13.428213426290469,
+      "body_angle_difference_deg": -1.8129161684342046e-13,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.21999999999767,
+          "conservative_face_edge_gap_mm": 14.219999999997661,
+          "lateral_centre_offset_mm": 13.42821342629047,
+          "projected_face_overlap_mm": -7.3282134262904695
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 14.21999999999774,
+          "conservative_face_edge_gap_mm": 14.21999999999773,
+          "lateral_centre_offset_mm": 13.428213426290469,
+          "projected_face_overlap_mm": -7.328213426290468
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999988568,
+      "lateral_face_centre_offset_mm": 9.32571892964252,
+      "body_angle_difference_deg": -9.44447434796637,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 12.354175733207642,
+          "conservative_face_edge_gap_mm": 11.851991346592058,
+          "lateral_centre_offset_mm": 9.32571892964252,
+          "projected_face_overlap_mm": -3.2464253159206464
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 16.085824266769492,
+          "conservative_face_edge_gap_mm": 15.583639880153909,
+          "lateral_centre_offset_mm": 9.325718929642518,
+          "projected_face_overlap_mm": -3.2464253159206446
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999967,
+      "lateral_face_centre_offset_mm": -4.551914400963142e-14,
+      "body_angle_difference_deg": 14.649297167651165,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 17.10946837596676,
+          "conservative_face_edge_gap_mm": 16.331771392459586,
+          "lateral_centre_offset_mm": -4.529709940470639e-14,
+          "projected_face_overlap_mm": 6.050222095249341
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 11.330531624033174,
+          "conservative_face_edge_gap_mm": 10.552834640526003,
+          "lateral_centre_offset_mm": -4.529709940470639e-14,
+          "projected_face_overlap_mm": 6.050222095249341
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.22000000000039,
+      "lateral_face_centre_offset_mm": 6.176150123116088,
+      "body_angle_difference_deg": 6.320443477898801,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 15.469430389315303,
+          "conservative_face_edge_gap_mm": 15.133147683141964,
+          "lateral_centre_offset_mm": 6.176150123116089,
+          "projected_face_overlap_mm": -0.08542652558444974
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.970569610685477,
+          "conservative_face_edge_gap_mm": 12.634286904512138,
+          "lateral_centre_offset_mm": 6.176150123116088,
+          "projected_face_overlap_mm": -0.08542652558444885
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999976,
+      "lateral_face_centre_offset_mm": 8.886762221776324,
+      "body_angle_difference_deg": 0.0,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.219999999999976,
+          "conservative_face_edge_gap_mm": 14.219999999999976,
+          "lateral_centre_offset_mm": 8.886762221776324,
+          "projected_face_overlap_mm": -2.786762221776323
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 14.219999999999976,
+          "conservative_face_edge_gap_mm": 14.219999999999976,
+          "lateral_centre_offset_mm": 8.886762221776324,
+          "projected_face_overlap_mm": -2.786762221776323
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999633,
+      "lateral_face_centre_offset_mm": 6.176150123116182,
+      "body_angle_difference_deg": -6.320443477898797,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 12.97056961068472,
+          "conservative_face_edge_gap_mm": 12.63428690451138,
+          "lateral_centre_offset_mm": 6.176150123116183,
+          "projected_face_overlap_mm": -0.08542652558454389
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 15.469430389314546,
+          "conservative_face_edge_gap_mm": 15.133147683141207,
+          "lateral_centre_offset_mm": 6.176150123116184,
+          "projected_face_overlap_mm": -0.08542652558454478
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999972,
+      "lateral_face_centre_offset_mm": 2.4202861936828413e-14,
+      "body_angle_difference_deg": 10.994929580120095,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 16.39125394174908,
+          "conservative_face_edge_gap_mm": 15.806863520669857,
+          "lateral_centre_offset_mm": 2.4424906541753444e-14,
+          "projected_face_overlap_mm": 6.071942673951275
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.048746058250863,
+          "conservative_face_edge_gap_mm": 11.46435563717164,
+          "lateral_centre_offset_mm": 2.398081733190338e-14,
+          "projected_face_overlap_mm": 6.071942673951276
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000000049,
+      "lateral_face_centre_offset_mm": 4.621511000698804,
+      "body_angle_difference_deg": 4.746716506273605,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 15.158542249689145,
+          "conservative_face_edge_gap_mm": 14.90593471726269,
+          "lateral_centre_offset_mm": 4.6215110006988045,
+          "projected_face_overlap_mm": 1.4732563807983299
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 13.281457750310953,
+          "conservative_face_edge_gap_mm": 13.028850217884498,
+          "lateral_centre_offset_mm": 4.621511000698804,
+          "projected_face_overlap_mm": 1.4732563807983308
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999978,
+      "lateral_face_centre_offset_mm": 6.648177079590735,
+      "body_angle_difference_deg": 0.0,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.219999999999978,
+          "conservative_face_edge_gap_mm": 14.219999999999978,
+          "lateral_centre_offset_mm": 6.648177079590737,
+          "projected_face_overlap_mm": -0.5481770795907357
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 14.219999999999978,
+          "conservative_face_edge_gap_mm": 14.219999999999978,
+          "lateral_centre_offset_mm": 6.648177079590737,
+          "projected_face_overlap_mm": -0.5481770795907357
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "BR BBA R01"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999906,
+      "lateral_face_centre_offset_mm": 4.621511000698789,
+      "body_angle_difference_deg": -4.746716506273605,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 13.281457750310812,
+          "conservative_face_edge_gap_mm": 13.028850217884358,
+          "lateral_centre_offset_mm": 4.62151100069879,
+          "projected_face_overlap_mm": 1.473256380798344
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 15.158542249689003,
+          "conservative_face_edge_gap_mm": 14.905934717262548,
+          "lateral_centre_offset_mm": 4.62151100069879,
+          "projected_face_overlap_mm": 1.473256380798344
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999986,
+      "lateral_face_centre_offset_mm": 2.5868474692152588,
+      "body_angle_difference_deg": 18.67763426148979,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 17.883905578185423,
+          "conservative_face_edge_gap_mm": 16.90237072201486,
+          "lateral_centre_offset_mm": 2.6710187164028985,
+          "projected_face_overlap_mm": 3.297499674559473
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 10.556094421814544,
+          "conservative_face_edge_gap_mm": 9.574559565643982,
+          "lateral_centre_offset_mm": 2.5026762220276186,
+          "projected_face_overlap_mm": 3.4658421689347527
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000001594,
+      "lateral_face_centre_offset_mm": 6.800205863975403,
+      "body_angle_difference_deg": 12.634645578080788,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 16.70444760753355,
+          "conservative_face_edge_gap_mm": 16.038881349592515,
+          "lateral_centre_offset_mm": 6.884989725713215,
+          "projected_face_overlap_mm": -0.8730313082402379
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 11.735552392469643,
+          "conservative_face_edge_gap_mm": 11.069986134528607,
+          "lateral_centre_offset_mm": 6.7154220022375934,
+          "projected_face_overlap_mm": -0.7034635847646165
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999787,
+      "lateral_face_centre_offset_mm": 10.74469406349477,
+      "body_angle_difference_deg": 3.257516219234108,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.861763731921664,
+          "conservative_face_edge_gap_mm": 14.68983968560948,
+          "lateral_centre_offset_mm": 10.829961436655687,
+          "projected_face_overlap_mm": -4.783717596101994
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 13.578236268077909,
+          "conservative_face_edge_gap_mm": 13.406312221765724,
+          "lateral_centre_offset_mm": 10.659426690333849,
+          "projected_face_overlap_mm": -4.613182849780156
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 600.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999998274,
+      "lateral_face_centre_offset_mm": 6.6657625754582455,
+      "body_angle_difference_deg": -6.201062751957798,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 12.998759438949765,
+          "conservative_face_edge_gap_mm": 12.671597574960884,
+          "lateral_centre_offset_mm": 6.750939545232848,
+          "projected_face_overlap_mm": -0.7111061392616911
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 15.441240561046786,
+          "conservative_face_edge_gap_mm": 15.114078697057906,
+          "lateral_centre_offset_mm": 6.580585605683643,
+          "projected_face_overlap_mm": -0.540752199712486
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999992,
+      "lateral_face_centre_offset_mm": 1.7306086723386283,
+      "body_angle_difference_deg": 12.472524445856251,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 16.672695293663782,
+          "conservative_face_edge_gap_mm": 16.0156352600674,
+          "lateral_centre_offset_mm": 1.8154057285313754,
+          "projected_face_overlap_mm": 4.197488297591498
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 11.767304706336205,
+          "conservative_face_edge_gap_mm": 11.110244672739821,
+          "lateral_centre_offset_mm": 1.6458116161458807,
+          "projected_face_overlap_mm": 4.367082409976993
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000000068,
+      "lateral_face_centre_offset_mm": 4.517686714781631,
+      "body_angle_difference_deg": 8.446192917706304,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 15.882703344194645,
+          "conservative_face_edge_gap_mm": 15.437276666849266,
+          "lateral_centre_offset_mm": 4.602756946747512,
+          "projected_face_overlap_mm": 1.4295077633131186
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.557296655805493,
+          "conservative_face_edge_gap_mm": 12.111869978460113,
+          "lateral_centre_offset_mm": 4.4326164828157495,
+          "projected_face_overlap_mm": 1.5996482272448809
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999985,
+      "lateral_face_centre_offset_mm": 7.12783760508864,
+      "body_angle_difference_deg": 2.1786622398162203,
+      "status": "FAIL",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": true,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.649250509555895,
+          "conservative_face_edge_gap_mm": 14.534257279471957,
+          "lateral_centre_offset_mm": 7.213124025714263,
+          "projected_face_overlap_mm": -1.165529544090294
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 13.790749490444073,
+          "conservative_face_edge_gap_mm": 13.675756260360135,
+          "lateral_centre_offset_mm": 7.042551184463017,
+          "projected_face_overlap_mm": -0.9949567028390476
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 900.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999965,
+      "lateral_face_centre_offset_mm": 4.4241093872696045,
+      "body_angle_difference_deg": -4.146000206939514,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 13.403264108185702,
+          "conservative_face_edge_gap_mm": 13.184466235534666,
+          "lateral_centre_offset_mm": 4.509355398811839,
+          "projected_face_overlap_mm": 1.535373705793031
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 15.036735891814228,
+          "conservative_face_edge_gap_mm": 14.817938019163192,
+          "lateral_centre_offset_mm": 4.338863375727371,
+          "projected_face_overlap_mm": 1.705865728877499
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "same_constant_curve",
+      "joint_station_x_mm": null,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999981,
+      "lateral_face_centre_offset_mm": 1.2995574478287866,
+      "body_angle_difference_deg": 9.359891989831553,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 16.06219200687728,
+          "conservative_face_edge_gap_mm": 15.568681563465587,
+          "lateral_centre_offset_mm": 1.3845748891949046,
+          "projected_face_overlap_mm": 4.643946480044605
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.377807993122682,
+          "conservative_face_edge_gap_mm": 11.88429754971099,
+          "lateral_centre_offset_mm": 1.214540006462669,
+          "projected_face_overlap_mm": 4.813981362776841
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": -50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000000011,
+      "lateral_face_centre_offset_mm": 3.384174577927541,
+      "body_angle_difference_deg": 6.340754682834666,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 15.468723789746265,
+          "conservative_face_edge_gap_mm": 15.134199359678293,
+          "lateral_centre_offset_mm": 3.4693458599833655,
+          "projected_face_overlap_mm": 2.5700842342243244
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 12.971276210253759,
+          "conservative_face_edge_gap_mm": 12.636751780185786,
+          "lateral_centre_offset_mm": 3.2990032958717164,
+          "projected_face_overlap_mm": 2.7404267983359736
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 0.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.220000000000011,
+      "lateral_face_centre_offset_mm": 5.336721027484679,
+      "body_angle_difference_deg": 1.6358443035770935,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 14.542310380448203,
+          "conservative_face_edge_gap_mm": 14.455965668182944,
+          "lateral_centre_offset_mm": 5.422014173155843,
+          "projected_face_overlap_mm": 0.6260571762742915
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 13.897689619551816,
+          "conservative_face_edge_gap_mm": 13.811344907286557,
+          "lateral_centre_offset_mm": 5.251427881813519,
+          "projected_face_overlap_mm": 0.7966434676166161
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    },
+    {
+      "radius_mm": 1200.0,
+      "scenario": "immediate_reverse_curve",
+      "joint_station_x_mm": 50.0,
+      "vehicles": [
+        "BR BBA R01",
+        "VBA 200586 R01 actual donor"
+      ],
+      "prescribed_face_centre_gap_mm": 14.22,
+      "achieved_longitudinal_gap_mm": 14.219999999999958,
+      "lateral_face_centre_offset_mm": 3.3129450801280242,
+      "body_angle_difference_deg": -3.1126579681256454,
+      "status": "PASS",
+      "face_passing_or_collision": false,
+      "face_overlap_lost": false,
+      "buffer_projection": [
+        {
+          "side": -1,
+          "centre_forward_gap_mm": 13.606767630033556,
+          "conservative_face_edge_gap_mm": 13.442486937420238,
+          "lateral_centre_offset_mm": 3.3982154501163264,
+          "projected_face_overlap_mm": 2.6482408931618004
+        },
+        {
+          "side": 1,
+          "centre_forward_gap_mm": 14.83323236996636,
+          "conservative_face_edge_gap_mm": 14.668951677353043,
+          "lateral_centre_offset_mm": 3.2276747101397243,
+          "projected_face_overlap_mm": 2.8187816331384026
+        }
+      ],
+      "native_intersections": [],
+      "coupling_compatibility": "NOT RUN",
+      "physical_running": "NOT RUN"
+    }
+  ],
+  "established_curve_report": {
+    "file": "records/curve_clearance_assessment.json",
+    "before_sha256": "1994058ddaabfe958ff669ee7f1a0357e0b41a89571fa94144c6d546f762050c",
+    "after_sha256": "1994058ddaabfe958ff669ee7f1a0357e0b41a89571fa94144c6d546f762050c",
+    "preserved": true
+  },
+  "interpretation": "Loss of projected buffer overlap fails this conservative buffer-interaction criterion. It does not by itself demonstrate collision, derailment or failure of an actual Kadee installation; coupling articulation and physical operation remain untested."
+}

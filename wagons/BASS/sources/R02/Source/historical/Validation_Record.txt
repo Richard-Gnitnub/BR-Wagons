@@ -1,0 +1,110 @@
+BASS DC112006 R02 - SIDE CORRECTION AND VALIDATION
+24 November 2026 | OO 1:76.2 | millimetres
+
+R01 SIDE REVIEW SUPERSEDED
+The R01 detailed-side judgement was inadequate. Native validity and exact
+preservation did not establish prototype fidelity. R02 corrects six doors,
+four post receivers, two handbrakes and the lift-out floor. It preserves the
+21 unaffected R01 physical parts and keeps the original post cores inside
+the new receivers.
+R01 remains available as the earlier revision.
+
+CORRECTED GEOMETRY
+- Independent outer-sheet datum, 0.10 mm estimated allowance.
+- 0.50 mm resin wall reinforced inward, with a local rebate at the seat.
+- Floor narrowed 0.80 mm to 30.955381 mm, preserving a clear vertical removal path.
+- 0.785827 mm open channel projection, shaped rib tips and folded top rail.
+- Shaped non-working hinge links, rounded eyes/pins, lower post receivers.
+- Oval supported U-chain relief and distinct anchors on the door faces.
+- Short pivoted brake crank, two lower bars, separate upper grip/upturned tip.
+The former approximately 40 mm free tail and extra white bars were erroneous.
+
+NATIVE CHECKS
+34 manufactured components. The representative native behaviour
+checks below passed on the initial R02 snapshot. The native hinge correction,
+final geometry/link/reopen continuity and the repaired pin control were then
+checked separately; their hash chain connects those results to the delivered
+master. The 20-check snapshot is not silently presented as a test of later bytes.
+PASS  Native recompute states
+PASS  Final manufactured parts are valid single solids
+PASS  Native self-contained construction
+PASS  Sketch constraints
+PASS  Both linked arrangements match source geometry
+PASS  All 22 components match the isolated R02 side-corrected OCA baseline
+PASS  R01 continuity: 22 unchanged parts and 12 bounded side/brake revisions
+PASS  Principal dimensions and static assembly clearances
+PASS  Sampled door, end and floor thicknesses
+PASS  Parameter edit: Parameters.DoorWallThickness
+PASS  Parameter restore: Parameters.DoorWallThickness
+PASS  Parameter edit: Parameters.BodySheetAllowance
+PASS  Parameter restore: Parameters.BodySheetAllowance
+PASS  Parameter edit: Bass.HandbrakePivotOffsetX
+PASS  Parameter restore: Bass.HandbrakePivotOffsetX
+PASS  Parameter edit: Bass.ExplodeBody
+PASS  Parameter restore: Bass.ExplodeBody
+PASS  Revised side/post/brake component collision screen
+PASS  Restored work copy saves and reopens
+PASS  Master and accepted source files unchanged
+
+The focused side-section/contact record is evidence/Side_Geometry_Check_R02.json.
+It records sampled sections and changed-part contacts. It does not establish
+a global minimum-wall distribution or every possible parameter combination.
+The native edit trials use a disposable copy and restore/reopen the baseline.
+The final appearance-continuity check connects those tests to the delivered
+master. Source geometry remains editable through standard native features.
+The final floor access record separately verifies the full vertical extraction
+envelope and the wall-thickness-to-floor-width dependency: seven checks passed.
+
+EXPORT AND PRESENTATION
+34 individual STLs; 5,064,412 triangles. Actual STL/3MF/STEP files were
+read back; see mesh_and_3mf_verification.json and export_view_verification.json.
+Exact-degenerate float32 facet cleanup is recorded in stl_rounding_cleanup.json.
+The separate stl_boundary_seam_cleanup.json top-rail boundary correction records actual displacements
+and topology/volume checks. Neither export cleanup changes the native model.
+The unintended sealed dummy-hinge clearances were corrected in native CAD
+before final export, keeping the visible eye/pin dimensions unchanged.
+Revised doors, posts and floor plus Bass fittings use 0.005 mm / 2 degrees absolute meshing;
+unchanged inherited parts use 0.01 mm / 5 degrees. Relative=False.
+Nine actual exported-mesh views were inspected; render input hashes match.
+Exact oriented triangle comparison confirms that the saved Blender model parts
+use the exported coordinates, flat faces and no geometry-changing modifiers.
+Native colours/visibility/camera data are separately checked. Native face
+colours approximate a spanning paint boundary; the mesh renderer uses the
+floor-height shader without changing mesh coordinates. No OpenGL session is
+claimed. The painted model remains unlettered and uses illustrative shades.
+
+PHOTOGRAPHIC AND MANUFACTURING LIMITS
+The inspected evidence supports the revised visible topology and proportions.
+Exact sheet gauge, hinge/receiver sizes and crank contour remain estimates.
+The guide head retains a simplified straight/squared section. Chains remain
+supported relief, not loose alternating-link chains or working hardware.
+The 0.10 mm exterior sheet allowance is not a measured 7.62 mm steel gauge.
+Upper printable interior width is 31.155381 mm; nominal floor-seat datum is
+31.955381 mm. The narrowed floor retains 0.10 mm clearance through the upper wall opening
+and existing post notches; its full vertical removal envelope is verified.
+Seated clearance to the locally rebated wall is 0.50 mm. The 0.05 mm rebate
+height remains a datum, not the limiting removal clearance. Retained underframe and ends are decoupled
+from the revised door wall-thickness control.
+The 0.12 mm supported chain borders and approximately 0.18-0.21 mm lower reliefs
+remain delicate trial features. Physical support/removal/paint performance
+is unqualified. No new bearing-fit approval gate is imposed.
+
+NOT RUN / UNRESOLVED
+- PreForm supports, orientation, resin settings and layer inspection.
+- Physical printing, wash/cure distortion, final fit, strength and running.
+- Global minimum-wall and triangle self-intersection analysis.
+- FreeCAD OpenGL visual inspection and FreeCAD 1.1.4 compatibility testing.
+- Inboard shaft/support behind the visible crank boss and operating linkage
+  are omitted; the short crank does not represent a complete pivot mechanism.
+- Full far-side arrangement, brake-disc layout,
+  exact buffer type/stroke, some end fittings and turnover-bolster detail.
+- Individual Paul Bartlett photographs; gallery text was available, images
+  were inaccessible. Detailed correction used inspected Tom Smith/Martyn Read
+  photographs and RAIB Bulletin 05/2009 Figure 4.
+
+DELIVERY
+Bass_ZDA_R02.FCStd is the native master. The exploded FCStd is a complete
+opening-view copy, not an external live link. The STEP/STL/3MF exports do not
+retain the native feature history. Geometry-only 3MF layouts have no supports,
+resin settings, raft allowances or shrinkage compensation.
+Final native SHA256: 6e1f44ad8b94f0975f0a85601ec84bb541fd0ab99d781600c2378df9fd8a3a48

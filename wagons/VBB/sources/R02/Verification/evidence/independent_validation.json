@@ -1,0 +1,954 @@
+{
+  "file": "/workspace/scratch/7d41c1e27b9f/VBB_R02/VBB_R02.FCStd",
+  "sha256": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+  "runtime": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occ": "7.8.1",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "saved component volumes remain stable through enforced recompute",
+      "passed": true,
+      "volume_deltas_mm3": {
+        "01_BodyShell": 1.4735633158124983e-08,
+        "02_Roof": 4.1382008930668235e-10,
+        "Bearing_Block_AL": 2.8421709430404007e-13,
+        "Bearing_Block_AR": 2.8421709430404007e-13,
+        "Bearing_Block_BL": 2.8421709430404007e-13,
+        "Bearing_Block_BR": 2.8421709430404007e-13,
+        "Structural_Floor": 0.0,
+        "Solebar_L": -3.979039320256561e-13,
+        "Solebar_R": -6.821210263296962e-13,
+        "Suspension_AL": -8.341771717823576e-12,
+        "Suspension_AR": 5.968558980384842e-13,
+        "Suspension_BL": -1.1624479157035239e-11,
+        "Suspension_BR": -2.9700686354772188e-12,
+        "Headstock_A": 4.831690603168681e-13,
+        "Hydraulic_Buffer_AL": 3.2732572208260535e-10,
+        "Hydraulic_Buffer_AR": 3.2727598409110215e-10,
+        "Headstock_B": 3.979039320256561e-13,
+        "Hydraulic_Buffer_BL": 3.204547738278052e-12,
+        "Hydraulic_Buffer_BR": 3.218758592993254e-12,
+        "Tread_Brakes_A": -4.547473508864641e-13,
+        "Tread_Brakes_B": 1.5631940186722204e-13,
+        "Handbrake_L": 0.0,
+        "Handbrake_R": -3.730349362740526e-14,
+        "Air_Reservoir": 5.684341886080802e-14,
+        "Brake_Cylinder": 6.394884621840902e-14,
+        "Screw_Coupling_A_REFERENCE": 1.4909673495822062e-10,
+        "Screw_Coupling_B_REFERENCE": 2.5485569210559333e-10,
+        "Vacuum_Pipe_REFERENCE": 4.263256414560601e-14,
+        "Air_Pipe_REFERENCE": -7.105427357601002e-15,
+        "Bearing_Fit_Coupon": 1.1368683772161603e-13,
+        "90_ResinDetailCoupon": 0.0
+      },
+      "maximum_absolute_delta_mm3": 1.4735633158124983e-08
+    },
+    {
+      "name": "axlebox dome geometry preserves explicit quantity multiplication",
+      "passed": true,
+      "measured_radii_mm": {
+        "AL": 3.607142857142858,
+        "AR": 3.607142857142858,
+        "BL": 3.607142857142858,
+        "BR": 3.607142857142858
+      },
+      "expected_radius_mm": 3.607142857142858,
+      "dome_rise_mm": 0.35
+    },
+    {
+      "name": "printable components reopen as valid single solids",
+      "passed": true,
+      "count": 27
+    },
+    {
+      "name": "no native feature errors",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "no custom feature proxies or builder imports",
+      "passed": true,
+      "proxy_objects": [],
+      "imported_builder_modules": []
+    },
+    {
+      "name": "native outline sketches fully constrained",
+      "passed": true,
+      "sketches": [
+        {
+          "name": "Side_1_PanelFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_ShaftFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_RibFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_BorderFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_PanelFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_ShaftFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_RibFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_BorderFixingsProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_CrankedLatch1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_CrankedLatch2Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side_1_CrankedLatch3Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_CrankedLatch1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_CrankedLatch2Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "Side1_CrankedLatch3Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "SolebarWebLProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "SolebarBottomFlangeLProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "SolebarWebRProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "SolebarBottomFlangeRProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegALM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankALM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegAL1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankAL1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegARM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankARM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegAR1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankAR1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegBLM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankBLM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegBL1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankBL1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegBRM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankBRM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "WLegBR1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HangerBlankBR1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HeadstockWebAProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "LowerEndVStrapAM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "LowerEndVStrapA1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HeadstockWebBProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "LowerEndVStrapBM1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "LowerEndVStrapB1Profile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HandbrakeLeverLProfile",
+          "fully_constrained": true
+        },
+        {
+          "name": "HandbrakeLeverRProfile",
+          "fully_constrained": true
+        }
+      ]
+    },
+    {
+      "name": "assembled and exploded links share authoritative components",
+      "passed": true,
+      "links": 58,
+      "vehicle_printable_components": 25,
+      "reference_components": 4,
+      "separate_coupons": 2
+    },
+    {
+      "name": "explicit display tessellation saved",
+      "passed": true,
+      "settings": [
+        {
+          "part": "01_BodyShell",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "02_Roof",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Bearing_Block_AL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Bearing_Block_AR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Bearing_Block_BL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Bearing_Block_BR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Structural_Floor",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Solebar_L",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Solebar_R",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Suspension_AL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Suspension_AR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Suspension_BL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Suspension_BR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Headstock_A",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Hydraulic_Buffer_AL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Hydraulic_Buffer_AR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Headstock_B",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Hydraulic_Buffer_BL",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Hydraulic_Buffer_BR",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Tread_Brakes_A",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Tread_Brakes_B",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Handbrake_L",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Handbrake_R",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Air_Reservoir",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Brake_Cylinder",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "Bearing_Fit_Coupon",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        },
+        {
+          "part": "90_ResinDetailCoupon",
+          "deviation": 0.01,
+          "angular_deflection_degrees": 5.0
+        }
+      ],
+      "caveat": "Saved GUI metadata checked; this does not claim successful OpenGL viewport rendering."
+    },
+    {
+      "name": "roof overall width",
+      "passed": true,
+      "measured": 35.3280839895013,
+      "expected": 35.32808398950131,
+      "tolerance": 0.001
+    },
+    {
+      "name": "roof crown above rail",
+      "passed": true,
+      "measured": 49.160104986876625,
+      "expected": 49.16010498687664,
+      "tolerance": 0.001
+    },
+    {
+      "name": "length over headstock beam faces",
+      "passed": true,
+      "measured": 134.002624671916,
+      "expected": 134.002624671916,
+      "tolerance": 0.001
+    },
+    {
+      "name": "length over buffers",
+      "passed": true,
+      "measured": 147.65091863517063,
+      "expected": 147.6509186351706,
+      "tolerance": 0.001
+    },
+    {
+      "name": "floor top above rail",
+      "passed": true,
+      "measured": 15.6692913385827,
+      "expected": 15.669291338582676,
+      "tolerance": 0.001
+    },
+    {
+      "name": "Hydraulic_Buffer_AL centre above rail",
+      "passed": true,
+      "measured": 13.832020997375302,
+      "expected": 13.832020997375327,
+      "tolerance": 0.001
+    },
+    {
+      "name": "Hydraulic_Buffer_AL head diameter",
+      "passed": true,
+      "measured": 5.99737532808399,
+      "expected": 5.997375328083989,
+      "tolerance": 0.001
+    },
+    {
+      "name": "Hydraulic_Buffer_AR centre above rail",
+      "passed": true,
+      "measured": 13.832020997375302,
+      "expected": 13.832020997375327,
+      "tolerance": 0.001
+    },
+    {
+      "name": "Hydraulic_Buffer_AR head diameter",
+      "passed": true,
+      "measured": 5.99737532808399,
+      "expected": 5.997375328083989,
+      "tolerance": 0.001
+    },
+    {
+      "name": "buffer lateral spacing",
+      "passed": true,
+      "measured": 22.49343832021,
+      "expected": 22.49343832020997,
+      "tolerance": 0.001
+    },
+    {
+      "name": "bought wheel envelope tread diameter",
+      "passed": true,
+      "measured": 12.5,
+      "expected": 12.5,
+      "tolerance": 0.001
+    },
+    {
+      "name": "wheelbase from bought wheel envelopes",
+      "passed": true,
+      "measured": 83.005249343832,
+      "expected": 83.00524934383202,
+      "tolerance": 0.001
+    },
+    {
+      "name": "separate printable components do not penetrate",
+      "passed": true,
+      "collisions": []
+    },
+    {
+      "name": "wheel and flange envelopes clear printed components",
+      "passed": true,
+      "collisions": [],
+      "conservative_axle_tip_overlaps": [],
+      "caveat": "Bought axle tips are represented as full cylinders, not actual tapered pinpoints. Bearing and axle physical fits remain unverified."
+    }
+  ],
+  "method": "Close and reopen a file copy in stock FreeCAD, with project source directory removed from import path. No build helper is imported.",
+  "physical_checks": "NOT RUN: printer, resin, bought-item fits, rolling/curve trials and PreForm support validation.",
+  "body_only": false,
+  "coupon_ids": [
+    "90_ResinDetailCoupon",
+    "Bearing_Fit_Coupon"
+  ],
+  "reference_ids": [
+    "Air_Pipe_REFERENCE",
+    "Screw_Coupling_A_REFERENCE",
+    "Screw_Coupling_B_REFERENCE",
+    "Vacuum_Pipe_REFERENCE"
+  ],
+  "parts": {
+    "01_BodyShell": {
+      "name": "BodyShell",
+      "label": "01_BodyShell | Open body shell, closed sliding doors, plain ends and fine recessed latches",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 9134.023986817356,
+      "bbox": [
+        -67.90131233595801,
+        -17.6,
+        15.629291338582702,
+        67.90131233595801,
+        17.6,
+        48.21010498687663
+      ]
+    },
+    "02_Roof": {
+      "name": "RemovableRoof",
+      "label": "02_Roof | Smooth circular roof with concealed end locating ribs",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4180.713205017083,
+      "bbox": [
+        -67.35131233595801,
+        -17.66404199475065,
+        41.8201049868766,
+        67.35131233595801,
+        17.66404199475065,
+        49.160104986876625
+      ]
+    },
+    "Bearing_Block_AL": {
+      "name": "BearingBlockAL",
+      "label": "Bearing_Block_AL | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804118,
+      "bbox": [
+        -43.702624671916006,
+        -14.4,
+        4.05,
+        -36.752624671916,
+        -10.999999999999998,
+        14.169291338582706
+      ]
+    },
+    "Bearing_Block_AR": {
+      "name": "BearingBlockAR",
+      "label": "Bearing_Block_AR | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804107,
+      "bbox": [
+        -43.702624671916006,
+        10.999999999999998,
+        4.05,
+        -36.752624671916,
+        14.4,
+        14.169291338582706
+      ]
+    },
+    "Bearing_Block_BL": {
+      "name": "BearingBlockBL",
+      "label": "Bearing_Block_BL | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804118,
+      "bbox": [
+        39.302624671916,
+        -14.4,
+        4.05,
+        46.252624671916,
+        -10.999999999999998,
+        14.169291338582708
+      ]
+    },
+    "Bearing_Block_BR": {
+      "name": "BearingBlockBR",
+      "label": "Bearing_Block_BR | removable hidden bought-bearing block",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154.32134914804107,
+      "bbox": [
+        39.302624671916,
+        10.999999999999998,
+        4.05,
+        46.252624671916,
+        14.4,
+        14.169291338582708
+      ]
+    },
+    "Structural_Floor": {
+      "name": "FloorAndPipeSeats",
+      "label": "Structural_Floor | flat floor, bearing fixings and bought-wire seats",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6661.358355851951,
+      "bbox": [
+        -65.801312335958,
+        -16.950000000000003,
+        12.6692913385827,
+        65.801312335958,
+        16.950000000000003,
+        15.6692913385827
+      ]
+    },
+    "Solebar_L": {
+      "name": "DetailedSolebarL",
+      "label": "Solebar_L | open channel with raised axle bays and local stiffeners",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 359.10123409111173,
+      "bbox": [
+        -65.651312335958,
+        -16.950000000000003,
+        10.769291338582676,
+        65.651312335958,
+        -14.749999999999998,
+        14.1692913385827
+      ]
+    },
+    "Solebar_R": {
+      "name": "DetailedSolebarR",
+      "label": "Solebar_R | open channel with raised axle bays and local stiffeners",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 359.10123409111077,
+      "bbox": [
+        -65.651312335958,
+        14.750000000000002,
+        10.769291338582676,
+        65.651312335958,
+        16.950000000000006,
+        14.1692913385827
+      ]
+    },
+    "Suspension_AL": {
+      "name": "SuspensionDetailAL",
+      "label": "Suspension_AL | laminated pack, W irons, links and axlebox",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 87.3336708097696,
+      "bbox": [
+        -53.502624671916,
+        -16.770000000000003,
+        2.75,
+        -29.502624671916003,
+        -13.999999999999996,
+        14.1692913385827
+      ]
+    },
+    "Suspension_AR": {
+      "name": "SuspensionDetailAR",
+      "label": "Suspension_AR | laminated pack, W irons, links and axlebox",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 87.3336707233913,
+      "bbox": [
+        -53.502624671916,
+        14.0,
+        2.75,
+        -29.502624671916003,
+        16.770000000000003,
+        14.1692913385827
+      ]
+    },
+    "Suspension_BL": {
+      "name": "SuspensionDetailBL",
+      "label": "Suspension_BL | laminated pack, W irons, links and axlebox",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 87.33367080976632,
+      "bbox": [
+        29.502624671916003,
+        -16.770000000000003,
+        2.75,
+        53.502624671916,
+        -13.999999999999996,
+        14.1692913385827
+      ]
+    },
+    "Suspension_BR": {
+      "name": "SuspensionDetailBR",
+      "label": "Suspension_BR | laminated pack, W irons, links and axlebox",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 87.33367072338771,
+      "bbox": [
+        29.502624671916003,
+        14.0,
+        2.75,
+        53.502624671916,
+        16.770000000000003,
+        14.1692913385827
+      ]
+    },
+    "Headstock_A": {
+      "name": "HeadstockA",
+      "label": "Headstock_A | tapered end beam, buffer seats, wire holes and coupling slot",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 200.4418903424684,
+      "bbox": [
+        -67.40131233595805,
+        -17.100000000000005,
+        5.6,
+        -65.80131233595803,
+        17.099999999999994,
+        15.669291338582703
+      ]
+    },
+    "Hydraulic_Buffer_AL": {
+      "name": "HydraulicBufferAL",
+      "label": "Hydraulic_Buffer_AL | photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.1083082619917,
+      "bbox": [
+        -73.82545931758531,
+        -14.245406824146995,
+        10.833333333333306,
+        -66.101312335958,
+        -8.248031496063005,
+        16.830708661417297
+      ]
+    },
+    "Hydraulic_Buffer_AR": {
+      "name": "HydraulicBufferAR",
+      "label": "Hydraulic_Buffer_AR | photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.10830826199169,
+      "bbox": [
+        -73.82545931758531,
+        8.248031496063005,
+        10.833333333333306,
+        -66.101312335958,
+        14.245406824146995,
+        16.830708661417297
+      ]
+    },
+    "Headstock_B": {
+      "name": "HeadstockB",
+      "label": "Headstock_B | tapered end beam, buffer seats, wire holes and coupling slot",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 200.44189034246844,
+      "bbox": [
+        65.80131233595796,
+        -17.100000000000005,
+        5.6,
+        67.40131233595801,
+        17.099999999999994,
+        15.669291338582703
+      ]
+    },
+    "Hydraulic_Buffer_BL": {
+      "name": "HydraulicBufferBL",
+      "label": "Hydraulic_Buffer_BL | photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.10830813371637,
+      "bbox": [
+        66.101312335958,
+        -14.245406824146995,
+        10.833333333333233,
+        73.82545931758531,
+        -8.248031496063005,
+        16.830708661417365
+      ]
+    },
+    "Hydraulic_Buffer_BR": {
+      "name": "HydraulicBufferBR",
+      "label": "Hydraulic_Buffer_BR | photo-refined hydraulic barrel, ram and 457 mm prototype head",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46.10830813371638,
+      "bbox": [
+        66.101312335958,
+        8.248031496063005,
+        10.833333333333233,
+        73.82545931758531,
+        14.245406824146995,
+        16.830708661417365
+      ]
+    },
+    "Tread_Brakes_A": {
+      "name": "TreadBrakeAssemblyA",
+      "label": "Tread_Brakes_A | four curved blocks with crossbeams and hangers",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 68.38287117603139,
+      "bbox": [
+        -49.452624671916006,
+        -9.65,
+        4.049999999999995,
+        -33.552624671916,
+        9.65,
+        14.1692913385827
+      ]
+    },
+    "Tread_Brakes_B": {
+      "name": "TreadBrakeAssemblyB",
+      "label": "Tread_Brakes_B | four curved blocks with crossbeams and hangers",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 68.38287117603154,
+      "bbox": [
+        33.552624671916,
+        -9.65,
+        4.049999999999994,
+        49.452624671916006,
+        9.65,
+        14.1692913385827
+      ]
+    },
+    "Handbrake_L": {
+      "name": "HandbrakeDetailL",
+      "label": "Handbrake_L | 200260-pattern cranked lever, pierced guide and independent side controls",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15.403508431942996,
+      "bbox": [
+        15.35,
+        -17.35,
+        5.35,
+        58.0,
+        -16.1,
+        14.1692913385827
+      ]
+    },
+    "Handbrake_R": {
+      "name": "HandbrakeDetailR",
+      "label": "Handbrake_R | 200260-pattern cranked lever, pierced guide and independent side controls",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15.403508431943058,
+      "bbox": [
+        -58.0,
+        16.1,
+        5.35,
+        -15.35,
+        17.350000000000005,
+        14.1692913385827
+      ]
+    },
+    "Air_Reservoir": {
+      "name": "ReservoirWithMounts",
+      "label": "Air_Reservoir | inferred air reservoir and mounting straps",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.7054353423881,
+      "bbox": [
+        -11.8,
+        -4.0,
+        8.25,
+        -8.200000000000001,
+        4.0,
+        14.1692913385827
+      ]
+    },
+    "Brake_Cylinder": {
+      "name": "AirBrakeCylinder",
+      "label": "Brake_Cylinder | inferred pneumatic brake cylinder and pushrod",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 41.633922950195874,
+      "bbox": [
+        10.0,
+        -1.5,
+        8.7,
+        18.7,
+        1.5,
+        14.1692913385827
+      ]
+    },
+    "Bearing_Fit_Coupon": {
+      "name": "BearingTrialCoupon",
+      "label": "Bearing_Fit_Coupon | three trial bearing seats; NOT an assembly part",
+      "type": "Part::Cut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 709.5317065821351,
+      "bbox": [
+        -10.5,
+        39.5,
+        0.0,
+        10.5,
+        48.5,
+        4.0
+      ]
+    },
+    "90_ResinDetailCoupon": {
+      "name": "ResinDetailCoupon",
+      "label": "90_ResinDetailCoupon | Separate resin relief, rivet and thin-eaves coupon",
+      "type": "Part::MultiFuse",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 433.81717341738977,
+      "bbox": [
+        -13.5,
+        -6.5,
+        0.0,
+        13.5,
+        6.5,
+        3.19
+      ]
+    }
+  },
+  "step": {
+    "status": "NOT RUN"
+  },
+  "elapsed_seconds": 114.4764518737793,
+  "source_file_unchanged": true
+}

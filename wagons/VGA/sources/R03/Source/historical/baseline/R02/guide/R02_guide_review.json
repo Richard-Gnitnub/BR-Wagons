@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-23T19:07:55.003471+00:00",
+  "guide_file": "guide/VGA_R02_Detail_Development_Guide.pdf",
+  "guide_sha256": "70e986aecb5483bf9a42cb637e7acf996ca2ca26b108b9042ef1f52d1d8df42e",
+  "guide_size_bytes": 10120055,
+  "pages_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "render_method": "Poppler pdftoppm -png -scale-to 1400; all six final pages viewed individually.",
+  "page_results": {
+    "1": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed.",
+    "2": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed.",
+    "3": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed.",
+    "4": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed.",
+    "5": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed.",
+    "6": "PASS: text, tables, image bounds, captions, margins and footer checked; no clipping or overlap observed."
+  },
+  "text_check": {
+    "pages": 6,
+    "words": 1966,
+    "placeholders": 0,
+    "unresolved_draft_labels": 0
+  },
+  "font_check": {
+    "all_fonts_used_to_show_text_embedded": true,
+    "visible_fonts": [
+      {
+        "name": "/NimbusSans-Bold",
+        "embedded": true
+      },
+      {
+        "name": "/NimbusSans-Regular",
+        "embedded": true
+      },
+      {
+        "name": "/NimbusSans-Italic",
+        "embedded": true
+      }
+    ],
+    "unused_bootstrap_fonts": [
+      {
+        "name": "/Helvetica",
+        "embedded": false
+      }
+    ]
+  },
+  "source_links": [
+    "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part04Dugdale01_Issue.pdf",
+    "https://www.flickr.com/photos/camperdown/46735691704/in/album-72157704738536361",
+    "https://www.flickr.com/photos/camperdown/33582491198/in/album-72157704738536361",
+    "https://creativecommons.org/licenses/by-sa/2.0/",
+    "https://commons.wikimedia.org/wiki/File:Didcot_-_VGA_210650.JPG",
+    "https://paulbartlett.zenfolio.com/brvga",
+    "https://paulbartlett.zenfolio.com/brvga",
+    "https://commons.wikimedia.org/wiki/File:British_Rail_-_Flame_Red_logo.svg"
+  ],
+  "input_file": "guide/R02_detail_guide_inputs.json",
+  "input_sha256": "8af8f14ed7e1fe86107e63d9fe5c3df06b461ae7f3447142948dbabf78637767",
+  "builder_sha256": "98f38ac719b6564911de936f82bd98313192243b0de80e96f1a67fbd472d5687",
+  "figure_source_sha256": {
+    "previews/assembled_overview.png": "3eba642aa3402d975ed450ae3dd36b5ca7fdfec05ad6c3b71f14857b79b506f2",
+    "previews/baseline_detail_end_framing.png": "e2b238f724e3629c6f19a13d698e44ef134a97cf2def0a20455c76f52978b09d",
+    "previews/baseline_detail_ribs.png": "55276165d579c6c03dc796f5cd4111dc7fd67eb533ecf0fbaa9368e267b4588f",
+    "previews/baseline_detail_suspension.png": "dbb8be1821420c228176d4f15b94e52d1129d90283351ea5d5f46a6a483a233e",
+    "previews/detail_end_framing.png": "aadb88fc9f9b0cef396d2b588b3234cd7830e5e86e97e24fda57f522e46a66c0",
+    "previews/detail_rib_runner_coupon.png": "09820f7cd3c347fc66d112275ab1ca2b43c6a76e6478eb8f87b28542c3c9b584",
+    "previews/detail_ribs.png": "f10dd4c2397f00a41ff2e431f1f57b8f83f9ed53925bf24a40f70144f0212ab6",
+    "previews/detail_suspension.png": "956e7f6b3818f90acd782369cb95f2c41c0cebe2b990c19aecb42fde98199aa5",
+    "reference/VGA_210550_Hugh_Llewelyn.jpg": "0ddd700ee4565cda6a41c3b43958161528956e21dcc7fa28219677d132d837b4",
+    "reference/VGA_210633_Hugh_Llewelyn.jpg": "5ca952ab9915b3a2219585e838d261355b09abc96f374454a9a4cd497828173e",
+    "reference/r02/210550_side_trace.png": "e62b91d0c4ec8b8194473669b4ee22edbb82f64d63a65ab9c4b477e41c4e698d",
+    "reference/r02/VG001C_end_trace_compact.png": "782a17307acfaf870d4e0930a5e00f0ef9349e5b0fa2355e1c6c44f0fc2a36ad",
+    "validation/slicing/Fit_Rib_Runner_Detail/layer_previews.png": "c02aaea2f25ca29f9caf90bf669939f860ed5b326c8e60871fc32a1643433d16"
+  },
+  "evidence_review": {
+    "native_viewport": "Final assembled and exploded native _view.png captures personally viewed; qualified report PASS.",
+    "slicing": "Final r02_slicing_details.png viewed, including separate runner contour peaks and corrected Z2.32 leaf paths. All 29 final reports use the selected profile; no physical resolution claimed.",
+    "baseline_labels": "R01/R02 comparisons are explicitly labelled exported-mesh inspection renders; original v0.1 mesh remains a separate source reference.",
+    "credits": "Hugh Llewelyn photographic derivatives CC BY-SA 2.0; Geof Sheppard derivative CC BY-SA 4.0 explicitly separated. Bartlett image access limitation retained."
+  },
+  "physical_print_fit_running": "NOT RUN; the guide recommends the detail/fit coupons and one suspension module before the full assembly."
+}

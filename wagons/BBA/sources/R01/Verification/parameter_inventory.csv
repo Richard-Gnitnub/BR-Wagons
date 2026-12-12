@@ -1,0 +1,141 @@
+parameter,baseline_input,evidence_category,meaning_and_scope,evaluated_value
+Scale,76.2,USER,OO1:76.2; dimensionless. Changing scale alone is informational; edit model-driving dimensions explicitly.,76.2
+FrameLength,200.0,BR BB001B ISSUE2,"15240 mm over headstocks, not buffers. Model mm. Tested scope195–205.",200.0 mm
+BufferProjection,8.136482939632545,BR BB001B ISSUE2,620mm headstock outside face to buffer face. Model mm.,8.136482939632545 mm
+LengthOverBuffers,=FrameLength+2*BufferProjection,DERIVED,"Metric primary16480mm baseline; derived, not independent.",216.2729658792651 mm
+FrameWidth,32.020997375328086,BR BB001B ISSUE2,2440mm underframe width. Model mm.,32.020997375328086 mm
+ExtremeWidth,34.580052493438316,BR BB001B ISSUE2,2635mm over side-stanchion fittings. Informational envelope; stake sockets set separately.,34.580052493438316 mm
+DeckHeight,19.31758530183727,BR BB001B ISSUE2,Rail to floor1472mm. Model mm; upper perforated bearer surface.,19.31758530183727 mm
+OverallHeight,32.677165354330704,BR BB001B ISSUE2,2490mm overall end height. Model mm.,32.677165354330704 mm
+BogieCentres,146.01049868766404,BR BB001B ISSUE2,11126mm between body pivots. Craig36ft6in=11125.2mm differs0.8mm full size.,146.01049868766404 mm
+BogieWheelbase,26.246719160104988,BR BB001B ISSUE2,2000mm between axles of each bogie.,26.246719160104988 mm
+WheelDiameter,12.5,DAPOL4A003002,"Bought12.5mm=952.5mm full size; BRdiagram952,1988WOSSnew953. Selected wagon wear unknown.",12.5 mm
+BufferHeight,13.832020997375327,BR BB001B ISSUE2,1054mm above rail. Nominal loaded condition not separately stated.,13.832020997375327 mm
+BufferSpacing,22.664041994750654,BR BB001B ISSUE2,1727mm buffer centres.,22.664041994750654 mm
+InsideLength,=FrameLength-2*EndBaseDepth,DERIVED REPORTING VALUE,Clear distance between vertical load faces. Baseline14632mm prototype from BR diagram; reports the actual frame/end-depth controls.,192.02099737532808 mm
+SolebarTop,18.11023622047244,CRAIG DRAWING TRACE,Approx1380mm±35;15240mm calibrated outline.,18.11023622047244 mm
+SolebarCentreBottom,9.645669291338582,CRAIG DRAWING TRACE,Approx735mm±35; deep centre section.,9.645669291338582 mm
+SolebarBayBottom,14.698162729658792,CRAIG DRAWING TRACE,Approx1120mm±35; raised area over bogies.,14.698162729658792 mm
+SolebarEndBottom,12.073490813648293,CRAIG DRAWING TRACE,Approx920mm±35; end/headstock lower outline.,12.073490813648293 mm
+SolebarWeb,0.65,MANUFACTURING,"Resin appearance web;0.65mm, not scaled prototype steel. Range0.60–0.85.",0.65 mm
+SolebarFlange,0.35,MANUFACTURING,Supported visible flanges0.35mm; physical couponNOTRUN.,0.35 mm
+SolebarFlangeWidth,1.55,DRAWING/MANUFACTURING,"Inboard flange width1.55mm; drawing trace±0.20, functional thickening.",1.55 mm
+CoreTop,=SolebarTop-0.15 mm,MANUFACTURING,Concealed innerframe top0.15mmbelowoutersolebar toclearmetaldeckmesh;0.007mmnominalgap.,17.960236220472442 mm
+CoreWeb,1.0,MANUFACTURING,"FDM inner web1mm,0.2mm nozzle candidate. Prototype section not recovered.",1.0 mm
+CoreFlange,0.65,MANUFACTURING,FDM inner flange0.65mm; prototype drawing does not specify thickness.,0.65 mm
+CoreFlangeWidth,2.8,DRAWING/MANUFACTURING,Inner longitudinal flange width2.8mm; inferred underside arrangement.,2.8 mm
+CoreBeamY,5.5,INFERRED,"Inner beamcentres±5.5mm; underside references, not a measured works GA.",5.5 mm
+HeadstockThickness,1.2,MANUFACTURING,Main resin headstock web thickness1.2mm.,1.2 mm
+HeadstockDepth,=SolebarTop-SolebarEndBottom,DERIVED DRAWING TRACE,"Headstock follows the retained end-bottom datum:460mm/76.2=6.036745mm. Local Craig trace475±45mm; inferred, not a works section dimension.",6.0367454068241475 mm
+JointAllowance,0.15,MANUFACTURING,0.15mm per side for hidden locating fits; coupon not printed.,0.15 mm
+FasciaGap,0.15,MANUFACTURING,Total longitudinal seam between two side halves.,0.15 mm
+FasciaMountZ,16.8,INFORMATIONAL / UNUSED,Legacy study datum; does not drive this model. CoreTop and the actual tongue expressions control the hidden supports.,16.8 mm
+PivotSeatZ,14.8,MANUFACTURING,Bogie support plane above rail; body height independent of chosen wheel wear.,14.8 mm
+BodyPivotShoulder,3.0,MANUFACTURING,Shoulder diameter; bogie bore3.2 provisional.,3.0 mm
+BodyPivotPilot,1.25,MANUFACTURING,M1.6 screw pilot; hand-tap/drill to actual material and screw.,1.25 mm
+BodyPivotClearance,1.9,MANUFACTURING,M1.6 retaining washer screw through diameter.,1.9 mm
+PivotAxialPlay,0.15,MANUFACTURING,TOTAL axial free movement at retained bogie; do not tighten screw to clamp bogie.,0.15 mm
+SideBearerOffset,8.0,INFORMATIONAL / UNUSED,Study metadata only. Inspect the actual bogie side-bearer parameters and support-stack report for the live locations.,8.0 mm
+SideBearerRockGap,0.25,INFORMATIONAL / UNUSED,Describes the nominal model arrangement; this alias is not a live gap control. See actual pivot/support expressions and measured stack.,0.25 mm
+EndWall,0.7,MANUFACTURING,End plate0.70mm resin. Prototype steel thickness unmeasured.,0.7 mm
+EndBaseDepth,3.9895013123359577,BR INSIDE LENGTH DERIVED,"(15240−14632)/2=304mm basis, includes end structure depth.",3.9895013123359577 mm
+EndPostWidth,3.0183727034120733,CRAIG DRAWING TRACE,Four uprights~230mm±35 width;200mm? trace retained with uncertainty.,3.0183727034120733 mm
+EndPostTopDepth,1.9685039370078738,CRAIG DRAWING TRACE,Tapered post150mm top depth±35.,1.9685039370078738 mm
+EndLowerPanelHeight,5.774278215223097,CRAIG DRAWING TRACE,Lower end panel440mm±35; upper2panels flank centre cutout.,5.774278215223097 mm
+EndNotchWidth,4.593175853018373,CRAIG DRAWING TRACE,"Centre end notch350mm±35, datum centred.",4.593175853018373 mm
+EndNotchDepth,=OverallHeight-SolebarTop-EndLowerPanelHeight,DERIVED DRAWING TRACE,"Depth of centralcutout fromtop to lowerpanel;~670mmprototype,trace±70.",8.792650918635166 mm
+EndJointTabWidth,3.0,MANUFACTURING,Hidden end locating tab lateral width.,3.0 mm
+EndJointTabDepth,1.5,MANUFACTURING,Hidden end locating tab depth; per-side allowance separate.,1.5 mm
+BufferHeadDiameter,6.1,PHOTO INFERENCE,Round stepped-shank buffer candidate for910570; alternative oval noted. Exact dated fit not proven.,6.1 mm
+BufferHeadThickness,0.5,MANUFACTURING,Resin buffer head thickness.,0.5 mm
+BufferBaseWidth,5.2,DRAWING TRACE / PROVISIONAL,"Rectangular round-head buffer mounting plate; Craig alternative end view, approximate400mm±30. Exact casting unmeasured.",5.2 mm
+BufferBaseHeight,3.2,DRAWING TRACE / MANUFACTURING,Candidate rectangular base height3.2mm; traceabout230mm±30. Kept inside corrected headstock lower edge.,3.2 mm
+BufferBaseCornerRadius,0.25,MANUFACTURING / PROVISIONAL,Rounded base corners; no exact prototype radius evidence.,0.25 mm
+BufferBoltHalfWidth,2.0,DRAWING TRACE / PROVISIONAL,"Four buffer mounting bolt centres at±2.0mm transverse; approximate trace, not an examined casting drawing.",2.0 mm
+BufferBoltHalfHeight,1.0,DRAWING TRACE / PROVISIONAL,Four buffer mounting bolt centres at±1.0mm vertical; approximate trace.,1.0 mm
+BufferBarrelDiameter,2.8,PHOTO INFERENCE,Stepped barrel~213mm; drawing/profile approximation.,2.8 mm
+BufferStemDiameter,1.6,MANUFACTURING,Solid staticbuffer stem; not sprung. Optional bought buffer requires revisedseat.,1.6 mm
+BufferMountPilot,1.8,MANUFACTURING,Buffer rearspigot socket diameter2?2.1 aftergap; buffer geometry actual shown in source.,1.8 mm
+CouplingTop,8.5,MOROP NEM362,"Top of internalHO socket above rail, NOT its centre.",8.5 mm
+CouplingWidth,3.2,MOROP NEM362,Nominal internal width.,3.2 mm
+CouplingHeight,1.75,MOROP NEM362,Nominal internal height.,1.75 mm
+CouplingDepth,7.1,MOROP NEM362,Nominal latching socket depth f; bought shankfit provisional.,7.1 mm
+CouplingFit,0.1,MANUFACTURING,Per-side trial clearance aroundNEMsocket3.2x1.75.,0.1 mm
+CouplingFaceOffset,0.0,MANUFACTURING,"Socket entry atbufferplane+offset, adjustable for chosen coupling; not certifiedclosecoupling.",0.0 mm
+CouplingArmWeb,1.2,MANUFACTURING,RemovableFDMswingarm thickness.,1.2 mm
+CouplingYawA,0 deg,PRESENTATION,"BogieA-couplingbody swing control; tested0,+/−15deg.",0.0 deg
+CouplingYawB,0 deg,PRESENTATION,Independent opposite coupling yaw.,0.0 deg
+BogieYawA,0 deg,PRESENTATION,"Native links rotate entirebogieA aroundpivot, shapeunchanged.",0.0 deg
+BogieYawB,0 deg,PRESENTATION,Independent bogieB yaw.,0.0 deg
+ExplodeDistance,18.0,PRESENTATION,Explodedplacement scaling inmm; never changes components.,18.0 mm
+DeckExplode,26.0,PRESENTATION,Decklift only in exploded links.,26.0 mm
+WireDiameter,0.35,MANUFACTURING,Brass/nickel-silver wire forhandrailsandpipes; drill0.5nominal provisional.,0.35 mm
+AirPipeDiameter,0.5,MANUFACTURING,"Main airpipe wire0.5mm, routeinferred fromdrawing andcomparators.",0.5 mm
+StanchionHeight,13.4,DRAWING TRACE,Optional removed stakes~1020mm. Not installedbaselinewithoutdatedphoto.,13.4 mm
+StanchionSocketBore,0.65,MANUFACTURING,Empty socket pilot diameter; leaves0.315mm transverse resinwall. Largerdrillrequiresnewwallcheck.,0.65 mm
+StanchionWire,0.5,MANUFACTURING,Optionalfuture0.5mmwire;0.15mmTOTALdiametralclearance in0.65mmpilot. No stakesinstalled. Largerwire requiresrevisedmetalbracket.,0.5 mm
+DeckRibPitch,4.0,DRAWING DERIVED,304.8/76.2 = 4 mm. Approximate Craig transverse-member pitch; source uncertainty about 15 mm prototype. Count fixed at 47.,4.0 mm
+DeckActiveLength,=47*DeckRibPitch,DERIVED,"Open deck support length, centred about wagon midpoint; four resin segments, 12/12/12/11 ribs.",188.0 mm
+DeckRibTopWidth,1.4,MANUFACTURING ADJUSTMENT,Top cap width across X. About 1.2 mm traced width enlarged by 0.2 mm to retain lands beside 0.6 mm holes and 0.3 mm webs.,1.4 mm
+DeckRibHeight,1.2,DRAWING / MANUFACTURING,"Rib crest at DeckHeight. Approximate section depth, not a measured BR channel section.",1.2 mm
+DeckRibWall,0.3,MANUFACTURING PROVISIONAL,"Resin cap, vertical webs and feet thickness. Coupon and cured strength NOT RUN.",0.3 mm
+DeckRibFoot,0.25,INFERENCE / MANUFACTURING,Outward extension of each lower foot beyond the cap; section interpretation is provisional.,0.25 mm
+DeckRibHoleDia,0.6,DRAWING / MANUFACTURING,Clear top and vertical-web perforation diameter. Exact prototype diameter unresolved; physical clearing NOT RUN.,0.6 mm
+DeckRibHolePitch,1.15,DRAWING DERIVED,"Across-Y hole spacing; 25 holes per face. Approximate tracing, not original hole schedule.",1.15 mm
+DeckEdgeRailWidth,0.65,MANUFACTURING,Width of each concealed edge stringer measured inward from FrameWidth/2; joins every rib into one printable segment.,0.65 mm
+DeckEdgeRailHeight,0.45,MANUFACTURING,Edge-stringer vertical thickness above SolebarTop. Carries the thin ribs; not a claimed prototype section.,0.45 mm
+DeckSegmentGap,0.15,MANUFACTURING PROVISIONAL,"TOTAL axial gap between adjacent resin comb segments, divided equally about each split plane.",0.15 mm
+DeckMeshPitch,1.0,REPRESENTATION ONLY,Indicative square mesh pitch; actual etched/woven metal stock and pitch unselected. Grid topology fixed at baseline count.,1.0 mm
+DeckMeshWeb,0.12,BOUGHT METAL REFERENCE,"Indicative mesh strand width, not a resin minimum-wall recommendation. Metal material/gauge unselected.",0.12 mm
+DeckMeshThickness,0.15,BOUGHT METAL CANDIDATE,Indicative metal thickness. Mesh top just touches rib-foot underside; buy and measure before fitting.,0.15 mm
+DeckMeshSideGap,0.15,MANUFACTURING PROVISIONAL,PER SIDE transverse clearance between metal sheet edge and resin edge-stringer inner face.,0.15 mm
+DeckMeshTileEndGap,0.15,MANUFACTURING PROVISIONAL,PER END material removed from each nominal quarter-length metal sheet; adjacent sheets have twice this total gap.,0.15 mm
+DeckMeshTileLength,=DeckActiveLength/4-2*DeckMeshTileEndGap,DERIVED,Four equal metal mesh cut lengths. Metal seams need not align with the resin splits.,46.7 mm
+DeckMeshTileWidth,=FrameWidth-2*(DeckEdgeRailWidth+DeckMeshSideGap),DERIVED,"Metal-sheet clear width between resin stringers, with explicit per-side gap.",30.420997375328085 mm
+BogieWheelBackToBack,14.4,PUBLISHED -- Dapol,4A-003-002; maker tolerance +/-0.1 mm total.,14.4 mm
+BogieWheelWidth,2.5,PROVISIONAL,Bought wheel total axial envelope; actual wheel thickness must be measured.,2.5 mm
+BogieFlangeDepth,0.65,PROVISIONAL,Radial envelope beyond tread; measure bought Dapol flange.,0.65 mm
+BogieFlangeThickness,0.65,PROVISIONAL,Axial flange envelope; not a claimed Dapol profile drawing.,0.65 mm
+BogieAxleLength,26.0,PUBLISHED -- Dapol,"Length over pinpoint ends, not bearing spacing.",26.0 mm
+BogieAxleDiameter,2.0,PROVISIONAL,Axle shaft envelope; Dapol product page does not state diameter.,2.0 mm
+BogieAxlePointLength,1.75,PROVISIONAL,Nominal 60-degree pinpoint envelope; actual bought profile must be measured.,1.75 mm
+BearingBodyDiameter,2.0,PUBLISHED -- MU23,3SMR MU23 top-hat bearing nominal body diameter.,2.0 mm
+BearingFlangeDiameter,3.0,PUBLISHED -- MU23,3SMR MU23 nominal flange diameter.,3.0 mm
+BearingBodyLength,2.5,PUBLISHED -- MU23,Supplier overall length; flange/body split remains provisional.,2.5 mm
+BearingFlangeThickness,0.25,PROVISIONAL,Included within nominal 2.5 mm overall length; measure sample.,0.25 mm
+BearingConeDepth,1.6,PROVISIONAL,Cup face to virtual pinpoint contact. Not supplied by maker; coupon required.,1.6 mm
+BearingConeMouthRadius,0.92,PROVISIONAL,Cup mouth envelope; measure purchased MU23. Not a supplier dimension.,0.92 mm
+BearingSeatClearance,0.1,PROVISIONAL,"TOTAL diametral clearance, i.e. 0.05 mm per radial side.",0.1 mm
+BogieCarrierInnerY,11.45,ENGINEERING -- PROVISIONAL,Centreline to inner flange-seat face. Slide carrier/shim after measuring cup depth.,11.45 mm
+BogieCarrierThickness,3.0,ENGINEERING,Functional FDM carrier thickness across y.,3.0 mm
+BogieCarrierSlotTravel,1.2,ENGINEERING -- PROVISIONAL,TOTAL lateral adjustment travel; +/-0.6 mm each carrier.,1.2 mm
+BogieCarrierLugThickness,1.4,ENGINEERING,Removable carrier mounting lug thickness.,1.4 mm
+BogieMountX,4.0,ENGINEERING,Half longitudinal spacing of the carrier screws.,4.0 mm
+BogieMountY,9.7,ENGINEERING,"Transverse screw centre, either side of centreline.",9.7 mm
+BogieMountHole,1.8,ENGINEERING -- PROVISIONAL,M1.6 clearance hole: 0.2 mm TOTAL diametral allowance.,1.8 mm
+BogieSideFrameInnerY,14.55,INFERRED / ENGINEERING,Cosmetic frame inner face; scaled BR journal centres and OO carrier packaging.,14.55 mm
+BogieSideFrameThickness,0.8,ENGINEERING,Visible resin frame thickness; back of recess retains 0.5 mm.,0.8 mm
+BogieSideFrameRecess,0.3,ENGINEERING,Depth from outer face; preserves a continuous load-free backing web.,0.3 mm
+BogieSpringMajorRadius,0.96,INFERRED,Cosmetic helical spring centreline radius; primary coil layout documented.,0.96 mm
+BogieSpringWireRadius,0.18,ENGINEERING -- PROVISIONAL,"0.36 mm diameter; supported cosmetic coil, coupon before printing.",0.18 mm
+BogieSpringPitch,0.6,INFERRED / ENGINEERING,"Cosmetic helix pitch, clear gap 0.24 mm nominal.",0.6 mm
+BogieSpringHeight,3.0,INFERRED,Five turns; exact spring drawing has not been examined.,3.0 mm
+BogieSpringOffsetX,3.15,INFERRED,Spring centres either side of each axlebox.,3.15 mm
+BogieSpringY,15.05,INFERRED / ENGINEERING,Transverse spring centre; OO cosmetic packaging.,15.05 mm
+BogieRotorRadius,4.6,INFERRED,"Cosmetic wheel-face brake disc radius, not a functional brake surface.",4.6 mm
+BogieRotorThickness,0.45,ENGINEERING,Stationary cosmetic disc with integrated support/calliper.,0.45 mm
+BogieRotorGap,0.45,ENGINEERING -- PROVISIONAL,Axial gap PER wheel face to stationary disc. Recheck measured wheel width.,0.45 mm
+BogieRotorHoleRadius,1.5,ENGINEERING,"Axle clearance radius, nominal 0.5 mm radial gap to 2 mm axle.",1.5 mm
+BogieBolsterLength,10.8,ENGINEERING,"FDM bolster longitudinal length, clear of wheel envelopes.",10.8 mm
+BogieBolsterWidth,22.4,ENGINEERING,FDM bolster transverse width.,22.4 mm
+BogieBolsterThickness,1.8,ENGINEERING,Bolster cross-member thickness below central pad.,1.8 mm
+BogiePivotBore,3.2,ENGINEERING -- PROVISIONAL,For 3 mm shoulder: 0.2 mm TOTAL diametral clearance.,3.2 mm
+BogieSideBearerY,8.0,ENGINEERING,Centreline to the two supporting pads.,8.0 mm
+BogieSideBearerGap,0.25,ENGINEERING -- PROVISIONAL,VERTICAL gap below body nominal pivot seating plane.,0.25 mm
+BogieDetailPinDiameter,0.8,ENGINEERING -- PROVISIONAL,Hidden resin location pins; matching holes add 0.2 mm total diameter.,0.8 mm
+BogieHandwheelRadius,2.65,INFERRED,"Handbrake wheel radius from Craig side outline, compared with photos.",2.65 mm
+BogieHandwheelOuterY,16.5,INFERRED / ENGINEERING,Maximum half-width including handwheel face: bogie maximum 33 mm.,16.5 mm
+BogieHandwheelBore,1.0,ENGINEERING -- PROVISIONAL,0.8 mm brass cross-shaft plus 0.2 mm TOTAL diametral allowance.,1.0 mm
+CouponFixtureAxleZ,9.0,ENGINEERING,Bearing test fixture axle height above its bottom datum; 12.5 mm wheels clear 2 mm base by 0.75 mm.,9.0 mm
+CouponFixturePilot,1.3,PROVISIONAL,M1.6 self-tapped fixture pilot diameter; measure material and drill if needed.,1.3 mm
+CouponPivotNominal,3.0,ENGINEERING,Nominal shoulder diameter shared with running pivot; compare with actual measured shoulder.,3.0 mm

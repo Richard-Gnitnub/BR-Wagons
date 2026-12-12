@@ -1,0 +1,5801 @@
+{
+  "passed": true,
+  "status": "PASS",
+  "native_sha256": "6e4c6a419ee689b62e20d7fd31eeca04d205b7aa79e0874c131d50c48d042985",
+  "native_manifest_sha256": "01c5575a8c83e7ccce616ff82907054961b593d6668c06c2d9bd73f91a384e27",
+  "source_inputs_unchanged": true,
+  "export_script_sha256": "4bdd2ffbbe52fff2a5a6931fb4aa2d502f0a8f886b3fa8bed5757fbd73225dac",
+  "FreeCAD": [
+    "1",
+    "1",
+    "4",
+    "45039 (Git)",
+    "https://github.com/FreeCAD/FreeCAD.git",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 1.1.4)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "unit": "millimetre",
+  "components": [
+    {
+      "id": "underframe",
+      "native_object": "StructuralUnderframe",
+      "quantity": 1,
+      "process": "FDM",
+      "step": {
+        "file": "underframe.step",
+        "sha256": "2022b32440a1fd4c09d23445f583e9b13c23ea9aba052992abf0854134a46a54",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -102.35,
+          -14.595380577427822,
+          9.3,
+          102.35,
+          14.595380577427822,
+          15.289186351706034
+        ],
+        "readback_bounds_mm": [
+          -102.35,
+          -14.59538057742,
+          9.3,
+          102.35,
+          14.595380577428,
+          15.289186351706
+        ],
+        "bounds_difference_mm": 7.821299163879303e-12,
+        "native_volume_mm3": 2853.972486427169,
+        "readback_volume_mm3": 2853.9724864266955,
+        "volume_difference_mm3": 4.733919922728091e-10,
+        "volume_tolerance_mm3": 0.08561917459281507
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          180
+        ]
+      ],
+      "translation_mm": [
+        102.35,
+        14.595380577427823,
+        15.289186351706036
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "underframe.stl",
+        "sha256": "a94e9cee2722fee26908d9759934e6662fc3a1ae54eddb614fc80d5dfc11ae28",
+        "status": "PASS",
+        "vertices": 1376,
+        "facets": 2784,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 9.094947017729282e-12,
+        "brep_bounds_difference_mm": 3.0517578011313162e-06,
+        "brep_volume_difference_mm3": 0.010235841865323891
+      },
+      "geometry_3mf": {
+        "file": "underframe.3mf",
+        "status": "PASS",
+        "sha256": "1eb6e31317a2e79219527268fa7cf2365168aa8068a87e5c753f7c2ec76ea2d9",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.990234288015927e-07,
+        "objects": [
+          {
+            "id": "underframe",
+            "triangle_count": 2784,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              204.699997,
+              29.1907616,
+              5.98918629
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "deck_left",
+      "native_object": "DeckTile1",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "deck_left.step",
+        "sha256": "e555d50aff23fa1b7133752d68b059b27e93f817b805590686d845b640ffebfe",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -102.35,
+          -15.79538057742782,
+          15.289186351706034,
+          -34.760000000000005,
+          15.79538057742782,
+          16.509186351706035
+        ],
+        "readback_bounds_mm": [
+          -102.35,
+          -15.79538057742,
+          15.289186351706,
+          -34.75999999999999,
+          15.795380577428,
+          16.509186351706
+        ],
+        "bounds_difference_mm": 7.821299163879303e-12,
+        "native_volume_mm3": 2582.2764892157493,
+        "readback_volume_mm3": 2582.276489215125,
+        "volume_difference_mm3": 6.243681127671152e-10,
+        "volume_tolerance_mm3": 0.07746829467647248
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        102.35,
+        21.292560055241577,
+        -7.181292364840295
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "deck_left.stl",
+        "sha256": "092e0397a12757157ba8fae2f2d0e3d886465ee85b88b3a1537a41af948240e8",
+        "status": "PASS",
+        "vertices": 312,
+        "facets": 620,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.0459189070388675e-11,
+        "brep_bounds_difference_mm": 3.6621093641997504e-06,
+        "brep_volume_difference_mm3": 0.00043050224621765665
+      },
+      "geometry_3mf": {
+        "file": "deck_left.3mf",
+        "status": "PASS",
+        "sha256": "bce32628c6b66e03440712d6eef6b6cf8aea4dc81bdcfe8e5f4da63245e7a84c",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.824218535759428e-08,
+        "objects": [
+          {
+            "id": "deck_left",
+            "triangle_count": 620,
+            "bounds_mm": [
+              0.0,
+              3.55271368e-15,
+              0.0,
+              67.5899963,
+              29.1465473,
+              14.4565277
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "deck_centre",
+      "native_object": "DeckTile2",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "deck_centre.step",
+        "sha256": "2389edefb7631e5cc05790257b614c28d01b715d97f7bb6d59e3ec95ee2e9cdf",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -34.64,
+          -15.79538057742782,
+          15.289186351706034,
+          34.64,
+          15.79538057742782,
+          16.509186351706035
+        ],
+        "readback_bounds_mm": [
+          -34.64,
+          -15.79538057742,
+          15.289186351706,
+          34.64,
+          15.795380577428,
+          16.509186351706
+        ],
+        "bounds_difference_mm": 7.821299163879303e-12,
+        "native_volume_mm3": 2645.618897607349,
+        "readback_volume_mm3": 2645.618897606708,
+        "volume_difference_mm3": 6.411937647499144e-10,
+        "volume_tolerance_mm3": 0.07936856692822047
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        34.64,
+        21.292560055241577,
+        -7.181292364840295
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "deck_centre.stl",
+        "sha256": "4793cc1befdc0e6a0ab454ec1cd890ec9edbae2bbbf6e65686fc42dd653ee827",
+        "status": "PASS",
+        "vertices": 336,
+        "facets": 668,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.2278178473934531e-11,
+        "brep_bounds_difference_mm": 1.2207031261368684e-06,
+        "brep_volume_difference_mm3": 0.00030864510245010024
+      },
+      "geometry_3mf": {
+        "file": "deck_centre.3mf",
+        "status": "PASS",
+        "sha256": "1511f4d2e55a552e0ccdd0a0c822371ad4f39a63efcaabd6ef46b596bc0be8c7",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.824218535759428e-08,
+        "objects": [
+          {
+            "id": "deck_centre",
+            "triangle_count": 668,
+            "bounds_mm": [
+              0.0,
+              3.55271368e-15,
+              0.0,
+              69.2799988,
+              29.1465473,
+              14.4565277
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "deck_right",
+      "native_object": "DeckTile3",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "deck_right.step",
+        "sha256": "1053bf081ecf6a25d0d38f5aa6856017a0eaef4c567b7b2309daabb9337b0966",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          34.760000000000005,
+          -15.79538057742782,
+          15.289186351706034,
+          102.35,
+          15.79538057742782,
+          16.509186351706035
+        ],
+        "readback_bounds_mm": [
+          34.76,
+          -15.79538057742,
+          15.289186351706,
+          102.35,
+          15.795380577428,
+          16.509186351706
+        ],
+        "bounds_difference_mm": 7.821299163879303e-12,
+        "native_volume_mm3": 2580.485066258265,
+        "readback_volume_mm3": 2580.4850662576414,
+        "volume_difference_mm3": 6.234586180653423e-10,
+        "volume_tolerance_mm3": 0.07741455198774795
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -34.760000000000005,
+        21.292560055241577,
+        -7.181292364840295
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "deck_right.stl",
+        "sha256": "7bf37f7ec5a7cea7ce97c18e1bfd187bec03b73fe8eaa8a92437d7b4f6db0976",
+        "status": "PASS",
+        "vertices": 336,
+        "facets": 668,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 9.549694368615746e-12,
+        "brep_bounds_difference_mm": 3.6621093641997504e-06,
+        "brep_volume_difference_mm3": 0.0004193352565380337
+      },
+      "geometry_3mf": {
+        "file": "deck_right.3mf",
+        "status": "PASS",
+        "sha256": "d48144865bed9e53ee7f1113ae1615607317c474c908ff4f9aadd4e9d885731a",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.758300775620228e-08,
+        "objects": [
+          {
+            "id": "deck_right",
+            "triangle_count": 668,
+            "bounds_mm": [
+              0.0,
+              3.55271368e-15,
+              0.0,
+              67.5899963,
+              29.1465473,
+              14.4565277
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "solebar_half",
+      "native_object": "SolebarHalf",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "solebar_half.step",
+        "sha256": "01ff76ddc19f05e49d0f48dfaad5542b3e8c042bda3cfd2ed993b8808c0a4609",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          15.81538057742782,
+          13.109186351706034,
+          102.35,
+          17.19038057742782,
+          16.499186351706033
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          15.815380577428,
+          13.109186351706,
+          102.35,
+          17.190380577428,
+          16.499186351706
+        ],
+        "bounds_difference_mm": 1.8118839761882555e-13,
+        "native_volume_mm3": 304.28329399999996,
+        "readback_volume_mm3": 304.2832940000004,
+        "volume_difference_mm3": 4.547473508864641e-13,
+        "volume_tolerance_mm3": 0.009128498819999999
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        8.269472421919826,
+        -19.873784121063927
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "solebar_half.stl",
+        "sha256": "9c680c18d71f7a5c160a44b7cdd8d9b25c4a1c2668357cd2756e8edc42c7ce25",
+        "status": "PASS",
+        "vertices": 84,
+        "facets": 164,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 5.684341886080802e-14,
+        "brep_bounds_difference_mm": 1.5258789005656581e-06,
+        "brep_volume_difference_mm3": 8.3509917203628e-06
+      },
+      "geometry_3mf": {
+        "file": "solebar_half.3mf",
+        "status": "PASS",
+        "sha256": "7722e053102c152e078584c7e32b99ebdb507978a3acaa6d7f6488a55caca46c",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.741210943848273e-07,
+        "objects": [
+          {
+            "id": "solebar_half",
+            "triangle_count": 164,
+            "bounds_mm": [
+              0.0,
+              -1.88737914e-15,
+              0.0,
+              102.349998,
+              3.56684685,
+              2.4658668
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "solebar_half_handed",
+      "native_object": "SolebarHalfHanded",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "solebar_half_handed.step",
+        "sha256": "c59b21a9e1a3a24329c4ea9a1348f1691a345952a2ff1da0a11e7c0f4ed578fe",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          -17.19038057742782,
+          13.109186351706034,
+          102.35,
+          -15.81538057742782,
+          16.499186351706033
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          -17.19038057742,
+          13.109186351706,
+          102.35,
+          -15.81538057742,
+          16.499186351706
+        ],
+        "bounds_difference_mm": 7.821299163879303e-12,
+        "native_volume_mm3": 304.28329399999996,
+        "readback_volume_mm3": 304.28329399999944,
+        "volume_difference_mm3": 5.115907697472721e-13,
+        "volume_tolerance_mm3": 0.009128498819999999
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        22.118994537104555,
+        9.85786837810501
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "solebar_half_handed.stl",
+        "sha256": "eb57f00e441e06bbad17c8763b313115b93e01090520e031bf97b445bc5254aa",
+        "status": "PASS",
+        "vertices": 84,
+        "facets": 164,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 1.5258789005656581e-06,
+        "brep_volume_difference_mm3": 5.584390692092711e-06
+      },
+      "geometry_3mf": {
+        "file": "solebar_half_handed.3mf",
+        "status": "PASS",
+        "sha256": "35faab342bc5083c77cf2147aa28add1cabc16e4823451228d21dac70c9051a1",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.741210943848273e-07,
+        "objects": [
+          {
+            "id": "solebar_half_handed",
+            "triangle_count": 164,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              -3.55271368e-15,
+              102.349998,
+              3.55416822,
+              2.49712324
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "outer_truss_half",
+      "native_object": "OuterTruss",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "outer_truss_half.step",
+        "sha256": "681161b2707d502818e2c07b01b2ba4051ec57bc0f1c90e0e1cc5b3ee83347d9",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          15.39538057742782,
+          4.36,
+          75.5,
+          15.995380577427824,
+          13.109186351706034
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          15.395380577428,
+          4.36,
+          75.5,
+          15.995380577428001,
+          13.109186351706
+        ],
+        "bounds_difference_mm": 1.794120407794253e-13,
+        "native_volume_mm3": 42.02872921599952,
+        "readback_volume_mm3": 42.02872921613907,
+        "volume_difference_mm3": 1.3955059330328368e-10,
+        "volume_tolerance_mm3": 0.0012608618764799857
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        5.374588693796679,
+        -15.795568922905078
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "outer_truss_half.stl",
+        "sha256": "c4da54a45fb6e095be553c3f97f46adde4c57f49e713a534ac4ffe10720713b9",
+        "status": "PASS",
+        "vertices": 118,
+        "facets": 236,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-13,
+        "brep_bounds_difference_mm": 3.640486383460484e-07,
+        "brep_volume_difference_mm3": 1.4391493195375915e-05
+      },
+      "geometry_3mf": {
+        "file": "outer_truss_half.3mf",
+        "status": "PASS",
+        "sha256": "8cbb81062317f29d4be60342f3ead126a7a21653021193e5d6cad1c74ae72913",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.902343420098987e-08,
+        "objects": [
+          {
+            "id": "outer_truss_half",
+            "triangle_count": 236,
+            "bounds_mm": [
+              0.0,
+              -1.77635684e-15,
+              3.55271368e-15,
+              75.5,
+              8.18302631,
+              4.24135065
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "outer_truss_half_handed",
+      "native_object": "OuterTrussHanded",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "outer_truss_half_handed.step",
+        "sha256": "04e8247ea8568d28483fab8e02b35a3157f3c3ccb3cca8e9f82a0ec63f932fc4",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          -15.995380577427824,
+          4.36,
+          75.5,
+          -15.39538057742782,
+          13.109186351706034
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          -15.99538057742,
+          4.36,
+          75.5,
+          -15.39538057742,
+          13.109186351706
+        ],
+        "bounds_difference_mm": 7.823075520718703e-12,
+        "native_volume_mm3": 42.02872921599952,
+        "readback_volume_mm3": 42.0287292161392,
+        "volume_difference_mm3": 1.396784909957205e-10,
+        "volume_tolerance_mm3": 0.0012608618764799857
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        18.640897607779245,
+        12.65412235274817
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "outer_truss_half_handed.stl",
+        "sha256": "6fd8c511985827367f70928ae357377826e0ddcb1bd11e1b73ac1b3b93252ccb",
+        "status": "PASS",
+        "vertices": 118,
+        "facets": 236,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 6.394884621840902e-14,
+        "brep_bounds_difference_mm": 3.6404864189876207e-07,
+        "brep_volume_difference_mm3": 1.5501258999961465e-05
+      },
+      "geometry_3mf": {
+        "file": "outer_truss_half_handed.3mf",
+        "status": "PASS",
+        "sha256": "88f105e54004b5495e88e4b50a9e255371493f095d18de88f64e140e6c64799d",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.902343420098987e-08,
+        "objects": [
+          {
+            "id": "outer_truss_half_handed",
+            "triangle_count": 236,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              -1.77635684e-15,
+              75.5,
+              8.18302631,
+              4.24135065
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "inner_truss_half",
+      "native_object": "InnerTruss",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "inner_truss_half.step",
+        "sha256": "3d2b625b3ff91cb9becf0e2475dcbfe2e0c842f8e0244e01e052269a769f2a38",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          6.559999999999999,
+          4.36,
+          75.5,
+          7.170000000000002,
+          13.839186351706035
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          6.559999999999999,
+          4.36,
+          75.5,
+          7.170000000000002,
+          13.839186351706
+        ],
+        "bounds_difference_mm": 3.552713678800501e-14,
+        "native_volume_mm3": 76.34935803626614,
+        "readback_volume_mm3": 76.34935803640809,
+        "volume_difference_mm3": 1.4195222775015282e-10,
+        "volume_tolerance_mm3": 0.002290480741087984
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        9.770186559783518,
+        -7.787994704149874
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "inner_truss_half.stl",
+        "sha256": "0628658b87bafe54f2268cb1a87481da95e03c154d11f4ba479680291d1afd5c",
+        "status": "PASS",
+        "vertices": 118,
+        "facets": 236,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-14,
+        "brep_bounds_difference_mm": 3.346541319615426e-07,
+        "brep_volume_difference_mm3": 3.5489760151108385e-05
+      },
+      "geometry_3mf": {
+        "file": "inner_truss_half.3mf",
+        "status": "PASS",
+        "sha256": "e089792f004a6c04e56e49aae50f61a312ed231a1c009257be4ec9f0f7eb7e80",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.902343420098987e-08,
+        "objects": [
+          {
+            "id": "inner_truss_half",
+            "triangle_count": 236,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              75.5,
+              8.84885788,
+              4.55892515
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "inner_truss_half_handed",
+      "native_object": "InnerTrussHanded",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "inner_truss_half_handed.step",
+        "sha256": "872af757a1ac06b9c534f9506f83db8031160ff63b1385f0ee2bbd5bc4d72448",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          -7.170000000000002,
+          4.36,
+          75.5,
+          -6.559999999999999,
+          13.839186351706035
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          -7.170000000000002,
+          4.36,
+          75.5,
+          -6.559999999999999,
+          13.839186351706
+        ],
+        "bounds_difference_mm": 3.552713678800501e-14,
+        "native_volume_mm3": 76.34935803626615,
+        "readback_volume_mm3": 76.34935803640808,
+        "volume_difference_mm3": 1.419238060407224e-10,
+        "volume_tolerance_mm3": 0.0022904807410879845
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -0.0,
+        15.572735293483321,
+        4.655611211863331
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "inner_truss_half_handed.stl",
+        "sha256": "71f95a359abce35c9c459eedc350a62373e7010142757701863478d8a483b21e",
+        "status": "PASS",
+        "vertices": 118,
+        "facets": 236,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 3.3465413373789943e-07,
+        "brep_volume_difference_mm3": 3.667612001834186e-05
+      },
+      "geometry_3mf": {
+        "file": "inner_truss_half_handed.3mf",
+        "status": "PASS",
+        "sha256": "9a0e1b3ac4643a4359cf106598d0a54ceba607db5d43dad8770cbab2b42ae937",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.902343420098987e-08,
+        "objects": [
+          {
+            "id": "inner_truss_half_handed",
+            "triangle_count": 236,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              75.5,
+              8.84885788,
+              4.55892515
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "headstock",
+      "native_object": "Headstock",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "headstock.step",
+        "sha256": "044e011dd298890ee086f6f17c0078361065b89ef3784570595e81b899bc016b",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          102.35,
+          -16.95538057742782,
+          12.059186351706035,
+          104.31,
+          16.95538057742782,
+          16.509186351706035
+        ],
+        "readback_bounds_mm": [
+          102.35,
+          -16.95538057742,
+          12.059186351706,
+          104.31,
+          16.955380577428002,
+          16.509186351706
+        ],
+        "bounds_difference_mm": 7.819522807039903e-12,
+        "native_volume_mm3": 251.89840717072912,
+        "readback_volume_mm3": 251.89840717067298,
+        "volume_difference_mm3": 5.6132876125047915e-11,
+        "volume_tolerance_mm3": 0.007556952215121874
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -12.059186351706046,
+        -27.888185639667775,
+        101.43072639646654
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "headstock.stl",
+        "sha256": "4159f28bb357a9a26daabb54364824e05bda2a3a12118d9dd91225ea06338c21",
+        "status": "PASS",
+        "vertices": 1748,
+        "facets": 3492,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 3.893774191965349e-12,
+        "brep_bounds_difference_mm": 3.7633918559265567e-07,
+        "brep_volume_difference_mm3": 3.1839200090644226e-05
+      },
+      "geometry_3mf": {
+        "file": "headstock.3mf",
+        "status": "PASS",
+        "sha256": "fc724256d1d01dbcb608c69806e0363637af84010edf537f560a9e88004e294c",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.9731443851896984e-08,
+        "objects": [
+          {
+            "id": "headstock",
+            "triangle_count": 3492,
+            "bounds_mm": [
+              -3.55271368e-15,
+              0.0,
+              -5.55111512e-17,
+              4.44999981,
+              31.435133,
+              15.8357782
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "buffer",
+      "native_object": "BufferUnit",
+      "quantity": 4,
+      "process": "RESIN",
+      "step": {
+        "file": "buffer.step",
+        "sha256": "15075e43a00c94e9e7f9e4c8b179429c23b38ba7c77100082faa597b6d5b7a5e",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          104.0,
+          -2.9986876640419946,
+          10.912073490813647,
+          110.8241469816273,
+          2.9986876640419946,
+          16.909448818897637
+        ],
+        "readback_bounds_mm": [
+          104.0,
+          -2.998687664042,
+          10.912073490814,
+          110.82414698162,
+          2.998687664042,
+          16.909448818898
+        ],
+        "bounds_difference_mm": 7.290168468898628e-12,
+        "native_volume_mm3": 43.17951675765031,
+        "readback_volume_mm3": 43.17951675763511,
+        "volume_difference_mm3": 1.5198509117908543e-11,
+        "volume_tolerance_mm3": 0.0012953855027295093
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -104.0,
+        15.606118822294604,
+        -2.880254034713142
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "buffer.stl",
+        "sha256": "e2d12e8c8304e8fb5a452caa9270b8eac47b1bf63aec7bbd51fa39d14873dba1",
+        "status": "PASS",
+        "vertices": 1160,
+        "facets": 2316,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 2.3403817994704923e-07,
+        "brep_volume_difference_mm3": 0.011754421962244521
+      },
+      "geometry_3mf": {
+        "file": "buffer.3mf",
+        "status": "PASS",
+        "sha256": "dc622ebc4c1c152c6102710838621b89e42ff982d68594231cf0524b7f0ff506",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.993896407512466e-09,
+        "objects": [
+          {
+            "id": "buffer",
+            "triangle_count": 2316,
+            "bounds_mm": [
+              0.0,
+              4.4408921e-16,
+              -4.4408921e-16,
+              6.82414675,
+              5.99737549,
+              5.99737549
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "bolster",
+      "native_object": "TimberBolster",
+      "quantity": 6,
+      "process": "RESIN",
+      "step": {
+        "file": "bolster.step",
+        "sha256": "1dddbc824158993ef3f444853fde4764353aed7705df4dcdebdf31b95e6d2168",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -2.05,
+          -16.78038057742782,
+          0.0,
+          2.05,
+          16.78038057742782,
+          5.019396325459317
+        ],
+        "readback_bounds_mm": [
+          -2.05,
+          -16.78038057742,
+          0.0,
+          2.05,
+          16.780380577428,
+          5.019396325459
+        ],
+        "bounds_difference_mm": 7.819522807039903e-12,
+        "native_volume_mm3": 502.21801131644514,
+        "readback_volume_mm3": 502.2180113162815,
+        "volume_difference_mm3": 1.6365220290026627e-10,
+        "volume_tolerance_mm3": 0.015066540339493355
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        6.419970271350725e-16,
+        16.074557023329824,
+        8.949626234405072
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "bolster.stl",
+        "sha256": "128c91f7e239af65544feefa33a2bfc94100d809f9a298daea1d851abea27c46",
+        "status": "PASS",
+        "vertices": 8664,
+        "facets": 17324,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.3073986337985843e-12,
+        "brep_bounds_difference_mm": 1.3452436391503397e-06,
+        "brep_volume_difference_mm3": 0.004340636754420757
+      },
+      "geometry_3mf": {
+        "file": "bolster.3mf",
+        "status": "PASS",
+        "sha256": "052a144c1a4a07885f3b4b072332c81128a23755c1d38af1e64ecbd1d7f609e3",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.998779346010451e-08,
+        "objects": [
+          {
+            "id": "bolster",
+            "triangle_count": 17324,
+            "bounds_mm": [
+              -8.89773383e-16,
+              -5.69867991e-16,
+              0.0,
+              5.01939631,
+              32.1491127,
+              17.8992519
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "load_winch",
+      "native_object": "LoadTensioningWinch",
+      "quantity": 12,
+      "process": "RESIN",
+      "step": {
+        "file": "load_winch.step",
+        "sha256": "b0782929702e44b943810d0972a8c05948944bc8aa0a9a76ca5f0619d8b2f975",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -2.075,
+          -0.94,
+          -1.6,
+          2.17,
+          0.28,
+          0.0
+        ],
+        "readback_bounds_mm": [
+          -2.075,
+          -0.94,
+          -1.6,
+          2.17,
+          0.28,
+          0.0
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 5.075622755790329,
+        "readback_volume_mm3": 5.0756228052602275,
+        "volume_difference_mm3": 4.946989839993421e-08,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        2.075,
+        0.3972611660362575,
+        1.416967559444446
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "load_winch.stl",
+        "sha256": "e1ad12a328e9a32b4742bdbe4733473067e8b5c9becb488d627e2272d113e40e",
+        "status": "PASS",
+        "vertices": 2037,
+        "facets": 4074,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 8.881784197001252e-16,
+        "brep_bounds_difference_mm": 1.1444091807533141e-07,
+        "brep_volume_difference_mm3": 0.0004559199738656261
+      },
+      "geometry_3mf": {
+        "file": "load_winch.3mf",
+        "status": "PASS",
+        "sha256": "88df10b4555de881b34a8b7ae0869f844dde3ab0428ac81286d2a631914e539a",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.9963380099882215e-09,
+        "objects": [
+          {
+            "id": "load_winch",
+            "triangle_count": 4074,
+            "bounds_mm": [
+              0.0,
+              -5.55111512e-17,
+              2.35367281e-14,
+              4.24499989,
+              1.84307861,
+              1.54385066
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "stanchion",
+      "native_object": "RemovableStanchion",
+      "quantity": 12,
+      "process": "RESIN",
+      "step": {
+        "file": "stanchion.step",
+        "sha256": "e8f4b0e61eb7d2d9f048a3a4309d399cd1cf5c9de9da15b0c34406846e0d279d",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -0.75,
+          -0.56,
+          -1.46,
+          0.75,
+          0.56,
+          10.466167979002625
+        ],
+        "readback_bounds_mm": [
+          -0.75,
+          -0.56,
+          -1.46,
+          0.75,
+          0.56,
+          10.466167979003
+        ],
+        "bounds_difference_mm": 3.7481129311345285e-13,
+        "native_volume_mm3": 12.29775526925664,
+        "readback_volume_mm3": 12.297755269257024,
+        "volume_difference_mm3": 3.836930773104541e-13,
+        "volume_tolerance_mm3": 0.00036893265807769925
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        0.75,
+        9.663069209734811,
+        1.04751886098383
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "stanchion.stl",
+        "sha256": "2b96f99305f3b8957e5e2213121a3df908753aadf03c3dec7c3c4b91188d0e94",
+        "status": "PASS",
+        "vertices": 321,
+        "facets": 638,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 5.329070518200751e-15,
+        "brep_bounds_difference_mm": 7.652980293926248e-08,
+        "brep_volume_difference_mm3": 0.00028832340194107076
+      },
+      "geometry_3mf": {
+        "file": "stanchion.3mf",
+        "status": "PASS",
+        "sha256": "fb1c1210cb15d57393e6a29266473aff8a7e6c0766282f566c820d55ba898211",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.8876952263299245e-08,
+        "objects": [
+          {
+            "id": "stanchion",
+            "triangle_count": 638,
+            "bounds_mm": [
+              0.0,
+              -1.77635684e-15,
+              -2.22044605e-16,
+              1.5,
+              11.1870222,
+              5.87620592
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "draw_hook",
+      "native_object": "DrawHook",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "draw_hook.step",
+        "sha256": "326f2066c8b7a588cf781f17056d63cc624a05cb90fe3fc9348eca33b0dfd203",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          104.31,
+          -0.37,
+          13.460761154855643,
+          105.9,
+          0.37,
+          14.780761154855641
+        ],
+        "readback_bounds_mm": [
+          104.31,
+          -0.37,
+          13.460761154856,
+          105.9,
+          0.37,
+          14.780761154856
+        ],
+        "bounds_difference_mm": 3.588240815588506e-13,
+        "native_volume_mm3": 0.901060999999998,
+        "readback_volume_mm3": 0.9010609999999368,
+        "volume_difference_mm3": 6.117328865684613e-14,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -104.31,
+        13.552287689818554,
+        -5.353429599768261
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "draw_hook.stl",
+        "sha256": "8b44259942481fc52d23376a3f7038422a996063b865f09692fa904eb5fc03a3",
+        "status": "PASS",
+        "vertices": 14,
+        "facets": 24,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 4.733592007255538e-08,
+        "brep_volume_difference_mm3": 4.5309709983953894e-08
+      },
+      "geometry_3mf": {
+        "file": "draw_hook.3mf",
+        "status": "PASS",
+        "sha256": "a56425299a86855b860692ec14fe8ba397f1ea43be93df8adaa6aa4387239c44",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.201660130931373e-09,
+        "objects": [
+          {
+            "id": "draw_hook",
+            "triangle_count": 24,
+            "bounds_mm": [
+              0.0,
+              1.77635684e-15,
+              8.8817842e-16,
+              1.59000003,
+              1.50906384,
+              1.22852385
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "air_cock",
+      "native_object": "AirCock",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "air_cock.step",
+        "sha256": "35defc6890514782341e5df21cbab389d302b40c629791fc4615b7278fd2f1c4",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          103.9999999,
+          4.3699999,
+          12.260761054855642,
+          104.58000009999999,
+          5.2300001,
+          13.580761254855641
+        ],
+        "readback_bounds_mm": [
+          103.9999999,
+          4.3699999,
+          12.260761054856001,
+          104.58000009999999,
+          5.2300001,
+          13.580761254855998
+        ],
+        "bounds_difference_mm": 3.588240815588506e-13,
+        "native_volume_mm3": 0.3914452750289316,
+        "readback_volume_mm3": 0.3914454134303017,
+        "volume_difference_mm3": 1.3840137008669373e-07,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -12.260761054855653,
+        -47.912864150382894,
+        92.85325896365268
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "air_cock.stl",
+        "sha256": "14f11392bf74f9132b8d56c220fcf50bd7f8153b0339512346aab4bd0ff36f9e",
+        "status": "PASS",
+        "vertices": 590,
+        "facets": 1176,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.6653345369377348e-16,
+        "brep_bounds_difference_mm": 6.951111627417905e-05,
+        "brep_volume_difference_mm3": 8.688324288208538e-05
+      },
+      "geometry_3mf": {
+        "file": "air_cock.3mf",
+        "status": "PASS",
+        "sha256": "5abbfd2b7cf4a750f9ad507269a95f69261cca8130e74d811ba2876d7af9697d",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.788208052275422e-09,
+        "objects": [
+          {
+            "id": "air_cock",
+            "triangle_count": 1176,
+            "bounds_mm": [
+              9.99999941e-08,
+              1.00000001e-07,
+              3.24679204e-05,
+              1.32000005,
+              0.986438334,
+              0.807542622
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "hose_wire",
+      "native_object": "AirHoseBend",
+      "quantity": 2,
+      "process": "WIRE",
+      "step": {
+        "file": "hose_wire.step",
+        "sha256": "84b61371cf03d4948c05d2f268ddfadb7e792323260d96d8d3325be27f7385f3",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          104.0199999,
+          4.6699999,
+          10.970761054855643,
+          105.68000009999999,
+          4.9300001,
+          11.944889142319195
+        ],
+        "readback_bounds_mm": [
+          104.0199999,
+          4.6699999,
+          10.970761054856,
+          105.67999999999999,
+          4.9300001,
+          11.944889142318715
+        ],
+        "bounds_difference_mm": 9.999999406318238e-08,
+        "native_volume_mm3": 0.12324394340182528,
+        "readback_volume_mm3": 0.12324394340173316,
+        "volume_difference_mm3": 9.212075546827236e-14,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "lamp_iron",
+      "native_object": "LampIron",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "lamp_iron.step",
+        "sha256": "1cd0c9ef30ad7f31481a63d1f45cc21f7c12f62c6efd489a4907b7b8f1abd3c3",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          104.0,
+          -6.83,
+          14.379186351706036,
+          104.54,
+          -6.2,
+          15.429186351706035
+        ],
+        "readback_bounds_mm": [
+          104.0,
+          -6.83,
+          14.379186351706,
+          104.54,
+          -6.2,
+          15.429186351706
+        ],
+        "bounds_difference_mm": 3.552713678800501e-14,
+        "native_volume_mm3": 0.20043450000000465,
+        "readback_volume_mm3": 0.20043450000000518,
+        "volume_difference_mm3": 5.273559366969494e-16,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -14.379186351706048,
+        -37.76221703557242,
+        97.63189878450038
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "lamp_iron.stl",
+        "sha256": "a50305fb3c1a003a05564f88daacf7bd60e16e34824d590520456ba00131a258",
+        "status": "PASS",
+        "vertices": 12,
+        "facets": 20,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 2.7755575615628914e-17,
+        "brep_bounds_difference_mm": 4.7683714754498396e-08,
+        "brep_volume_difference_mm3": 7.236044763381244e-09
+      },
+      "geometry_3mf": {
+        "file": "lamp_iron.3mf",
+        "status": "PASS",
+        "sha256": "0a5e12d717daf26d9e758a303b1e69bb285acb8af986443e2250f6a786062fef",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 2.3162842754942403e-09,
+        "objects": [
+          {
+            "id": "lamp_iron",
+            "triangle_count": 20,
+            "bounds_mm": [
+              -1.77635684e-15,
+              0.0,
+              -1.42108547e-14,
+              1.04999995,
+              0.799187779,
+              0.755655706
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "handbrake_lever",
+      "native_object": "HandBrakeLeverAndGuide",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "handbrake_lever.step",
+        "sha256": "3faa4da29312e4723571f4ec3ef28e29ec0349ec740dd4c8ed50d34bd174969c",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          45.51,
+          16.415380577427822,
+          8.27,
+          57.47,
+          17.375380577427823,
+          13.109186351706034
+        ],
+        "readback_bounds_mm": [
+          45.51,
+          16.415380577428,
+          8.269999999999902,
+          57.47,
+          17.375380577428,
+          13.109186351706
+        ],
+        "bounds_difference_mm": 1.7763568394002505e-13,
+        "native_volume_mm3": 5.735404652646133,
+        "readback_volume_mm3": 5.735404652646298,
+        "volume_difference_mm3": 1.652011860642233e-13,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -45.51,
+        4.943518066821164,
+        -18.48232101714118
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "handbrake_lever.stl",
+        "sha256": "95bf703778d1459396eb98127909bbb2db88c58b70c920400c61ad294a1cb917",
+        "status": "PASS",
+        "vertices": 345,
+        "facets": 690,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 7.105427357601002e-15,
+        "brep_bounds_difference_mm": 1.571406942346698e-07,
+        "brep_volume_difference_mm3": 0.00014813118780043766
+      },
+      "geometry_3mf": {
+        "file": "handbrake_lever.3mf",
+        "status": "PASS",
+        "sha256": "4b4ebe83bfd4aa3a5bb3f4a6dddf65e1fefd370ad74040726dd4bfd38fa697f8",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.332275338470026e-08,
+        "objects": [
+          {
+            "id": "handbrake_lever",
+            "triangle_count": 690,
+            "bounds_mm": [
+              0.0,
+              -8.8817842e-16,
+              0.0,
+              11.96,
+              4.78244257,
+              2.53341103
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "brake_rods",
+      "native_object": "BrakeRigging",
+      "quantity": 1,
+      "process": "WIRE",
+      "step": {
+        "file": "brake_rods.step",
+        "sha256": "7f612dce88e0da12ea2c5c32c1103f160baf14266385df55f468d57c4d44bbde",
+        "status": "PASS",
+        "solids": 5,
+        "expected_solids": 5,
+        "valid": true,
+        "native_bounds_mm": [
+          -64.7,
+          -17.01538057742782,
+          10.270000000000001,
+          46.599999999999994,
+          17.01538057742782,
+          12.25
+        ],
+        "readback_bounds_mm": [
+          -64.7,
+          -17.01538057742,
+          10.270000000000001,
+          46.6,
+          17.015380577428,
+          12.25
+        ],
+        "bounds_difference_mm": 7.819522807039903e-12,
+        "native_volume_mm3": 34.31306071929833,
+        "readback_volume_mm3": 34.313060719296445,
+        "volume_difference_mm3": 1.8829382497642655e-12,
+        "volume_tolerance_mm3": 0.0010293918215789498
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "air_reservoir",
+      "native_object": "AirReservoir",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "air_reservoir.step",
+        "sha256": "a2447fce018fd310706b64ebd3359f670393776ea42a3c7e3f68d937718bbe99",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -29.4,
+          2.01,
+          10.23,
+          -17.299999999999997,
+          5.75,
+          15.289186351706034
+        ],
+        "readback_bounds_mm": [
+          -29.4,
+          2.01,
+          10.23,
+          -17.3,
+          5.75,
+          15.289186351706
+        ],
+        "bounds_difference_mm": 3.375077994860476e-14,
+        "native_volume_mm3": 123.04117081566008,
+        "readback_volume_mm3": 123.0411708156598,
+        "volume_difference_mm3": 2.8421709430404007e-13,
+        "volume_tolerance_mm3": 0.0036912351244698027
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        29.4,
+        12.724091706540571,
+        -6.760155180764666
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "air_reservoir.stl",
+        "sha256": "664bc63c0b1c076b9ddf795c5d56181ba53727a923a00b2aa8da8df103efccf0",
+        "status": "PASS",
+        "vertices": 1464,
+        "facets": 2924,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-14,
+        "brep_bounds_difference_mm": 3.8146972691777137e-07,
+        "brep_volume_difference_mm3": 0.034291107021772405
+      },
+      "geometry_3mf": {
+        "file": "air_reservoir.3mf",
+        "status": "PASS",
+        "sha256": "3df7dd07a6735e7bf4b9c4b4857cfbcdddb77102cea53c0d636fb12843cad525",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 3.297119199885401e-08,
+        "objects": [
+          {
+            "id": "air_reservoir",
+            "triangle_count": 2924,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              -8.8817842e-16,
+              12.1000004,
+              5.26752615,
+              4.30537796
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "brake_cylinder",
+      "native_object": "AirBrakeCylinder",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "brake_cylinder.step",
+        "sha256": "8aef723ec20ee54eecb9cc9ae7152941892446fdbf7a5fd71f9155a858e078ea",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -5.6,
+          -5.9399999999999995,
+          10.16,
+          2.4499999999999997,
+          -1.6599999999999997,
+          15.289186351706034
+        ],
+        "readback_bounds_mm": [
+          -5.6,
+          -5.9399999999999995,
+          10.16,
+          2.45,
+          -1.6599999999999997,
+          15.289186351706
+        ],
+        "bounds_difference_mm": 3.375077994860476e-14,
+        "native_volume_mm3": 61.54162518936853,
+        "readback_volume_mm3": 61.541625189368425,
+        "volume_difference_mm3": 1.0658141036401503e-13,
+        "volume_tolerance_mm3": 0.001846248755681056
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        5.6,
+        15.927538130535075,
+        0.3857649713286655
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "brake_cylinder.stl",
+        "sha256": "0f6e71342042f25f63ed4d08b28626126b8ad2998bcc2c20c0328b581b771a13",
+        "status": "PASS",
+        "vertices": 926,
+        "facets": 1848,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-14,
+        "brep_bounds_difference_mm": 1.907348643470641e-07,
+        "brep_volume_difference_mm3": 0.015764756040141492
+      },
+      "geometry_3mf": {
+        "file": "brake_cylinder.3mf",
+        "status": "PASS",
+        "sha256": "dba4594553792dc896a20369bfdcc19c9c25b13ce8ddf1da6422e7ddfcaaf9dd",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.996337565899012e-09,
+        "objects": [
+          {
+            "id": "brake_cylinder",
+            "triangle_count": 1848,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              8.05000019,
+              5.31400299,
+              4.40022326
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "handbrake_lever_opposite",
+      "native_object": "HandBrakeLeverAndGuideOpposite",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "handbrake_lever_opposite.step",
+        "sha256": "91a1adae90af7ef0f40d18dfd7d6866b307bf4c367c0708f35cf513e7c3767da",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          45.51,
+          -17.375380577427823,
+          8.27,
+          57.47,
+          -16.415380577427822,
+          13.109186351706034
+        ],
+        "readback_bounds_mm": [
+          45.51,
+          -17.37538057742,
+          8.269999999999902,
+          57.47,
+          -16.41538057742,
+          13.109186351706
+        ],
+        "bounds_difference_mm": 7.823075520718703e-12,
+        "native_volume_mm3": 5.735404652646128,
+        "readback_volume_mm3": 5.735404652646227,
+        "volume_difference_mm3": 9.85878045867139e-14,
+        "volume_tolerance_mm3": 0.0002
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -45.51,
+        19.0973253304592,
+        12.248163512835205
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "handbrake_lever_opposite.stl",
+        "sha256": "0f125fe876115cfae95e2247b7b17eeeb39fd0056f9a763e520ad10b5f26cb75",
+        "status": "PASS",
+        "vertices": 345,
+        "facets": 690,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 3.552713678800501e-15,
+        "brep_bounds_difference_mm": 1.3298547685280937e-07,
+        "brep_volume_difference_mm3": 0.0001482442830562647
+      },
+      "geometry_3mf": {
+        "file": "handbrake_lever_opposite.3mf",
+        "status": "PASS",
+        "sha256": "ecf07ee4a7719fbadea2d74d10f947c179bc6fedf302cb1b7b788dfee48216b0",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.332275338470026e-08,
+        "objects": [
+          {
+            "id": "handbrake_lever_opposite",
+            "triangle_count": 690,
+            "bounds_mm": [
+              -1.44328993e-15,
+              -3.55271368e-15,
+              -5.32907052e-15,
+              11.96,
+              4.49144697,
+              2.91095781
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "coupler_mast",
+      "native_object": "CouplerMast",
+      "quantity": 2,
+      "process": "FDM",
+      "step": {
+        "file": "coupler_mast.step",
+        "sha256": "8c0c27cf31a7bb6724d90b2ca08eef70455fad65a307c9f8bfe142a7c5095007",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          102.27,
+          -3.6,
+          9.35,
+          106.17,
+          3.6,
+          12.059186351706035
+        ],
+        "readback_bounds_mm": [
+          102.27,
+          -3.6,
+          9.35,
+          106.17,
+          3.6,
+          12.059186351706
+        ],
+        "bounds_difference_mm": 3.552713678800501e-14,
+        "native_volume_mm3": 44.90465376769537,
+        "readback_volume_mm3": 44.90465376769498,
+        "volume_difference_mm3": 3.907985046680551e-13,
+        "volume_tolerance_mm3": 0.0013471396130308611
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          180
+        ]
+      ],
+      "translation_mm": [
+        -102.27,
+        3.6000000000000014,
+        12.059186351706035
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "coupler_mast.stl",
+        "sha256": "c249bad9a306ba959957cc0865b2f31b4e1aff172de4b1e552e2b11ce1a1cff1",
+        "status": "PASS",
+        "vertices": 304,
+        "facets": 608,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-14,
+        "brep_bounds_difference_mm": 1.9073486345888568e-07,
+        "brep_volume_difference_mm3": 0.0019509970176940783
+      },
+      "geometry_3mf": {
+        "file": "coupler_mast.3mf",
+        "status": "PASS",
+        "sha256": "cc41a316ee26ddbcf4cd9584a5fc9c8ea74f544ca6933af10c1b8f45e664ab36",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.962157795773692e-09,
+        "objects": [
+          {
+            "id": "coupler_mast",
+            "triangle_count": 608,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              3.9000001,
+              7.19999981,
+              2.70918632
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "nem_swing_arm",
+      "native_object": "CouplerSwingArm",
+      "quantity": 2,
+      "process": "FDM",
+      "step": {
+        "file": "nem_swing_arm.step",
+        "sha256": "ffdb9b2355f9452c21b710316dc3b39669d048d1786a83af4e8b4ad2156317d2",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          102.42,
+          -2.21,
+          5.97,
+          111.3,
+          2.21,
+          9.15
+        ],
+        "readback_bounds_mm": [
+          102.42,
+          -2.21,
+          5.97,
+          111.3,
+          2.21,
+          9.15
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 60.882447844189905,
+        "readback_volume_mm3": 60.882447844186785,
+        "volume_difference_mm3": 3.11928260998684e-12,
+        "volume_tolerance_mm3": 0.0018264734353256973
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        -102.42,
+        2.21,
+        -5.97
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "nem_swing_arm.stl",
+        "sha256": "b49ae1a2cd4fcb4c91fd3aa3d95669d843b8b21fe02ad57732ea81508f1af5e8",
+        "status": "PASS",
+        "vertices": 632,
+        "facets": 1276,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 7.105427357601002e-15,
+        "brep_bounds_difference_mm": 0.00048729291302329614,
+        "brep_volume_difference_mm3": 0.0011676516837297868
+      },
+      "geometry_3mf": {
+        "file": "nem_swing_arm.3mf",
+        "status": "PASS",
+        "sha256": "08ac7ff4f4cedcf71de4c346d5b9a95f463ddcc6c2fe191837d2d3eb7021b576",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.999389791038311e-09,
+        "objects": [
+          {
+            "id": "nem_swing_arm",
+            "triangle_count": 1276,
+            "bounds_mm": [
+              0.000487292913,
+              0.0,
+              0.0,
+              8.88000011,
+              4.42000008,
+              3.18000007
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "interface_coupon",
+      "native_object": "InterfaceCouponPlate",
+      "quantity": 1,
+      "process": "FDM",
+      "step": {
+        "file": "interface_coupon.step",
+        "sha256": "bc2588ed1af285c35b417f21cefc3aa13bb027f20e4fe2e71ad4c4edaa418522",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          25.0,
+          10.0,
+          3.0
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          25.0,
+          10.0,
+          3.0
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 690.0006854044968,
+        "readback_volume_mm3": 690.0006854044968,
+        "volume_difference_mm3": 0.0,
+        "volume_tolerance_mm3": 0.020700020562134904
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "interface_coupon.stl",
+        "sha256": "86044bbcce3b5f3ff9419dede4329c3e46617ef4a7018144fd231b22e7bad5d1",
+        "status": "PASS",
+        "vertices": 1736,
+        "facets": 3492,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 0.0,
+        "brep_volume_difference_mm3": 0.01903957796685063
+      },
+      "geometry_3mf": {
+        "file": "interface_coupon.3mf",
+        "status": "PASS",
+        "sha256": "e6438d40ceb010884c8cf816f354055aa2c6eca36f39acd1844bc237be531490",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.978027234869842e-08,
+        "objects": [
+          {
+            "id": "interface_coupon",
+            "triangle_count": 3492,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              25.0,
+              10.0,
+              3.0
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "socket_coupon",
+      "native_object": "NEMCouplingCoupon",
+      "quantity": 1,
+      "process": "FDM",
+      "step": {
+        "file": "socket_coupon.step",
+        "sha256": "93663adebd9dcfa9fecf56f64a678ac95e1f4c883a870bb2ba8ab2febf341167",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          12.0,
+          18.0,
+          3.7
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          12.0,
+          18.0,
+          3.7
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 585.8399999999998,
+        "readback_volume_mm3": 585.8399999999998,
+        "volume_difference_mm3": 0.0,
+        "volume_tolerance_mm3": 0.017575199999999996
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "socket_coupon.stl",
+        "sha256": "3d02e4ce2d7c0b953fded7712db214c0c0945a08d9ddfee70f3601305a459713",
+        "status": "PASS",
+        "vertices": 32,
+        "facets": 72,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 4.7683715642676816e-08,
+        "brep_volume_difference_mm3": 2.0570755964399723e-05
+      },
+      "geometry_3mf": {
+        "file": "socket_coupon.3mf",
+        "status": "PASS",
+        "sha256": "f95ab4667d0b71d2a0f0b004384e09c7928e9a3327dd85545c4d2f3c0c8db5dc",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 1.8530274203953923e-08,
+        "objects": [
+          {
+            "id": "socket_coupon",
+            "triangle_count": 72,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              12.0,
+              18.0,
+              3.70000005
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "steel_bundle",
+      "native_object": "SteelChannelBundle",
+      "quantity": 1,
+      "process": "DISPLAY",
+      "step": {
+        "file": "steel_bundle.step",
+        "sha256": "f9a4c8b9cb23d4989290946304eaa928f504123edec89134af7ceff49c1e01a4",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -70.0,
+          -10.58,
+          0.99,
+          70.0,
+          7.860000000000001,
+          4.03
+        ],
+        "readback_bounds_mm": [
+          -70.0,
+          -10.58,
+          0.99,
+          70.0,
+          7.86,
+          4.03
+        ],
+        "bounds_difference_mm": 8.881784197001252e-16,
+        "native_volume_mm3": 3338.608000000003,
+        "readback_volume_mm3": 3338.608000000004,
+        "volume_difference_mm3": 9.094947017729282e-13,
+        "volume_tolerance_mm3": 0.10015824000000009
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "pack_chocks",
+      "native_object": "TimberPacking",
+      "quantity": 1,
+      "process": "DISPLAY",
+      "step": {
+        "file": "pack_chocks.step",
+        "sha256": "03aadb1db3f63b69d0e45f9954561f9ad84d6fdac43ecab06713ef057f23b4c6",
+        "status": "PASS",
+        "solids": 2,
+        "expected_solids": 2,
+        "valid": true,
+        "native_bounds_mm": [
+          -51.52499999999999,
+          -10.1,
+          0.0,
+          51.52499999999999,
+          10.1,
+          1.09
+        ],
+        "readback_bounds_mm": [
+          -51.525,
+          -10.1,
+          0.0,
+          51.525,
+          10.1,
+          1.09
+        ],
+        "bounds_difference_mm": 7.105427357601002e-15,
+        "native_volume_mm3": 134.30979999999977,
+        "readback_volume_mm3": 134.30979999999983,
+        "volume_difference_mm3": 5.684341886080802e-14,
+        "volume_tolerance_mm3": 0.004029293999999993
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "binding_bands",
+      "native_object": "BindingBands",
+      "quantity": 1,
+      "process": "FOIL",
+      "step": {
+        "file": "binding_bands.step",
+        "sha256": "a0b136886c6038d97daecde8456f797c30bc58ed64fe354d2f47db6314286ea7",
+        "status": "PASS",
+        "solids": 6,
+        "expected_solids": 6,
+        "valid": true,
+        "native_bounds_mm": [
+          -39.5,
+          -10.76,
+          1.33,
+          40.13,
+          8.200000000000001,
+          4.15
+        ],
+        "readback_bounds_mm": [
+          -39.5,
+          -10.76,
+          1.33,
+          40.13,
+          8.200000000000001,
+          4.15
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 6.774768000000004,
+        "readback_volume_mm3": 6.7747680000000345,
+        "volume_difference_mm3": 3.019806626980426e-14,
+        "volume_tolerance_mm3": 0.00020324304000000014
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "steel_load_pack",
+      "native_object": "RemovableSteelLoad",
+      "quantity": 1,
+      "process": "RESIN",
+      "step": {
+        "file": "steel_load_pack.step",
+        "sha256": "168f17743b21119c10d22f08f00e3331106d71811d77806f33c2e21c3d104764",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -70.0,
+          -10.58,
+          0.0,
+          70.0,
+          10.1,
+          4.03
+        ],
+        "readback_bounds_mm": [
+          -70.0,
+          -10.58,
+          0.0,
+          70.0,
+          10.1,
+          4.03
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 3463.3347000000017,
+        "readback_volume_mm3": 3463.3347000000003,
+        "volume_difference_mm3": 1.3642420526593924e-12,
+        "volume_tolerance_mm3": 0.10390004100000005
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        70.0,
+        11.291887981662775,
+        4.268444443581065
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "steel_load_pack.stl",
+        "sha256": "b5c9aca086e5c221c70ad583f24a29f3771c7fe4e4055c8b058aac8aa4b26c87",
+        "status": "PASS",
+        "vertices": 136,
+        "facets": 300,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 2.433352559449986e-07,
+        "brep_volume_difference_mm3": 0.0007087583330758207
+      },
+      "geometry_3mf": {
+        "file": "steel_load_pack.3mf",
+        "status": "PASS",
+        "sha256": "d4ac2027b13f0ec01754c7dfa3ee5588f6d874fba76e8485f5907ad6c092850a",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.741210943848273e-07,
+        "objects": [
+          {
+            "id": "steel_load_pack",
+            "triangle_count": 300,
+            "bounds_mm": [
+              0.0,
+              2.77555756e-17,
+              0.0,
+              140.0,
+              20.4455967,
+              10.0888968
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_bolster",
+      "native_object": "Y25BolsterL",
+      "quantity": 2,
+      "process": "FDM",
+      "step": {
+        "file": "y25_bolster.step",
+        "sha256": "5325ba7dc1390504eb9699f3aeb78a58173031683da48257e7c33388419eeb8a",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -3.05,
+          -10.5,
+          8.84,
+          3.05,
+          10.5,
+          12.25
+        ],
+        "readback_bounds_mm": [
+          -3.05,
+          -10.5,
+          8.84,
+          3.05,
+          10.5,
+          12.25
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 187.50066511836295,
+        "readback_volume_mm3": 187.50066511836317,
+        "volume_difference_mm3": 2.2737367544323206e-13,
+        "volume_tolerance_mm3": 0.005625019953550889
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        3.05,
+        10.5,
+        -8.84
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_bolster.stl",
+        "sha256": "5fc4848f33c0668a2d4b18c97042cea248b807672c4a61aa6a66468feb4890a7",
+        "status": "PASS",
+        "vertices": 1214,
+        "facets": 2436,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.9895196601282805e-13,
+        "brep_bounds_difference_mm": 9.536743128535363e-08,
+        "brep_volume_difference_mm3": 0.002248571689193568
+      },
+      "geometry_3mf": {
+        "file": "y25_bolster.3mf",
+        "status": "PASS",
+        "sha256": "785f4692d6804ee9b4c0dab77680681ccc7bae8cad769a0b77f78d44dabf5096",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.9975586335904154e-08,
+        "objects": [
+          {
+            "id": "y25_bolster",
+            "triangle_count": 2436,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              6.0999999,
+              21.0,
+              3.41000009
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_carrier_r",
+      "native_object": "Y25CarrierR",
+      "quantity": 2,
+      "process": "FDM",
+      "step": {
+        "file": "y25_carrier_r.step",
+        "sha256": "cc204d3cace3dadf0f0dc1effda11245fb00231d9f79dc553b1d98d8aede667c",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -13.711023622047245,
+          -14.379999999999999,
+          4.2,
+          13.711023622047245,
+          -8.120000000000001,
+          9.45
+        ],
+        "readback_bounds_mm": [
+          -13.71102362204,
+          -14.38,
+          4.2,
+          13.711023622047,
+          -8.11999999999989,
+          9.45
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 162.53184918913033,
+        "readback_volume_mm3": 162.53184918903753,
+        "volume_difference_mm3": 9.279688129026908e-11,
+        "volume_tolerance_mm3": 0.0048759554756739095
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          90
+        ]
+      ],
+      "translation_mm": [
+        13.711023622047245,
+        9.450000000000003,
+        14.379999999999999
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_carrier_r.stl",
+        "sha256": "2cc030a398eea6f95ce72af683cf59671ff5d0d994edc667234f2db04dfa1cf0",
+        "status": "PASS",
+        "vertices": 1442,
+        "facets": 2880,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 8.526512829121202e-14,
+        "brep_bounds_difference_mm": 5.827175364458981e-07,
+        "brep_volume_difference_mm3": 0.00735245795362971
+      },
+      "geometry_3mf": {
+        "file": "y25_carrier_r.3mf",
+        "status": "PASS",
+        "sha256": "04cc104a9bac804964ddad25b1f34ff1941777acf3990671c8c4cf010b67cd59",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.995117208750344e-08,
+        "objects": [
+          {
+            "id": "y25_carrier_r",
+            "triangle_count": 2880,
+            "bounds_mm": [
+              0.0,
+              1.77635684e-15,
+              -1.77635684e-15,
+              27.4220467,
+              5.25,
+              6.26000023
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_sideframe_r",
+      "native_object": "Y25WeldedSideR",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_sideframe_r.step",
+        "sha256": "3986d8091c52eac0f6ddc8208b269184b9a9feb81d3ed0e0ce49b372296b2cb3",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -20.021023622047245,
+          -14.38,
+          6.45,
+          20.021023622047245,
+          -13.270000000000001,
+          11.709999999999999
+        ],
+        "readback_bounds_mm": [
+          -20.02102362204,
+          -14.38,
+          6.45,
+          20.021023622047,
+          -13.27,
+          11.71
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 116.34578805780463,
+        "readback_volume_mm3": 116.34578805775898,
+        "volume_difference_mm3": 4.5645265345228836e-11,
+        "volume_tolerance_mm3": 0.0034903736417341387
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        20.021023622047245,
+        16.69011479003043,
+        10.306818189359515
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_sideframe_r.stl",
+        "sha256": "345948b0d601b8ed3ff7af410271ce0bca5a6997cf2aaf834e4588233378065f",
+        "status": "PASS",
+        "vertices": 76,
+        "facets": 164,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 4.263256414560601e-14,
+        "brep_bounds_difference_mm": 1.650832771815658e-06,
+        "brep_volume_difference_mm3": 6.590317696009151e-07
+      },
+      "geometry_3mf": {
+        "file": "y25_sideframe_r.3mf",
+        "status": "PASS",
+        "sha256": "6c48b5be79ff78a3fc313601aec54c7a0280f9611c64c340a4a92b8ce0115612",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.74121097937541e-08,
+        "objects": [
+          {
+            "id": "y25_sideframe_r",
+            "triangle_count": 164,
+            "bounds_mm": [
+              0.0,
+              3.33066907e-15,
+              0.0,
+              40.0420456,
+              5.23628521,
+              3.22897363
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_carrier_l",
+      "native_object": "Y25CarrierL",
+      "quantity": 2,
+      "process": "FDM",
+      "step": {
+        "file": "y25_carrier_l.step",
+        "sha256": "9fd701d03f7ca60b31c9308e39830de36dbade7b519e136cc9c4a3cbae550289",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -13.711023622047245,
+          8.12,
+          4.2,
+          13.711023622047245,
+          14.38,
+          9.45
+        ],
+        "readback_bounds_mm": [
+          -13.71102362204,
+          8.11999999999989,
+          4.2,
+          13.711023622047,
+          14.38,
+          9.45
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 162.5318491891302,
+        "readback_volume_mm3": 162.53184918903756,
+        "volume_difference_mm3": 9.265477274311706e-11,
+        "volume_tolerance_mm3": 0.004875955475673907
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          -90
+        ]
+      ],
+      "translation_mm": [
+        13.711023622047245,
+        -4.199999999999997,
+        14.380000000000003
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_carrier_l.stl",
+        "sha256": "e60ee800c5e69f1f79d2fce44373f3f43adb111179a91b028baf13de62527213",
+        "status": "PASS",
+        "vertices": 1442,
+        "facets": 2880,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 8.526512829121202e-14,
+        "brep_bounds_difference_mm": 5.827175364458981e-07,
+        "brep_volume_difference_mm3": 0.007355569411885199
+      },
+      "geometry_3mf": {
+        "file": "y25_carrier_l.3mf",
+        "status": "PASS",
+        "sha256": "8b2eef15769cd886c7898de9749a56b86f4ca54edc8b2c4dfc30be0d69f8c8a2",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.995117208750344e-08,
+        "objects": [
+          {
+            "id": "y25_carrier_l",
+            "triangle_count": 2880,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              27.4220467,
+              5.25,
+              6.26000023
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_sideframe_l",
+      "native_object": "Y25WeldedSideL",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_sideframe_l.step",
+        "sha256": "31e9d39b927110e6a9a16648da194bbd1dbd6f38660943e1982124ea35759009",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -20.021023622047245,
+          13.27,
+          6.45,
+          20.021023622047245,
+          14.379999999999999,
+          11.709999999999999
+        ],
+        "readback_bounds_mm": [
+          -20.02102362204,
+          13.27,
+          6.45,
+          20.021023622047,
+          14.38,
+          11.71
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 116.3457880578046,
+        "readback_volume_mm3": 116.34578805775895,
+        "volume_difference_mm3": 4.5645265345228836e-11,
+        "volume_tolerance_mm3": 0.003490373641734138
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        20.021023622047245,
+        5.004719852900089,
+        -14.752592122203856
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_sideframe_l.stl",
+        "sha256": "01de5dcf2d264de25f4380a47b1648d9f981df2f9af14ec8649aa798d288588a",
+        "status": "PASS",
+        "vertices": 76,
+        "facets": 164,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 2.842170943040401e-14,
+        "brep_bounds_difference_mm": 1.650832771815658e-06,
+        "brep_volume_difference_mm3": 9.978307957680954e-07
+      },
+      "geometry_3mf": {
+        "file": "y25_sideframe_l.3mf",
+        "status": "PASS",
+        "sha256": "7195abfda0c7eac98a6612d22783d296e5ad6d69afac4fa3a15381a28ce69d7e",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.74121097937541e-08,
+        "objects": [
+          {
+            "id": "y25_sideframe_l",
+            "triangle_count": 164,
+            "bounds_mm": [
+              0.0,
+              1.11022302e-15,
+              0.0,
+              40.0420456,
+              5.23628521,
+              3.22897363
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_end_tie_a",
+      "native_object": "Y25EndTieA",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_end_tie_a.step",
+        "sha256": "05234620725d597b07459b4b9ee4455994b1f14322854b0530b372a1b37e7a89",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -20.056023622047242,
+          -13.335,
+          9.78,
+          -18.606023622047243,
+          13.335,
+          11.5
+        ],
+        "readback_bounds_mm": [
+          -20.05602362204,
+          -13.335,
+          9.78,
+          -18.60602362204,
+          13.335,
+          11.5
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 27.952519999999993,
+        "readback_volume_mm3": 27.952520000000078,
+        "volume_difference_mm3": 8.526512829121202e-14,
+        "volume_tolerance_mm3": 0.0008385755999999998
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -9.779999999999998,
+        20.502746174556357,
+        -11.254639761150194
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_end_tie_a.stl",
+        "sha256": "eeddbf0b84849f5c96fc29a18189a3df5af11932c65e9aca1cee4883e457dc42",
+        "status": "PASS",
+        "vertices": 40,
+        "facets": 76,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 5.3290705182007514e-14,
+        "brep_bounds_difference_mm": 6.949620576790494e-07,
+        "brep_volume_difference_mm3": 3.536514139312885e-06
+      },
+      "geometry_3mf": {
+        "file": "y25_end_tie_a.3mf",
+        "status": "PASS",
+        "sha256": "7de8f4fb04fe7f4693c1b4f117d839fdc9b07d86932657dc5631b1fd9b9d72df",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.748535076259941e-08,
+        "objects": [
+          {
+            "id": "y25_end_tie_a",
+            "triangle_count": 76,
+            "bounds_mm": [
+              -9.2806581e-17,
+              0.0,
+              -1.99840144e-15,
+              1.72000003,
+              24.6662045,
+              12.5304346
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_wheelset_a",
+      "native_object": "Y25WheelsetA",
+      "quantity": 2,
+      "process": "BOUGHT",
+      "step": {
+        "file": "y25_wheelset_a.step",
+        "sha256": "ce104d740efb13525e771380e900268b3691c3105c46a862591fa9c131b417bc",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -18.391023622047243,
+          -13.0,
+          -0.5800000000000001,
+          -5.231023622047244,
+          13.0,
+          12.58
+        ],
+        "readback_bounds_mm": [
+          -18.391023622040002,
+          -13.00000000000003,
+          -0.5800000000000001,
+          -5.23102362204,
+          13.00000000000003,
+          12.58
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 518.9576992220077,
+        "readback_volume_mm3": 518.957699221981,
+        "volume_difference_mm3": 2.6716406864579767e-11,
+        "volume_tolerance_mm3": 0.015568730976660231
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_brake_a",
+      "native_object": "Y25BrakeA",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_brake_a.step",
+        "sha256": "19e5e1260e6a28faefef9fcce5aa17f352137e561aab0a0833bb91de515bb469",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -19.711023622047243,
+          -12.385,
+          5.03,
+          -3.911023622047244,
+          12.385,
+          9.860000099999999
+        ],
+        "readback_bounds_mm": [
+          -19.71102362204,
+          -12.385,
+          5.03,
+          -3.911023622047,
+          12.385,
+          9.860000099999999
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 35.72110853911229,
+        "readback_volume_mm3": 35.72113428761278,
+        "volume_difference_mm3": 2.574850049086308e-05,
+        "volume_tolerance_mm3": 0.0010716332561733685
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        19.711023622047243,
+        14.498924932981106,
+        -0.5818903258143662
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_brake_a.stl",
+        "sha256": "e3bf764df76b2ceb51d31b148e965c1e906a47c037bf106ff0c990b5eca38e2e",
+        "status": "PASS",
+        "vertices": 5159,
+        "facets": 10314,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.6342482922482304e-13,
+        "brep_bounds_difference_mm": 2.1898490132343795e-07,
+        "brep_volume_difference_mm3": 0.001598309171512824
+      },
+      "geometry_3mf": {
+        "file": "y25_brake_a.3mf",
+        "status": "PASS",
+        "sha256": "b75e0b253baf1bed511e6677d203a2f3e421ce91867179373192f9e0ef3e1dd9",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.995117208750344e-08,
+        "objects": [
+          {
+            "id": "y25_brake_a",
+            "triangle_count": 10314,
+            "bounds_mm": [
+              0.0,
+              9.99999941e-08,
+              0.0,
+              15.8000002,
+              22.993433,
+              13.1721525
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_suspension_ar",
+      "native_object": "Y25SuspensionAR",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_suspension_ar.step",
+        "sha256": "7ebdef73b7c3119b1438b80e17b81c5cb94a18c627afbc759df442ac2681ab6c",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -15.151023622047246,
+          -15.4,
+          4.639999899999999,
+          -8.471023622047245,
+          -13.4599999,
+          8.110000000000001
+        ],
+        "readback_bounds_mm": [
+          -15.15102362204,
+          -15.4,
+          4.639999899999999,
+          -8.471023622047,
+          -13.4599999,
+          8.11
+        ],
+        "bounds_difference_mm": 7.245759547913622e-12,
+        "native_volume_mm3": 17.049840122736175,
+        "readback_volume_mm3": 17.050140279583903,
+        "volume_difference_mm3": 0.00030015684772877194,
+        "volume_tolerance_mm3": 0.0005114952036820852
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        15.151023622047246,
+        13.786632279178084,
+        11.793334420252028
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 9.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_suspension_ar.stl",
+        "sha256": "408b245d2e2bae54e381ac4094992fc033820927b5993430a009266c2283ec8b",
+        "status": "PASS",
+        "vertices": 46197,
+        "facets": 92414,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 9.592326932761353e-14,
+        "brep_bounds_difference_mm": 0.0001041149678617792,
+        "brep_volume_difference_mm3": 0.01095322113490127
+      },
+      "geometry_3mf": {
+        "file": "y25_suspension_ar.3mf",
+        "status": "PASS",
+        "sha256": "8eb358a86c50f797c50b161626bf815f28e19aed157800e04e92139539a45865",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 5.000000413701855e-09,
+        "objects": [
+          {
+            "id": "y25_suspension_ar",
+            "triangle_count": 92414,
+            "bounds_mm": [
+              1.77635684e-15,
+              1.77635684e-15,
+              0.0,
+              6.67999983,
+              3.51715875,
+              2.75359821
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_bearing_ar",
+      "native_object": "Y25BearingAR",
+      "quantity": 2,
+      "process": "BRASS",
+      "step": {
+        "file": "y25_bearing_ar.step",
+        "sha256": "c7819de1ca64088b20a25f75a4dca40d38821673f7d43d63d3db186c4771f56a",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -13.311023622047244,
+          -13.97,
+          4.5,
+          -10.311023622047244,
+          -11.47,
+          7.5
+        ],
+        "readback_bounds_mm": [
+          -13.31102362204,
+          -13.97,
+          4.5,
+          -10.31102362204,
+          -11.469999999999587,
+          7.5
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 7.450741973433284,
+        "readback_volume_mm3": 7.450741973433223,
+        "volume_difference_mm3": 6.128431095930864e-14,
+        "volume_tolerance_mm3": 0.00022352225920299853
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_suspension_al",
+      "native_object": "Y25SuspensionAL",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_suspension_al.step",
+        "sha256": "92ebbfcc91644ae87a0ecefc989fa70d384db5e3c234f18fca6a3c1ae6eb2323",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -15.151023622047246,
+          13.4599999,
+          4.639999899999999,
+          -8.471023622047245,
+          15.4,
+          8.110000000000001
+        ],
+        "readback_bounds_mm": [
+          -15.15102362204,
+          13.4599999,
+          4.639999899999999,
+          -8.471023622047,
+          15.4,
+          8.11
+        ],
+        "bounds_difference_mm": 7.245759547913622e-12,
+        "native_volume_mm3": 17.049840122736175,
+        "readback_volume_mm3": 17.049829088076965,
+        "volume_difference_mm3": 1.1034659209485653e-05,
+        "volume_tolerance_mm3": 0.0005114952036820852
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        15.151023622047246,
+        1.3874767748471322,
+        -14.448550902907854
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 9.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_suspension_al.stl",
+        "sha256": "5aa8e8d6b6375fc8ac0512989cc462ae369a06a83984c37a069e4e014d6e399d",
+        "status": "PASS",
+        "vertices": 46197,
+        "facets": 92414,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.0658141036401503e-14,
+        "brep_bounds_difference_mm": 1.7166137844526475e-07,
+        "brep_volume_difference_mm3": 0.010953149201288426
+      },
+      "geometry_3mf": {
+        "file": "y25_suspension_al.3mf",
+        "status": "PASS",
+        "sha256": "1e82c79eafdd0e5bc926496db8c0356c0030f20b10b66481361ae6b2863abefa",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 5.000000413701855e-09,
+        "objects": [
+          {
+            "id": "y25_suspension_al",
+            "triangle_count": 92414,
+            "bounds_mm": [
+              1.77635684e-15,
+              0.0,
+              1.00000001e-07,
+              6.67999983,
+              3.46822786,
+              2.78195071
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_bearing_al",
+      "native_object": "Y25BearingAL",
+      "quantity": 2,
+      "process": "BRASS",
+      "step": {
+        "file": "y25_bearing_al.step",
+        "sha256": "d6b765dcd219613bdc9b8c11559c0b04ac21a031137b382e154a1d6ccae1ef39",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          -13.311023622047244,
+          11.47,
+          4.5,
+          -10.311023622047244,
+          13.97,
+          7.5
+        ],
+        "readback_bounds_mm": [
+          -13.31102362204,
+          11.469999999999587,
+          4.5,
+          -10.31102362204,
+          13.97,
+          7.5
+        ],
+        "bounds_difference_mm": 7.243983191074221e-12,
+        "native_volume_mm3": 7.450741973433284,
+        "readback_volume_mm3": 7.450741973433223,
+        "volume_difference_mm3": 6.128431095930864e-14,
+        "volume_tolerance_mm3": 0.00022352225920299853
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_end_tie_b",
+      "native_object": "Y25EndTieB",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_end_tie_b.step",
+        "sha256": "19894fa499f562ed6a2eb71d4d2378c3813732f687fe6e71dddddc830ee63a85",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          18.606023622047246,
+          -13.335,
+          9.78,
+          20.056023622047245,
+          13.335,
+          11.5
+        ],
+        "readback_bounds_mm": [
+          18.606023622047,
+          -13.335,
+          9.78,
+          20.056023622047,
+          13.335,
+          11.5
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 27.952519999999993,
+        "readback_volume_mm3": 27.95252000000007,
+        "volume_difference_mm3": 7.815970093361102e-14,
+        "volume_tolerance_mm3": 0.0008385755999999998
+      },
+      "rotation_axis_angle_steps": [
+        [
+          0,
+          1,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -9.780000000000001,
+        4.163458972920346,
+        23.7850747189515
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_end_tie_b.stl",
+        "sha256": "0de6a8994c0327eddf7dfdf109d82d1283ad883c64d636862cfc83080f6845f4",
+        "status": "PASS",
+        "vertices": 40,
+        "facets": 76,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.7763568394002505e-14,
+        "brep_bounds_difference_mm": 6.949620541263357e-07,
+        "brep_volume_difference_mm3": 2.99958711735826e-06
+      },
+      "geometry_3mf": {
+        "file": "y25_end_tie_b.3mf",
+        "status": "PASS",
+        "sha256": "ad5a672ca257064fd3edc073291a98629879863ac1386d54fcef0f3d99ecd1c8",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.748535076259941e-08,
+        "objects": [
+          {
+            "id": "y25_end_tie_b",
+            "triangle_count": 76,
+            "bounds_mm": [
+              -9.2806581e-17,
+              0.0,
+              0.0,
+              1.72000003,
+              24.6662045,
+              12.5304346
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_wheelset_b",
+      "native_object": "Y25WheelsetB",
+      "quantity": 2,
+      "process": "BOUGHT",
+      "step": {
+        "file": "y25_wheelset_b.step",
+        "sha256": "acfe855c6c2cdbc985533f4c73576fe8dcb542e079ea4c771b9b688de5d11d6a",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          5.231023622047244,
+          -13.0,
+          -0.5800000000000001,
+          18.391023622047243,
+          13.0,
+          12.58
+        ],
+        "readback_bounds_mm": [
+          5.231023622046999,
+          -13.00000000000003,
+          -0.5800000000000001,
+          18.391023622047,
+          13.00000000000003,
+          12.58
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 518.9576992220078,
+        "readback_volume_mm3": 518.9576992220756,
+        "volume_difference_mm3": 6.775735528208315e-11,
+        "volume_tolerance_mm3": 0.015568730976660235
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_brake_b",
+      "native_object": "Y25BrakeB",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_brake_b.step",
+        "sha256": "55b7fceb0bc6052781c2225ec2d9bdf80bfad14a38564ceb0c9181bc7769f1b6",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          3.911023622047244,
+          -12.385,
+          5.03,
+          19.711023622047247,
+          12.385,
+          9.860000099999999
+        ],
+        "readback_bounds_mm": [
+          3.911023622047,
+          -12.385,
+          5.03,
+          19.711023622047,
+          12.385,
+          9.860000099999999
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 35.72110853911235,
+        "readback_volume_mm3": 35.72113428761516,
+        "volume_difference_mm3": 2.57485028072324e-05,
+        "volume_tolerance_mm3": 0.0010716332561733705
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          25
+        ]
+      ],
+      "translation_mm": [
+        -3.911023622047244,
+        14.498924932981106,
+        -0.5818903258143662
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_brake_b.stl",
+        "sha256": "c8516a7cb6ffb6713318ecdc927f02a7a693af3b9c17a6e5f27743293ab0cd84",
+        "status": "PASS",
+        "vertices": 5159,
+        "facets": 10314,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.6342482922482304e-13,
+        "brep_bounds_difference_mm": 2.1898490132343795e-07,
+        "brep_volume_difference_mm3": 0.0015983091685640716
+      },
+      "geometry_3mf": {
+        "file": "y25_brake_b.3mf",
+        "status": "PASS",
+        "sha256": "e97f3244650ca9a0d02ea3c3524826b6afcba31c8b9404d089d21841055116ab",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 4.995117208750344e-08,
+        "objects": [
+          {
+            "id": "y25_brake_b",
+            "triangle_count": 10314,
+            "bounds_mm": [
+              0.0,
+              9.99999941e-08,
+              0.0,
+              15.8000002,
+              22.993433,
+              13.1721525
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_suspension_br",
+      "native_object": "Y25SuspensionBR",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_suspension_br.step",
+        "sha256": "e5184b9116908deeea2db0e164126b5213814302ce6e26a90096658757335e4d",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          8.471023622047243,
+          -15.4,
+          4.639999899999999,
+          15.151023622047244,
+          -13.4599999,
+          8.110000000000001
+        ],
+        "readback_bounds_mm": [
+          8.471023622047,
+          -15.4,
+          4.639999899999999,
+          15.151023622047,
+          -13.4599999,
+          8.11
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 17.049765909228086,
+        "readback_volume_mm3": 17.0501417016562,
+        "volume_difference_mm3": 0.00037579242811602853,
+        "volume_tolerance_mm3": 0.0005114929772768426
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -8.471023622047243,
+        13.786632279178084,
+        11.793334420252028
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 9.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_suspension_br.stl",
+        "sha256": "60ce05b82d8a119594778fdd79ba20b1e2d98dc5baa2a952ed55cd643858f7b2",
+        "status": "PASS",
+        "vertices": 43848,
+        "facets": 87716,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 9.237055564881302e-14,
+        "brep_bounds_difference_mm": 0.0001041149678617792,
+        "brep_volume_difference_mm3": 0.011254198974040008
+      },
+      "geometry_3mf": {
+        "file": "y25_suspension_br.3mf",
+        "status": "PASS",
+        "sha256": "1c03190366c524b0137d5feecf22aacb829bdd006f2d3d885f0c8b222af5c212",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 5.000000413701855e-09,
+        "objects": [
+          {
+            "id": "y25_suspension_br",
+            "triangle_count": 87716,
+            "bounds_mm": [
+              1.77635684e-15,
+              1.77635684e-15,
+              0.0,
+              6.67999983,
+              3.51715875,
+              2.75359821
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_bearing_br",
+      "native_object": "Y25BearingBR",
+      "quantity": 2,
+      "process": "BRASS",
+      "step": {
+        "file": "y25_bearing_br.step",
+        "sha256": "5d64373c5722abba50a4bc4926dfa36e29540b6d9fb6d61de256a3e50386ad91",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          10.311023622047244,
+          -13.97,
+          4.5,
+          13.311023622047244,
+          -11.47,
+          7.5
+        ],
+        "readback_bounds_mm": [
+          10.311023622047,
+          -13.97,
+          4.5,
+          13.311023622047,
+          -11.47,
+          7.5
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 7.450741973433284,
+        "readback_volume_mm3": 7.450741973433605,
+        "volume_difference_mm3": 3.206324095117452e-13,
+        "volume_tolerance_mm3": 0.00022352225920299853
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_suspension_bl",
+      "native_object": "Y25SuspensionBL",
+      "quantity": 2,
+      "process": "RESIN",
+      "step": {
+        "file": "y25_suspension_bl.step",
+        "sha256": "e84f0bfd83da20fd32a5bca29f039afaf8efea7dc69f3dabcf21462d17ee1d1e",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          8.471023622047243,
+          13.4599999,
+          4.639999899999999,
+          15.151023622047244,
+          15.4,
+          8.110000000000001
+        ],
+        "readback_bounds_mm": [
+          8.471023622047,
+          13.4599999,
+          4.639999899999999,
+          15.151023622047,
+          15.4,
+          8.11
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 17.049765909228086,
+        "readback_volume_mm3": 17.04975597068312,
+        "volume_difference_mm3": 9.938544966558993e-06,
+        "volume_tolerance_mm3": 0.0005114929772768426
+      },
+      "rotation_axis_angle_steps": [
+        [
+          1,
+          0,
+          0,
+          65
+        ]
+      ],
+      "translation_mm": [
+        -8.471023622047243,
+        1.3874767748471322,
+        -14.448550902907854
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 9.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_suspension_bl.stl",
+        "sha256": "760e4016e6ae0d18819662029b7b9c15ffdab8b6cae8c379db387059cc579db8",
+        "status": "PASS",
+        "vertices": 43848,
+        "facets": 87716,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.4210854715202004e-14,
+        "brep_bounds_difference_mm": 1.7166137844526475e-07,
+        "brep_volume_difference_mm3": 0.011254120073193263
+      },
+      "geometry_3mf": {
+        "file": "y25_suspension_bl.3mf",
+        "status": "PASS",
+        "sha256": "18d42e6b6e8037bdb6581d83e74bd233944bb16a6d141cf6eccface908e7dd91",
+        "process": "RESIN",
+        "assumed_envelope_mm": [
+          200,
+          125,
+          235
+        ],
+        "largest_coordinate_error_mm": 5.000000413701855e-09,
+        "objects": [
+          {
+            "id": "y25_suspension_bl",
+            "triangle_count": 87716,
+            "bounds_mm": [
+              1.77635684e-15,
+              0.0,
+              1.00000001e-07,
+              6.67999983,
+              3.46822786,
+              2.78195071
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_bearing_bl",
+      "native_object": "Y25BearingBL",
+      "quantity": 2,
+      "process": "BRASS",
+      "step": {
+        "file": "y25_bearing_bl.step",
+        "sha256": "0af9d41eb9e74b038d3d28f300038d59b316438f92926ddc1c93a19c1ebe562e",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          10.311023622047244,
+          11.47,
+          4.5,
+          13.311023622047244,
+          13.97,
+          7.5
+        ],
+        "readback_bounds_mm": [
+          10.311023622047,
+          11.47,
+          4.5,
+          13.311023622047,
+          13.97,
+          7.5
+        ],
+        "bounds_difference_mm": 2.4513724383723456e-13,
+        "native_volume_mm3": 7.450741973433284,
+        "readback_volume_mm3": 7.450741973433605,
+        "volume_difference_mm3": 3.206324095117452e-13,
+        "volume_tolerance_mm3": 0.00022352225920299853
+      },
+      "print_scope": "Assembly and individual STEP reference."
+    },
+    {
+      "id": "y25_bearing_seat_matrix",
+      "native_object": "BogieBearingSeatMatrix",
+      "quantity": 1,
+      "process": "FDM",
+      "step": {
+        "file": "y25_bearing_seat_matrix.step",
+        "sha256": "c382cc49d4dd8599c5f9a0c822fd8d91cbd0c86fbe73c4f4d32d372f54546376",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          27.0,
+          6.4,
+          3.61
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          27.0,
+          6.4,
+          3.61
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 547.7910737275121,
+        "readback_volume_mm3": 547.7910737275121,
+        "volume_difference_mm3": 0.0,
+        "volume_tolerance_mm3": 0.016433732211825362
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_bearing_seat_matrix.stl",
+        "sha256": "6a75af5594ea5ba7354050f01cda48426f1fa5c140692d9166278fb7fcc8f014",
+        "status": "PASS",
+        "vertices": 5192,
+        "facets": 10380,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 1.1368683772161603e-13,
+        "brep_bounds_difference_mm": 1.0490417468034252e-07,
+        "brep_volume_difference_mm3": 0.012624181687101554
+      },
+      "geometry_3mf": {
+        "file": "y25_bearing_seat_matrix.3mf",
+        "status": "PASS",
+        "sha256": "f894e59b8cd8f032598c376eea8be1a7d88647b42d5e92f259cfa3bb20d8fd9f",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.992675783910272e-08,
+        "objects": [
+          {
+            "id": "y25_bearing_seat_matrix",
+            "triangle_count": 10380,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              27.0,
+              6.4000001,
+              3.6099999
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    },
+    {
+      "id": "y25_pivot_bore_matrix",
+      "native_object": "BogiePivotBoreMatrix",
+      "quantity": 1,
+      "process": "FDM",
+      "step": {
+        "file": "y25_pivot_bore_matrix.step",
+        "sha256": "4b1e580b565e4e30f15e6a5c1a1ba04899cb52f5a318a4843c454587f93070ad",
+        "status": "PASS",
+        "solids": 1,
+        "expected_solids": 1,
+        "valid": true,
+        "native_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          27.0,
+          7.4,
+          2.31
+        ],
+        "readback_bounds_mm": [
+          0.0,
+          0.0,
+          0.0,
+          27.0,
+          7.4,
+          2.31
+        ],
+        "bounds_difference_mm": 0.0,
+        "native_volume_mm3": 353.85576896584206,
+        "readback_volume_mm3": 353.85576896584206,
+        "volume_difference_mm3": 0.0,
+        "volume_tolerance_mm3": 0.010615673068975262
+      },
+      "rotation_axis_angle_steps": [],
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "meshing": {
+        "linear_deflection_mm": 0.01,
+        "angular_deflection_degrees": 5.0,
+        "relative": false
+      },
+      "stl": {
+        "file": "y25_pivot_bore_matrix.stl",
+        "sha256": "35ea1b238763df2724ada56e1fa06a3169c4c137bd8e9862c0a0d42aaff6446e",
+        "status": "PASS",
+        "vertices": 4040,
+        "facets": 8092,
+        "mesh_shells": 1,
+        "native_solid_count": 1,
+        "watertight": true,
+        "non_manifold": false,
+        "uniform_winding": true,
+        "bounds_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "brep_bounds_difference_mm": 9.536743128535363e-08,
+        "brep_volume_difference_mm3": 0.020843191308813402
+      },
+      "geometry_3mf": {
+        "file": "y25_pivot_bore_matrix.3mf",
+        "status": "PASS",
+        "sha256": "918d47490e6471b86fc76151597e93857a3387694b2e94442f9bb3e19b9a9ef9",
+        "process": "FDM",
+        "assumed_envelope_mm": [
+          256,
+          256,
+          256
+        ],
+        "largest_coordinate_error_mm": 4.9877929342301286e-08,
+        "objects": [
+          {
+            "id": "y25_pivot_bore_matrix",
+            "triangle_count": 8092,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              27.0,
+              7.4000001,
+              2.30999994
+            ]
+          }
+        ],
+        "machine_fit": "NOT RUN",
+        "supports_and_slice": "NOT RUN"
+      }
+    }
+  ],
+  "assembled_STEP": {
+    "file": "BR_BDA_R01_Assembled.step",
+    "sha256": "05495cd91d56bd72a2dae21a38422771d2693192eeafba8afa46b085a1f2226e",
+    "status": "PASS",
+    "solids": 111,
+    "expected_solids": 111,
+    "valid": true,
+    "native_bounds_mm": [
+      -111.3,
+      -17.375380577427823,
+      -0.5800000000000001,
+      111.3,
+      17.375380577427823,
+      31.99475065616798
+    ],
+    "readback_bounds_mm": [
+      -111.3,
+      -17.37538057742,
+      -0.5800000000000001,
+      111.3,
+      17.375380577428,
+      31.994750656168
+    ],
+    "bounds_difference_mm": 7.823075520718703e-12,
+    "native_volume_mm3": 20713.639588194113,
+    "readback_volume_mm3": 20713.577561164355,
+    "volume_difference_mm3": 0.0620270297586103,
+    "volume_tolerance_mm3": 0.6214091876458234,
+    "native_occurrences": 107
+  },
+  "loaded_STEP": {
+    "file": "BR_BDA_R01_Loaded.step",
+    "sha256": "9837b9e18e36931a8a85aa63e97f7b6ae3f643bb0aa70325cd010e4005858ff9",
+    "status": "PASS",
+    "solids": 120,
+    "expected_solids": 120,
+    "valid": true,
+    "native_bounds_mm": [
+      -111.3,
+      -17.375380577427823,
+      -0.5800000000000001,
+      111.3,
+      17.375380577427823,
+      31.99475065616798
+    ],
+    "readback_bounds_mm": [
+      -111.3,
+      -17.37538057742,
+      -0.5800000000000001,
+      111.3,
+      17.375380577428,
+      31.994750656168
+    ],
+    "bounds_difference_mm": 7.823075520718703e-12,
+    "native_volume_mm3": 24193.332153455096,
+    "readback_volume_mm3": 24193.270116681302,
+    "volume_difference_mm3": 0.06203677379380679,
+    "volume_tolerance_mm3": 0.7257999646036529,
+    "native_occurrences": 110
+  },
+  "geometry_3MF_plates": [
+    {
+      "file": "fdm_geometry_plate_01.3mf",
+      "status": "PASS",
+      "sha256": "4fb51e1ecc3755a3acde7ba16dabce3bb71c701411098ae8d4ed4859d66b0303",
+      "process": "FDM",
+      "assumed_envelope_mm": [
+        256,
+        256,
+        256
+      ],
+      "largest_coordinate_error_mm": 4.990234288015927e-07,
+      "objects": [
+        {
+          "id": "underframe",
+          "triangle_count": 2784,
+          "bounds_mm": [
+            5.0,
+            30.0,
+            0.0,
+            209.699997,
+            59.1907616,
+            5.98918629
+          ]
+        },
+        {
+          "id": "y25_bolster",
+          "triangle_count": 2436,
+          "bounds_mm": [
+            214.69999695,
+            30.0,
+            0.0,
+            220.79999685,
+            51.0,
+            3.41000009
+          ]
+        },
+        {
+          "id": "y25_bolster",
+          "triangle_count": 2436,
+          "bounds_mm": [
+            225.79999685,
+            30.0,
+            0.0,
+            231.89999675,
+            51.0,
+            3.41000009
+          ]
+        },
+        {
+          "id": "socket_coupon",
+          "triangle_count": 72,
+          "bounds_mm": [
+            236.89999676,
+            30.0,
+            0.0,
+            248.89999676,
+            48.0,
+            3.70000005
+          ]
+        },
+        {
+          "id": "interface_coupon",
+          "triangle_count": 3492,
+          "bounds_mm": [
+            5.0,
+            64.19076157,
+            0.0,
+            30.0,
+            74.19076157,
+            3.0
+          ]
+        },
+        {
+          "id": "y25_pivot_bore_matrix",
+          "triangle_count": 8092,
+          "bounds_mm": [
+            35.0,
+            64.19076157,
+            0.0,
+            62.0,
+            71.59076167,
+            2.30999994
+          ]
+        },
+        {
+          "id": "coupler_mast",
+          "triangle_count": 608,
+          "bounds_mm": [
+            67.0,
+            64.19076157,
+            0.0,
+            70.9000001,
+            71.39076138,
+            2.70918632
+          ]
+        },
+        {
+          "id": "coupler_mast",
+          "triangle_count": 608,
+          "bounds_mm": [
+            75.9000001,
+            64.19076157,
+            0.0,
+            79.8000002,
+            71.39076138,
+            2.70918632
+          ]
+        },
+        {
+          "id": "y25_bearing_seat_matrix",
+          "triangle_count": 10380,
+          "bounds_mm": [
+            84.80000019,
+            64.19076157,
+            0.0,
+            111.80000019,
+            70.59076167,
+            3.6099999
+          ]
+        },
+        {
+          "id": "y25_carrier_l",
+          "triangle_count": 2880,
+          "bounds_mm": [
+            116.80000019,
+            64.19076157,
+            0.0,
+            144.22204689,
+            69.44076157,
+            6.26000023
+          ]
+        },
+        {
+          "id": "y25_carrier_l",
+          "triangle_count": 2880,
+          "bounds_mm": [
+            149.22204685,
+            64.19076157,
+            0.0,
+            176.64409355,
+            69.44076157,
+            6.26000023
+          ]
+        },
+        {
+          "id": "y25_carrier_r",
+          "triangle_count": 2880,
+          "bounds_mm": [
+            181.64409351,
+            64.19076157,
+            -1.77635684e-15,
+            209.06614021000001,
+            69.44076157,
+            6.26000023
+          ]
+        },
+        {
+          "id": "y25_carrier_r",
+          "triangle_count": 2880,
+          "bounds_mm": [
+            214.06614017,
+            64.19076157,
+            -1.77635684e-15,
+            241.48818687000002,
+            69.44076157,
+            6.26000023
+          ]
+        },
+        {
+          "id": "nem_swing_arm",
+          "triangle_count": 1276,
+          "bounds_mm": [
+            5.000487292913,
+            79.19076157,
+            0.0,
+            13.88000011,
+            83.61076165,
+            3.18000007
+          ]
+        },
+        {
+          "id": "nem_swing_arm",
+          "triangle_count": 1276,
+          "bounds_mm": [
+            18.880000112913,
+            79.19076157,
+            0.0,
+            27.75951293,
+            83.61076165,
+            3.18000007
+          ]
+        }
+      ],
+      "machine_fit": "NOT RUN",
+      "supports_and_slice": "NOT RUN"
+    },
+    {
+      "file": "resin_geometry_plate_01.3mf",
+      "status": "PASS",
+      "sha256": "f0fd89266a6dbee6d31b9181b98d8c4264ad40250b65526744f931d09746e5d9",
+      "process": "RESIN",
+      "assumed_envelope_mm": [
+        200,
+        125,
+        235
+      ],
+      "largest_coordinate_error_mm": 4.998779346010451e-08,
+      "objects": [
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            4.999999999999999,
+            4.999999999999999,
+            5.0,
+            10.019396310000001,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            15.019396309999998,
+            4.999999999999999,
+            5.0,
+            20.03879262,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            25.03879261,
+            4.999999999999999,
+            5.0,
+            30.058188920000003,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            35.05818892,
+            4.999999999999999,
+            5.0,
+            40.07758523,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            45.07758522,
+            4.999999999999999,
+            5.0,
+            50.09698153,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "bolster",
+          "triangle_count": 17324,
+          "bounds_mm": [
+            55.09698153,
+            4.999999999999999,
+            5.0,
+            60.11637784,
+            37.1491127,
+            22.8992519
+          ]
+        },
+        {
+          "id": "headstock",
+          "triangle_count": 3492,
+          "bounds_mm": [
+            65.11637783,
+            5.0,
+            5.0,
+            69.56637764,
+            36.435133,
+            20.8357782
+          ]
+        },
+        {
+          "id": "headstock",
+          "triangle_count": 3492,
+          "bounds_mm": [
+            74.56637764,
+            5.0,
+            5.0,
+            79.01637745,
+            36.435133,
+            20.8357782
+          ]
+        },
+        {
+          "id": "deck_centre",
+          "triangle_count": 668,
+          "bounds_mm": [
+            84.01637745,
+            5.0000000000000036,
+            5.0,
+            153.29637624999998,
+            34.1465473,
+            19.456527700000002
+          ]
+        },
+        {
+          "id": "deck_left",
+          "triangle_count": 620,
+          "bounds_mm": [
+            5.0,
+            42.14911270000001,
+            5.0,
+            72.5899963,
+            71.29566,
+            19.456527700000002
+          ]
+        },
+        {
+          "id": "deck_right",
+          "triangle_count": 668,
+          "bounds_mm": [
+            77.58999634,
+            42.14911270000001,
+            5.0,
+            145.17999264,
+            71.29566,
+            19.456527700000002
+          ]
+        },
+        {
+          "id": "y25_end_tie_a",
+          "triangle_count": 76,
+          "bounds_mm": [
+            150.17999268,
+            42.1491127,
+            4.999999999999998,
+            151.89999271,
+            66.81531720000001,
+            17.5304346
+          ]
+        },
+        {
+          "id": "y25_end_tie_a",
+          "triangle_count": 76,
+          "bounds_mm": [
+            156.8999927,
+            42.1491127,
+            4.999999999999998,
+            158.61999273,
+            66.81531720000001,
+            17.5304346
+          ]
+        },
+        {
+          "id": "y25_end_tie_b",
+          "triangle_count": 76,
+          "bounds_mm": [
+            163.61999273,
+            42.1491127,
+            5.0,
+            165.33999276,
+            66.81531720000001,
+            17.5304346
+          ]
+        },
+        {
+          "id": "y25_end_tie_b",
+          "triangle_count": 76,
+          "bounds_mm": [
+            170.33999276,
+            42.1491127,
+            5.0,
+            172.05999279,
+            66.81531720000001,
+            17.5304346
+          ]
+        },
+        {
+          "id": "y25_brake_a",
+          "triangle_count": 10314,
+          "bounds_mm": [
+            177.05999279,
+            42.1491128,
+            5.0,
+            192.85999299,
+            65.1425457,
+            18.1721525
+          ]
+        },
+        {
+          "id": "y25_brake_a",
+          "triangle_count": 10314,
+          "bounds_mm": [
+            5.0,
+            76.29566012,
+            5.0,
+            20.8000002,
+            99.28909302,
+            18.1721525
+          ]
+        },
+        {
+          "id": "y25_brake_b",
+          "triangle_count": 10314,
+          "bounds_mm": [
+            25.80000019,
+            76.29566012,
+            5.0,
+            41.60000039,
+            99.28909302,
+            18.1721525
+          ]
+        },
+        {
+          "id": "y25_brake_b",
+          "triangle_count": 10314,
+          "bounds_mm": [
+            46.60000038,
+            76.29566012,
+            5.0,
+            62.40000058,
+            99.28909302,
+            18.1721525
+          ]
+        }
+      ],
+      "machine_fit": "NOT RUN",
+      "supports_and_slice": "NOT RUN"
+    },
+    {
+      "file": "resin_geometry_plate_02.3mf",
+      "status": "PASS",
+      "sha256": "550ef7185a58203dbbe9173d204694969fc0851a91c83a3553296781bbbdf279",
+      "process": "RESIN",
+      "assumed_envelope_mm": [
+        200,
+        125,
+        235
+      ],
+      "largest_coordinate_error_mm": 4.741210943848273e-07,
+      "objects": [
+        {
+          "id": "steel_load_pack",
+          "triangle_count": 300,
+          "bounds_mm": [
+            5.0,
+            5.0,
+            5.0,
+            145.0,
+            25.4455967,
+            15.0888968
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            150.0,
+            4.999999999999998,
+            5.0,
+            151.5,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            156.5,
+            4.999999999999998,
+            5.0,
+            158.0,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            163.0,
+            4.999999999999998,
+            5.0,
+            164.5,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            169.5,
+            4.999999999999998,
+            5.0,
+            171.0,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            176.0,
+            4.999999999999998,
+            5.0,
+            177.5,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            182.5,
+            4.999999999999998,
+            5.0,
+            184.0,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            189.0,
+            4.999999999999998,
+            5.0,
+            190.5,
+            16.1870222,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            5.0,
+            30.445596689999995,
+            5.0,
+            6.5,
+            41.632618889999996,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            11.5,
+            30.445596689999995,
+            5.0,
+            13.0,
+            41.632618889999996,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            18.0,
+            30.445596689999995,
+            5.0,
+            19.5,
+            41.632618889999996,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            24.5,
+            30.445596689999995,
+            5.0,
+            26.0,
+            41.632618889999996,
+            10.87620592
+          ]
+        },
+        {
+          "id": "stanchion",
+          "triangle_count": 638,
+          "bounds_mm": [
+            31.0,
+            30.445596689999995,
+            5.0,
+            32.5,
+            41.632618889999996,
+            10.87620592
+          ]
+        },
+        {
+          "id": "inner_truss_half",
+          "triangle_count": 236,
+          "bounds_mm": [
+            37.5,
+            30.44559669,
+            5.0,
+            113.0,
+            39.29445457,
+            9.55892515
+          ]
+        },
+        {
+          "id": "inner_truss_half",
+          "triangle_count": 236,
+          "bounds_mm": [
+            118.0,
+            30.44559669,
+            5.0,
+            193.5,
+            39.29445457,
+            9.55892515
+          ]
+        },
+        {
+          "id": "inner_truss_half_handed",
+          "triangle_count": 236,
+          "bounds_mm": [
+            5.0,
+            46.6326189,
+            5.0,
+            80.5,
+            55.481476779999994,
+            9.55892515
+          ]
+        },
+        {
+          "id": "inner_truss_half_handed",
+          "triangle_count": 236,
+          "bounds_mm": [
+            85.5,
+            46.6326189,
+            5.0,
+            161.0,
+            55.481476779999994,
+            9.55892515
+          ]
+        },
+        {
+          "id": "outer_truss_half",
+          "triangle_count": 236,
+          "bounds_mm": [
+            5.0,
+            60.48147678,
+            5.0000000000000036,
+            80.5,
+            68.66450309,
+            9.241350650000001
+          ]
+        },
+        {
+          "id": "outer_truss_half",
+          "triangle_count": 236,
+          "bounds_mm": [
+            85.5,
+            60.48147678,
+            5.0000000000000036,
+            161.0,
+            68.66450309,
+            9.241350650000001
+          ]
+        },
+        {
+          "id": "outer_truss_half_handed",
+          "triangle_count": 236,
+          "bounds_mm": [
+            5.0,
+            73.6645031,
+            4.999999999999998,
+            80.5,
+            81.84752941,
+            9.241350650000001
+          ]
+        },
+        {
+          "id": "outer_truss_half_handed",
+          "triangle_count": 236,
+          "bounds_mm": [
+            85.5,
+            73.6645031,
+            4.999999999999998,
+            161.0,
+            81.84752941,
+            9.241350650000001
+          ]
+        },
+        {
+          "id": "buffer",
+          "triangle_count": 2316,
+          "bounds_mm": [
+            166.0,
+            73.6645031,
+            4.999999999999999,
+            172.82414675,
+            79.66187859,
+            10.99737549
+          ]
+        },
+        {
+          "id": "buffer",
+          "triangle_count": 2316,
+          "bounds_mm": [
+            177.82414675,
+            73.6645031,
+            4.999999999999999,
+            184.64829350000002,
+            79.66187859,
+            10.99737549
+          ]
+        },
+        {
+          "id": "buffer",
+          "triangle_count": 2316,
+          "bounds_mm": [
+            5.0,
+            86.84752941,
+            4.999999999999999,
+            11.82414675,
+            92.8449049,
+            10.99737549
+          ]
+        },
+        {
+          "id": "buffer",
+          "triangle_count": 2316,
+          "bounds_mm": [
+            16.82414675,
+            86.84752941,
+            4.999999999999999,
+            23.6482935,
+            92.8449049,
+            10.99737549
+          ]
+        },
+        {
+          "id": "brake_cylinder",
+          "triangle_count": 1848,
+          "bounds_mm": [
+            28.6482935,
+            86.84752941,
+            5.0,
+            36.69829369,
+            92.16153240000001,
+            9.40022326
+          ]
+        },
+        {
+          "id": "air_reservoir",
+          "triangle_count": 2924,
+          "bounds_mm": [
+            41.69829369,
+            86.84752941,
+            4.999999999999999,
+            53.79829409,
+            92.11505556,
+            9.305377960000001
+          ]
+        },
+        {
+          "id": "y25_sideframe_l",
+          "triangle_count": 164,
+          "bounds_mm": [
+            58.79829407,
+            86.84752941,
+            5.0,
+            98.84033966999999,
+            92.08381462000001,
+            8.22897363
+          ]
+        },
+        {
+          "id": "y25_sideframe_l",
+          "triangle_count": 164,
+          "bounds_mm": [
+            103.84033966,
+            86.84752941,
+            5.0,
+            143.88238526,
+            92.08381462000001,
+            8.22897363
+          ]
+        },
+        {
+          "id": "y25_sideframe_r",
+          "triangle_count": 164,
+          "bounds_mm": [
+            148.88238525,
+            86.84752941,
+            5.0,
+            188.92443085,
+            92.08381462000001,
+            8.22897363
+          ]
+        },
+        {
+          "id": "y25_sideframe_r",
+          "triangle_count": 164,
+          "bounds_mm": [
+            5.0,
+            97.8449049,
+            5.0,
+            45.0420456,
+            103.08119011000001,
+            8.22897363
+          ]
+        },
+        {
+          "id": "handbrake_lever",
+          "triangle_count": 690,
+          "bounds_mm": [
+            50.04204559,
+            97.8449049,
+            5.0,
+            62.00204559,
+            102.62734747,
+            7.53341103
+          ]
+        },
+        {
+          "id": "handbrake_lever_opposite",
+          "triangle_count": 690,
+          "bounds_mm": [
+            67.00204563,
+            97.8449049,
+            4.999999999999995,
+            78.96204563,
+            102.33635187,
+            7.91095781
+          ]
+        },
+        {
+          "id": "solebar_half",
+          "triangle_count": 164,
+          "bounds_mm": [
+            83.96204567,
+            97.8449049,
+            5.0,
+            186.31204366999998,
+            101.41175175000001,
+            7.465866800000001
+          ]
+        },
+        {
+          "id": "solebar_half",
+          "triangle_count": 164,
+          "bounds_mm": [
+            5.0,
+            108.08119011,
+            5.0,
+            107.349998,
+            111.64803696,
+            7.465866800000001
+          ]
+        }
+      ],
+      "machine_fit": "NOT RUN",
+      "supports_and_slice": "NOT RUN"
+    },
+    {
+      "file": "resin_geometry_plate_03.3mf",
+      "status": "PASS",
+      "sha256": "0081ff2f5b9b8f023692df7bbff4bdaf29f8ba3360447f9764ea6bc8b57224a6",
+      "process": "RESIN",
+      "assumed_envelope_mm": [
+        200,
+        125,
+        235
+      ],
+      "largest_coordinate_error_mm": 4.741210943848273e-07,
+      "objects": [
+        {
+          "id": "solebar_half_handed",
+          "triangle_count": 164,
+          "bounds_mm": [
+            5.0,
+            5.0,
+            4.9999999999999964,
+            107.349998,
+            8.554168220000001,
+            7.4971232400000005
+          ]
+        },
+        {
+          "id": "solebar_half_handed",
+          "triangle_count": 164,
+          "bounds_mm": [
+            5.0,
+            13.55416822,
+            4.9999999999999964,
+            107.349998,
+            17.10833644,
+            7.4971232400000005
+          ]
+        },
+        {
+          "id": "y25_suspension_ar",
+          "triangle_count": 92414,
+          "bounds_mm": [
+            112.34999847,
+            13.554168220000001,
+            5.0,
+            119.0299983,
+            17.07132697,
+            7.75359821
+          ]
+        },
+        {
+          "id": "y25_suspension_ar",
+          "triangle_count": 92414,
+          "bounds_mm": [
+            124.0299983,
+            13.554168220000001,
+            5.0,
+            130.70999813,
+            17.07132697,
+            7.75359821
+          ]
+        },
+        {
+          "id": "y25_suspension_br",
+          "triangle_count": 87716,
+          "bounds_mm": [
+            135.70999813,
+            13.554168220000001,
+            5.0,
+            142.38999796000002,
+            17.07132697,
+            7.75359821
+          ]
+        },
+        {
+          "id": "y25_suspension_br",
+          "triangle_count": 87716,
+          "bounds_mm": [
+            147.38999796,
+            13.554168220000001,
+            5.0,
+            154.06999779,
+            17.07132697,
+            7.75359821
+          ]
+        },
+        {
+          "id": "y25_suspension_al",
+          "triangle_count": 92414,
+          "bounds_mm": [
+            159.06999779,
+            13.55416822,
+            5.000000100000001,
+            165.74999762,
+            17.02239608,
+            7.78195071
+          ]
+        },
+        {
+          "id": "y25_suspension_al",
+          "triangle_count": 92414,
+          "bounds_mm": [
+            170.74999762,
+            13.55416822,
+            5.000000100000001,
+            177.42999744999997,
+            17.02239608,
+            7.78195071
+          ]
+        },
+        {
+          "id": "y25_suspension_bl",
+          "triangle_count": 87716,
+          "bounds_mm": [
+            182.42999744,
+            13.55416822,
+            5.000000100000001,
+            189.10999727,
+            17.02239608,
+            7.78195071
+          ]
+        },
+        {
+          "id": "y25_suspension_bl",
+          "triangle_count": 87716,
+          "bounds_mm": [
+            5.000000000000002,
+            22.10833645,
+            5.000000100000001,
+            11.67999983,
+            25.57656431,
+            7.78195071
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            16.67999983,
+            22.10833645,
+            5.000000000000023,
+            20.92499972,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            25.92499971,
+            22.10833645,
+            5.000000000000023,
+            30.1699996,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            35.1699996,
+            22.10833645,
+            5.000000000000023,
+            39.41499949,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            44.41499949,
+            22.10833645,
+            5.000000000000023,
+            48.65999938,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            53.65999937,
+            22.10833645,
+            5.000000000000023,
+            57.904999260000004,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            62.90499926,
+            22.10833645,
+            5.000000000000023,
+            67.14999915,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            72.14999914,
+            22.10833645,
+            5.000000000000023,
+            76.39499903000001,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            81.39499903,
+            22.10833645,
+            5.000000000000023,
+            85.63999892,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            90.63999891,
+            22.10833645,
+            5.000000000000023,
+            94.8849988,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            99.8849988,
+            22.10833645,
+            5.000000000000023,
+            104.12999869000001,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            109.12999868,
+            22.10833645,
+            5.000000000000023,
+            113.37499857,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "load_winch",
+          "triangle_count": 4074,
+          "bounds_mm": [
+            118.37499857,
+            22.10833645,
+            5.000000000000023,
+            122.61999846,
+            23.95141506,
+            6.54385066
+          ]
+        },
+        {
+          "id": "draw_hook",
+          "triangle_count": 24,
+          "bounds_mm": [
+            127.61999846,
+            22.108336450000003,
+            5.000000000000001,
+            129.20999849,
+            23.61740029,
+            6.22852385
+          ]
+        },
+        {
+          "id": "draw_hook",
+          "triangle_count": 24,
+          "bounds_mm": [
+            134.20999849,
+            22.108336450000003,
+            5.000000000000001,
+            135.79999852,
+            23.61740029,
+            6.22852385
+          ]
+        },
+        {
+          "id": "air_cock",
+          "triangle_count": 1176,
+          "bounds_mm": [
+            140.79999862,
+            22.10833655,
+            5.0000324679204,
+            142.11999857,
+            23.094774784,
+            5.807542622
+          ]
+        },
+        {
+          "id": "air_cock",
+          "triangle_count": 1176,
+          "bounds_mm": [
+            147.11999857,
+            22.10833655,
+            5.0000324679204,
+            148.43999852000002,
+            23.094774784,
+            5.807542622
+          ]
+        },
+        {
+          "id": "lamp_iron",
+          "triangle_count": 20,
+          "bounds_mm": [
+            153.43999843,
+            22.10833645,
+            4.999999999999986,
+            154.48999838,
+            22.907524229,
+            5.755655706
+          ]
+        },
+        {
+          "id": "lamp_iron",
+          "triangle_count": 20,
+          "bounds_mm": [
+            159.48999838,
+            22.10833645,
+            4.999999999999986,
+            160.53999833,
+            22.907524229,
+            5.755655706
+          ]
+        }
+      ],
+      "machine_fit": "NOT RUN",
+      "supports_and_slice": "NOT RUN"
+    }
+  ],
+  "render_geometry": {
+    "status": "PASS",
+    "model_mesh_count": 48,
+    "scene_items": {
+      "assembled": 107,
+      "loaded": 110,
+      "exploded": 107,
+      "underside": 107,
+      "side": 107,
+      "bogie": 19
+    },
+    "scenes_json_sha256": "cf08698ef4d4bc3e4ac70203fb523dad5202cf49b48b3a0b3ea2ffc6f192b3b9",
+    "largest_link_bounds_error_mm": 0,
+    "verified_distinct_links": 236,
+    "exact_occ_shape_matches": 236
+  },
+  "counts": {
+    "STEP": 55,
+    "STL": 42,
+    "3MF": 46
+  },
+  "slicer_readback": "NOT RUN by export script",
+  "physical_print_fit": "NOT RUN",
+  "step_scope": "Read back solid count, validity, overall coordinate bounds and volume in FreeCAD.",
+  "mesh_comparison_scope": "Reopened binary STL checked for watertight, connected and uniformly wound shells, topology counts, dimensions and signed volume. Native BRep extents and volume also compared. Local surface-to-mesh distance sampling NOT RUN.",
+  "3mf_scope": "Independently parsed geometry-only resources, units, winding/index equality, placements and non-overlapping bounding rectangles. No printer, material, supports or slicing settings. Candidate plate envelopes do not qualify supported geometry or actual resin machine fit."
+}

@@ -30,7 +30,7 @@ regression manually with `python -m br_wagons regression --all`. Reports require
 report filename under the ignored `reports/` directory to retain commit-bound results and worker logs.
 
 Read [verification controls](docs/control-parity.md), [selector rules and demonstrations](docs/selection.md),
-[governance](docs/github-governance.md) and [Wagon Family Reference integration](integration/README.md).
+[release control](docs/release-control.md), [governance](docs/github-governance.md) and [Wagon Family Reference integration](integration/README.md).
 See [project state](PROJECT_STATE.md) for current readiness.
 
 Historical revision inventory files record import identity. Approved baseline acceptance requires owner evidence.
