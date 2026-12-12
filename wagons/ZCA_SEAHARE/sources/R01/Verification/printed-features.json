@@ -1,0 +1,93 @@
+{
+  "defect_fixtures": {
+    "missing_fixed_side_from_build": {
+      "check": "MFG-3MF",
+      "diagnosis": "missing-side-instance.3mf: printable build items differ, missing ['FixedSideR'], unexpected []",
+      "fixture_kept_mesh_resource": true,
+      "observed_check_status": "FAIL"
+    },
+    "removed_reinforcement_segment": {
+      "check": "MFG-FEATURES",
+      "diagnosis": "left-fixed-side-welds-and-reinforcement: STL obstructed void samples [], missing material [[-19.88, -17.06, 21.5]]",
+      "observed_check_status": "FAIL",
+      "removed_volume_mm3": 0.14000000000180535,
+      "same_optimal_bounds": true
+    }
+  },
+  "export_manifest_sha256": "014098f18a7b49f1eb8ce91fbe3526b70f5f87cca6f745defc73edb62796d3ff",
+  "native_sha256": "b5c5a61186afdc0f0c524a8aa241a135b63c1387ff518d4663d15aba663e632b",
+  "plate_instances": 28,
+  "positive": {
+    "3mf_basis": "Verify actual printable 3MF item facets match inspected STL",
+    "features": {
+      "flush-floor-plug-a": {
+        "material_samples": 1,
+        "native": "DeckPlugA",
+        "printable_3mf": "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/DeckPlugA.stl",
+        "stl_sha256": "2a4b223b77939ed5311d8507d6e3cc8cc001a6545fae1961efa08070318a6f17",
+        "void_samples": 1
+      },
+      "flush-floor-plug-b": {
+        "material_samples": 1,
+        "native": "DeckPlugB",
+        "printable_3mf": "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/DeckPlugB.stl",
+        "stl_sha256": "c3f2a7efaedba3f0e59939ac130b7172d200fd62f091fc1438db24b2376ce30f",
+        "void_samples": 1
+      },
+      "left-fixed-side-welds-and-reinforcement": {
+        "material_samples": 14,
+        "native": "FixedSideL",
+        "printable_3mf": "Manufacture/3MF/BR_ZCA_Seahare_R01_Fixed_Sides_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/FixedSideL.stl",
+        "stl_sha256": "a8b420c04f02374f07366e8661bb9b649e128eec615d920c4533caec12068c0e",
+        "void_samples": 8
+      },
+      "plain-unobstructed-deck-floor": {
+        "material_samples": 3,
+        "native": "DeckSolebarAssembly",
+        "printable_3mf": "Manufacture/3MF/BR_ZCA_Seahare_R01_Common_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "stl_sha256": "7f4b9fa9bb1f1f335c0c540abacd89768746df12a4d6d8c21e894ea8444707ba",
+        "void_samples": 3
+      },
+      "right-fixed-side-welds-and-reinforcement": {
+        "material_samples": 14,
+        "native": "FixedSideR",
+        "printable_3mf": "Manufacture/3MF/BR_ZCA_Seahare_R01_Fixed_Sides_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/FixedSideR.stl",
+        "stl_sha256": "2dd5769a6c0b75c374c4edb2bd518e4560ffbb189c3fdac5a89bd634d44caff3",
+        "void_samples": 8
+      }
+    }
+  },
+  "status": "PASS",
+  "step_cargo_space_void_samples_mm": [
+    [
+      -41.47,
+      0.0,
+      16.95
+    ],
+    [
+      0.0,
+      0.0,
+      16.95
+    ],
+    [
+      41.47,
+      0.0,
+      16.95
+    ],
+    [
+      -32.0,
+      0.0,
+      16.95
+    ],
+    [
+      32.0,
+      0.0,
+      16.95
+    ]
+  ]
+}
