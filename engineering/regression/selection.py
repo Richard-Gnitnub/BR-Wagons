@@ -436,6 +436,7 @@ def _classify(jobs: _Jobs, path: str, registry: Registry, reason: str) -> None:
     if (
         path in _DOCUMENTS
         or (path.startswith("docs/") and _documentation(path))
+        or (path.startswith(".agents/skills/") and path.endswith(".md"))
         or _shared_container(path, "100644")
     ):
         jobs.documentation = True

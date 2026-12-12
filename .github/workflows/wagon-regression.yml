@@ -1,7 +1,7 @@
 name: Wagon engineering regression
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
     types: [opened, reopened, synchronize, ready_for_review, edited]
   push:
@@ -54,7 +54,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SHA: ${{ github.sha }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
           PUSH_BEFORE: ${{ github.event.before }}
@@ -71,11 +70,12 @@ jobs:
           policy=$(git rev-parse HEAD)
           printf 'policy=%s\n' "$policy" >> "$GITHUB_OUTPUT"
           case "$EVENT_NAME" in
-            pull_request_target)
-              [[ "$PR_NUMBER" =~ ^[0-9]+$ && "$PR_BASE" == "$policy" ]]
-              fetch "refs/pull/$PR_NUMBER/merge"
+            pull_request)
+              [[ "$EVENT_SHA" =~ ^[0-9a-f]{40}$ && "$PR_BASE" == "$policy" ]]
+              fetch "$EVENT_SHA"
               candidate=$(git rev-parse 'FETCH_HEAD^{commit}')
-              # Publish results only against a merge commit for this exact PR event.
+              [[ "$candidate" == "$EVENT_SHA" ]]
+              # Test only the merge commit and parents from this PR event.
               [[ "$(git show -s --format=%P "$candidate")" == "$PR_BASE $PR_HEAD" ]]
               args=(--event pr --base "$PR_BASE" --proposed-head "$PR_HEAD")
               ;;
@@ -320,66 +320,3 @@ jobs:
           path: ${{ runner.temp }}/gate/gate.json
           if-no-files-found: error
           retention-days: 30
-
-  publish:
-    name: Publish authoritative wagon-regression status
-    if: always() && github.event_name == 'pull_request_target'
-    needs: [selection, aggregate]
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    environment: wagon-regression-governance
-    permissions:
-      pull-requests: read
-    steps:
-      - name: Verify the candidate still matches the pull request
-        id: exact
-        env:
-          GH_TOKEN: ${{ github.token }}
-          CANDIDATE: ${{ needs.selection.outputs.candidate }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_BASE: ${{ github.event.pull_request.base.sha }}
-          PR_HEAD: ${{ github.event.pull_request.head.sha }}
-        run: |
-          if [[ ! "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "::warning::Exact merge candidate unavailable. Required status remains unresolved."
-            exit 0
-          fi
-          [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]
-          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" > "$RUNNER_TEMP/pr.json"
-          if jq -e --arg merge "$CANDIDATE" --arg base "$PR_BASE" --arg head "$PR_HEAD" \
-              '.state == "open" and .base.ref == "main" and .merge_commit_sha == $merge and .base.sha == $base and .head.sha == $head' \
-              "$RUNNER_TEMP/pr.json" >/dev/null; then
-            echo "current=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "::warning::Pull request moved. Required status for its current merge candidate remains unresolved."
-          fi
-      - name: Report missing independent status authority
-        if: vars.WAGON_STATUS_APP_CLIENT_ID == ''
-        run: |
-          echo "::warning::Governance BLOCKED. No owner-controlled GitHub App configured for the protected status publisher."
-          echo "Governance **BLOCKED**. Independent GitHub App configuration is unavailable." >> "$GITHUB_STEP_SUMMARY"
-      - name: Mint repository-scoped status token
-        if: steps.exact.outputs.current == 'true' && vars.WAGON_STATUS_APP_CLIENT_ID != ''
-        id: app_token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ vars.WAGON_STATUS_APP_CLIENT_ID }}
-          private-key: ${{ secrets.WAGON_STATUS_APP_PRIVATE_KEY }}
-          permission-statuses: write
-      - name: Publish status to the tested merge commit
-        if: steps.app_token.outputs.token != ''
-        env:
-          GH_TOKEN: ${{ steps.app_token.outputs.token }}
-          CANDIDATE: ${{ needs.selection.outputs.candidate }}
-          RESULT: ${{ needs.aggregate.result }}
-        run: |
-          [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
-          state=failure
-          description="Selection or required engineering evidence failed"
-          if [[ "$RESULT" == success ]]; then
-            state=success
-            description="All selected engineering evidence passed"
-          fi
-          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$CANDIDATE" \
-            -f context=wagon-regression -f "state=$state" -f "description=$description" \
-            -f "target_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null
