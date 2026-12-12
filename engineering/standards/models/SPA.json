@@ -1,0 +1,1655 @@
+{
+  "contract_revision": "SPA/R01",
+  "basis": "SHA-256-bound historic delivery. Readback tolerances and sampled nominal checks for reference review.",
+  "master": "Native/BR_SPA_R01.FCStd",
+  "document_label": "BR_SPA_R01",
+  "document_uuid": "1a30d829-e4df-4ebb-9cca-74d4b397f5a5",
+  "object_count": 511,
+  "object_inventory_sha256": "de4f4076c6df6ac097a83b81409a4a2475dfc7407f2256f1ddda0288eb8126b0",
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyPartShape",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "component_count": 93,
+  "saved_camera_sha256": "aa85b0b8e9183992c075756c52a1e20465d7d74f5f130700150049f020adf0b2",
+  "census": {
+    "path": "Verification/manifest.json",
+    "sha256": "40433473c243aac02ba229ccd174106df56713d72549b5052ea3986214ac8794"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "9c1b619b8244e412e14d5822c31e15c5ef791daace4c5bb18778fa6debb84255"
+  },
+  "archived_slice": {
+    "path": "Verification/slicer_readback.json",
+    "sha256": "03f6d1a970f1dee971a80ecc1c9c97ee85dc25929d849dccbc166bd549a1c65d"
+  },
+  "spreadsheet": "Dims",
+  "expressions": {
+    "BoreAL": {
+      "Radius": "Dims.BearingHole / 2",
+      ".Placement.Base.x": "-1 * Dims.Wheelbase / 2"
+    },
+    "SkinL2": {
+      "Width": "Dims.DoorWall"
+    },
+    "LoadSeat0": {
+      "Radius": "(Dims.LoadPinDia + Dims.LoadClearance) / 2"
+    },
+    "PocketCarrierA": {
+      ".Placement.Rotation.Angle": "Dims.CouplerYaw * 1 deg"
+    },
+    "PocketCarrierB": {
+      ".Placement.Rotation.Angle": "Dims.CouplerYaw * 1 deg"
+    }
+  },
+  "parameter_edits": [
+    {
+      "alias": "ProtoWB",
+      "original": "6320",
+      "edited": "6420",
+      "measure": [
+        "AxleB",
+        "Center.x"
+      ],
+      "component": "WheelsetB",
+      "expected_delta": 0.6561679790026247,
+      "change_volume": false
+    },
+    {
+      "alias": "DoorWall",
+      "original": "0.7",
+      "edited": "0.81",
+      "measure": [
+        "SkinL2",
+        "YLength"
+      ],
+      "component": "DropsideL2",
+      "expected_delta": 0.11,
+      "change_volume": true
+    },
+    {
+      "alias": "BearingHole",
+      "original": "2.12",
+      "edited": "2.22",
+      "measure": [
+        "BoreAL",
+        "XLength"
+      ],
+      "component": "CarrierAL",
+      "expected_delta": 0.1,
+      "change_volume": true
+    },
+    {
+      "alias": "LoadClearance",
+      "original": "0.25",
+      "edited": "0.36",
+      "measure": [
+        "LoadSeat0",
+        "XLength"
+      ],
+      "component": "DeckSolebarAssembly",
+      "expected_delta": 0.11,
+      "change_volume": true
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "wheelbase",
+      "expected_mm": 82.93963254593176,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "AxleB",
+          "Center.x"
+        ],
+        [
+          "AxleA",
+          "Center.x"
+        ]
+      ]
+    },
+    {
+      "id": "headstock-span",
+      "expected_mm": 137.13910761154855,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "HeadstockWebB",
+          "XMax"
+        ],
+        [
+          "HeadstockWebA",
+          "XMin"
+        ]
+      ]
+    },
+    {
+      "id": "buffer-span",
+      "expected_mm": 150.78740157480314,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferBL",
+          "XMax"
+        ],
+        [
+          "BufferAL",
+          "XMin"
+        ]
+      ]
+    },
+    {
+      "id": "door-skin-thickness-at-skin-2",
+      "expected_mm": 0.7,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "SkinL2",
+          "YLength"
+        ]
+      ]
+    },
+    {
+      "id": "deck-peg-seat-diameter",
+      "expected_mm": 1.75,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "LoadSeat0",
+          "XLength"
+        ]
+      ]
+    },
+    {
+      "id": "back-to-back-A",
+      "expected_mm": 14.5,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelFlangeAR",
+          "YMin"
+        ],
+        [
+          "WheelFlangeAL",
+          "YMax"
+        ]
+      ]
+    },
+    {
+      "id": "buffers-centre-to-centre-A",
+      "expected_mm": 22.49343832020997,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferAR",
+          "Center.y"
+        ],
+        [
+          "BufferAL",
+          "Center.y"
+        ]
+      ]
+    },
+    {
+      "id": "coupling-pocket-axis-height-A",
+      "expected_mm": 7.64,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "CouplerGaugeA",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "coupling-reach-A",
+      "expected_mm": 3.25,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferAL",
+          "XMin"
+        ],
+        [
+          "CouplerGaugeA",
+          "XMin"
+        ]
+      ]
+    },
+    {
+      "id": "buffer-height-AL",
+      "expected_mm": 13.910761154855642,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferAL",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "bearing-cutter-diameter-AL",
+      "expected_mm": 2.12,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BoreAL",
+          "XLength"
+        ]
+      ]
+    },
+    {
+      "id": "wheel-rolling-circle-AL",
+      "expected_mm": 12.493438320209973,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelTreadAL",
+          "ZLength"
+        ]
+      ]
+    },
+    {
+      "id": "buffer-height-AR",
+      "expected_mm": 13.910761154855642,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferAR",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "bearing-cutter-diameter-AR",
+      "expected_mm": 2.12,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BoreAR",
+          "XLength"
+        ]
+      ]
+    },
+    {
+      "id": "wheel-rolling-circle-AR",
+      "expected_mm": 12.493438320209973,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelTreadAR",
+          "ZLength"
+        ]
+      ]
+    },
+    {
+      "id": "back-to-back-B",
+      "expected_mm": 14.5,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelFlangeBR",
+          "YMin"
+        ],
+        [
+          "WheelFlangeBL",
+          "YMax"
+        ]
+      ]
+    },
+    {
+      "id": "buffers-centre-to-centre-B",
+      "expected_mm": 22.49343832020997,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferBR",
+          "Center.y"
+        ],
+        [
+          "BufferBL",
+          "Center.y"
+        ]
+      ]
+    },
+    {
+      "id": "coupling-pocket-axis-height-B",
+      "expected_mm": 7.64,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "CouplerGaugeB",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "coupling-reach-B",
+      "expected_mm": 3.25,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "CouplerGaugeB",
+          "XMax"
+        ],
+        [
+          "BufferBL",
+          "XMax"
+        ]
+      ]
+    },
+    {
+      "id": "buffer-height-BL",
+      "expected_mm": 13.910761154855642,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferBL",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "bearing-cutter-diameter-BL",
+      "expected_mm": 2.12,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BoreBL",
+          "XLength"
+        ]
+      ]
+    },
+    {
+      "id": "wheel-rolling-circle-BL",
+      "expected_mm": 12.493438320209973,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelTreadBL",
+          "ZLength"
+        ]
+      ]
+    },
+    {
+      "id": "buffer-height-BR",
+      "expected_mm": 13.910761154855642,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BufferBR",
+          "Center.z"
+        ]
+      ]
+    },
+    {
+      "id": "bearing-cutter-diameter-BR",
+      "expected_mm": 2.12,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "BoreBR",
+          "XLength"
+        ]
+      ]
+    },
+    {
+      "id": "wheel-rolling-circle-BR",
+      "expected_mm": 12.493438320209973,
+      "tolerance_mm": 2e-05,
+      "terms": [
+        [
+          "WheelTreadBR",
+          "ZLength"
+        ]
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "bearing-bore-AL",
+      "part": "CarrierAL",
+      "void_points_mm": [
+        [
+          -41.46981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.08,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.08,
+          5.4267191601049865
+        ],
+        [
+          -41.46981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.55,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.55,
+          5.4267191601049865
+        ],
+        [
+          -41.46981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          -13.16,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          -13.16,
+          5.4267191601049865
+        ]
+      ],
+      "material_points_mm": [
+        [
+          -41.46981627296588,
+          -12.3,
+          7.456719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.3,
+          5.036719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.9,
+          7.456719160104987
+        ],
+        [
+          -41.46981627296588,
+          -12.9,
+          5.036719160104987
+        ],
+        [
+          -41.46981627296588,
+          -13.65,
+          6.246719160104987
+        ]
+      ]
+    },
+    {
+      "id": "carrier-fastener-hole-AL",
+      "part": "CarrierAL",
+      "void_points_mm": [
+        [
+          -38.239816272965875,
+          -13.2,
+          14.02
+        ],
+        [
+          -38.239816272965875,
+          -13.2,
+          14.8
+        ],
+        [
+          -38.239816272965875,
+          -13.2,
+          15.08
+        ],
+        [
+          -37.68981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          -37.68981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          -37.68981627296588,
+          -13.2,
+          15.08
+        ],
+        [
+          -37.13981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          -37.13981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          -37.13981627296588,
+          -13.2,
+          15.08
+        ]
+      ],
+      "material_points_mm": [
+        [
+          -38.65981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          -38.65981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          -38.65981627296588,
+          -13.2,
+          15.08
+        ]
+      ]
+    },
+    {
+      "id": "bearing-bore-AR",
+      "part": "CarrierAR",
+      "void_points_mm": [
+        [
+          -41.46981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.08,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.08,
+          5.4267191601049865
+        ],
+        [
+          -41.46981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.55,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.55,
+          5.4267191601049865
+        ],
+        [
+          -41.46981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          -40.64981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          -42.28981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          -41.46981627296588,
+          13.16,
+          7.066719160104987
+        ],
+        [
+          -41.46981627296588,
+          13.16,
+          5.4267191601049865
+        ]
+      ],
+      "material_points_mm": [
+        [
+          -41.46981627296588,
+          12.3,
+          7.456719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.3,
+          5.036719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.9,
+          7.456719160104987
+        ],
+        [
+          -41.46981627296588,
+          12.9,
+          5.036719160104987
+        ],
+        [
+          -41.46981627296588,
+          13.65,
+          6.246719160104987
+        ]
+      ]
+    },
+    {
+      "id": "carrier-fastener-hole-AR",
+      "part": "CarrierAR",
+      "void_points_mm": [
+        [
+          -38.239816272965875,
+          13.2,
+          14.02
+        ],
+        [
+          -38.239816272965875,
+          13.2,
+          14.8
+        ],
+        [
+          -38.239816272965875,
+          13.2,
+          15.08
+        ],
+        [
+          -37.68981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          -37.68981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          -37.68981627296588,
+          13.2,
+          15.08
+        ],
+        [
+          -37.13981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          -37.13981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          -37.13981627296588,
+          13.2,
+          15.08
+        ]
+      ],
+      "material_points_mm": [
+        [
+          -38.65981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          -38.65981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          -38.65981627296588,
+          13.2,
+          15.08
+        ]
+      ]
+    },
+    {
+      "id": "bearing-bore-BL",
+      "part": "CarrierBL",
+      "void_points_mm": [
+        [
+          41.46981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          -12.08,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.08,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.08,
+          5.4267191601049865
+        ],
+        [
+          41.46981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          -12.55,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.55,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.55,
+          5.4267191601049865
+        ],
+        [
+          41.46981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          -13.16,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          -13.16,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          -13.16,
+          5.4267191601049865
+        ]
+      ],
+      "material_points_mm": [
+        [
+          41.46981627296588,
+          -12.3,
+          7.456719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.3,
+          5.036719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.9,
+          7.456719160104987
+        ],
+        [
+          41.46981627296588,
+          -12.9,
+          5.036719160104987
+        ],
+        [
+          41.46981627296588,
+          -13.65,
+          6.246719160104987
+        ]
+      ]
+    },
+    {
+      "id": "carrier-fastener-hole-BL",
+      "part": "CarrierBL",
+      "void_points_mm": [
+        [
+          44.69981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          44.69981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          44.69981627296588,
+          -13.2,
+          15.08
+        ],
+        [
+          45.24981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          45.24981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          45.24981627296588,
+          -13.2,
+          15.08
+        ],
+        [
+          45.79981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          45.79981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          45.79981627296588,
+          -13.2,
+          15.08
+        ]
+      ],
+      "material_points_mm": [
+        [
+          44.27981627296588,
+          -13.2,
+          14.02
+        ],
+        [
+          44.27981627296588,
+          -13.2,
+          14.8
+        ],
+        [
+          44.27981627296588,
+          -13.2,
+          15.08
+        ]
+      ]
+    },
+    {
+      "id": "bearing-bore-BR",
+      "part": "CarrierBR",
+      "void_points_mm": [
+        [
+          41.46981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          12.08,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          12.08,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          12.08,
+          5.4267191601049865
+        ],
+        [
+          41.46981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          12.55,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          12.55,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          12.55,
+          5.4267191601049865
+        ],
+        [
+          41.46981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          42.28981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          40.64981627296588,
+          13.16,
+          6.246719160104987
+        ],
+        [
+          41.46981627296588,
+          13.16,
+          7.066719160104987
+        ],
+        [
+          41.46981627296588,
+          13.16,
+          5.4267191601049865
+        ]
+      ],
+      "material_points_mm": [
+        [
+          41.46981627296588,
+          12.3,
+          7.456719160104987
+        ],
+        [
+          41.46981627296588,
+          12.3,
+          5.036719160104987
+        ],
+        [
+          41.46981627296588,
+          12.9,
+          7.456719160104987
+        ],
+        [
+          41.46981627296588,
+          12.9,
+          5.036719160104987
+        ],
+        [
+          41.46981627296588,
+          13.65,
+          6.246719160104987
+        ]
+      ]
+    },
+    {
+      "id": "carrier-fastener-hole-BR",
+      "part": "CarrierBR",
+      "void_points_mm": [
+        [
+          44.69981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          44.69981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          44.69981627296588,
+          13.2,
+          15.08
+        ],
+        [
+          45.24981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          45.24981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          45.24981627296588,
+          13.2,
+          15.08
+        ],
+        [
+          45.79981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          45.79981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          45.79981627296588,
+          13.2,
+          15.08
+        ]
+      ],
+      "material_points_mm": [
+        [
+          44.27981627296588,
+          13.2,
+          14.02
+        ],
+        [
+          44.27981627296588,
+          13.2,
+          14.8
+        ],
+        [
+          44.27981627296588,
+          13.2,
+          15.08
+        ]
+      ]
+    },
+    {
+      "id": "load-locating-seat--32",
+      "part": "DeckSolebarAssembly",
+      "void_points_mm": [
+        [
+          -32.6,
+          0,
+          16.03
+        ],
+        [
+          -32.6,
+          0,
+          16.6
+        ],
+        [
+          -32,
+          0,
+          16.03
+        ],
+        [
+          -32,
+          0,
+          16.6
+        ],
+        [
+          -31.4,
+          0,
+          16.03
+        ],
+        [
+          -31.4,
+          0,
+          16.6
+        ]
+      ],
+      "material_points_mm": [
+        [
+          -32,
+          0,
+          15.7
+        ],
+        [
+          -30.98,
+          0,
+          16.6
+        ],
+        [
+          -32,
+          1.02,
+          16.6
+        ]
+      ]
+    },
+    {
+      "id": "load-locating-seat-+32",
+      "part": "DeckSolebarAssembly",
+      "void_points_mm": [
+        [
+          31.4,
+          0,
+          16.03
+        ],
+        [
+          31.4,
+          0,
+          16.6
+        ],
+        [
+          32,
+          0,
+          16.03
+        ],
+        [
+          32,
+          0,
+          16.6
+        ],
+        [
+          32.6,
+          0,
+          16.03
+        ],
+        [
+          32.6,
+          0,
+          16.6
+        ]
+      ],
+      "material_points_mm": [
+        [
+          32,
+          0,
+          15.7
+        ],
+        [
+          33.02,
+          0,
+          16.6
+        ],
+        [
+          32,
+          1.02,
+          16.6
+        ]
+      ]
+    },
+    {
+      "id": "nominal-bearing-fit-coupon",
+      "part": "CouponBearing1",
+      "void_points_mm": [
+        [
+          8.7,
+          2.25,
+          0.2
+        ],
+        [
+          8.7,
+          2.25,
+          1.4
+        ],
+        [
+          8.7,
+          2.25,
+          2.6
+        ],
+        [
+          9.5,
+          2.25,
+          0.2
+        ],
+        [
+          9.5,
+          2.25,
+          1.4
+        ],
+        [
+          9.5,
+          2.25,
+          2.6
+        ],
+        [
+          10.3,
+          2.25,
+          0.2
+        ],
+        [
+          10.3,
+          2.25,
+          1.4
+        ],
+        [
+          10.3,
+          2.25,
+          2.6
+        ]
+      ],
+      "material_points_mm": [
+        [
+          10.75,
+          2.25,
+          0.2
+        ],
+        [
+          10.75,
+          2.25,
+          1.4
+        ],
+        [
+          10.75,
+          2.25,
+          2.6
+        ]
+      ]
+    }
+  ],
+  "clearances": [
+    {
+      "id": "cup-seat-AL",
+      "part": "BrassCupAL",
+      "against": "CarrierAL",
+      "minimum_mm": 0
+    },
+    {
+      "id": "axle-point-seat-AL",
+      "part": "PointAL",
+      "against": "BrassCupAL",
+      "minimum_mm": 0,
+      "maximum_mm": 0.03
+    },
+    {
+      "id": "cup-seat-AR",
+      "part": "BrassCupAR",
+      "against": "CarrierAR",
+      "minimum_mm": 0
+    },
+    {
+      "id": "axle-point-seat-AR",
+      "part": "PointAR",
+      "against": "BrassCupAR",
+      "minimum_mm": 0,
+      "maximum_mm": 0.03
+    },
+    {
+      "id": "wheelset-A-to-DeckSolebarAssembly",
+      "part": "WheelsetA",
+      "against": "DeckSolebarAssembly",
+      "minimum_mm": 0.5
+    },
+    {
+      "id": "wheelset-A-to-BrakeCarrierA",
+      "part": "WheelsetA",
+      "against": "BrakeCarrierA",
+      "minimum_mm": 0.8
+    },
+    {
+      "id": "wheelset-A-to-CarrierAL",
+      "part": "WheelsetA",
+      "against": "CarrierAL",
+      "minimum_mm": 0.05
+    },
+    {
+      "id": "wheelset-A-to-CarrierAR",
+      "part": "WheelsetA",
+      "against": "CarrierAR",
+      "minimum_mm": 0.05
+    },
+    {
+      "id": "brake-rotor-A",
+      "part": "AxleBrakeDiscA",
+      "against": "BrakeCarrierA",
+      "minimum_mm": 0.03
+    },
+    {
+      "id": "cup-seat-BL",
+      "part": "BrassCupBL",
+      "against": "CarrierBL",
+      "minimum_mm": 0
+    },
+    {
+      "id": "axle-point-seat-BL",
+      "part": "PointBL",
+      "against": "BrassCupBL",
+      "minimum_mm": 0,
+      "maximum_mm": 0.03
+    },
+    {
+      "id": "cup-seat-BR",
+      "part": "BrassCupBR",
+      "against": "CarrierBR",
+      "minimum_mm": 0
+    },
+    {
+      "id": "axle-point-seat-BR",
+      "part": "PointBR",
+      "against": "BrassCupBR",
+      "minimum_mm": 0,
+      "maximum_mm": 0.03
+    },
+    {
+      "id": "wheelset-B-to-DeckSolebarAssembly",
+      "part": "WheelsetB",
+      "against": "DeckSolebarAssembly",
+      "minimum_mm": 0.5
+    },
+    {
+      "id": "wheelset-B-to-BrakeCarrierB",
+      "part": "WheelsetB",
+      "against": "BrakeCarrierB",
+      "minimum_mm": 0.8
+    },
+    {
+      "id": "wheelset-B-to-CarrierBL",
+      "part": "WheelsetB",
+      "against": "CarrierBL",
+      "minimum_mm": 0.05
+    },
+    {
+      "id": "wheelset-B-to-CarrierBR",
+      "part": "WheelsetB",
+      "against": "CarrierBR",
+      "minimum_mm": 0.05
+    },
+    {
+      "id": "brake-rotor-B",
+      "part": "AxleBrakeDiscB",
+      "against": "BrakeCarrierB",
+      "minimum_mm": 0.03
+    },
+    {
+      "id": "load-seated",
+      "part": "PlateLoad",
+      "against": "DeckSolebarAssembly",
+      "minimum_mm": 0
+    },
+    {
+      "id": "load-extraction-lift",
+      "part": "PlateLoad",
+      "against": "DeckSolebarAssembly",
+      "minimum_mm": 0,
+      "translate_mm": [
+        0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "sweeps": [
+    {
+      "id": "coupler-A",
+      "angle_alias": "CouplerYaw",
+      "parts": [
+        "PocketCarrierA",
+        "CouplerGaugeA"
+      ],
+      "angles": [
+        -15,
+        15,
+        1
+      ],
+      "exclude_groups": [
+        "coupon",
+        "load"
+      ],
+      "exclude": [
+        "PocketCarrierA",
+        "PocketCarrierB",
+        "CouplerGaugeA",
+        "CouplerGaugeB"
+      ]
+    },
+    {
+      "id": "coupler-B",
+      "angle_alias": "CouplerYaw",
+      "parts": [
+        "PocketCarrierB",
+        "CouplerGaugeB"
+      ],
+      "angles": [
+        -15,
+        15,
+        1
+      ],
+      "exclude_groups": [
+        "coupon",
+        "load"
+      ],
+      "exclude": [
+        "PocketCarrierA",
+        "PocketCarrierB",
+        "CouplerGaugeA",
+        "CouplerGaugeB"
+      ]
+    }
+  ],
+  "print_envelope_mm": [
+    170.0,
+    110.0,
+    110.0
+  ],
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "step_bounds_tolerance_mm": 0.01,
+  "step_relative_volume_tolerance": 0.001,
+  "overlap_mm3": 1e-05,
+  "export_paths": {
+    "exports/step/": "Manufacture/STEP/",
+    "exports/stl/coupons/fdm/": "Manufacture/Fit_Trials/fdm/",
+    "exports/stl/coupons/resin/": "Manufacture/Fit_Trials/resin/",
+    "exports/stl/fdm/": "Manufacture/FDM/",
+    "exports/stl/resin/": "Manufacture/Resin/",
+    "exports/3mf/": "Manufacture/3MF/"
+  },
+  "step_configurations": [
+    {
+      "file": "exports/step/BR_SPA_R01_Empty.step",
+      "exclude_groups": [
+        "coupon",
+        "markings",
+        "load"
+      ]
+    },
+    {
+      "file": "exports/step/BR_SPA_R01_Loaded.step",
+      "exclude_groups": [
+        "coupon",
+        "markings",
+        "plug"
+      ]
+    }
+  ],
+  "presentation_groups": {
+    "assembled": "Assembled",
+    "exploded": "Exploded",
+    "load": "Loaded"
+  },
+  "hidden_assembled": [
+    "CouplerGaugeA",
+    "CouplerGaugeB"
+  ],
+  "archived_views": {
+    "path": "Views/render_manifest.json",
+    "sha256": "deed599c1b01e7c95982e97ea93980b4cf7b423923be8b03d4a1fe53d2bc2e3b"
+  },
+  "running_inputs": {
+    "path": "Source/running_inputs.json",
+    "sha256": "f98b9dc734c9f9ec8892496c484455585cb09ae1efa2daa86003ead90bdcb808"
+  },
+  "archived_running": {
+    "path": "Verification/running_verification.json",
+    "sha256": "f157819a62683f22abfc75c107d9d5b7422fd32f54f561dd0564ca9b8dc383b5"
+  },
+  "native_mutations": [
+    {
+      "id": "deleted-bearing-bore",
+      "kind": "expression",
+      "object": "BoreAL",
+      "property": "Radius",
+      "inject": "0.001 mm",
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "bearing-bore-AL: obstructed void"
+    },
+    {
+      "id": "missing-carrier-fixing-hole",
+      "kind": "expression",
+      "object": "CarrierFastenerHoleAL",
+      "property": "Radius",
+      "inject": "0.001 mm",
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "carrier-fastener-hole-AL: obstructed void"
+    },
+    {
+      "id": "missing-wheelset",
+      "kind": "remove-instance",
+      "object": "Assembled",
+      "inject": "WheelsetA_InPlace",
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "missing ['WheelsetA_InPlace']"
+    },
+    {
+      "id": "displaced-axle",
+      "kind": "expression",
+      "object": "AxleB",
+      "property": ".Placement.Base.x",
+      "inject": "Dims.Wheelbase / 2 + 0.4",
+      "check": "CAD-DIMENSIONS",
+      "expected_diagnosis": "wheelbase: measured"
+    },
+    {
+      "id": "reduced-running-clearance",
+      "kind": "translation",
+      "object": "WheelsetA",
+      "inject": [
+        0,
+        0,
+        0.7
+      ],
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "wheelset-A-to-DeckSolebarAssembly: clearance"
+    },
+    {
+      "id": "broken-thickness-expression",
+      "kind": "expression",
+      "object": "SkinL2",
+      "property": "Width",
+      "inject": "0.7 mm",
+      "check": "CAD-PARAMETERS",
+      "expected_diagnosis": "Broken or changed expression: SkinL2.Width"
+    },
+    {
+      "id": "missing-brake-component",
+      "kind": "remove-instance",
+      "object": "Assembled",
+      "inject": "BrakeCarrierA_InPlace",
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "missing ['BrakeCarrierA_InPlace']"
+    },
+    {
+      "id": "incorrect-coupling-height",
+      "kind": "expression",
+      "object": "CouplerGaugeA",
+      "property": ".Placement.Base.z",
+      "inject": "0.5 mm",
+      "check": "CAD-DIMENSIONS",
+      "expected_diagnosis": "coupling-pocket-axis-height-A: measured"
+    },
+    {
+      "id": "missing-load-locator",
+      "kind": "expression",
+      "object": "LoadSeat0",
+      "property": "Radius",
+      "inject": "0.001 mm",
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "load-locating-seat--32: obstructed void"
+    },
+    {
+      "id": "reduced-door-wall",
+      "kind": "expression",
+      "object": "SkinL2",
+      "property": "Width",
+      "inject": "0.5 mm",
+      "check": "CAD-DIMENSIONS",
+      "expected_diagnosis": "door-skin-thickness-at-skin-2: measured"
+    }
+  ],
+  "manufacturing_mutations": {
+    "part": "CouponBearing1"
+  },
+  "fresh_coupon_slice": {
+    "tray_path": "Manufacture/3MF/BR_SPA_R01_Coupons_Fdm_01.3mf",
+    "original_route": "exports/3mf/BR_SPA_R01_Coupons_Fdm_01.3mf",
+    "bore_clear_radius_mm": {
+      "CouponBearing0": 1.0,
+      "CouponBearing1": 1.0,
+      "CouponBearing2": 1.0
+    }
+  }
+}

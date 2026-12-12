@@ -1,0 +1,344 @@
+name: Wagon engineering regression
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Verification scope
+        required: true
+        default: affected
+        type: choice
+        options: [affected, model, component, all]
+      target:
+        description: Model or exact component revision
+        required: false
+        type: string
+      from_revision:
+        description: Full base commit SHA for affected mode (optional on feature branches)
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  selection:
+    name: Validate changes and construct matrix
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+      candidate: ${{ steps.select.outputs.candidate }}
+      policy: ${{ steps.select.outputs.policy }}
+    steps:
+      - name: Check out trusted policy
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'workflow_dispatch' && 'refs/heads/main') || github.sha }}
+          path: policy
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Resolve exact candidate and plan
+        id: select
+        working-directory: policy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SHA: ${{ github.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.event.after }}
+          SCOPE: ${{ inputs.scope }}
+          TARGET: ${{ inputs.target }}
+          FROM_REVISION: ${{ inputs.from_revision }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/plan"
+          plan="$RUNNER_TEMP/plan/selection.json"
+          fetch() {
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch --no-tags origin "$1"
+          }
+          policy=$(git rev-parse HEAD)
+          printf 'policy=%s\n' "$policy" >> "$GITHUB_OUTPUT"
+          case "$EVENT_NAME" in
+            pull_request_target)
+              [[ "$PR_NUMBER" =~ ^[0-9]+$ && "$PR_BASE" == "$policy" ]]
+              fetch "refs/pull/$PR_NUMBER/merge"
+              candidate=$(git rev-parse 'FETCH_HEAD^{commit}')
+              # Publish results only against a merge commit for this exact PR event.
+              [[ "$(git show -s --format=%P "$candidate")" == "$PR_BASE $PR_HEAD" ]]
+              args=(--event pr --base "$PR_BASE" --proposed-head "$PR_HEAD")
+              ;;
+            push)
+              [[ "$PUSH_AFTER" == "$policy" ]]
+              candidate="$PUSH_AFTER"
+              args=(--event push --base "$PUSH_BEFORE")
+              ;;
+            workflow_dispatch)
+              [[ "$EVENT_SHA" =~ ^[0-9a-f]{40}$ ]]
+              fetch "$EVENT_SHA"
+              candidate=$(git rev-parse 'FETCH_HEAD^{commit}')
+              [[ "$candidate" == "$EVENT_SHA" ]]
+              case "$SCOPE" in
+                affected)
+                  if [[ -n "$FROM_REVISION" ]]; then
+                    [[ "$FROM_REVISION" =~ ^[0-9a-f]{40}$ ]]
+                    args=(--event range --base "$FROM_REVISION")
+                  elif [[ "$candidate" != "$policy" ]]; then
+                    args=(--event range --base "$(git merge-base "$policy" "$candidate")")
+                  else
+                    args=(--event range --base "$(git rev-parse "$candidate^1")")
+                  fi
+                  ;;
+                model) args=(--event model --model "$TARGET") ;;
+                component) args=(--event component --component "$TARGET") ;;
+                all) args=(--event all) ;;
+                *) exit 1 ;;
+              esac
+              ;;
+            *) exit 1 ;;
+          esac
+          echo "candidate=$candidate" >> "$GITHUB_OUTPUT"
+          env -u GH_TOKEN python -m engineering.regression.selection "${args[@]}" --head "$candidate" --output "$plan"
+          matrix=$(env -u GH_TOKEN python -m engineering.regression.gate matrix --plan "$plan")
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+      - name: Keep scope and selection reasons
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: selection-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/plan/selection.json
+          if-no-files-found: error
+          retention-days: 30
+
+  verification:
+    name: Verify ${{ matrix.kind }} ${{ matrix.id }}
+    needs: selection
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.selection.outputs.matrix) }}
+    steps:
+      - name: Check out trusted policy
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ needs.selection.outputs.policy }}
+          path: policy
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install primary Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12.3'
+      - name: Install locked environment manager
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.12.5'
+          enable-cache: false
+      - name: Read selection plan
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: selection-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/plan
+      - name: Fetch exact candidate objects
+        working-directory: policy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE: ${{ needs.selection.outputs.candidate }}
+        run: |
+          [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch --no-tags origin "$CANDIDATE"
+          [[ "$(git rev-parse 'FETCH_HEAD^{commit}')" == "$CANDIDATE" ]]
+      - name: Materialise candidate data without checkout filters
+        working-directory: policy
+        run: |
+          mkdir -p "$RUNNER_TEMP/wagon-evidence"
+          python -m engineering.regression.gate snapshot --repo . --plan "$RUNNER_TEMP/plan/selection.json" --destination "$RUNNER_TEMP/candidate"
+      - name: Install trusted Python project
+        working-directory: policy
+        run: bash scripts/setup-env.sh
+      - name: Install exact native runtime
+        if: matrix.runtime == 'native'
+        working-directory: policy
+        env:
+          JOB_KIND: ${{ matrix.kind }}
+          JOB_ID: ${{ matrix.id }}
+        run: |
+          if [[ "$JOB_KIND" == model && ! -f "engineering/standards/models/$JOB_ID.json" ]]; then
+            echo "No trusted native policy for $JOB_ID. The worker will verify historical import integrity."
+          else
+            bash engineering/runtime/install_ci_runtime.sh 2>&1 | tee "$RUNNER_TEMP/wagon-evidence/runtime-install.log"
+            .venv/bin/python -m br_wagons doctor | tee "$RUNNER_TEMP/wagon-evidence/runtime.json"
+          fi
+      - name: Execute selected verification
+        working-directory: policy
+        env:
+          JOB_KIND: ${{ matrix.kind }}
+          JOB_ID: ${{ matrix.id }}
+          JOB_KEY: ${{ matrix.key }}
+          JOB_RUNTIME: ${{ matrix.runtime }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          exec > >(tee "$RUNNER_TEMP/wagon-evidence/verification.log") 2>&1
+          set -o pipefail
+          candidate="$RUNNER_TEMP/candidate"
+          plan="$RUNNER_TEMP/plan/selection.json"
+          report="$RUNNER_TEMP/wagon-evidence/engineering-report.json"
+          PYTHON=".venv/bin/python"
+          common=(--repo "$candidate" --policy "$PWD" --commit "$(jq -er '.head' "$plan")" --tree "$(jq -er '.tree' "$plan")")
+          case "$JOB_KIND" in
+            lightweight)
+              if [[ "$(jq -r '.infrastructure' "$plan")" == true ]]; then
+                "$PYTHON" -m ruff check .
+                "$PYTHON" -m mypy
+                "$PYTHON" -m coverage run -m pytest tests/infrastructure tests/selection
+                if [[ "$JOB_RUNTIME" == native ]]; then
+                  spa_source="$PWD/wagons/SPA/sources/R01"
+                  if [[ -d "$candidate/wagons/SPA/sources/R01" ]]; then
+                    spa_source="$candidate/wagons/SPA/sources/R01"
+                  fi
+                  if [[ -d "$spa_source" ]]; then
+                    BR_WAGONS_TEST_SPA_SOURCE="$spa_source" "$PYTHON" -m coverage run --append -m pytest tests/integration
+                  else
+                    echo "SPA source unavailable in bootstrap. Native runtime readiness verified."
+                  fi
+                fi
+                "$PYTHON" -m coverage xml -o "$RUNNER_TEMP/wagon-evidence/coverage.xml"
+              fi
+              "$PYTHON" -m engineering.regression.gate lightweight --repo "$candidate" --plan "$plan" --output "$report"
+              ;;
+            model) "$PYTHON" -m br_wagons "${common[@]}" regression --model "$JOB_ID" --report "$report" ;;
+            component) "$PYTHON" -m br_wagons "${common[@]}" component --component "$JOB_ID" --report "$report" ;;
+            *) exit 1 ;;
+          esac
+          "$PYTHON" -m engineering.regression.gate record --plan "$plan" --key "$JOB_KEY" --report "$report" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" --policy "$(git rev-parse HEAD)" --output "$RUNNER_TEMP/wagon-evidence/gate-record.json"
+      - name: Retain verification evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: wagon-${{ github.run_attempt }}-${{ matrix.key }}
+          path: ${{ runner.temp }}/wagon-evidence/
+          if-no-files-found: error
+          retention-days: 30
+
+  aggregate:
+    name: Aggregate wagon-regression evidence
+    if: always()
+    needs: [selection, verification]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out trusted gate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ needs.selection.outputs.policy || github.event.pull_request.base.sha || 'refs/heads/main' }}
+          path: policy
+          persist-credentials: false
+      - name: Collect selection plan
+        if: needs.selection.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: selection-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/plan
+      - name: Collect matrix evidence
+        if: always() && needs.selection.result == 'success'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: wagon-${{ github.run_attempt }}-*
+          path: ${{ runner.temp }}/matrix
+      - name: Require every selected job and exact-checkout report
+        if: always()
+        working-directory: policy
+        env:
+          SELECTION_RESULT: ${{ needs.selection.result }}
+          MATRIX_RESULT: ${{ needs.verification.result }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          python -m engineering.regression.gate aggregate \
+            --plan "$RUNNER_TEMP/plan/selection.json" --artifacts "$RUNNER_TEMP/matrix" \
+            --selection-result "$SELECTION_RESULT" --matrix-result "$MATRIX_RESULT" \
+            --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" --policy "$(git rev-parse HEAD)" \
+            --output "$RUNNER_TEMP/gate/gate.json"
+      - name: Retain aggregate evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: wagon-regression-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/gate/gate.json
+          if-no-files-found: error
+          retention-days: 30
+
+  publish:
+    name: Publish authoritative wagon-regression status
+    if: always() && github.event_name == 'pull_request_target'
+    needs: [selection, aggregate]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: wagon-regression-governance
+    permissions:
+      pull-requests: read
+    steps:
+      - name: Verify the candidate still matches the pull request
+        id: exact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE: ${{ needs.selection.outputs.candidate }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [[ ! "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::warning::Exact merge candidate unavailable. Required status remains unresolved."
+            exit 0
+          fi
+          [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" > "$RUNNER_TEMP/pr.json"
+          if jq -e --arg merge "$CANDIDATE" --arg base "$PR_BASE" --arg head "$PR_HEAD" \
+              '.state == "open" and .base.ref == "main" and .merge_commit_sha == $merge and .base.sha == $base and .head.sha == $head' \
+              "$RUNNER_TEMP/pr.json" >/dev/null; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Pull request moved. Required status for its current merge candidate remains unresolved."
+          fi
+      - name: Report missing independent status authority
+        if: vars.WAGON_STATUS_APP_CLIENT_ID == ''
+        run: |
+          echo "::warning::Governance BLOCKED. No owner-controlled GitHub App configured for the protected status publisher."
+          echo "Governance **BLOCKED**. Independent GitHub App configuration is unavailable." >> "$GITHUB_STEP_SUMMARY"
+      - name: Mint repository-scoped status token
+        if: steps.exact.outputs.current == 'true' && vars.WAGON_STATUS_APP_CLIENT_ID != ''
+        id: app_token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.WAGON_STATUS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.WAGON_STATUS_APP_PRIVATE_KEY }}
+          permission-statuses: write
+      - name: Publish status to the tested merge commit
+        if: steps.app_token.outputs.token != ''
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+          CANDIDATE: ${{ needs.selection.outputs.candidate }}
+          RESULT: ${{ needs.aggregate.result }}
+        run: |
+          [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
+          state=failure
+          description="Selection or required engineering evidence failed"
+          if [[ "$RESULT" == success ]]; then
+            state=success
+            description="All selected engineering evidence passed"
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$CANDIDATE" \
+            -f context=wagon-regression -f "state=$state" -f "description=$description" \
+            -f "target_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null

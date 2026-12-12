@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "br-wagons"
+version = "0.1.0"
+description = "Verification and selective regression for British Rail wagon engineering"
+requires-python = "==3.12.*"
+
+[tool.setuptools.packages.find]
+include = ["br_wagons*", "engineering*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+engineering = ["runtime/*.sh", "standards/models/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+extend-exclude = ["wagons"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["br_wagons"]
+ignore_missing_imports = true
+check_untyped_defs = true
+
+[tool.coverage.run]
+branch = true
+source = ["br_wagons", "engineering"]
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = ["if __name__ == .__main__.:"]
+
+[dependency-groups]
+dev = [
+    "coverage==7.10.7",
+    "mypy==1.18.2",
+    "pytest==8.4.2",
+    "ruff==0.13.3",
+    "setuptools==80.9.0",
+]
