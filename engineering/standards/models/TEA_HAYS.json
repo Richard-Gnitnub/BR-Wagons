@@ -1,0 +1,1497 @@
+{
+  "allow_headless_native": true,
+  "archived_slice_not_applicable": "Hays STL 85706 detail successor. Fresh slicing remains outstanding.",
+  "basis": "STL 85706 at Warrington Walton Old Junction on 25 February 1989. BR TE004A drawing datums and stated R02 engineering assumptions.",
+  "census": {
+    "path": "Verification/native_census.json",
+    "sha256": "a261260d516e58d287247a2f5b8fcc3a0f06c3d4adeccbed6d3482817c5af58d"
+  },
+  "clearances": [
+    {
+      "against": "TankShellA",
+      "id": "left-sleeve-key-fit",
+      "maximum_mm": 0.132,
+      "minimum_mm": 0.128,
+      "part": "TankJoinSleeve"
+    },
+    {
+      "against": "TankShellB",
+      "id": "right-sleeve-key-fit",
+      "maximum_mm": 0.132,
+      "minimum_mm": 0.128,
+      "part": "TankJoinSleeve"
+    },
+    {
+      "against": "TankShellA",
+      "id": "left-head-seat",
+      "maximum_mm": 0.10200000000000001,
+      "minimum_mm": 0.098,
+      "part": "DishedHeadA"
+    },
+    {
+      "against": "TankShellB",
+      "id": "right-head-seat",
+      "maximum_mm": 0.10200000000000001,
+      "minimum_mm": 0.098,
+      "part": "DishedHeadB"
+    },
+    {
+      "against": "ChassisA",
+      "id": "alignment-key-in-chassis-a",
+      "maximum_mm": 0.14200000000000002,
+      "minimum_mm": 0.138,
+      "part": "ChassisJoiner"
+    },
+    {
+      "against": "ChassisB",
+      "id": "alignment-key-in-chassis-b",
+      "maximum_mm": 0.14200000000000002,
+      "minimum_mm": 0.138,
+      "part": "ChassisJoiner"
+    },
+    {
+      "against": "BogieA",
+      "id": "bogie-a-pin-clearance",
+      "maximum_mm": 0.112,
+      "minimum_mm": 0.108,
+      "part": "PivotPinA"
+    },
+    {
+      "against": "BogieB",
+      "id": "bogie-b-pin-clearance",
+      "maximum_mm": 0.112,
+      "minimum_mm": 0.108,
+      "part": "PivotPinB"
+    },
+    {
+      "against": "ChassisA",
+      "id": "bogie-a-to-underframe",
+      "maximum_mm": 0.292,
+      "minimum_mm": 0.288,
+      "part": "BogieA"
+    },
+    {
+      "against": "ChassisB",
+      "id": "bogie-b-to-underframe",
+      "maximum_mm": 0.292,
+      "minimum_mm": 0.288,
+      "part": "BogieB"
+    }
+  ],
+  "component_count": 29,
+  "contract_revision": "R02",
+  "dimensions": [
+    {
+      "expected_mm": 195.9317585301837,
+      "id": "length-over-buffers",
+      "terms": [
+        [
+          "BufferB1",
+          "XMax"
+        ],
+        [
+          "BufferA1",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 179.65879265091863,
+      "id": "length-over-headstocks",
+      "terms": [
+        [
+          "ChassisB",
+          "XMax"
+        ],
+        [
+          "ChassisA",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 130.0,
+      "id": "bogie-centres",
+      "terms": [
+        [
+          "PivotPinB",
+          "Center.x"
+        ],
+        [
+          "PivotPinA",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 26.246719160104988,
+      "id": "bogie-a-wheelbase",
+      "terms": [
+        [
+          "WheelsetA2",
+          "Center.x"
+        ],
+        [
+          "WheelsetA1",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 26.246719160104988,
+      "id": "bogie-b-wheelbase",
+      "terms": [
+        [
+          "WheelsetB2",
+          "Center.x"
+        ],
+        [
+          "WheelsetB1",
+          "Center.x"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 164.04199475065616,
+      "id": "tank-cap-to-cap",
+      "terms": [
+        [
+          "DishedHeadB",
+          "XMax"
+        ],
+        [
+          "DishedHeadA",
+          "XMin"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 50.78740157480315,
+      "id": "height-at-walkway-rails",
+      "terms": [
+        [
+          "TopWalkway",
+          "ZMax"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 13.910761154855642,
+      "id": "buffer-centre-height",
+      "terms": [
+        [
+          "BufferA1",
+          "Center.z"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 22.95275590551181,
+      "id": "buffer-centres-across-end",
+      "terms": [
+        [
+          "BufferA2",
+          "Center.y"
+        ],
+        [
+          "BufferA1",
+          "Center.y"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 7.585301837270341,
+      "id": "buffer-head-breadth",
+      "terms": [
+        [
+          "BufferA1",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 5.2493438320209975,
+      "id": "buffer-head-height",
+      "terms": [
+        [
+          "BufferA1",
+          "ZLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    },
+    {
+      "expected_mm": 30.56372703412073,
+      "id": "model-width-over-tank-bands",
+      "terms": [
+        [
+          "TankShellA",
+          "YLength"
+        ]
+      ],
+      "tolerance_mm": 0.002
+    }
+  ],
+  "document_label": "BR_TEA_Hays_85706_R02",
+  "document_uuid": "c3198395-4829-4c40-a66e-9a4d41389706",
+  "export_paths": {
+    "Manufacture/3MF/": "Manufacture/3MF/",
+    "Manufacture/FDM/": "Manufacture/FDM/",
+    "Manufacture/Fit_Trials/": "Manufacture/Fit_Trials/",
+    "Manufacture/Resin/": "Manufacture/Resin/",
+    "Manufacture/STEP/": "Manufacture/STEP/"
+  },
+  "exports": {
+    "path": "Verification/export_manifest.json",
+    "sha256": "b7e359fcd6daff1fbc05233ccfa4f6b668b39acbb135006e0d268db2709778ef"
+  },
+  "expressions": {
+    "BarrelAInner": {
+      "Radius": "Dims.TankR - Dims.ShellWall"
+    },
+    "BogiePivotBoreA": {
+      "Radius": "Dims.PivotDia / 2 + Dims.PivotClear"
+    },
+    "CentralSleeveOuter": {
+      "Radius": "Dims.SleeveOuterR"
+    }
+  },
+  "features": [
+    {
+      "id": "barrel-a-open-with-keyway",
+      "material_points_mm": [
+        [
+          -30.0,
+          14.5,
+          30.71
+        ],
+        [
+          -3.0,
+          1.75,
+          16.55
+        ]
+      ],
+      "part": "TankShellA",
+      "void_points_mm": [
+        [
+          -30.0,
+          0.0,
+          30.71
+        ],
+        [
+          -74.7,
+          0.0,
+          30.71
+        ],
+        [
+          -3.0,
+          0.0,
+          16.55
+        ],
+        [
+          -38.0,
+          6.0,
+          30.708661417322833
+        ]
+      ]
+    },
+    {
+      "id": "barrel-b-open-with-keyway",
+      "material_points_mm": [
+        [
+          30.0,
+          14.5,
+          30.71
+        ],
+        [
+          3.0,
+          1.75,
+          16.55
+        ]
+      ],
+      "part": "TankShellB",
+      "void_points_mm": [
+        [
+          30.0,
+          0.0,
+          30.71
+        ],
+        [
+          74.7,
+          0.0,
+          30.71
+        ],
+        [
+          3.0,
+          0.0,
+          16.55
+        ]
+      ]
+    },
+    {
+      "id": "head-a-dish-and-open-spigot",
+      "material_points_mm": [
+        [
+          -81.6,
+          0.0,
+          30.71
+        ],
+        [
+          -73.0,
+          13.15,
+          30.71
+        ]
+      ],
+      "part": "DishedHeadA",
+      "void_points_mm": [
+        [
+          -77.0,
+          0.0,
+          30.71
+        ],
+        [
+          -73.0,
+          0.0,
+          30.71
+        ]
+      ]
+    },
+    {
+      "id": "head-b-dish-and-open-spigot",
+      "material_points_mm": [
+        [
+          81.6,
+          0.0,
+          30.71
+        ],
+        [
+          73.0,
+          13.15,
+          30.71
+        ]
+      ],
+      "part": "DishedHeadB",
+      "void_points_mm": [
+        [
+          77.0,
+          0.0,
+          30.71
+        ],
+        [
+          73.0,
+          0.0,
+          30.71
+        ]
+      ]
+    },
+    {
+      "id": "sleeve-through-bore-and-key",
+      "material_points_mm": [
+        [
+          0.0,
+          13.2,
+          30.71
+        ],
+        [
+          0.0,
+          0.0,
+          16.68
+        ]
+      ],
+      "part": "TankJoinSleeve",
+      "void_points_mm": [
+        [
+          0.0,
+          0.0,
+          30.71
+        ],
+        [
+          0.0,
+          1.4,
+          16.7
+        ]
+      ]
+    },
+    {
+      "id": "frame-a-joiner-and-pivot-seats",
+      "material_points_mm": [
+        [
+          -5.0,
+          3.2,
+          13.0
+        ],
+        [
+          -65.0,
+          2.1,
+          13.0
+        ]
+      ],
+      "part": "ChassisA",
+      "void_points_mm": [
+        [
+          -5.0,
+          0.0,
+          13.0
+        ],
+        [
+          -65.0,
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    {
+      "id": "frame-b-joiner-and-pivot-seats",
+      "material_points_mm": [
+        [
+          5.0,
+          3.2,
+          13.0
+        ],
+        [
+          65.0,
+          2.1,
+          13.0
+        ]
+      ],
+      "part": "ChassisB",
+      "void_points_mm": [
+        [
+          5.0,
+          0.0,
+          13.0
+        ],
+        [
+          65.0,
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    {
+      "id": "bogie-a-pivot-and-blind-axle-seats",
+      "material_points_mm": [
+        [
+          -65.0,
+          2.2,
+          10.8
+        ],
+        [
+          -78.12336,
+          -13.57,
+          6.0
+        ]
+      ],
+      "part": "BogieA",
+      "void_points_mm": [
+        [
+          -65.0,
+          0.0,
+          10.8
+        ],
+        [
+          -78.12336,
+          -12.2,
+          6.0
+        ]
+      ]
+    },
+    {
+      "id": "bogie-b-pivot-and-blind-axle-seats",
+      "material_points_mm": [
+        [
+          65.0,
+          2.2,
+          10.8
+        ],
+        [
+          78.12336,
+          -13.57,
+          6.0
+        ]
+      ],
+      "part": "BogieB",
+      "void_points_mm": [
+        [
+          65.0,
+          0.0,
+          10.8
+        ],
+        [
+          78.12336,
+          -12.2,
+          6.0
+        ]
+      ]
+    },
+    {
+      "id": "tank-fit-coupon-open-ring",
+      "material_points_mm": [
+        [
+          0.0,
+          14.55,
+          30.71
+        ]
+      ],
+      "part": "TankFitCoupon",
+      "void_points_mm": [
+        [
+          0.0,
+          0.0,
+          30.71
+        ],
+        [
+          0.0,
+          13.5,
+          30.71
+        ]
+      ]
+    },
+    {
+      "id": "pivot-fit-coupon-distinct-clearances",
+      "material_points_mm": [
+        [
+          -3.7,
+          1.54,
+          -32.7
+        ]
+      ],
+      "part": "PivotFitCoupon",
+      "void_points_mm": [
+        [
+          -3.7,
+          0.0,
+          -32.7
+        ],
+        [
+          3.7,
+          1.54,
+          -32.7
+        ]
+      ]
+    },
+    {
+      "id": "chassisa-channel-solebar",
+      "material_points_mm": [
+        [
+          -14,
+          -6.94,
+          12.90076115
+        ],
+        [
+          -14,
+          -6.55,
+          13.55076115
+        ]
+      ],
+      "part": "ChassisA",
+      "void_points_mm": [
+        [
+          -14,
+          -6.94,
+          13.55076115
+        ]
+      ]
+    },
+    {
+      "id": "bogiea-pierced-frame-and-spring",
+      "material_points_mm": [
+        [
+          -65.0,
+          -12.7,
+          7.72
+        ],
+        [
+          -60.18,
+          -13.62,
+          6.52
+        ]
+      ],
+      "part": "BogieA",
+      "void_points_mm": [
+        [
+          -65.0,
+          -12.7,
+          8.85
+        ],
+        [
+          -65.0,
+          -12.7,
+          6.16
+        ],
+        [
+          -60.18,
+          -13.62,
+          6.83
+        ]
+      ]
+    },
+    {
+      "id": "buffera1-rounded-head",
+      "material_points_mm": [
+        [
+          -97.65587927,
+          -15.11902887,
+          13.91076115
+        ]
+      ],
+      "part": "BufferA1",
+      "void_points_mm": [
+        [
+          -97.65587927,
+          -15.11902887,
+          16.37543307
+        ]
+      ]
+    },
+    {
+      "id": "chassisb-channel-solebar",
+      "material_points_mm": [
+        [
+          14,
+          -6.94,
+          12.90076115
+        ],
+        [
+          14,
+          -6.55,
+          13.55076115
+        ]
+      ],
+      "part": "ChassisB",
+      "void_points_mm": [
+        [
+          14,
+          -6.94,
+          13.55076115
+        ]
+      ]
+    },
+    {
+      "id": "bogieb-pierced-frame-and-spring",
+      "material_points_mm": [
+        [
+          65.0,
+          -12.7,
+          7.72
+        ],
+        [
+          69.82,
+          -13.62,
+          6.52
+        ]
+      ],
+      "part": "BogieB",
+      "void_points_mm": [
+        [
+          65.0,
+          -12.7,
+          8.85
+        ],
+        [
+          65.0,
+          -12.7,
+          6.16
+        ],
+        [
+          69.82,
+          -13.62,
+          6.83
+        ]
+      ]
+    },
+    {
+      "id": "bufferb1-rounded-head",
+      "material_points_mm": [
+        [
+          97.65587927,
+          -15.11902887,
+          13.91076115
+        ]
+      ],
+      "part": "BufferB1",
+      "void_points_mm": [
+        [
+          97.65587927,
+          -15.11902887,
+          16.37543307
+        ]
+      ]
+    },
+    {
+      "id": "roof-treadway-grating-and-open-slot",
+      "material_points_mm": [
+        [
+          -45.31,
+          0.0,
+          46.76
+        ],
+        [
+          -44.12,
+          2.06,
+          46.76
+        ]
+      ],
+      "part": "TopWalkway",
+      "void_points_mm": [
+        [
+          -44.12,
+          0.0,
+          46.76
+        ]
+      ]
+    },
+    {
+      "id": "raked-ladder-rung-and-end-platform-grating",
+      "material_points_mm": [
+        [
+          -84.21,
+          0.0,
+          33.03
+        ],
+        [
+          -87.3,
+          8.2,
+          18.92
+        ],
+        [
+          -93.93,
+          0.0,
+          26.85
+        ]
+      ],
+      "part": "EndAccess",
+      "void_points_mm": [
+        [
+          -84.03,
+          0.0,
+          34.02
+        ],
+        [
+          -88.13,
+          8.2,
+          18.92
+        ]
+      ]
+    },
+    {
+      "id": "sidepipe-separate-valve-bonnets",
+      "material_points_mm": [
+        [
+          6.2,
+          10.35,
+          12.78
+        ],
+        [
+          9.35,
+          10.35,
+          12.78
+        ]
+      ],
+      "part": "SidePipe",
+      "void_points_mm": [
+        [
+          7.75,
+          10.35,
+          12.65
+        ]
+      ]
+    },
+    {
+      "id": "dished-head-a-tangent-shoulder",
+      "material_points_mm": [
+        [
+          -76.59,
+          14.7,
+          30.70866
+        ]
+      ],
+      "part": "DishedHeadA",
+      "void_points_mm": [
+        [
+          -76.59,
+          15.04,
+          30.70866
+        ]
+      ]
+    },
+    {
+      "id": "dished-head-b-tangent-shoulder",
+      "material_points_mm": [
+        [
+          76.59,
+          14.7,
+          30.70866
+        ]
+      ],
+      "part": "DishedHeadB",
+      "void_points_mm": [
+        [
+          76.59,
+          15.04,
+          30.70866
+        ]
+      ]
+    }
+  ],
+  "link_configurations": {
+    "Exploded": {
+      "Exploded_AxleboxAccentsA": {
+        "link_transform": true,
+        "part": "AxleboxAccentsA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_AxleboxAccentsB": {
+        "link_transform": true,
+        "part": "AxleboxAccentsB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_BogieA": {
+        "link_transform": true,
+        "part": "BogieA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_BogieB": {
+        "link_transform": true,
+        "part": "BogieB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -19.0
+        ]
+      },
+      "Exploded_BufferA1": {
+        "link_transform": true,
+        "part": "BufferA1",
+        "translate_mm": [
+          -32.0,
+          0.0,
+          3.0
+        ]
+      },
+      "Exploded_BufferA2": {
+        "link_transform": true,
+        "part": "BufferA2",
+        "translate_mm": [
+          -32.0,
+          0.0,
+          3.0
+        ]
+      },
+      "Exploded_BufferB1": {
+        "link_transform": true,
+        "part": "BufferB1",
+        "translate_mm": [
+          32.0,
+          0.0,
+          3.0
+        ]
+      },
+      "Exploded_BufferB2": {
+        "link_transform": true,
+        "part": "BufferB2",
+        "translate_mm": [
+          32.0,
+          0.0,
+          3.0
+        ]
+      },
+      "Exploded_ChassisA": {
+        "link_transform": true,
+        "part": "ChassisA",
+        "translate_mm": [
+          -11.0,
+          0.0,
+          12.0
+        ]
+      },
+      "Exploded_ChassisB": {
+        "link_transform": true,
+        "part": "ChassisB",
+        "translate_mm": [
+          11.0,
+          0.0,
+          12.0
+        ]
+      },
+      "Exploded_ChassisJoiner": {
+        "link_transform": true,
+        "part": "ChassisJoiner",
+        "translate_mm": [
+          0.0,
+          -20.0,
+          3.0
+        ]
+      },
+      "Exploded_DishedHeadA": {
+        "link_transform": true,
+        "part": "DishedHeadA",
+        "translate_mm": [
+          -32.0,
+          0.0,
+          27.0
+        ]
+      },
+      "Exploded_DishedHeadB": {
+        "link_transform": true,
+        "part": "DishedHeadB",
+        "translate_mm": [
+          32.0,
+          0.0,
+          27.0
+        ]
+      },
+      "Exploded_EndAccess": {
+        "link_transform": true,
+        "part": "EndAccess",
+        "translate_mm": [
+          -31.0,
+          0.0,
+          38.0
+        ]
+      },
+      "Exploded_Handwheel": {
+        "link_transform": true,
+        "part": "Handwheel",
+        "translate_mm": [
+          0.0,
+          18.0,
+          3.0
+        ]
+      },
+      "Exploded_PivotPinA": {
+        "link_transform": true,
+        "part": "PivotPinA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -8.0
+        ]
+      },
+      "Exploded_PivotPinB": {
+        "link_transform": true,
+        "part": "PivotPinB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -8.0
+        ]
+      },
+      "Exploded_RoofGear": {
+        "link_transform": true,
+        "part": "RoofGear",
+        "translate_mm": [
+          5.0,
+          0.0,
+          48.0
+        ]
+      },
+      "Exploded_SidePipe": {
+        "link_transform": true,
+        "part": "SidePipe",
+        "translate_mm": [
+          9.0,
+          26.0,
+          13.0
+        ]
+      },
+      "Exploded_TankJoinSleeve": {
+        "link_transform": true,
+        "part": "TankJoinSleeve",
+        "translate_mm": [
+          0.0,
+          -28.0,
+          31.0
+        ]
+      },
+      "Exploded_TankShellA": {
+        "link_transform": true,
+        "part": "TankShellA",
+        "translate_mm": [
+          -12.0,
+          0.0,
+          27.0
+        ]
+      },
+      "Exploded_TankShellB": {
+        "link_transform": true,
+        "part": "TankShellB",
+        "translate_mm": [
+          12.0,
+          0.0,
+          27.0
+        ]
+      },
+      "Exploded_TopWalkway": {
+        "link_transform": true,
+        "part": "TopWalkway",
+        "translate_mm": [
+          -5.0,
+          0.0,
+          44.0
+        ]
+      },
+      "Exploded_WheelsetA1": {
+        "link_transform": true,
+        "part": "WheelsetA1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -21.0
+        ]
+      },
+      "Exploded_WheelsetA2": {
+        "link_transform": true,
+        "part": "WheelsetA2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -21.0
+        ]
+      },
+      "Exploded_WheelsetB1": {
+        "link_transform": true,
+        "part": "WheelsetB1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -21.0
+        ]
+      },
+      "Exploded_WheelsetB2": {
+        "link_transform": true,
+        "part": "WheelsetB2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          -21.0
+        ]
+      }
+    },
+    "Fit_Coupons": {
+      "Fit_Coupons_PivotFitCoupon": {
+        "link_transform": true,
+        "part": "PivotFitCoupon",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fit_Coupons_TankFitCoupon": {
+        "link_transform": true,
+        "part": "TankFitCoupon",
+        "translate_mm": [
+          0.0,
+          30.0,
+          -30.0
+        ]
+      }
+    },
+    "Fitted": {
+      "Fitted_AxleboxAccentsA": {
+        "link_transform": true,
+        "part": "AxleboxAccentsA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_AxleboxAccentsB": {
+        "link_transform": true,
+        "part": "AxleboxAccentsB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BogieA": {
+        "link_transform": true,
+        "part": "BogieA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BogieB": {
+        "link_transform": true,
+        "part": "BogieB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferA1": {
+        "link_transform": true,
+        "part": "BufferA1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferA2": {
+        "link_transform": true,
+        "part": "BufferA2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferB1": {
+        "link_transform": true,
+        "part": "BufferB1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_BufferB2": {
+        "link_transform": true,
+        "part": "BufferB2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_ChassisA": {
+        "link_transform": true,
+        "part": "ChassisA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_ChassisB": {
+        "link_transform": true,
+        "part": "ChassisB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_ChassisJoiner": {
+        "link_transform": true,
+        "part": "ChassisJoiner",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DishedHeadA": {
+        "link_transform": true,
+        "part": "DishedHeadA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_DishedHeadB": {
+        "link_transform": true,
+        "part": "DishedHeadB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_EndAccess": {
+        "link_transform": true,
+        "part": "EndAccess",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_Handwheel": {
+        "link_transform": true,
+        "part": "Handwheel",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PivotPinA": {
+        "link_transform": true,
+        "part": "PivotPinA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_PivotPinB": {
+        "link_transform": true,
+        "part": "PivotPinB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_RoofGear": {
+        "link_transform": true,
+        "part": "RoofGear",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_SidePipe": {
+        "link_transform": true,
+        "part": "SidePipe",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_TankJoinSleeve": {
+        "link_transform": true,
+        "part": "TankJoinSleeve",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_TankShellA": {
+        "link_transform": true,
+        "part": "TankShellA",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_TankShellB": {
+        "link_transform": true,
+        "part": "TankShellB",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_TopWalkway": {
+        "link_transform": true,
+        "part": "TopWalkway",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetA1": {
+        "link_transform": true,
+        "part": "WheelsetA1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetA2": {
+        "link_transform": true,
+        "part": "WheelsetA2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetB1": {
+        "link_transform": true,
+        "part": "WheelsetB1",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fitted_WheelsetB2": {
+        "link_transform": true,
+        "part": "WheelsetB2",
+        "translate_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "master": "Native/BR_TEA_Hays_85706_R02.FCStd",
+  "mesh_bounds_tolerance_mm": 0.025,
+  "mesh_relative_volume_tolerance": 0.01,
+  "mesh_vertex_tolerance_mm": 3e-05,
+  "native_mutations": [
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "barrel-a-open-with-keyway: obstructed void",
+      "id": "obstructed-tank-shell",
+      "inject": "2.0 mm",
+      "kind": "expression",
+      "object": "BarrelAInner",
+      "property": "Radius"
+    },
+    {
+      "check": "CAD-INTERFACES",
+      "expected_diagnosis": "alignment-key-in-chassis-a: clearance",
+      "id": "undersized-chassis-joiner-pocket",
+      "inject": "4.25 mm",
+      "kind": "expression",
+      "object": "ChassisJoinSlotA",
+      "property": "Width"
+    },
+    {
+      "check": "CAD-FEATURES",
+      "expected_diagnosis": "roof-treadway-grating-and-open-slot: obstructed void",
+      "id": "blocked-high-walkway-grating",
+      "inject": "1.90 mm",
+      "kind": "expression",
+      "object": "WalkwayDeckTread16",
+      "property": "Length"
+    },
+    {
+      "check": "CAD-VIEWS",
+      "expected_diagnosis": "Fitted: native configuration membership differs",
+      "id": "missing-fitted-tank-sleeve",
+      "inject": "Fitted_TankJoinSleeve",
+      "kind": "remove-instance",
+      "object": "Fitted"
+    }
+  ],
+  "native_property_types": [
+    "App::PropertyAngle",
+    "App::PropertyBool",
+    "App::PropertyBoolList",
+    "App::PropertyColor",
+    "App::PropertyDistance",
+    "App::PropertyEnumeration",
+    "App::PropertyExpressionEngine",
+    "App::PropertyFloat",
+    "App::PropertyFloatConstraint",
+    "App::PropertyInteger",
+    "App::PropertyIntegerConstraint",
+    "App::PropertyIntegerList",
+    "App::PropertyLength",
+    "App::PropertyLink",
+    "App::PropertyLinkList",
+    "App::PropertyLinkListHidden",
+    "App::PropertyLinkSub",
+    "App::PropertyLinkSubHidden",
+    "App::PropertyLinkSubList",
+    "App::PropertyMap",
+    "App::PropertyPlacement",
+    "App::PropertyPlacementList",
+    "App::PropertyPrecision",
+    "App::PropertyString",
+    "App::PropertyUUID",
+    "App::PropertyVector",
+    "App::PropertyVectorList",
+    "App::PropertyXLink",
+    "Materials::PropertyMaterial",
+    "Part::PropertyGeometryList",
+    "Part::PropertyPartShape",
+    "Sketcher::PropertyConstraintList",
+    "Spreadsheet::PropertyColumnWidths",
+    "Spreadsheet::PropertyRowHeights",
+    "Spreadsheet::PropertySheet"
+  ],
+  "object_count": 605,
+  "object_inventory_sha256": "a4ed00eb607c340c8f0b41d34a149a2aac2b26dafe678f92f39a1b86e1a700f0",
+  "overlap_mm3": 1e-05,
+  "parameter_edits": [
+    {
+      "alias": "ShellWall",
+      "change_volume": true,
+      "component": "TankShellA",
+      "edited": "1.28",
+      "expected_delta": -0.2,
+      "measure": [
+        "BarrelAInner",
+        "YLength"
+      ],
+      "original": "1.18"
+    },
+    {
+      "alias": "SlipClear",
+      "change_volume": true,
+      "component": "TankJoinSleeve",
+      "edited": "0.26",
+      "expected_delta": -0.2,
+      "measure": [
+        "CentralSleeveOuter",
+        "YLength"
+      ],
+      "original": "0.16"
+    },
+    {
+      "alias": "PivotClear",
+      "change_volume": true,
+      "component": "BogieA",
+      "edited": "0.28",
+      "expected_delta": 0.16,
+      "measure": [
+        "BogiePivotBoreA",
+        "XLength"
+      ],
+      "original": "0.2"
+    }
+  ],
+  "print_envelope_mm": [
+    165,
+    105,
+    100
+  ],
+  "spreadsheet": "Dims",
+  "step_bounds_tolerance_mm": 0.01,
+  "step_configurations": [
+    {
+      "exclude_groups": [
+        "coupon",
+        "display-only"
+      ],
+      "file": "Manufacture/STEP/BR_TEA_Hays_85706_R02_Fitted.step"
+    }
+  ],
+  "step_relative_volume_tolerance": 0.001,
+  "sweeps": [],
+  "sweeps_not_applicable": "The retained Fitted view fixes the nominal pose. A separate bogie sweep checks physical-model geometry around each centre."
+}

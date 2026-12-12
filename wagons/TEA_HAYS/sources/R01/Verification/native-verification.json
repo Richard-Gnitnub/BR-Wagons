@@ -1,0 +1,201 @@
+{
+  "checks": {
+    "CAD-DEFECTS": {
+      "detections": {
+        "missing-fitted-tank-sleeve": {
+          "check": "CAD-VIEWS",
+          "diagnosis": "Fitted: native configuration membership differs",
+          "observed_check_status": "FAIL"
+        },
+        "obstructed-tank-shell": {
+          "check": "CAD-FEATURES",
+          "diagnosis": "barrel-a-open-with-keyway: obstructed void samples [[-38.0, 6.0, 30.708661417322833]], missing walls []",
+          "observed_check_status": "FAIL"
+        },
+        "undersized-chassis-joiner-pocket": {
+          "check": "CAD-INTERFACES",
+          "diagnosis": "alignment-key-in-chassis-a: clearance 0 mm, overlap 6.147072 mm\u00b3",
+          "observed_check_status": "FAIL"
+        }
+      },
+      "source_bytes_mutated": false,
+      "status": "PASS"
+    },
+    "CAD-DIMENSIONS": {
+      "measured_mm": {
+        "bogie-a-wheelbase": 26.246719160104988,
+        "bogie-b-wheelbase": 26.246719160104988,
+        "bogie-centres": 130.0,
+        "buffer-centre-height": 13.910761154855642,
+        "buffer-centres-across-end": 22.952755905511808,
+        "buffer-head-breadth": 7.585301837270341,
+        "buffer-head-height": 5.2493438320209975,
+        "height-at-walkway-rails": 50.78740157480315,
+        "length-over-buffers": 195.9317585301837,
+        "length-over-headstocks": 179.65879265091863,
+        "model-width-over-tank-bands": 30.56372703412073,
+        "tank-cap-to-cap": 164.04199475065616
+      },
+      "status": "PASS"
+    },
+    "CAD-FEATURES": {
+      "features": {
+        "barrel-a-open-with-keyway": {
+          "material_samples": 2,
+          "native_object": "TankShellA",
+          "void_samples": 4
+        },
+        "barrel-b-open-with-keyway": {
+          "material_samples": 2,
+          "native_object": "TankShellB",
+          "void_samples": 3
+        },
+        "bogie-a-pivot-and-blind-axle-seats": {
+          "material_samples": 2,
+          "native_object": "BogieA",
+          "void_samples": 2
+        },
+        "bogie-b-pivot-and-blind-axle-seats": {
+          "material_samples": 2,
+          "native_object": "BogieB",
+          "void_samples": 2
+        },
+        "frame-a-joiner-and-pivot-seats": {
+          "material_samples": 2,
+          "native_object": "ChassisA",
+          "void_samples": 2
+        },
+        "frame-b-joiner-and-pivot-seats": {
+          "material_samples": 2,
+          "native_object": "ChassisB",
+          "void_samples": 2
+        },
+        "head-a-dish-and-open-spigot": {
+          "material_samples": 2,
+          "native_object": "DishedHeadA",
+          "void_samples": 2
+        },
+        "head-b-dish-and-open-spigot": {
+          "material_samples": 2,
+          "native_object": "DishedHeadB",
+          "void_samples": 2
+        },
+        "pivot-fit-coupon-distinct-clearances": {
+          "material_samples": 1,
+          "native_object": "PivotFitCoupon",
+          "void_samples": 2
+        },
+        "sleeve-through-bore-and-key": {
+          "material_samples": 2,
+          "native_object": "TankJoinSleeve",
+          "void_samples": 2
+        },
+        "tank-fit-coupon-open-ring": {
+          "material_samples": 1,
+          "native_object": "TankFitCoupon",
+          "void_samples": 2
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INTERFACES": {
+      "interfaces": {
+        "alignment-key-in-chassis-a": {
+          "clearance_mm": 0.14000000000000012,
+          "overlap_mm3": 0.0
+        },
+        "alignment-key-in-chassis-b": {
+          "clearance_mm": 0.14000000000000012,
+          "overlap_mm3": 0.0
+        },
+        "bogie-a-pin-clearance": {
+          "clearance_mm": 0.11000000000000121,
+          "overlap_mm3": 0.0
+        },
+        "bogie-a-to-underframe": {
+          "clearance_mm": 0.28999999999999915,
+          "overlap_mm3": 0.0
+        },
+        "bogie-b-pin-clearance": {
+          "clearance_mm": 0.11000000000000121,
+          "overlap_mm3": 0.0
+        },
+        "bogie-b-to-underframe": {
+          "clearance_mm": 0.28999999999999915,
+          "overlap_mm3": 0.0
+        },
+        "left-head-seat": {
+          "clearance_mm": 0.09999999999999432,
+          "overlap_mm3": 0.0
+        },
+        "left-sleeve-key-fit": {
+          "clearance_mm": 0.129999999999999,
+          "overlap_mm3": 0.0
+        },
+        "right-head-seat": {
+          "clearance_mm": 0.09999999999999432,
+          "overlap_mm3": 0.0
+        },
+        "right-sleeve-key-fit": {
+          "clearance_mm": 0.129999999999999,
+          "overlap_mm3": 0.0
+        }
+      },
+      "status": "PASS"
+    },
+    "CAD-INVENTORY": {
+      "components": 28,
+      "objects": 310,
+      "reference": "digest-locked historical census",
+      "status": "PASS"
+    },
+    "CAD-PARAMETERS": {
+      "edits": {
+        "PivotClear": {
+          "measured_delta_mm": 0.1599999999999966,
+          "native_volume_delta_mm3": -1.6937456968857987
+        },
+        "ShellWall": {
+          "measured_delta_mm": -0.1999999999999993,
+          "native_volume_delta_mm3": 656.7119571862077
+        },
+        "SlipClear": {
+          "measured_delta_mm": -0.1999999999999993,
+          "native_volume_delta_mm3": -7.3264981264815106
+        }
+      },
+      "restored_copy_reopened": true,
+      "status": "PASS"
+    },
+    "CAD-PREFLIGHT": {
+      "status": "PASS"
+    },
+    "CAD-RECOMPUTE": {
+      "status": "PASS"
+    },
+    "CAD-SWEEP": {
+      "reason": "The retained Fitted view fixes the nominal pose. A separate bogie sweep checks physical-model geometry around each centre.",
+      "status": "NOT APPLICABLE"
+    },
+    "CAD-VIEWS": {
+      "configurations": {
+        "Exploded": 26,
+        "Fit_Coupons": 2,
+        "Fitted": 26
+      },
+      "linked_instances": 54,
+      "saved_gui_detail": "Configuration membership and geometry checked independently of GUI state",
+      "saved_gui_presentation": "NOT RUN",
+      "status": "PASS"
+    }
+  },
+  "master_sha256": "1518a8e33f69509fb829b2b53d84adf0a785078e110be148222ffcb0d7a6bd77",
+  "source_unchanged": true,
+  "status": "PASS",
+  "toolchain": {
+    "freecad": "1.1.4",
+    "freecad_commit": "4fd3bf320d9566a27e60069fc8387448aaa3a094",
+    "occt": "7.8.1",
+    "python": "3.13.16"
+  }
+}
