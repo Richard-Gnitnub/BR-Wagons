@@ -37,6 +37,9 @@ See the [one-off native readback](../integration/evidence/r01-native-smoke/), wh
 - **SHA R01.** Original candidate ZIP and sidecar preserved. The delivery contains the SPA donor and reproducible construction sources; a wagon-native master was not delivered. CAD regression is BLOCKED. Original SHA-256 `f8aa958f045a06d51da629b89a584beabbcc21ae054e627588f9d31c8ef37477`. [Provenance](../integration/historical-candidates/SHA/R01/provenance.json).
 - **ZAA Pike R01.** Original candidate ZIP and sidecar preserved. The delivery contains the SPA donor and reproducible construction sources; a wagon-native master was not delivered. CAD regression is BLOCKED. Original SHA-256 `421c14727b99f55cf3150e77e9d66e605572c6c5b00cc6ac7b0fb976c20dd35d`. [Provenance](../integration/historical-candidates/ZAA_PIKE/R01/provenance.json).
 
+- **FPA R01.** Original candidate and checksum preserved. The archive contains exchange geometry and an unexecuted FreeCAD macro. The wagon-native master is outstanding. [Provenance](../integration/historical-candidates/FPA/R01/provenance.json).
+- **SEA R01.** Original checksum preserved. The project ZIP link yielded no local archive. The delivery identifies its wagon-native master as unbuilt. [Provenance](../integration/historical-candidates/SEA/R01/provenance.json).
+
 VGA R03 includes an older R02 snapshot. 602 of 1,227 R02 inventory entries are retained in the R03 ZIP. The complete R02 archive was not recovered.
 
 Other HAA and TTA derivatives require their own delivered source and dated configuration. No additional finished model was established from this catalogue.

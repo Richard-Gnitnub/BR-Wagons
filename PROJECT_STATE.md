@@ -2,7 +2,8 @@
 
 All 25 model records in the live Wagon Family Reference v14 catalogue have an original delivery in this checkout.
 The [migration register](docs/migration-register.md) links each model to its source identity and outstanding scope.
-SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
+FPA, SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
+SEA has a retained checksum and an outstanding archive download.
 
 | Area | State | Evidence |
 | --- | --- | --- |
