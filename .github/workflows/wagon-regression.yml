@@ -134,8 +134,12 @@ jobs:
         with:
           ref: ${{ needs.selection.outputs.policy }}
           path: policy
-          fetch-depth: 0
           persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/wagons/*/sources/
+            !/shared/*/*/*/sources/
       - name: Install primary Python
         uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
@@ -150,20 +154,60 @@ jobs:
         with:
           name: selection-${{ github.run_attempt }}
           path: ${{ runner.temp }}/plan
-      - name: Fetch exact candidate objects
+      - name: Fetch only the exact candidate objects this worker needs
         working-directory: policy
         env:
           GH_TOKEN: ${{ github.token }}
           CANDIDATE: ${{ needs.selection.outputs.candidate }}
+          JOB_KEY: ${{ matrix.key }}
+          EVENT_NAME: ${{ github.event_name }}
+          GIT_TERMINAL_PROMPT: '0'
         run: |
           [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
-          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch --no-tags origin "$CANDIDATE"
-          [[ "$(git rev-parse 'FETCH_HEAD^{commit}')" == "$CANDIDATE" ]]
-      - name: Materialise candidate data without checkout filters
+          store="$RUNNER_TEMP/candidate-objects"
+          plan="$RUNNER_TEMP/plan/selection.json"
+          wants="$RUNNER_TEMP/candidate-wants"
+          git init -q "$store"
+          git -C "$store" remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          fetch() {
+            git -C "$store" -c protocol.version=2 -c credential.helper= \
+              -c 'credential.helper=!gh auth git-credential' fetch "$@"
+          }
+          mode=scoped
+          if [[ "$EVENT_NAME" == workflow_dispatch ]] &&
+              ! env -u GH_TOKEN python -m engineering.regression.gate objects --help >/dev/null 2>&1; then
+            echo "Trusted main uses full snapshots until the scoped policy passes owner review."
+            mode=legacy
+            fetch --no-tags --depth=1 origin "$CANDIDATE"
+          else
+            fetch --no-tags --depth=1 --filter=blob:none origin "$CANDIDATE"
+          fi
+          [[ "$(git -C "$store" rev-parse 'FETCH_HEAD^{commit}')" == "$CANDIDATE" ]]
+          if [[ "$mode" == scoped ]]; then
+            env -u GH_TOKEN python -m engineering.regression.gate objects --repo "$store" --plan "$plan" --key "$JOB_KEY" > "$wants"
+            if [[ -s "$wants" ]]; then
+              git -C "$store" -c fetch.negotiationAlgorithm=noop -c credential.helper= \
+                -c 'credential.helper=!gh auth git-credential' fetch --no-tags --no-write-fetch-head \
+                --recurse-submodules=no --filter=blob:none origin --stdin < "$wants"
+            fi
+          fi
+          git -C "$store" remote remove origin
+          printf '%s\n' "$mode" > "$RUNNER_TEMP/candidate-mode"
+      - name: Materialise scoped candidate data offline
         working-directory: policy
+        env:
+          JOB_KEY: ${{ matrix.key }}
+          GIT_NO_LAZY_FETCH: '1'
         run: |
           mkdir -p "$RUNNER_TEMP/wagon-evidence"
-          python -m engineering.regression.gate snapshot --repo . --plan "$RUNNER_TEMP/plan/selection.json" --destination "$RUNNER_TEMP/candidate"
+          arguments=(--repo "$RUNNER_TEMP/candidate-objects" --plan "$RUNNER_TEMP/plan/selection.json"
+            --destination "$RUNNER_TEMP/candidate")
+          case "$(< "$RUNNER_TEMP/candidate-mode")" in
+            scoped) arguments+=(--key "$JOB_KEY" --manifest "$RUNNER_TEMP/wagon-evidence/candidate-inventory.json") ;;
+            legacy) ;;
+            *) exit 1 ;;
+          esac
+          python -m engineering.regression.gate snapshot "${arguments[@]}"
       - name: Install trusted Python project
         working-directory: policy
         run: bash scripts/setup-env.sh
@@ -204,10 +248,7 @@ jobs:
                 "$PYTHON" -m mypy
                 "$PYTHON" -m coverage run -m pytest tests/infrastructure tests/selection
                 if [[ "$JOB_RUNTIME" == native ]]; then
-                  spa_source="$PWD/wagons/SPA/sources/R01"
-                  if [[ -d "$candidate/wagons/SPA/sources/R01" ]]; then
-                    spa_source="$candidate/wagons/SPA/sources/R01"
-                  fi
+                  spa_source="$candidate/wagons/SPA/sources/R01"
                   if [[ -d "$spa_source" ]]; then
                     BR_WAGONS_TEST_SPA_SOURCE="$spa_source" "$PYTHON" -m coverage run --append -m pytest tests/integration
                   else
