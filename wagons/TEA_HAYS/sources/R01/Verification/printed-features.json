@@ -1,0 +1,167 @@
+{
+  "defect_fixtures": {
+    "missing_printable_instance": {
+      "check": "MFG-3MF",
+      "diagnosis": "missing-build-item.3mf: printable build items differ, missing ['TankShellA'], unexpected []",
+      "fixture_kept_mesh_resource": true,
+      "observed_check_status": "FAIL"
+    },
+    "obstructed_tank_cavity": {
+      "added_volume_mm3": 23.114319677718413,
+      "check": "MFG-FEATURES",
+      "diagnosis": "barrel-a-open-with-keyway: STL obstructed void samples [[-30.0, 0.0, 30.71]], missing material []",
+      "observed_check_status": "FAIL",
+      "same_outer_bounds": true
+    }
+  },
+  "export_manifest_sha256": "60b1d21159b855f1d6f1406c960b2616e7cedd6ac4e27acce8e6ec3a2a01f8d5",
+  "fitted_step_samples": {
+    "material_points_mm": [
+      [
+        -30.0,
+        14.5,
+        30.71
+      ],
+      [
+        30.0,
+        14.5,
+        30.71
+      ],
+      [
+        0.0,
+        13.2,
+        30.71
+      ],
+      [
+        0.0,
+        0.0,
+        12.95
+      ]
+    ],
+    "void_points_mm": [
+      [
+        -77.0,
+        0.0,
+        30.71
+      ],
+      [
+        -30.0,
+        0.0,
+        30.71
+      ],
+      [
+        0.0,
+        0.0,
+        30.71
+      ],
+      [
+        30.0,
+        0.0,
+        30.71
+      ],
+      [
+        77.0,
+        0.0,
+        30.71
+      ]
+    ]
+  },
+  "native_sha256": "1518a8e33f69509fb829b2b53d84adf0a785078e110be148222ffcb0d7a6bd77",
+  "physical_trials": "NOT RUN",
+  "plate_instances": 22,
+  "positive": {
+    "3mf_basis": "Verify actual printable 3MF item facets match inspected STL",
+    "features": {
+      "barrel-a-open-with-keyway": {
+        "material_samples": 2,
+        "native": "TankShellA",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/TankShellA.stl",
+        "stl_sha256": "d7a7b6591b714424428ea05a99b5a54eeceb7dbbb2f93cb0c90491ddbe120b58",
+        "void_samples": 3
+      },
+      "barrel-b-open-with-keyway": {
+        "material_samples": 2,
+        "native": "TankShellB",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/TankShellB.stl",
+        "stl_sha256": "1cf3b8a22f04a6cb8102011637c21b5937569267778a32b322c227c285612df0",
+        "void_samples": 3
+      },
+      "bogie-a-pivot-and-blind-axle-seats": {
+        "material_samples": 2,
+        "native": "BogieA",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_02_geometry_only.3mf",
+        "stl": "Manufacture/Resin/BogieA.stl",
+        "stl_sha256": "f6d9a4f68d8e64e88ad026de3ff392d948d647355c7343f6f2446072fceecb3a",
+        "void_samples": 2
+      },
+      "bogie-b-pivot-and-blind-axle-seats": {
+        "material_samples": 2,
+        "native": "BogieB",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf",
+        "stl": "Manufacture/Resin/BogieB.stl",
+        "stl_sha256": "35b5df469ecb9c3834210903378b0480105c1a6cfcd6c7201aba272585af2313",
+        "void_samples": 2
+      },
+      "frame-a-joiner-and-pivot-seats": {
+        "material_samples": 2,
+        "native": "ChassisA",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_02_geometry_only.3mf",
+        "stl": "Manufacture/Resin/ChassisA.stl",
+        "stl_sha256": "c946f96727c911eecf32f606adef2b987cf07063b842d77396a47dff1fdb046a",
+        "void_samples": 2
+      },
+      "frame-b-joiner-and-pivot-seats": {
+        "material_samples": 2,
+        "native": "ChassisB",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_02_geometry_only.3mf",
+        "stl": "Manufacture/Resin/ChassisB.stl",
+        "stl_sha256": "77362cc2205d7366d2a85a16a545494e76778d4ecf893e507618fe12febd0d2d",
+        "void_samples": 2
+      },
+      "head-a-dish-and-open-spigot": {
+        "material_samples": 2,
+        "native": "DishedHeadA",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/DishedHeadA.stl",
+        "stl_sha256": "dcb10f80eda79c6b2036e732dd2cafc6928ddc32dfb0f749b2fca3bfb539a2e0",
+        "void_samples": 2
+      },
+      "head-b-dish-and-open-spigot": {
+        "material_samples": 2,
+        "native": "DishedHeadB",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Resin/DishedHeadB.stl",
+        "stl_sha256": "5aaf5eb843c3d63fd1be61331c767e4bef9156c19ede451e9d8ed8cc06b4bbfe",
+        "void_samples": 2
+      },
+      "pivot-fit-coupon-distinct-clearances": {
+        "material_samples": 1,
+        "native": "PivotFitCoupon",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Coupons_FDM_01_geometry_only.3mf",
+        "stl": "Manufacture/Fit_Trials/FDM/PivotFitCoupon.stl",
+        "stl_sha256": "c1dfa5fc7afe80ac842131eb24bf43168011dc452ae287a93fb0e4dbaacdd60e",
+        "void_samples": 2
+      },
+      "sleeve-through-bore-and-key": {
+        "material_samples": 2,
+        "native": "TankJoinSleeve",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Wagon_Resin_03_geometry_only.3mf",
+        "stl": "Manufacture/Resin/TankJoinSleeve.stl",
+        "stl_sha256": "c33b5e7eaa620f3db99426652af09e35f4ca8b5fb4ec7ac681499088664a8fe9",
+        "void_samples": 2
+      },
+      "tank-fit-coupon-open-ring": {
+        "material_samples": 1,
+        "native": "TankFitCoupon",
+        "printable_3mf": "Manufacture/3MF/BR_TEA_Hays_85706_R01_Coupons_Resin_01_geometry_only.3mf",
+        "stl": "Manufacture/Fit_Trials/Resin/TankFitCoupon.stl",
+        "stl_sha256": "26895f1ac79aa83a233302a960cf2c6049724f5493adca81c0134a34fe91eea0",
+        "void_samples": 2
+      }
+    }
+  },
+  "slicing": "NOT RUN",
+  "status": "PASS"
+}
