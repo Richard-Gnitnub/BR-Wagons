@@ -14,7 +14,7 @@ The photograph shows the train leaving Workington. The through route places it a
 | --- | ---: | --- | --- | --- |
 | 1 | 1 | Blue Thames Board timber carrier | Number unresolved. Shown empty. | [OTA 112380 T01](../wagons/OTA_C/) is an OT001C comparison model. Match the photographed variant and resolve its Python proxy readback blocker. |
 | 2–5 | 4 | Four-wheel caustic-soda liquor tanks, captioned TTA | Numbers, TOPS codes, diagrams and fill states unresolved. | [CAIB 55503 R01](../wagons/TTA/) is a TT077A comparison model. Verify the Wigton variant before assigning a model revision. |
-| 6 | 1 | Blue Hays bogie sulphuric-acid tanker | Number, design variant and fill state unresolved. | Next modelling subject. The photographed wagon number is required before CAD. |
+| 6 | 1 | Blue Hays bogie sulphuric-acid tanker | Number, design variant and fill state unresolved. | [Hays STL 85706 R01](https://github.com/Richard-Gnitnub/BR-Wagons/tree/6409a1446de721196036014994b6b6f2fa368d55/wagons/TEA_HAYS) is a dated TE004A representative. Match the photographed wagon and its build variant before assigning an exact model. |
 
 ### Hays tanker identification
 
@@ -27,4 +27,4 @@ The rear wagon is the blue Hays bogie tanker. Its number is unreadable in the pu
 
 The fleet diagrams and photographs establish candidate configurations. Assign the pictured wagon only when another view or a contemporary record ties a number to this working.
 
-Paul Bartlett photographed a separately identified Hays wagon at Warrington Walton Old Junction on 25 February 1989. The tank side reads `STL 85706` and the end reads `8006`. The photograph gives a dated TE004A modelling reference. Its presence on Target 57 remains unconfirmed. [Numbered Warrington reference](https://paulbartlett.zenfolio.com/stssulphuricacid/h1B6521D#h1b6521d)
+Paul Bartlett photographed a separately identified Hays wagon at Warrington Walton Old Junction on 25 February 1989. The tank side reads `STL 85706` and the end reads `8006`. That photograph and BR diagram TE004A underpin the R01 representative. Its presence on Target 57 remains unconfirmed. [Numbered Warrington reference](https://paulbartlett.zenfolio.com/stssulphuricacid/h1B6521D#h1b6521d) · [R01 development review](https://github.com/Richard-Gnitnub/BR-Wagons/pull/11)
