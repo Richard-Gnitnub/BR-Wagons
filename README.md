@@ -48,9 +48,10 @@ Native readback covers opening and recomputing the master. Physical trials remai
 
 | Model | What remains |
 | --- | --- |
+| Hays bogie sulphuric-acid tanker | Confirm the number and build variant for [Target 57 on 14 July 1989](docs/maryport-traffic-register.md#target-57-on-14-july-1989) before modelling. |
 | Further variants in the HAA and TTA families | Confirm which variants are in scope and whether source packages exist. |
 
-See the [migration register](docs/migration-register.md) for archive provenance and detailed verification status.
+The [Maryport traffic register](docs/maryport-traffic-register.md) links dated workings to wagon requirements and model revisions. The [migration register](docs/migration-register.md) records archive provenance and verification status.
 
 ## Workstation
 
