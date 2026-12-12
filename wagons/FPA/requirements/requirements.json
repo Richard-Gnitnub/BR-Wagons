@@ -1,0 +1,292 @@
+{
+  "model": "FPA",
+  "requirements": [
+    {
+      "acceptance_criteria": "147.651 mm over buffers and 83.005 mm wheelbase at 1:76.2. Keep empty wagon, empty container, load carrier and exploded arrangements.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the R01 candidate and R02 verification. Owner review pending."
+      ],
+      "components": [
+        "Native/BR_FPA_R02.FCStd",
+        "Manufacture/FDM/SAA_FPA_frame.stl",
+        "Manufacture/STEP/Empty_wagon.step"
+      ],
+      "dependencies": [],
+      "description": "Preserve the OO wagon envelope and independent native presentation states.",
+      "evidence": {
+        "sources/R02/Verification/native-build.json": "017e0aa42476118b1808a578c9aef1562c9769f23b937a89dca68d86e8cd2967",
+        "sources/R02/Verification/native-export-readback.json": "dc79cff8d3226a6ad27b6ec144b6b47a7d76924db20ae52cb3bbf422d5836818",
+        "sources/R02/Verification/native_census.json": "8587fadb200867f16fcee335683002c595f3b032f18b4bf2bd508d52c07c051b",
+        "sources/R02/Views/views.json": "bfc1172011abce236ed42913f378de776a79fd8f7760f7cf5a51d1bc3ae6d6c7"
+      },
+      "id": "FPA-R02-001",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure the assembled wheelbase and length over buffers after the trial build."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/Empty_wagon.step",
+            "Manufacture/FDM/SAA_FPA_frame.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-VIEWS",
+            "CAD-PARAMETERS"
+          ],
+          "files": [
+            "Native/BR_FPA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the assembled wheelbase and length over buffers after the trial build."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_FPA_R02_FDM_geometry_only.3mf",
+            "Manufacture/3MF/BR_FPA_R02_Resin_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and export geometry checks within the recorded scope, with physical verification pending."
+    },
+    {
+      "acceptance_criteria": "The shell seats on the frame without overlap. Preserve the open shell, floor and ballast pocket and nominal 0.15 mm minimum carrier clearance.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the R01 candidate and R02 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/Russell_container_shell_regular_rib_candidate.stl",
+        "Manufacture/FDM/SAA_FPA_frame.stl",
+        "Manufacture/FDM/Coal_load_carrier.stl"
+      ],
+      "dependencies": [],
+      "description": "Retain an open removable Russell container, a separate load carrier and a usable ballast pocket.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "321b34928264d4392a206f04dc317a4d73424abdfc277de1adf2f13ddf1e9751",
+        "sources/R02/Verification/native-build.json": "017e0aa42476118b1808a578c9aef1562c9769f23b937a89dca68d86e8cd2967",
+        "sources/R02/Verification/negative-evidence.json": "2261b5ba5ba4e1cb557f8b9a47735f69f6734daa38271bcb5fcfaa1b89613c8e"
+      },
+      "id": "FPA-R02-002",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Verify removal and refitting of the container and carrier and check ballast fit on the trial build."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/STEP/Empty_container.step",
+            "Manufacture/STEP/Loaded_carrier.step",
+            "Manufacture/Resin/Russell_container_shell_regular_rib_candidate.stl",
+            "Manufacture/FDM/SAA_FPA_frame.stl",
+            "Manufacture/FDM/Coal_load_carrier.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-INTERFACES",
+            "CAD-PARAMETERS"
+          ],
+          "files": [
+            "Native/BR_FPA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Verify removal and refitting of the container and carrier and check ballast fit on the trial build."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_FPA_R02_FDM_geometry_only.3mf",
+            "Manufacture/3MF/BR_FPA_R02_Resin_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "CAD-PARAMETERS",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and export geometry checks within the recorded scope, with physical verification pending."
+    },
+    {
+      "acceptance_criteria": "Retain the four blind seat features and blind end material through export. Establish final fit with the selected bearings and wheelsets.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the R01 candidate and R02 verification. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/Suspension_A.stl",
+        "Manufacture/Resin/Suspension_B.stl"
+      ],
+      "dependencies": [],
+      "description": "Retain blind bearing seats in the separate suspension parts.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "321b34928264d4392a206f04dc317a4d73424abdfc277de1adf2f13ddf1e9751",
+        "sources/R02/Verification/native-build.json": "017e0aa42476118b1808a578c9aef1562c9769f23b937a89dca68d86e8cd2967"
+      },
+      "id": "FPA-R02-003",
+      "manufacturing_routes": [
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure bearing seat fit, end play and free running with the selected bearings and wheelsets."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/Resin/Suspension_A.stl",
+            "Manufacture/Resin/Suspension_B.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES"
+          ],
+          "files": [
+            "Native/BR_FPA_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure bearing seat fit, end play and free running with the selected bearings and wheelsets."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_FPA_R02_Resin_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-FEATURES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and export geometry checks within the recorded scope, with physical verification pending."
+    },
+    {
+      "acceptance_criteria": "Agree coupling hardware, clearance margin and trackwork. Verify buffer and chassis clearance on intended curves, reversals and turnouts with adjacent vehicles.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the R01 candidate and R02 verification. Owner review pending."
+      ],
+      "components": [
+        "Native/BR_FPA_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Establish coupling and running acceptance with the intended hardware.",
+      "evidence": {
+        "sources/R02/Verification/running-clearance.json": "eba584ebd52fd39bb0813ae75eedb22b45ae64e6557a83c6dbf777bb9331dd0d"
+      },
+      "id": "FPA-R02-004",
+      "manufacturing_routes": [],
+      "physical_validation_requirements": [
+        "Test the assembled wagon with selected couplers and representative adjacent vehicles on the agreed trackwork."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "applicability": "not-applicable",
+          "reason": "No coupling design or mounting component is defined in R02."
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_FPA_R02.FCStd",
+            "Verification/running-clearance.json"
+          ],
+          "reason": "Screened paired rigid envelopes. Actual coupler articulation and vehicle interfaces remain outstanding."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Test the assembled wagon with selected couplers and representative adjacent vehicles on the agreed trackwork."
+        },
+        "printable_instance": {
+          "applicability": "not-applicable",
+          "reason": "No coupling design or mounting component is defined in R02."
+        },
+        "sliced": {
+          "applicability": "not-applicable",
+          "reason": "No coupling design or mounting component is defined in R02."
+        }
+      },
+      "test_identifiers": [],
+      "verification_method": "Independent FreeCAD and export geometry checks within the recorded scope, with physical verification pending."
+    }
+  ],
+  "schema": 1
+}

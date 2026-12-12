@@ -7,8 +7,8 @@ CAD, manufacturing evidence and release status. Shared components use exact, sep
 
 ## Models created
 
-The 25 models below have native FreeCAD masters. Select a thumbnail to open the original CAD render.
-Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 25.
+The 26 models below have native FreeCAD masters. Select a thumbnail to open the CAD render.
+Native readback covers opening and recomputing the master. Physical trials remain outstanding for all 26.
 
 | Preview | Model | Revision | Digital verification |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Native readback covers opening and recomputing the master. Physical trials remai
 | [![CAD render of BDA 950423 — Bogie Bolster D](docs/thumbnails/bda.webp)](wagons/BDA/sources/R01/Views/assembled.png) | [BDA 950423 — Bogie Bolster D](wagons/BDA/) | R01 | Native readback passed |
 | [![CAD render of BFA 950544 — Steel-Bar Carrier](docs/thumbnails/bfa.webp)](wagons/BFA/sources/R01/Views/assembled.png) | [BFA 950544 — Steel-Bar Carrier](wagons/BFA/) | R01 | Native readback passed |
 | [![CAD render of Ferry van — B787148 VJX](docs/thumbnails/ferry-van.webp)](wagons/FERRY_VAN/sources/R01/Views/assembled_clean.png) | [Ferry van — B787148 VJX](wagons/FERRY_VAN/) | R01 | Native readback passed |
+| [![CAD render of FPA 400193 with empty Russell coal container](docs/thumbnails/fpa.webp)](wagons/FPA/sources/R02/Views/empty-container.png) | [FPA 400193 — Russell coal container flat](wagons/FPA/) | R02 | Native CAD and export geometry passed |
 | [![CAD render of HAA hopper](docs/thumbnails/haa.webp)](wagons/HAA/sources/R02/Views/HAA_R02_assembled.png) | [HAA hopper](wagons/HAA/) | R02 | Native readback passed |
 | [![CAD render of Norsk Hydro–Isis Holdall](docs/thumbnails/holdall.webp)](wagons/HOLDALL/sources/R01/Views/assembled.png) | [Norsk Hydro–Isis Holdall](wagons/HOLDALL/) | R01 | Native readback passed |
 | [![CAD render of OBA 110678 — Shildon production](docs/thumbnails/oba.webp)](wagons/OBA/sources/R01/Views/assembled.png) | [OBA 110678 — Shildon production](wagons/OBA/) | R01 | Native readback passed |
@@ -42,7 +43,6 @@ Native readback covers opening and recomputing the master. Physical trials remai
 
 | Model | What remains |
 | --- | --- |
-| [FPA R01](integration/historical-candidates/FPA/R01/) | Build and verify a native FreeCAD master from the candidate macro. |
 | [SEA R01](integration/historical-candidates/SEA/R01/) | Recover the candidate ZIP and build the native FreeCAD master. |
 | [SHA R01](integration/historical-candidates/SHA/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
 | [ZAA Pike R01](integration/historical-candidates/ZAA_PIKE/R01/) | Build the wagon's native FreeCAD master from the preserved candidate sources. |
