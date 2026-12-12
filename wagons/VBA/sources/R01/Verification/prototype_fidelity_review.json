@@ -1,0 +1,264 @@
+{
+  "project": "VBA R01",
+  "review_scope": "Independent visual fidelity review of the frozen delivered geometry views against the primary photograph, original BR diagram and same-lot supporting photograph. The roof paint mask was subsequently corrected in the external renderer and visually rechecked. No native geometry or export changed.",
+  "review_status": "PARTIAL PROTOTYPE CORROBORATION WITH EXPLICIT LIMITATIONS",
+  "overall_finding": "The visible body arrangement and principal proportions are consistent with VBA 200586 and VB003F. The seven ribs, three recessed operating wells, narrow right-hand pull, plain end, curved roof and long-link/air-disc equipment class are represented. The available evidence does not establish a complete two-side, two-end and underside reconstruction. Independent review identified the narrow warm-coloured eaves separation; the final external renders now include it as a qualified flat paint treatment on the existing hem.",
+  "selected_condition": {
+    "wagon": "VBA 200586",
+    "design": "VB003F",
+    "location": "Stewarts Lane Depot",
+    "nominal_date": "1988-04-10",
+    "date_qualification": "Newer dedicated photo record and labelled image give 10 April; original family article gives 12 April. The discrepancy remains recorded."
+  },
+  "sources": [
+    {
+      "id": "P1",
+      "kind": "Primary photograph of selected wagon",
+      "title": "LTSV photo 24, Thomas Young",
+      "url": "https://www.ltsv.com/rd/photo_view.php?id=24",
+      "image_url": "https://www.ltsv.com/rd/photos_large/0/24L.jpg",
+      "coverage": "Observed side L and oblique end B; underframe deeply shaded and lower right end partly obscured."
+    },
+    {
+      "id": "D1",
+      "kind": "Original BR diagram",
+      "title": "VB003F issue 3, Book 320 part 4, PDF page 36",
+      "url": "http://www.barrowmoremrg.co.uk/BRBDocuments/Book320part4Issue.pdf",
+      "coverage": "Principal dimensions and equipment specification. Ex diagram 1/286; detailed general arrangements F-S-552 and F-S-489 were not obtained."
+    },
+    {
+      "id": "P2",
+      "kind": "Primary photograph of a different preserved wagon in the same lot",
+      "title": "VBA 200631, Andrew Briddon Locos",
+      "url": "https://www.andrewbriddonlocos.co.uk/locos/33-gone-not-forgotten/126-vba-van.html",
+      "image_url": "https://www.andrewbriddonlocos.co.uk/images/wagons/lwbvan_phdr.jpg",
+      "coverage": "Supports broad family body, plain end and long-link suspension form only; does not prove 200586 detail or 1988 condition."
+    }
+  ],
+  "method": [
+    "Inspected the supplied all-round panel and individual photo-angle, door, suspension, end, underside and disc component views.",
+    "Compared feature presence, arrangement and gross proportions against P1 and D1; consulted P2 only for same-lot context.",
+    "Used the already recorded photographic and roof traces as quantitative inference, not as independent dimensional proof.",
+    "Did not repeat native geometry measurement, collision analysis or mesh readback. Those remain the scope of separate digital verification records.",
+    "Did not treat shadows, reflection or perspective differences as proof of missing geometry."
+  ],
+  "feature_inventory": [
+    {
+      "area": "Side L: photographed side",
+      "status": "DOCUMENTED ARRANGEMENT; DIMENSIONAL DETAIL PARTLY INFERRED",
+      "documented": [
+        "Two full-length sliding door leaves in the closed position, with a central joint.",
+        "Seven horizontal ribs, three rectangular recessed operating wells on the left leaf and a narrow pull near the far right of the right leaf.",
+        "Red upper band and grey lower panels; white BR arrow, boxed Railfreight and VBA/200586 number panel."
+      ],
+      "model_observation": "The model reproduces the count and arrangement, with rib levels, recess positions and major markings consistent with the calibrated trace. Well shafts sit towards the right edge. Rib termination and central division read coherently in the close view.",
+      "qualifications": [
+        "Depths, rib section, seams, tracks, stops and latch subcomponents are not fully measurable from this photograph.",
+        "Common well size 3.55 \u00d7 5.6 mm and supported latch relief are manufacturing interpretations; the doors do not operate.",
+        "No exact dense fastener schedule is established. Omitting an unsupported donor rivet grid avoids asserting detail not visible here.",
+        "The small lower-right data panel and other unreadable stencils visible in P1 are intentionally omitted. The result is therefore a legible-marking subset, not a complete stencil transcription."
+      ],
+      "sources": [
+        "P1",
+        "D1"
+      ],
+      "views": [
+        "orthographic_views.png",
+        "photo_matched.png",
+        "door_detail.png"
+      ]
+    },
+    {
+      "area": "Side R: opposite side",
+      "status": "INFERRED COUNTERPART; NOT INDEPENDENTLY VERIFIED",
+      "documented": [
+        "The general two-sided van construction is supported by the family diagram."
+      ],
+      "model_observation": "The model provides the corresponding closed two-leaf body, rib and operating-handle arrangement. Reverse-side markings are absent intentionally.",
+      "qualifications": [
+        "No selected-wagon photograph of this side in the chosen period was obtained. Exact handle handedness, local repairs, fasteners, stencils and paint variations remain open.",
+        "The geometry should be described as a family-based counterpart; it does not establish that the two actual sides were identical."
+      ],
+      "sources": [
+        "D1"
+      ],
+      "views": [
+        "orthographic_views.png"
+      ]
+    },
+    {
+      "area": "End B: partly photographed end",
+      "status": "BROAD FORM DOCUMENTED; SMALL FITTINGS INFERRED",
+      "documented": [
+        "P1 supports a plain red non-ventilated end with a curved upper outline and narrow edge/corner treatment.",
+        "D1 establishes width, overall height, hydraulic buffers, circular 457 mm heads and screw coupling class."
+      ],
+      "model_observation": "Plain end sheet, arched fascia, corner strips, buffers and a central coupling are consistent in broad form. The model avoids converting dashed internal framing on D1 into external ribs.",
+      "qualifications": [
+        "P1 is oblique and its lower right region is obscured. Lamp bracket, small step/handhold, end restraints and hose details cannot all be verified to exact position or section.",
+        "The smooth unweathered red finish does not reproduce the photographed reflections, wear or local paint condition.",
+        "Visible fastener count and bracket thickness remain modelling choices."
+      ],
+      "sources": [
+        "P1",
+        "D1",
+        "P2"
+      ],
+      "views": [
+        "orthographic_views.png",
+        "end_detail.png",
+        "photo_matched.png"
+      ]
+    },
+    {
+      "area": "End A: opposite end",
+      "status": "INFERRED; NOT INDEPENDENTLY VERIFIED",
+      "documented": [
+        "The diagram supplies the general end envelope and buffer/coupling specification."
+      ],
+      "model_observation": "The other end follows the same plain-end construction and general equipment arrangement, with end-specific placement of the modelled hose reference.",
+      "qualifications": [
+        "No dated image of this end of 200586 was obtained. Actual end-to-end differences, small fittings and marking positions are not established.",
+        "General plain-end geometry is plausible; exact symmetry is not proven."
+      ],
+      "sources": [
+        "D1",
+        "P2"
+      ],
+      "views": [
+        "orthographic_views.png"
+      ]
+    },
+    {
+      "area": "Roof and eaves",
+      "status": "PROFILE SUPPORTED BY DIAGRAM TRACE; SEAMS AND PAINT EDGE LIMITED",
+      "documented": [
+        "D1 gives overall width and crown height and shows a rounded transverse roof profile.",
+        "P1 shows a dark roof and dark upper door runner with a narrow continuous warm red/orange strip between them."
+      ],
+      "model_observation": "The smooth circular roof and end curvature agree with the diagram-derived working profile. No visible facets dominate the supplied views. The plan view has no added seam pattern. Final external renders include a narrow body-red strip above the dark runner, on the upper 0.9 mm of the existing vertical hem. The native viewport retains schematic solid dark roof colouring.",
+      "qualifications": [
+        "The working rise of 5.8 mm and hem drop of 1.54 mm are diagram-trace/model choices; the source does not dimension an exact circular radius.",
+        "Fine seams, skin joins, fastener pattern and local roof irregularities remain unverified.",
+        "The eaves colour is affected by scan exposure and reflections. Exact pigment and physical member identity are not established."
+      ],
+      "sources": [
+        "P1",
+        "D1"
+      ],
+      "views": [
+        "orthographic_views.png",
+        "photo_matched.png",
+        "end_detail.png"
+      ],
+      "painting_observation": {
+        "finding": "A narrow body-red treatment on the eaves lip immediately above the dark runner is a reasonable photographic inference. Preserve the broad roof and runner as dark.",
+        "approximate_visible_depth_model_mm": [
+          0.6,
+          1.2
+        ],
+        "estimated_uncertainty_mm": 0.4,
+        "method": "Manual edge reading at several positions in the 1200 px primary image; converted using the nearby calibrated door-height scale. Different plane, blur and bright reflections limit accuracy.",
+        "location": "Intervening lower roof/eaves lip, immediately above the dark upper door runner; not the broad curved roof surface.",
+        "classification": "OBSERVED COLOUR SEPARATION; INFERRED BODY-RED PAINT; PROVISIONAL DEPTH",
+        "geometry_change_required": false,
+        "implemented_external_render": {
+          "depth_mm": 0.9,
+          "z_ARL_mm": [
+            42.46010498687664,
+            43.36010498687664
+          ],
+          "scope": "Flat pixel colour mask on exported roof triangles; vertices and exports unchanged",
+          "opposite_eaves": "Inferred continuation",
+          "review": "Updated photo_matched.png and end_detail.png visually inspected; strip remains on the existing side hem and broad curved roof remains dark."
+        }
+      }
+    },
+    {
+      "area": "Underframe and running gear",
+      "status": "EQUIPMENT CLASS DOCUMENTED; ROUTING AND MANY DIMENSIONS INFERRED",
+      "documented": [
+        "D1 explicitly specifies long-link suspension, air-disc brakes and hand lever, hydraulic buffers and BR screw coupling.",
+        "D1 establishes wheelbase, wheel diameter, journal centres, buffer centres and buffer height."
+      ],
+      "model_observation": "Long links, leaf spring packs, axleboxes, air equipment, handbrake levers and disc representations are present. No through vacuum pipe is modelled. The roof/body proportions relative to wheelbase and wheel diameter show no gross visual contradiction with D1.",
+      "qualifications": [
+        "P1 leaves the running gear in deep shadow. It cannot verify spring-leaf count, spring span, lever pose, reservoir orientation, valve blocks, pipe routing or the full linkage chain.",
+        "The disc packs are stationary slotted cosmetic carriers, deliberately unlike the rotating prototype discs. Their slots and support bars are service/manufacturing provisions.",
+        "The simplified pipe and air-equipment forms do not establish a complete pneumatic circuit. Exact concealed routes and connections remain unknown.",
+        "The floor plate, removable bearing carriers and internal fixings are model construction interfaces, not a traced prototype underframe.",
+        "The diagram supports the air-disc system; it does not prove removal history or initial coding of this individual vehicle."
+      ],
+      "sources": [
+        "D1",
+        "P1",
+        "P2"
+      ],
+      "views": [
+        "orthographic_views.png",
+        "suspension_detail.png",
+        "underside.png",
+        "disc_brake_component.png"
+      ]
+    }
+  ],
+  "comparison_view_limit": {
+    "file": "photo_matched.png",
+    "finding": "Useful approximate view of side L and end B, but the rendered camera looks down onto more roof than the depot photograph. The renderer caption correctly disclaims calibrated perspective.",
+    "implication": "Use it for feature arrangement and silhouette context; do not treat pixel overlay or apparent roof depth in this view as a quantitative fit."
+  },
+  "consequential_findings": [
+    {
+      "id": "F1",
+      "severity": "VISIBLE PAINT DETAIL \u2014 ADDRESSED IN EXTERNAL RENDERS",
+      "finding": "The narrow warm eaves strip observed in P1 was absent from the initial render colour treatment. Final external renders now show a nominal 0.9 mm body-red lip, with \u00b10.4 mm photographic uncertainty.",
+      "recommended_disposition": "Retain the qualified painting guidance and native-viewport limitation. Exact shade, member identity and unseen-side continuation remain inferred. No native geometry change was made."
+    },
+    {
+      "id": "F2",
+      "severity": "EVIDENCE COVERAGE",
+      "finding": "Opposite side, opposite end and concealed underframe remain partly or wholly inferred.",
+      "recommended_disposition": "Retain those statuses in the delivery report; do not label the project as a fully photographed all-around reconstruction."
+    },
+    {
+      "id": "F3",
+      "severity": "DELIBERATE FUNCTIONAL SIMPLIFICATION",
+      "finding": "Closed non-operating doors and stationary slotted cosmetic discs depart from prototype operation.",
+      "recommended_disposition": "Retain the explicit modelling adjustments and service-access explanation."
+    }
+  ],
+  "release_conclusion": "No gross body-envelope or equipment-class mismatch was identified by this visual review. This is not an unconditional fidelity pass. The observed side is the strongest part of the reconstruction; the listed inferred features and omitted details remain consequential qualifications.",
+  "physical_trials": {
+    "printing": "NOT RUN",
+    "assembly_fit": "NOT RUN",
+    "decal_application": "NOT RUN",
+    "track_running": "NOT RUN"
+  },
+  "frozen_native_sha256": "36488bac283ceacd5d988916b6e699c667cdf2bb8650aef1bcd82364e145686a",
+  "view_sha256": {
+    "orthographic_views.png": "ee047e2c6376b5ddb510863bec28070fd98fc0cf378633c19bff79c35f946d26",
+    "photo_matched.png": "755ed92a3fbb22ac604cdcd67aa24bae183bcfc0957a26597ad8e5de4a40ec9a",
+    "door_detail.png": "19a5d1dcfa610cb9be60c1e8517979865a66066273a49230114b9e871f8746fb",
+    "suspension_detail.png": "d27a25bfd364841e26dde8ca122c0caf95b2002e8b6e00160b35269bb148a79a",
+    "end_detail.png": "62e3ddda849a516d48414282b50b0f661739831f1be46e86b9f9e518df625721",
+    "underside.png": "658b109dfe006e7f3a9a4f6627110934ef1dd7c7b1f4ca863951e2a68cee7b7e",
+    "disc_brake_component.png": "bb2a9c83a2e5e80a55e22698961e4e33db3f55d4416b0ea71d521829fff48872"
+  },
+  "rights": "Source photographs and diagram images were viewed internally and are not embedded in this review.",
+  "preservation_check": {
+    "status": "PASS",
+    "native_sha256_unchanged": true,
+    "exported_geometry_files_checked": 43,
+    "all_geometry_hashes_unchanged": true,
+    "scope": "Native master plus every geometry input from render provenance, compared before/after the eaves-only render update."
+  },
+  "updated_files_note": "source/render_vba.py, external render images/provenance, source/make_livery.py, livery guide/records and this review were updated. Native master, STEP, STL and 3MF geometry remain frozen.",
+  "final_wording_check": {
+    "status": "PASS",
+    "caption": "25 printable assembly parts",
+    "exploded_view_sha256": "550cc1dcc8fc0c8d848d019ac10dcac88119216cff4fdf0528a7da6ec4934d82",
+    "preview_sheet_sha256": "83921a8f0d01800b7b47db8016bdda5b5c627d68c52069b770077dd3d446793b",
+    "render_provenance_sha256": "0c4fd9fcdf504596c321ef821bbec7eac9166ccbaeb19456fcea6179e03c3d11",
+    "inspection": "Exploded caption visually checked; complete renderer rerun kept contact sheets and provenance consistent."
+  }
+}

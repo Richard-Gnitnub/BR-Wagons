@@ -9,6 +9,7 @@ from typing import Any
 from engineering.adapters.verification import verify_manufacturing, verify_native
 
 from .integrity import MODEL_ID, REVISION, contained, read_json, sha256, verify_inventory
+from .storage import verify_segmented
 
 
 def _blocked(reason: str) -> dict[str, Any]:
@@ -134,6 +135,8 @@ def check_model(
     historical = contained(trusted, f"baselines/{revision}/manifest.json")
     registered = read_json(contained(model, "requirements/requirements.json"))
     checks: dict[str, Any] = {"source": verify_inventory(source, manifest)}
+    if checks["source"]["status"] == "PASS":
+        checks["segmented_originals"] = verify_segmented(source, manifest.get("segmented_files", {}))
     contract_path = contained(model, f"baselines/{revision}/manufacturing.json")
     manufacturing = read_json(contract_path)
     expected_manufacturing = {

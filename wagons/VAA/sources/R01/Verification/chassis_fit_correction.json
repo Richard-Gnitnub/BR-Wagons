@@ -1,0 +1,45 @@
+{
+  "status": "PASS - FINAL INTEGRATED NATIVE VERIFICATION COMPLETED",
+  "detected_in": "native_baseline.json",
+  "source_sha256": "0335f2add140913b4a362e5d99c2e367f0d7df3ad313f33fe5216abb903d1bfb",
+  "defects": [
+    {
+      "parts": "Four Suspension units / solebars",
+      "overlap_mm3_each": 0.303761281204,
+      "correction": "Upper double-link pin axial relief reduced from1.15 to0.60 mm. Derived transverse gap0.15 mm; lower pins unchanged."
+    },
+    {
+      "parts": "Air pipe reference / two brake crossbeams",
+      "overlap_mm3_each": 0.050294061233,
+      "correction": "Move inferred hidden crossbeam below air line: top at floor underside -0.5 -AirPipeDiameter/2 -0.15; thickness unchanged0.45 mm. Vertical end carriers remain connected."
+    }
+  ],
+  "physical_claims": "None; digital fit correction only.",
+  "iteration_findings": [
+    {
+      "stage": "First beam-lowering revision",
+      "finding": "Both floor mounting pads became disconnected, leaving three solids per brake pack.",
+      "resolution": "Added one upright below each pad, outside the air route, to connect it to the lowered crossbeam."
+    },
+    {
+      "stage": "Upper-pin correction standalone probe",
+      "finding": "Upper inclined shackle still crossed the tapered lower flange: 0.0474438954 mm3 per suspension unit.",
+      "resolution": "Upper shackle uses 0.55 mm web starting at inboard suspension datum; lower link retains visible relief."
+    }
+  ],
+  "standalone_test": "chassis_standalone_check.json",
+  "standalone_result": {
+    "all_components_valid_single_solids": true,
+    "suspension_solebar_minimum_mm": 0.15,
+    "air_disc_crossbeam_minimum_mm": 0.15,
+    "both_brake_pack_volumes_mm3": 45.461322795543
+  },
+  "corrected_source_sha256": "c5bfe7870734ee749ec3906f777d229b7c8760725af4bd6039dc187a41cfbd68",
+  "final_integrated_evidence": {
+    "report": "native_verification.json",
+    "status": "PASS",
+    "checks": 96,
+    "master_sha256": "2dd41259b389253342d47c12444ac4e88cc69f4083b41fe4e1219f98a621a751",
+    "scope": "All 35 components valid single solids, all physical component pairs clear, exact suspension/solebar and air/brake gaps each 0.15 mm; nominal service sweeps passed. No physical fit or print trial performed."
+  }
+}

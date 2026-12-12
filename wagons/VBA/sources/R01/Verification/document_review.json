@@ -1,0 +1,56 @@
+{
+  "schema": "VBA-document-review-1",
+  "status": "PASS",
+  "date": "2026-11-25",
+  "method": "Rendered every PDF page at 1.5x with PyMuPDF; inspected all page contact sheets and the full regeneration page. Text-bound probe returned zero flags. Nimbus Sans font sample inspected before final review.",
+  "documents": [
+    {
+      "file": "reports/VBA_R01_Construction_Guide.pdf",
+      "pages": 13,
+      "text_boundary_flags": [],
+      "fonts": [
+        "FTYHPZ+Nimbus-Sans-Bold",
+        "IKCJUC+DejaVu-Sans-Mono",
+        "SDLPBP+Nimbus-Sans"
+      ],
+      "sha256": "6098620d2a800f90a80b3a40b294fe4af19d7c8779b6b68cb3ebf2e4264145f5",
+      "visual_review": "PASS: all pages rendered and visually inspected; no spill pages, overlap, missing glyphs, clipped tables or image distortion observed"
+    },
+    {
+      "file": "reports/VBA_R01_Verification_Report.pdf",
+      "pages": 6,
+      "text_boundary_flags": [],
+      "fonts": [
+        "FTYHPZ+Nimbus-Sans-Bold",
+        "IKCJUC+DejaVu-Sans-Mono",
+        "SDLPBP+Nimbus-Sans"
+      ],
+      "sha256": "be5d432c70f07d954ce5ca95fcd33364856db12a020bf9389678d0f2cfb611a6",
+      "visual_review": "PASS: all pages rendered and visually inspected; no spill pages, overlap, missing glyphs, clipped tables or image distortion observed"
+    },
+    {
+      "file": "livery/VBA_R01_Livery_Placement.pdf",
+      "pages": 2,
+      "text_boundary_flags": [],
+      "fonts": [
+        "FTYHPZ+Nimbus-Sans-Bold",
+        "SDLPBP+Nimbus-Sans"
+      ],
+      "sha256": "8b2185c9d4bab56605ae0063e81c7b95b1e2d5c40d36d93777f32687ee0d267f",
+      "visual_review": "PASS: all pages rendered and visually inspected; no spill pages, overlap, missing glyphs, clipped tables or image distortion observed"
+    }
+  ],
+  "font": "Nimbus Sans regular/bold; practical Helvetica-like substitute, not Rail Alphabet",
+  "report_generator_sha256": "2a0e854e03d2169430b0bd782b1e2a1f25b9b9b1a08b4fddca66c5f53c9e591f",
+  "factual_review": {
+    "scope": "Independent donor/source reviewer compared guide/report with native, export and prototype records.",
+    "corrected": [
+      "Removed incorrect VCA ventilated-body wording",
+      "Resin detail coupon description corrected to actual raised ribs/rivet heads/thin walls",
+      "Added g++ C++17 rendering dependency",
+      "Added fail-fast guard for stale native/export/GUI/regeneration/reuse evidence"
+    ],
+    "status": "PASS for delivered factual consistency; prototype limits and all physical tests remain qualified"
+  },
+  "scope": "Document presentation and content consistency; not a new CAD or physical verification result."
+}

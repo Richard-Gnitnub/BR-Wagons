@@ -15,6 +15,7 @@ from engineering.regression.selection import select
 
 from .checks import check_component, check_model
 from .integrity import checkout_identity, read_json, write_report
+from .storage import restore_wagon
 
 
 def _selection_options(parser: argparse.ArgumentParser) -> None:
@@ -37,6 +38,10 @@ def _parser() -> argparse.ArgumentParser:
     affected = modes.add_parser("affected")
     _selection_options(affected)
     affected.add_argument("--report", type=Path)
+    restore = modes.add_parser("restore-original")
+    restore.add_argument("--model", required=True)
+    restore.add_argument("--path", required=True)
+    restore.add_argument("--output", type=Path, required=True)
     regression = modes.add_parser("regression")
     targets = regression.add_mutually_exclusive_group(required=True)
     targets.add_argument("--model")
@@ -108,6 +113,8 @@ def _run(args: argparse.Namespace) -> int:
                         **read_json(args.repo / "registry/dependencies.json")}, None)
     if args.mode == "affected":
         return _output(_affected(args), args.report)
+    if args.mode == "restore-original":
+        return _output(restore_wagon(args.repo, args.model, args.path, args.output), None)
 
     if args.report is not None and args.report.exists():
         raise ValueError("Choose a fresh report path")

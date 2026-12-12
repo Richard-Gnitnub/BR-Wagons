@@ -1,0 +1,144 @@
+OCA UNDERFRAME T03 - EVIDENCE AND DECISIONS
+==========================================
+
+Scope and source status
+-----------------------
+T03 adds fine-detail axlebox/suspension exteriors to the trial rolling chassis.
+Native editable sketches use lines and splines, with pads and boolean features.
+The model does not reproduce working leaf suspension or the complete wagon.
+All model lengths below are OO millimetres unless marked as prototype values.
+
+The original source is BR schematic wagon diagram OC001A, Issue 1, Lot 4014,
+physical PDF page 17 (zero-based index 16) of source [1]. It references general
+arrangement drawing C1-S-9005834. That detailed GA was not obtained. No original
+suspension engineering drawing or measured solebar cross-section was found.
+
+Confirmed diagram dimensions
+----------------------------
+Conversion: prototype millimetres divided by 76.2.
+
+Dimension                              Prototype          OO
+Wheelbase                               6320              82.940
+Length over headstocks                 10450             137.139
+Length over buffers                    11490             150.787
+Overall BODY width                      2570              33.727
+Floor height above rail                  1288              16.903
+Buffer centre height above rail          1060              13.911
+Transverse buffer centres                1714              22.493
+Transverse journal centres               2070              27.165
+Buffer head diameter                      457               5.997
+Wheel diameter on this diagram            952              12.493
+End-door aperture                        3595              47.178
+
+The diagram specifies hydraulic buffers, BR screw couplings, air-disc and
+hand-lever brakes, and long-link suspension. These labels do not establish
+hidden suspension section dimensions. Bought model wheelsets remain nominal
+12 mm, so the model axle centre is Z6 rather than the diagram's scaled Z6.247.
+
+Retained frame interpretation
+-----------------------------
+The stepped solebar and chamfered headstock profiles were estimated from the
+schematic outline and checked against owner/photographer views [3, 4]. They
+remain inferred dimensions: solebar deep lower edge Z11.6; raised edge Z12.9;
+raised flat 23.5 mm long; ramps 2 mm; headstock lower edge Z10.6; lower corner
+chamfers approximately 2 x 2 mm. Deck underside is Z15.103.
+
+The model uses the 33.727 mm BODY envelope as its outside width. This is not
+verified solebar spacing. Journal centres also do not establish solebar spacing.
+The 0.8 mm solebar web, 1.2 mm headstock plate, 0.8 mm bonding ledges and 0.15 mm
+butt-joint gaps are printing and assembly choices.
+
+Photographic suspension evidence
+--------------------------------
+Primary source [2] is Martyn Read's photograph of OCA 112106 at Teignmouth,
+11 December 2005. The public 2,560 x 1,920 image was visually inspected. It
+shows four broad leaf bands, central buckle, end clamps, rounded axlebox
+housing and cap, long-link plates, horn guides and a lower keeper bar.
+
+The cap reads TIMKEN. Three retaining heads are positively visible: upper left,
+upper right and lower left. A fourth may lie in shadow. Three modelled heads
+record what is visible; they do not establish a three-stud engineering pattern.
+The model omits raised maker lettering. This reference does not prove that
+all OCAs carried the same axlebox or every pictured detail.
+
+On the prototype, the upper inboard link pins meet the spring ends. Deep frame
+brackets descend from the solebar to the outboard LOWER pins. The T03 cosmetic
+assembly deliberately adapts this arrangement, as described below.
+
+Trace and inferred proportions
+------------------------------
+reference_research/OCA_112106_Suspension_Trace.json records the manual source
+coordinates, calibration and regularised sketch profiles. Trace_Notes.txt gives
+a shorter explanation. With the model axle at X0, Z6, the initial trace gives:
+
+  Spring span:                         approximately 16.0 mm
+  Upper leaf tips / centre:            Z10.8 / Z10.15
+  Pack bottom at centre:               Z8.48
+  Central buckle:                      about 1.35 mm wide, Z8.15-11.05
+  Front casting:                       about 4.6 mm wide, Z4.1-8.45
+  Cap diameter:                        approximately 2.8 mm
+  Spring-end pin centres:              X+/-9.5, Z10.8
+  Lower bracket pin centres:           X+/-11.7, Z6.4
+
+Horizontal scaling uses the complete 3,595 mm end-door aperture. Vertical
+scaling uses an approximate ellipse fitted to the visible wheel-rim arc.
+The projecting axlebox cap is not the visible wheel centre. The 6,320 mm
+wheelbase cannot calibrate this close-up directly because it shows one axle.
+Perspective, different component depths, wheel wear and concealed edges limit
+accuracy. Allow roughly 10% in overall proportions and 0.3-0.5 mm in small
+inferred details. Symmetry and hidden contour interpolation are modelling
+interpretations, not recovered engineering dimensions.
+
+Explicit T03 manufacturing and movement adaptations
+---------------------------------------------------
+Four decorative clusters move RIGIDLY with their axle cassette. The hidden
+rocking carrier supplies compliance; the printed leaves, links and depicted
+frame brackets do not articulate. Each upper bracket outline is trimmed to
+leave 0.8 mm beneath the local solebar lower edge. These depicted brackets do
+not physically attach to the model frame. Do not glue their tops to solebars.
+
+The compact 5.2 mm-wide bearing core is a model mechanism. Widening/blending
+parts of the approximately 4.6 mm traced casting around it is an explicit
+adaptation. One M1.6 x 5 screw and captive nut secure each core. An integral
+ramped 4 x 3.2 x 0.6 mm key prevents rotation in the carrier; its nominal
+receiver is 4.2 x 3.4 x 0.8 mm, extended to 4.0 mm transversely on the adjustable
+side. Rocker stops move 3.5 mm along X to clear the new central fixings.
+
+Each decorative cover uses a separate 2 x 1.5 x 1.6 mm rectangular locator key
+between sockets in cover and core. This leaves its rear face flat for printing.
+Glue it only after fitting the captive nut and checking the complete dry fit.
+
+The fine-detail process targets a 0.2 mm nozzle and provisional 0.08-0.12 mm
+layers. Minimum leaf bands of 0.27 mm and gaps of 0.20 mm, relief depths,
+connecting material, locator geometry and clearances are FDM choices. They
+are not scaled steel dimensions. Actual bearing body, flange and cup depth
+remain unverified; see README.txt before accepting bearing or axle fit.
+
+See verification.json for the final digital checks. Physical printing,
+purchased-part fit, slicing and track running have not been tested.
+
+Sources
+-------
+[1] Original BR schematic diagram OC001A, Book 320 Part 3, physical page 17.
+Chris Dugdale copy hosted by Barrowmore Model Railway Group; original
+copyright BRB Residuary Ltd.
+http://www.barrowmoremrg.co.uk/BRBDocuments/Book320Part03Dugdale01_Issue.pdf
+
+[2] Martyn Read: OCA 112106 at Teignmouth, 11 December 2005.
+https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OCA-dropside-open-wagon/i-Q4TTJq2/A
+Public image inspected:
+https://photos.smugmug.com/UKRailRollingstock/O/OCA-dropside-open-wagon/i-Q4TTJq2/3/MBBxP2J94FQtjQJf8GbCQnLHbjM89XZhfvHkVVV8C/X5/OCA_112106_Teignmouth_111205d-X5.jpg
+
+[3] Great Western Society / Didcot Railway Centre: owner photographs of
+OCA 112048 and 112063, used to corroborate overall frame/suspension appearance.
+https://didcotrailwaycentre.org.uk/article.php/686/contact.php?xForm=standard
+https://didcotrailwaycentre.org.uk/article.php/684/contact.php?xForm=standard
+
+[4] Thomas Young: OCAs at Lewisham, 17 April 2008; credited on LTSV.
+https://www.ltsv.com/w_profile_011.php
+https://www.ltsv.com/images/P0063L.jpg
+
+OCA_T03_Trace_Comparison.png includes attributed analytical extracts of the
+photograph and diagram. Standalone source images are not included. Follow the
+links to inspect the full sources. Hardware and wheelset dimensional sources
+are listed in README.txt.

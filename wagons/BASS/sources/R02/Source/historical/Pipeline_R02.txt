@@ -1,0 +1,149 @@
+BASS ZDA DC112006 R02 — REBUILD AND VERIFICATION PIPELINE
+
+Run these commands from this pack's directory. Paths inside the scripts are
+relative to the pack. The accepted source and R01 baseline are read-only inputs.
+Keep R01 itself unchanged. Do not run the older build_oca_t05.py top-level build
+as the R02 recipe: it does not perform this isolated side/seat/post conversion.
+
+RUNTIMES USED
+
+Native CAD: /usr/bin/python3 (Python 3.13.5), FreeCAD 1.0.0, OCCT 7.8.1.
+The scripts add /usr/lib/freecad/lib and /usr/lib/freecad/Mod to the import path.
+Mesh checks: Python 3 with NumPy, SciPy, lib3mf 2.5.0 and Matplotlib.
+Rendering: Blender 4.3.2; CPU Cycles, 48 samples, flat triangle faces, no geometry
+modifiers, smoothing, subdivision or mesh reconstruction.
+
+CLEAN REBUILD ORDER
+
+1. Rebuild the corrected native doors, receiver additions and fitted floor
+   around the preserved OCA dependency graph. Independently retain the .50 mm
+   structural seat allowance. DoorWallThickness drives walls inward and resizes
+   the removable floor; frame/end seats remain fixed.
+
+   /usr/bin/python3 -u rebuild_side_baseline.py
+
+   Output: source/OCA_T05_Side_Corrected_R02.FCStd,
+           side_baseline_rebuild.json
+
+2. Build Bass fittings, controls and both linked arrangements around that source.
+
+   BASS_BUILD_ONLY=1 /usr/bin/python3 -u build_bass.py
+
+   Output: Bass_ZDA_R02.FCStd, build_manifest.json
+
+3. Export actual native geometry, including both control spreadsheets.
+
+   /usr/bin/python3 -u export_bass.py
+
+   Output: STL/, render_meshes/, Bass_ZDA_R02.step, render_scene.json,
+           Parameters_Bass.csv, Parameters_OCA.csv, stl_rounding_cleanup.json
+
+   The exporter uses absolute .005 mm / 2-degree meshing for revised doors/posts/
+   floor and Bass fittings; unchanged inherited parts retain .01 mm / 5 degrees.
+   It runs the separate exact duplicate-vertex facet check automatically.
+   That check records measured removals; it makes no R01-specific assumptions.
+
+   A selective re-export is available after a bounded native change:
+   /usr/bin/python3 -u export_bass.py --only BodyDoorLeftA,BodyDoorLeftB,BodyDoorLeftC,BodyDoorRightA,BodyDoorRightB,BodyDoorRightC
+
+   Unselected current STL bytes are retained, and their native volumes must not
+   have changed. The complete STEP and scene manifest are refreshed.
+
+4. Inspect/correct only the diagnosed microscopic boundary loops in exported
+   top rails, using existing boundary coordinates and a strict .00001 mm cap.
+   This operation changes no native geometry. It must pass its own paired-print
+   and render topology proof before publishing any corrected files.
+
+   python3 -u stl_boundary_seam_cleanup.py
+
+   Output: stl_boundary_seam_cleanup.json, updated STL bytes/triangle counts.
+   The report records all moved vertices, affected/removed facets, actual maximum
+   displacement, input/output hashes, volume effects and translation agreement.
+   No faces are inserted; no non-boundary vertices or normals are changed.
+
+5. Verify every print STL and generate/reopen geometry-only 3MF layouts.
+
+   python3 -u export_3mf_and_check_meshes.py
+
+   Output: mesh_and_3mf_verification.json/.txt, Bass_ZDA_R02_Parts.3mf
+           (or numbered plates if needed), Bass_Parts_Layout.png.
+   Failed STL topology stops 3MF generation. No supports or printer settings
+   are claimed; the layout uses the 200 x 125 x 235 mm geometric envelope.
+
+6. Run independent native geometry/parameter checks on a separate disposable
+   work file. Never choose the delivered master as --work.
+
+   /usr/bin/python3 -u verify_native.py --work /tmp/Bass_R02_native_validation.FCStd
+
+   Output: verification_native_independent.json
+
+7. Save native display data after geometry checks finish. This environment does
+   not provide a usable FreeCAD OpenGL view; the proved native GUI schema is
+   populated from the current BRep faces, without changing their geometry.
+
+   /usr/bin/python3 -u prepare_native_presentation.py
+
+   Output: Bass_ZDA_R02.FCStd, Bass_ZDA_R02_Exploded.FCStd,
+           native_presentation_update.json, exact pre-presentation native copy.
+   Native shape/history entries remain byte-identical; only GUI presentation
+   data and the explicit assembled/exploded Visibility flags differ.
+
+8. Verify saved appearance continuity and STEP/display data.
+
+   /usr/bin/python3 -u verify_native_appearance_continuity.py --prior-master source/Bass_ZDA_R02_Before_Presentation.FCStd --work-copy /tmp/Bass_R02_prior_appearance.FCStd
+   /usr/bin/python3 -u verify_export_views.py
+
+   Output: verification_native_appearance_continuity.json,
+           export_view_verification.json/.txt
+
+9. Render final corrected STL bytes. Detail and side finish first for review;
+   all nine views share the same final geometry and complete saved Blender file.
+
+   blender -b --python-exit-code 1 --threads 4 --python render_bass.py -- --scene-json render_scene.json --output-dir renders --width 1600 --height 960 --samples 48 --tight-crops --views detail,side,isometric,end,interior,underside,exploded,side_other,end_other
+   blender -b --python-exit-code 1 --python verify_render_meshes.py
+
+   Output: renders/render_*.png, renders/render_metadata.json,
+           renders/Bass_ZDA_R02_Presentation.blend, render_mesh_integrity.json
+   The final check compares exact oriented float32 triangle multisets, flat
+   faces, absent modifiers and stored input hashes against the delivered STLs.
+
+DELIVERED R02 VALIDATION HISTORY
+
+The first R02 native snapshot passed 20 geometry/behaviour checks, including
+wall, sheet-allowance, crank-pivot and exploded-view edits/restoration. Meshing
+then exposed three microscopic enclosed hinge-clearance cavities per door.
+The native correction changes six bore expressions to pin radius minus .01 mm,
+creating a deliberately overlapping non-working resin joint. The current source
+module includes this fix; a clean rebuild needs no corrective patch command.
+
+The delivered evidence retains the exact initial snapshot and report:
+  evidence/Native_PreHingeFix_R02.json
+  native_hinge_correction.json
+  verification_native_correction_continuity.json
+  evidence/Side_Geometry_Check_R02.json
+  native_floor_correction.json
+
+The inward walls also required a .80 mm reduction in the separate floor width
+to retain straight lift-out access. The existing four post notches, .60 mm floor
+thickness, length and native planking remain. Its width now follows the printed
+inner faces, with .10 mm clearance, and an exact swept-footprint removal check
+covers the doors, posts, ends, main frame and solebars. Twenty-one R01 components
+remain geometrically unchanged; thirteen manufactured components are revised.
+
+For the delivered presentation-continuity bridge, the final corrected native
+report is explicitly selected:
+   /usr/bin/python3 -u verify_native_appearance_continuity.py --native-report native_floor_correction.json --prior-master source/Bass_ZDA_R02_Before_Presentation.FCStd --work-copy /tmp/Bass_R02_prior_appearance.FCStd
+
+This distinction keeps prior parameter-trial evidence tied to its original hash
+and the final correction/display checks tied to the actual delivered geometry.
+The native_hinge_correction.json report preserves both source/master old and new
+hashes, one-shell results, cavity volume, unchanged exterior and other parts.
+
+RELEASE REVIEW
+
+Review the final detail, side, ends and oblique renders against the evidence
+before generating the guide/archive with make_guide.py and prepare_release.py.
+Those scripts depend on the final measured reports. No physical print, curing,
+PreForm support/slice inspection or running test is implied by this pipeline.
+FreeCAD OpenGL visual inspection remains explicitly NOT RUN; persisted native
+display data and the separately rendered exact export meshes are checked.

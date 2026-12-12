@@ -1,0 +1,102 @@
+BASS R02 — SIDE GEOMETRY REVISION
+
+Scope
+This revision responds to the side-detail review. R01 remains unchanged. The
+principal OC001A datums, closed-door stations, 0.08 mm seams, accepted underframe,
+floor height and end geometry remain the construction basis. Six doors and the
+visible receiver relief on four posts change. The loose floor narrows to preserve
+vertical removal and fixing access. The handbrake is a separate R02 change.
+CAD validity and source preservation do not establish prototype fidelity.
+
+Evidence inspected directly
+1. Tom Smith: ZDA DC112006 at Mossend, selected Bass condition.
+   https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OCA-dropside-open-wagon/i-2h8rHzj
+2. Martyn Read: OCA112052b, Dawlish Warren, 18 March 2007; high-resolution exterior.
+   https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OCA-dropside-open-wagon/i-XMqxxpv
+3. Martyn Read: OCA112087, Exeter St Davids; loaded interior and corner/rail detail.
+   https://ukrailwaypics.smugmug.com/UKRailRollingstock/O/OCA-dropside-open-wagon/i-WwPpqTR
+4. RAIB Bulletin 05/2009, Figure 4: securing pin and U-shaped retaining chain.
+5. Accepted native T05 construction and its model-source section audit. That
+   earlier model supplies geometry evidence, not prototype steel-gauge data.
+
+Verified shortcomings in R01
+The 0.50 mm manufacturing wall was added outside the nominal prototype inner
+plane. Of the 0.88582677 mm per-side space between nominal inner width and the
+overall width, it consumed 0.50 mm and left only 0.38582677 mm outward relief.
+This visibly flattened the open channels. Their legs were simple rectangular
+boxes; the family close-up shows mitred/necked upper tips. The top rail was a
+solid near-rectangular section. Hinges were flat stepped straps, with no clear
+round eye/pin treatment. Retaining chains were circular coplanar torus stamps.
+The lower post receiver was absent. These were modelling simplifications even
+though the R01 native model was valid and editable.
+
+R02 exterior datum and manufacturing allowance
+The nominal inside-width datum remains 2435/76.2 = 31.95538058 mm. A separate
+BodySheetAllowance of 0.10 mm places the exterior sheet at Y+/-16.07769029 mm.
+This allowance is an explicit model estimate, equivalent to 7.62 mm at full
+size; it is not a measured steel gauge. The 0.50 mm printable wall now extends
+inward. Its actual inner faces lie at Y+/-15.57769029 mm, giving 31.15538058 mm
+printable interior width above the rebate. The original 2570/76.2 = 33.72703412 mm
+overall width is retained. Outward rib/rail projection becomes 0.78582677 mm,
+2.0367 times R01's projection.
+
+The local lower-wall rebate ends at FloorTop+0.05 mm and retains its inner edge
+at Y+/-15.97769029 mm. Static clearance alone did not prove that the original
+31.75538058 mm-wide floor could lift through the narrower upper walls. The final
+floor width therefore follows 2*BodyPrintedInnerY-2*FloorEdgeClearance, giving
+30.95538058 mm at the default 0.50 mm wall. This leaves 0.50 mm seated clearance
+at the lower rebate and 0.10 mm clearance through the upper walls. The 0.05 mm
+rebate height is a design datum, not a limiting extraction clearance.
+
+The floor retains its 0.60 mm thickness, length, height, 45 grooves and post-notch
+inner coordinates. Notch depth reduces from 0.62992126 to 0.22992126 mm as the
+outer edge moves inward; the 0.10 mm clearance around each post remains. An exact
+extrusion of the native planar underside footprint, including its four notches,
+checks the whole vertical lifting envelope. The dedicated Floor_Access_Check_R02
+record covers the final saved floor and its wall-thickness dependency. Do not
+interpret an earlier static seated-gap check as proof of removal access.
+
+Photo-led side forms and explicit estimates
+- Open channel stations, 1.60 mm width and 0.30 mm legs remain from the accepted
+  model. A 0.40 mm mitre at each outward upper tip follows the visible form.
+- Top rails retain 1.60 mm height and the accepted outer envelope, with a 0.30 mm
+  folded L section and an open underside cavity. Fold thickness is a print choice.
+- Each leaf retains three hinge stations. The 1.00 mm-wide, 3.00 mm-high strap
+  silhouette gains rounded ends, a visible 0.65 mm eye/barrel and 0.32 mm pin.
+  The upper axis sits 1.05 mm above the lower door edge. These dimensions interpret
+  the OCA family photograph and suit resin relief; none is an exact measurement
+  of DC112006's hardware. The hinge does not operate.
+  A subsequent native shell inspection identified microscopic enclosed pockets
+  where a positive bore clearance met the rib/root material. The non-working
+  joint now uses bore radius = pin radius - 0.01 mm, giving deliberate radial
+  overlap. This fills the three 0.003304264 mm3 internal pockets per door while
+  preserving the external eye/pin form. It is a native manufacturing correction,
+  not removal of closed STL shells or arbitrary mesh-hole filling. Final side
+  validation requires one closed shell per door and positive pin/eye overlap.
+- The lowest strap remains outside the accepted solebar flange. It is 0.18 mm
+  thick, with local round lower-head relief, and needs careful handling.
+- RAIB Figure 4 confirms the U chain runs from the corner securing pin to the
+  door's edge-rib anchor. It does not justify moving the chain onto the stanchion.
+  R02 uses native ellipse/extrusion rings: 0.60 x 0.36 mm, 0.12 mm border, with
+  0.18 mm extrusion including 0.03 mm skin embedding. These are supported oval
+  reliefs, not freely hanging or alternating working links. The small openings
+  and borders require a detail coupon in the chosen resin/process.
+- Lower post receivers use estimated 2.10 x 1.30 mm faces centred 1.20 mm below
+  the floor, with two 0.28 mm fixing-head reliefs. They remain outside Y16.65 and
+  within the drawing width. The original post feature history remains intact
+  inside a native AcceptedCore union; three native mirrors still supply the
+  other posts. Hidden retention machinery is not reconstructed.
+
+Construction and remaining checks
+All added geometry uses native FreeCAD primitives, sketches/pads, extrusions,
+cuts, fuses and existing mirrors. No mesh import, frozen replacement shape or
+custom regeneration proxy supplies the side geometry. The formerly unused
+BodyHingeProjection now drives the upper strap projection. Manufacturing wall
+thickness and the nominal exterior sheet datum are separate controls.
+
+Syntax compilation passed. A separate primitive trial established that the
+native oval extrusion/cut is one valid solid and fuses to its supporting skin.
+Final solid validity, receiver containment, floor/side clearance, parameter
+edits, export quality and visual comparison belong to the R02 validation record.
+Physical printing, resin-specific detail resolution, post-cure fit and painted
+clearances remain untested unless a later record explicitly states otherwise.

@@ -1,0 +1,256 @@
+{
+  "subject": "HAA R01 supplementary resin joint and detail coupon",
+  "units": "mm",
+  "FreeCAD_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "Python_version": "3.13.5",
+  "OCC_version": "7.8.1",
+  "native_editing": "Native Part primitives, Boolean features, spreadsheet expressions; no custom proxies.",
+  "parameters": [
+    [
+      "BaseThickness",
+      "1.8 mm",
+      "Receiver plate; 1.5 to 2.2 mm"
+    ],
+    [
+      "TabLength",
+      "3 mm",
+      "Male rectangular length; 2.8 to 3.2 mm"
+    ],
+    [
+      "TabWidth",
+      "2 mm",
+      "Male rectangular width; 1.8 to 2.2 mm"
+    ],
+    [
+      "TabDepth",
+      "3 mm",
+      "Depth from underside of gauge handle"
+    ],
+    [
+      "ClearanceA",
+      "0.10 mm",
+      "Socket A per side, not diametral"
+    ],
+    [
+      "ClearanceB",
+      "0.15 mm",
+      "Socket B per side"
+    ],
+    [
+      "ClearanceC",
+      "0.20 mm",
+      "Socket C per side"
+    ],
+    [
+      "WireA",
+      "0.25 mm",
+      "First U-grab diameter, left to right"
+    ],
+    [
+      "WireB",
+      "0.30 mm",
+      "Second U-grab diameter"
+    ],
+    [
+      "WireC",
+      "0.35 mm",
+      "Third U-grab diameter"
+    ],
+    [
+      "WireD",
+      "0.40 mm",
+      "Fourth U-grab diameter"
+    ],
+    [
+      "GrabSpan",
+      "3 mm",
+      "Centre-to-centre unsupported span"
+    ],
+    [
+      "GrabHeight",
+      "3 mm",
+      "Crossbar centre above plate"
+    ],
+    [
+      "RivetA",
+      "0.20 mm",
+      "First rivet diameter, low Y"
+    ],
+    [
+      "RivetB",
+      "0.25 mm",
+      "Second rivet diameter"
+    ],
+    [
+      "RivetC",
+      "0.30 mm",
+      "Third rivet diameter, high Y"
+    ],
+    [
+      "RivetHeight",
+      "0.12 mm",
+      "Relief above plate"
+    ],
+    [
+      "WallA",
+      "0.6 mm",
+      "First wall thickness, low X"
+    ],
+    [
+      "WallB",
+      "0.8 mm",
+      "Second wall thickness"
+    ],
+    [
+      "WallC",
+      "1.0 mm",
+      "Third wall thickness"
+    ],
+    [
+      "WallHeight",
+      "4 mm",
+      "Wall height above plate"
+    ],
+    [
+      "ExplodeGap",
+      "10 mm",
+      "Display separation only"
+    ]
+  ],
+  "baseline": {
+    "Receiver": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1335.2066427919374,
+      "bbox_mm": [
+        36.0,
+        20.0,
+        5.8
+      ],
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        36.0,
+        20.0,
+        5.8
+      ]
+    },
+    "Male_Gauge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 90.0,
+      "bbox_mm": [
+        8.0,
+        6.0,
+        4.5
+      ],
+      "bounds_mm": [
+        2.0,
+        2.0,
+        -1.2,
+        10.0,
+        8.0,
+        3.3
+      ]
+    }
+  },
+  "parameter_edits": [
+    {
+      "parameter": "ClearanceB",
+      "changed_to": "0.18 mm",
+      "measured_feature": "Socket_B.Length",
+      "observed_mm": 3.36,
+      "result": "PASS",
+      "receiver_volume_changed_mm3": -0.6112800000000789,
+      "male_volume_changed_mm3": 0.0,
+      "all_four_links_followed": true
+    },
+    {
+      "parameter": "WireC",
+      "changed_to": "0.38 mm",
+      "measured_feature": "Grab_C_Crossbar.Radius",
+      "observed_mm": 0.19,
+      "result": "PASS",
+      "receiver_volume_changed_mm3": 0.1539437863277726,
+      "male_volume_changed_mm3": 0.0,
+      "all_four_links_followed": true
+    },
+    {
+      "parameter": "WallB",
+      "changed_to": "0.9 mm",
+      "measured_feature": "Wall_B.Width",
+      "observed_mm": 0.9,
+      "result": "PASS",
+      "receiver_volume_changed_mm3": 3.2000000000000455,
+      "male_volume_changed_mm3": 0.0,
+      "all_four_links_followed": true
+    },
+    {
+      "parameter": "TabLength",
+      "changed_to": "3.2 mm",
+      "measured_feature": "Male_Tab.Length",
+      "observed_mm": 3.2,
+      "result": "PASS",
+      "receiver_volume_changed_mm3": -2.483999999999469,
+      "male_volume_changed_mm3": 1.2000000000000028,
+      "all_four_links_followed": true
+    }
+  ],
+  "restoration": "PASS",
+  "reopen_recompute": "PASS",
+  "assembled_interference_mm3": 0.0,
+  "interference": "PASS",
+  "link_checks": "PASS",
+  "mesh_settings": {
+    "linear_deflection_mm": 0.005,
+    "angular_deflection_degrees": 2,
+    "relative": false
+  },
+  "exports": [
+    {
+      "file": "Coupon_Receiver.stl",
+      "triangles": 160766,
+      "mesh_isSolid": true,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        36.0,
+        20.0,
+        5.800000190734863
+      ]
+    },
+    {
+      "file": "Coupon_Male_Gauge.stl",
+      "triangles": 28,
+      "mesh_isSolid": true,
+      "bounds_mm": [
+        2.0,
+        2.0,
+        -1.2000000476837158,
+        10.0,
+        8.0,
+        3.299999952316284
+      ]
+    }
+  ],
+  "CAD_and_STL": "PASS",
+  "slicing": "NOT RUN",
+  "physical_fit_and_strength": "NOT RUN",
+  "GUI_visual_inspection": "NOT RUN",
+  "limitations": [
+    "No supported PreForm job or printed trial was produced.",
+    "Fine details deliberately explore potentially fragile sizes; survival is a test outcome, not a promise.",
+    "STL coordinates preserve assembly datums; male tab extends below Z=0 and should be placed/tilted in PreForm.",
+    "Straight U-grab stems meet a rounded crossbar; coupon is a material/detail test, not a prototype part.",
+    "Representative one-at-a-time edits only; arbitrary parameter combinations are not qualified."
+  ]
+}

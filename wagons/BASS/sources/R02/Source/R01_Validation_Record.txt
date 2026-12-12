@@ -1,0 +1,68 @@
+BASS DC112006 R01 - RELEASE VALIDATION
+24 November 2026 | OO 1:76.2 | millimetres
+
+DIGITAL RELEASE: PASS WITH THE QUALIFICATIONS BELOW
+Manufactured components: 34 valid single solids.
+Inherited OCA parts: all 22 preserved exactly.
+Native behavioural validation: 19 PASS, zero FAIL.
+Fully constrained sketches: 213.
+Linked arrangements: 118 correct links, 59 in each arrangement.
+The four edit trials cover buffer diameter, door-wall thickness, floor edge
+clearance and body-explosion offsets. All edits restore correctly; the
+restored document saves, closes, reopens and recomputes.
+The appearance-continuity record bridges the tested master to the final
+colour-only save and preserves the earlier test report unchanged.
+
+GEOMETRY / EXPORT
+New printed-fitting collision check: 630 candidate pairs, 36 exact Boolean
+checks, no positive-volume intersections. This is not a global certification
+of every assembly pair. Optional wire returns enter undrilled end faces and
+are outside that contact check; pilot drilling remains a manual operation.
+Nine sample sections confirm 0.50 mm door skins, 0.60 mm ends/floor and
+0.48 mm material beneath a floor groove. No global minimum-wall pass is claimed.
+STL: 34 closed, consistently wound, single-component surfaces; 3,908,032
+triangles. Zero boundary/non-manifold edges, duplicate/degenerate faces in
+the final files. Triangle self-intersections were not separately tested.
+Export cleanup: two exact duplicate-vertex float32 facets removed from each
+centre door; all remaining facet bytes identical. Native solids unchanged.
+STEP: all 34 solids read back and matched; exact hose BRep comparison resolves
+conservative spline-box and integration-volume differences without loosening
+the acceptance tolerances.
+3MF: one geometry-only layout; all 34 parts present once; strict lib3mf 2.5.0
+readback, no warnings; vertices, face order and winding retained exactly.
+Nominal envelope: 200 x 125 x 235 mm. Layout geometry fits; resin supports,
+rafts, angle changes and peel forces are not included in this packing result.
+
+PRESENTATION
+Both native documents retain saved colours, per-face paint, visibility,
+0.01% display deviation, 2-degree angular deflection and numeric camera state.
+The FreeCAD display approximates the floor paint line using whole-face colour.
+The renderer uses an exact object-coordinate height shader at the same datum;
+no mesh vertices or triangles are changed. Nine final views were inspected.
+All render input hashes and triangle counts match the delivered mesh files.
+The unlettered colours are illustrative; no exact historical paint shade is
+asserted. Digital rendering is not evidence of a successful physical print.
+
+NOT RUN / UNRESOLVED
+- PreForm import, supports, orientation, resin settings and layer review.
+- Physical print, washing/curing, shrinkage, fit, strength and running.
+- Global minimum-wall and triangle self-intersection analysis.
+- FreeCAD OpenGL visual inspection. Saved GUI data was checked separately.
+- FreeCAD 1.1.4; the available tested runtime is FreeCAD 1.0.0 / OCCT 7.8.1.
+- Hidden prototype brake circuit/disc positions, exact buffer type/stroke,
+  full far-side arrangement, turnover bolsters and exact interior finish.
+- Individual Paul Bartlett photos: gallery text accessed; image access blocked.
+
+FINE DETAILS REQUIRING A TRIAL
+Approximately 0.18 mm hinge tails, 0.214 mm lower post blades, embossed
+0.13 mm chain sections and exposed brake/hoses remain delicate. These were
+retained or explicitly modelled for the resin brief, not physically qualified.
+Bearing and hardware fits remain the accepted inherited assumptions, with
+quantities and values in Hardware_and_Fit_Notes.txt.
+
+AUTHORITATIVE FILES
+Bass_ZDA_R01.FCStd is the editable master. The exploded FCStd is a complete
+opening-view copy, not a live external link to that master. Ordinary geometry
+edits need standard FreeCAD only. STEP/STL/3MF contain boundary/mesh geometry,
+not the full editable history. See README.txt and Bass_ZDA_R01_Guide.pdf.
+Final master SHA256: e5ba35727b04845ff3c78a586aed948d9406633d5655f6c568af5a4af181259d

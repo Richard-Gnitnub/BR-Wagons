@@ -1,0 +1,27 @@
+OCA SOURCE BODY AUDIT — 23 November 2026
+
+Read-only measurements of OCA_Top.3mf (explicit millimetres), cross-checked against the supplied source-body render. No CAD or source-mesh edits were made. Numbers describe this model, not independent prototype measurements.
+
+MAIN DATUMS
+Overall bounds are 140.0 x34.6 x17.6 mm, but the broad end-panel faces are X+/-69.0 (138.0 over panels) and the inside end faces X+/-67.4 (134.8 clear length). End ribs project to X+/-70.0. Side sheets are Y+/-16.0 outside and+/-14.7 inside, giving 32.0 over sheets,29.4 internal width and1.3 mm model wall thickness. Ribs/rails extend to Y+/-17.3. Floor top/underside are Z1.4/0.15 (1.25 mm), top rail Z12.8, hence11.4 mm above floor. These model wall sections should not be mistaken for prototype steel gauge.
+
+DOORS AND CHANNELS
+Three apparent closed door bays per side have outer framing edges at [-68.35,-21.45],[-17.55,17.55] and[21.45,68.35]. Each contains two large recessed panels. Solid fixed stanchions are centred at X+/-19.5,1.5 mm wide, extending down to Z-1.7. Their adjacent plain skin strips remain fused in the source; do not interpret them as literal open door gaps.
+
+Nine open channels per side lie at X0,+/-16.75,+/-22.25,+/-44.15,+/-65.30. Each has1.6 mm overall width, two0.3 mm legs,1.0 mm clear width and1.3 mm outward projection. Thin0.3 mm terminal returns sit at X+/-68.2. The nine channels carry repeated lower fittings (Y14.8..16.8, Z-0.65..2.35 on the positive side) and small transverse keeper bars at Z3.85..4.15. Their form and bottom-door position support a hinge/strap interpretation, but the mesh alone does not establish a working hinge or separate catch axis. Use the observed forms rather than inventing extra operating hardware.
+
+RAILS AND ENDS
+Ordinary side top sections span Y14.7..17.3 and Z11.2..12.8, with R0.1 top corners. The lower door rail projects Y16.0..17.3 across Z1.0..1.8, with R0.05 outer corners. End top rails differ: their outside overhang is X69..70, Z12.1..12.8. End intermediate ribs are centred at Y+/-6.15,2.1 mm wide and1.0 mm deep, with small sloping side toes; corner ribs have tapered shoulders across |Y|13.0..15.7. Exact native-friendly sections are in body_features.json and body_sections.json.
+
+The source body includes the headstock apron: base plate X68.2..69.0, Y+/-16, down to Z-4.8, mirrored at the opposite end. Its lower edge is straight. Do not overlay a second T04 headstock there. Buffer pads are4.5 x3.6 x0.2 mm, centred at Z-2.4, with diameter1.5 mm bores. The positive end uses Y+/-10.750; the negative end uses+/-10.825. That small authoring asymmetry is recorded, not treated as a prototype requirement.
+
+FLOOR AND REGISTRATION
+There are48 transverse0.2 mm-wide,0.2 mm-deep grooves at2.757447 mm pitch, centred from X-64.8 to+64.8. They imply49 floor strips. The source's assembly feature near X-40 interrupts three grooves; those mounting details and separate Body2 are not prototype floor evidence.
+
+Registering source floor Z1.4 to accepted T04 floor Z16.9029 requires Z+15.5029. The source top would then be28.3029 and its apron bottom10.7029. Its buffer centres would be13.1029, demonstrating why body registration and the accepted buffer datums must be handled separately. A simple body-floor overlay also duplicates the temporary T04 floor. These are native assembly decisions, not a reason to scale the entire reference uniformly.
+
+DELIVERABLES
+body_features.json — compact dimensional feature map.
+body_sections.json — mesh-derived section loops with source coordinates.
+coplanar_surface_patches.json — structural face patches and bounds.
+extract_body_sections.py — reproducible read-only section extraction.

@@ -1,0 +1,690 @@
+{
+  "schema": "VAA-R01-hardware-and-servicing-1",
+  "created_utc": "2026-11-25T18:57:31.817550+00:00",
+  "subject": "VAA 200116; preferred photographed condition Tees Yard, 25 September 1988; OO 1:76.2",
+  "status": "DIGITAL ASSEMBLY PROPOSAL; actual bought hardware unmeasured; physical assembly and running NOT RUN",
+  "scope": "Component quantities and proposed assembly/service sequence derived from the delivered VAA sources and manifest. This record does not qualify an adhesive, printer process, wheel standard, working coupling or physical fit.",
+  "record_basis": {
+    "physically_measured_hardware": [],
+    "catalogue_dimensions": [
+      "Accu M1.6 screw and nut dimensions",
+      "Peters Spares PS157 external dimensions as worded by supplier",
+      "Gibson 26 mm x 2 mm separate-axle dimensions"
+    ],
+    "nominal_or_trial": [
+      "12.5 mm complete wheelset and its flange/width/back-to-back envelopes",
+      "Gibson 4M63 external cup fit",
+      "working screw coupling",
+      "air-line wire and end hose route",
+      "driver shaft diameter",
+      "adhesive attachments"
+    ],
+    "sources": {
+      "GIBSON_2025": {
+        "url": "https://www.alangibsonworkshop.com/catalogue.pdf",
+        "title": "Alan Gibson Autumn 2025 catalogue",
+        "evidence": "4M63 pinpoint bearings; 26 mm pinpoint axles of 2 mm diameter. Relevant listed wagon wheels are 12 mm, not a verified 12.5 mm product. Bearing barrel, flange and internal cone dimensions are not supplied.",
+        "basis": "Manufacturer catalogue; accessed 25 November 2026; no physical measurement."
+      },
+      "PS157": {
+        "url": "https://www.petersspares.com/p/peters-spares-ps157-shouldered-brass-bearings-pk40-oo-gauge",
+        "title": "Peters Spares PS157 shouldered brass bearings",
+        "evidence": "Supplier gives 2 mm wide, 2.5 mm overall length, 2.25 mm insertable length, 3 mm flange and 0.25 mm flange thickness. Width is supplier wording, not an engineering drawing. Internal cone not specified.",
+        "basis": "Supplier own-brand product page; accessed 25 November 2026; no physical measurement."
+      },
+      "ACCU_SCREW": {
+        "url": "https://www.accu.co.uk/metric-cap-head-screws/3781-SSCF-M1-6-4-A2",
+        "title": "Accu SSCF-M1.6-4-A2 socket cap screw",
+        "evidence": "M1.6 x 4 mm fully threaded; pitch 0.35 mm; head diameter 3 mm (+0/-0.14), head height 1.6 mm (+0/-0.14); 1.5 mm hex socket; DIN 912 / ISO 4762.",
+        "basis": "Manufacturer/supplier technical specification; accessed 25 November 2026. Stock and price not asserted; no physical measurement."
+      },
+      "ACCU_NUT": {
+        "url": "https://www.accu.co.uk/hexagon-nuts/7882-HPN-M1-6-A2",
+        "title": "Accu HPN-M1.6-A2 DIN 934 hexagon nut",
+        "evidence": "M1.6 x 0.35; 3.2 mm across flats (+0/-0.18); 1.3 mm thickness (+0/-0.25).",
+        "basis": "Manufacturer/supplier technical specification; accessed 25 November 2026. Stock and price not asserted; no physical measurement."
+      },
+      "MJT4951_RANGE": {
+        "url": "https://www.dartcastings.co.uk/mjt.php",
+        "title": "Dart Castings MJT range",
+        "evidence": "4951 screw couplings, four frets / four pairs. Exact shank and working capability are not established by this range entry.",
+        "basis": "Manufacturer range; accessed 25 November 2026; no physical measurement."
+      },
+      "MJT4951_COSMETIC": {
+        "url": "https://www.dartcastings.co.uk/resources/MJT%20Catalogue%20Price%20List%20October%202014a.pdf",
+        "title": "MJT catalogue, October 2014",
+        "evidence": "4951 is explicitly described as cosmetic screw couplings. It is a display alternative, not an accepted working drawgear solution.",
+        "basis": "Manufacturer catalogue; accessed 25 November 2026; no physical measurement."
+      }
+    },
+    "source_file_sha256": {
+      "source/build_vaa.py": "3c523ad53b65cefdeb66bdf9b9e1a1f17941a8e50c8e5b196f6d903931c46332",
+      "source/vaa_chassis.py": "c5bfe7870734ee749ec3906f777d229b7c8760725af4bd6039dc187a41cfbd68",
+      "source/vaa_body.py": "72506790b0ad69279623999a0a31d9670ff18569c488ba5af119734c43a31136",
+      "records/build_manifest.json": "4b7de72084296d7383963a270d28ef08feea313066cf03244322887ca96a7864",
+      "records/native_verification.json": "c4937f9587b2df3a2d8c812737167efc01156332f03d35aec98fa72a6892d62c"
+    },
+    "donor_manufacturing_context": "VCA_R01/records/manufacturing_research.md was consulted as inherited method context. Current VAA ModelNotes and actual VAA dimensions govern this record; donor process suggestions do not qualify VAA parts."
+  },
+  "inventory": {
+    "printable_assembly_part_count": 27,
+    "printable_assembly_process_counts": {
+      "resin": 22,
+      "fdm": 5
+    },
+    "coupon_count": 5,
+    "coupon_ids": [
+      "91_RoofFit_Body",
+      "92_RoofFit_Roof",
+      "Bearing_Fit_Coupon",
+      "90_ResinDetailCoupon",
+      "93_CarrierFloor_Coupon"
+    ],
+    "reference_component_count": 3,
+    "reference_ids": [
+      "Screw_Coupling_A_REFERENCE",
+      "Screw_Coupling_B_REFERENCE",
+      "Air_Pipe_REFERENCE"
+    ],
+    "assembly_part_ids": [
+      "01_VAA_Body",
+      "02_VAA_Roof",
+      "03_Ventilator_A",
+      "03_Ventilator_B",
+      "Bearing_Block_AL",
+      "Bearing_Block_AR",
+      "Bearing_Block_BL",
+      "Bearing_Block_BR",
+      "Structural_Floor",
+      "Solebar_L",
+      "Solebar_R",
+      "Suspension_AL",
+      "Suspension_AR",
+      "Suspension_BL",
+      "Suspension_BR",
+      "Headstock_A",
+      "Hydraulic_Buffer_AL",
+      "Hydraulic_Buffer_AR",
+      "Headstock_B",
+      "Hydraulic_Buffer_BL",
+      "Hydraulic_Buffer_BR",
+      "Disc_Brakes_A",
+      "Disc_Brakes_B",
+      "Handbrake_L",
+      "Handbrake_R",
+      "Air_Reservoir",
+      "Brake_Cylinder"
+    ],
+    "required_hardware_counts": {
+      "complete_wheelsets": 2,
+      "pinpoint_bearings": 4,
+      "body_floor_screws": 4,
+      "bearing_carrier_screws": 4,
+      "M1_6_screws_total": 8,
+      "body_floor_nuts": 4,
+      "working_coupling_end_assemblies": 2,
+      "formed_air_line_lengths": 1
+    },
+    "count_basis": "Four bearing carriers and two brake packs in manifest; two bought-axle envelope definitions in build_vaa; four body-foot positions in vaa_body; one carrier fixing per carrier in vaa_chassis. Alternatives in the CSV are not additional quantities.",
+    "csv_file": "bought_in_components.csv",
+    "csv_sha256": "8fa82c62c89c27da1b47b9d141a8e6d81c8c12cd04ecde808af7b9c7ff217dd1"
+  },
+  "manufacturing_trial_assumptions": {
+    "resin": "Formlabs Form Studio 1 confirmed in project notes; Alpha Model Resin V1 proposed and not user-confirmed; 50 micrometre layer trial. Material settings and physical process NOT RUN.",
+    "fdm": "Bambu Lab X1C, nominal 0.4 mm nozzle and 0.12 mm layer, unfilled PLA functional trial. Installed nozzle, material and calibration not newly verified.",
+    "clearance_policy": "JointClearance 0.15 mm per side. Nominal CAD allowance, not a measured cured fit. No global shrink scaling applied.",
+    "material_qualification": "No claimed demonstrated minimum feature size, cured bearing retention, printed thread strength, adhesive compatibility or running performance."
+  },
+  "hardware_interfaces": {
+    "body_floor_fixings": {
+      "count": 4,
+      "axis_xy_mm": [
+        [
+          -54,
+          -12.6
+        ],
+        [
+          -54,
+          12.6
+        ],
+        [
+          54,
+          -12.6
+        ],
+        [
+          54,
+          12.6
+        ]
+      ],
+      "candidate": "M1.6 x 4 fully threaded socket cap screw plus DIN 934 M1.6 nut",
+      "catalogue_screw_nominal_mm": {
+        "thread_major_diameter": 1.6,
+        "pitch": 0.35,
+        "length_under_head": 4,
+        "head_diameter": 3,
+        "head_height": 1.6,
+        "hex_key_AF": 1.5
+      },
+      "catalogue_nut_nominal_mm": {
+        "across_flats": 3.2,
+        "thickness": 1.3
+      },
+      "cad_mm": {
+        "through_hole_diameter": 1.8,
+        "counterbore_diameter": 3.4,
+        "actual_counterbore_recess": 0.6499999999999999,
+        "nut_pocket_across_flats": 3.5,
+        "nut_pocket_depth_within_foot": 1.45
+      },
+      "calculated_nominal_stack_mm": {
+        "floor_top_z": 15.669291338582676,
+        "flat_floor_bottom_z": 14.169291338582676,
+        "head_bearing_plane_z": 14.819291338582676,
+        "nut_bottom_z": 17.219291338582675,
+        "nut_top_z": 18.519291338582676,
+        "screw_tip_z": 18.819291338582676,
+        "tip_protrusion_beyond_nut": 0.3000000000000007,
+        "head_protrusion_below_floor": 0.9500000000000002
+      },
+      "calculation_limit": "Uses nominal catalogue screw/nut and nominal CAD surfaces; does not account for manufactured tolerances, paint, adhesive, compression or actual screws. All physical fit and tightening trials NOT RUN.",
+      "access": "Screws from below; nuts loaded through open roof and pockets. Keep roof removable."
+    },
+    "carrier_fixings": {
+      "count": 4,
+      "nuts_required": 0,
+      "axis_xy_mm": [
+        [
+          -38.25262467191601,
+          -12.7
+        ],
+        [
+          -38.25262467191601,
+          12.7
+        ],
+        [
+          44.75262467191601,
+          -12.7
+        ],
+        [
+          44.75262467191601,
+          12.7
+        ]
+      ],
+      "candidate": "M1.6 x 4 socket cap screw; hand-tapped FDM lug",
+      "floor_hole_diameter_mm": 1.9,
+      "pilot_diameter_mm": 1.25,
+      "pilot_depth_within_lug_mm": 4.1,
+      "calculated_nominal_engagement_mm": 2.5,
+      "access": "From above through body after roof removal; one screw per carrier; support wheelset before undoing pair.",
+      "trial": "Print actual carrier and 93_CarrierFloor_Coupon. Measure screws and driver; tap and test retention/repeated removal before committing body assembly. No thread torque or strength is qualified."
+    },
+    "wheelsets_and_bearings": {
+      "axle_count": 2,
+      "bearing_count": 4,
+      "nominal_cad_mm": {
+        "wheel_diameter": 12.5,
+        "axle_length": 26,
+        "shaft_diameter": 2,
+        "wheel_width": 2.5,
+        "wheel_back_to_back": 14.5,
+        "flange_radial_addition": 0.6,
+        "flange_thickness": 0.6,
+        "bearing_bore_diameter": 2.15,
+        "bearing_bore_depth": 2.8,
+        "bearing_flange_recess_diameter": 3.2,
+        "bearing_flange_recess_depth": 0.4,
+        "mouth_spacing": 22
+      },
+      "product_selection": "Exact wheelset OPEN; Gibson 4M63 bearing trial candidate. Peters Spares PS157 is an explicitly separate alternative, not an approved current fit.",
+      "required_measurements": [
+        "wheel tread and flange diameters",
+        "wheel width and back-to-back",
+        "axle length and shaft diameter",
+        "pinpoint taper and tip condition",
+        "bearing barrel and flange dimensions",
+        "internal cup engagement and free end float",
+        "electrical insulation and wheel-centre pattern"
+      ],
+      "physical_status": "NOT RUN"
+    },
+    "brake_packs": {
+      "count": 2,
+      "type": "Stationary cosmetic resin annuli/calipers and hidden crossbeam, one pack per axle; discs do not rotate with bought wheels.",
+      "nominal_mm": {
+        "disc_diameter": 9.2,
+        "disc_thickness": 0.2,
+        "disc_centre_y_abs": 10.75,
+        "wheel_face_to_disc_gap": 0.9,
+        "upward_axle_entry_slot_width": 3.4
+      },
+      "attachment": "Small removable tacks at native floor pads. Adhesive product and clean-release behaviour OPEN. No engineered screw or magnet fixture.",
+      "servicing_condition": "Detach the relevant complete cosmetic brake pack before lowering the wheelset and both carriers. Permanent glue invalidates this service proposal.",
+      "actual_part_trial_required": true
+    },
+    "couplings": {
+      "count": 2,
+      "headstock_pilot_slot_mm": [
+        1.2,
+        2.2
+      ],
+      "headstock_thickness_mm": 1.2,
+      "working_interface_status": "OPEN. No product selected, rear retainer, spring travel or NEM pocket designed. Source reference is an approximate fitted-appearance envelope only.",
+      "cosmetic_alternative": "MJT 4951 can be considered for display after a fit trial; manufacturer identifies it as cosmetic, so it does not qualify working drawgear.",
+      "tests_not_run": [
+        "measured shank fit",
+        "rear retention",
+        "dynamic swing",
+        "drawgear load",
+        "buffer compression relationship",
+        "layout radius trial"
+      ]
+    },
+    "buffers": {
+      "baseline": "Four resin printed parts, not four additional bought parts.",
+      "peg_diameter_mm": 1.1,
+      "socket_diameter_mm": 1.4,
+      "radial_allowance_mm": 0.15,
+      "peg_length_mm": 0.95,
+      "replacement": "Optional bought metal hydraulic buffers require product measurement and a VAA-specific socket/retainer variant if needed. No accepted bought buffer is asserted."
+    },
+    "air_line": {
+      "diameter_mm": 0.55,
+      "main_straight_mm": 137.002624671916,
+      "bend_radius_mm": 1.0,
+      "bend_degrees_each": 90,
+      "bend_count": 2,
+      "tail_length_mm_each": 4.169291338582676,
+      "centreline_cut_length_mm": 148.48280000267115,
+      "route_status": "INFERRED; use displayed native geometry as a fitting template, not certified prototype pipe routing.",
+      "stock_blank_trial_mm": 170,
+      "seat_hole_diameter_mm": 0.75,
+      "floor_seat_count": 4,
+      "headstock_hole_count": 2,
+      "installation": "Thread straight stock through all seats before forming end tails. Route through chassis only; avoid fixing line to removable resin body. Keep it clear of wheelset and brake-pack service paths.",
+      "qualification": "Air representation only; no through vacuum pipe. Exact hose, cock and hidden route are incomplete; actual forming and servicing NOT RUN."
+    },
+    "roof_and_ventilators": {
+      "roof": "Two concealed end locating ribs; 0.15 mm nominal per-side clearance; keep unglued and lift vertically for servicing.",
+      "ventilator_count": 2,
+      "pegs_per_ventilator": 2,
+      "peg_diameter_mm": 0.8,
+      "pocket_diameter_mm": 1.1,
+      "pocket_depth_mm": 0.65,
+      "nominal_peg_intrusion_mm": 0.57,
+      "nominal_tip_clearance_mm": 0.08,
+      "trial": "Use 91/92 roof coupons and actual long roof; print at least one actual ventilator. Avoid filling the downward mouth or blocking blind locating pockets with finish."
+    }
+  },
+  "assembly_sequence": [
+    {
+      "step": 1,
+      "action": "Measure chosen wheelsets, bearings, screws, nuts, couplings and driver. Resolve the working coupling rear retention before a running build. Select the actual resin, FDM material and print settings.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 2,
+      "action": "Print, process and measure the five supplied coupons, plus the actual carrier pair, one ventilator and one thin brake pack. Check the complete body-foot fixing stack and actual headstock/coupling or buffer interface where relevant.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 3,
+      "action": "Prepare the structural floor and carriers; hand-tap carrier pilots only after a successful material trial. Load the four body nuts from above. Trial the floor-to-body screw stack with the roof off.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 4,
+      "action": "Trial the decorative chassis parts and headstocks on their native mating faces. Fit and verify the selected couplings while the underside is accessible. Thread the straight air-line stock through floor/headstock seats, then form the tails. Keep the inferred line clear of brake-pad and carrier paths.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 5,
+      "action": "Seat one measured bearing in each carrier using the qualified fit. Assemble each complete wheelset between its two carriers, raise the group from below, then fit the two carrier screws from above the floor. Verify free rotation, end float and alignment before fitting fragile brake parts.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 6,
+      "action": "Fit resin solebars, suspension, reservoir/cylinder and other decorative chassis parts after their actual fit trial. Keep carriers independent of cosmetic suspension. Raise each upward-slotted brake pack from below around the installed axle and secure only with the trialled removable pad tacks.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 7,
+      "action": "Apply the finish without filling functional holes or locating faces. Fit buffers and ventilators after a dry trial. Join the removable floor to the body with four screws from below into the captive nuts. Keep access to all carrier screws through the roof opening.",
+      "status": "NOT RUN"
+    },
+    {
+      "step": 8,
+      "action": "Check wheel and coupling movement, service clearances and visible brake gaps. Fit the roof last using its locators, without permanent adhesive. Conduct bench assembly and running trials before approving the model for operation.",
+      "status": "NOT RUN"
+    }
+  ],
+  "wheelset_servicing_sequence": [
+    {
+      "step": 1,
+      "action": "Support the model on its structural regions and lift the unglued roof vertically. The digital roof path checks 12 mm of upward travel; actual handling clearance remains unproved."
+    },
+    {
+      "step": 2,
+      "action": "Support and detach the appropriate complete cosmetic brake pack from its removable floor-pad tacks. Move it down away from the axle. Do not flex its thin annuli or treat it as part of the rotating wheelset."
+    },
+    {
+      "step": 3,
+      "action": "Support the complete wheelset and both bearing carriers. With the roof removed, undo the two carrier screws from above through the floor; retain the screws."
+    },
+    {
+      "step": 4,
+      "action": "Lower the complete wheelset together with both carriers. The continuous nominal CAD sweep tests 16 mm downward travel after removing that brake pack. Do not spread or load the separate cosmetic suspension."
+    },
+    {
+      "step": 5,
+      "action": "On the bench release the axle points from the bearing cups without forcing them. Inspect cup seating and the real axle points. Physical finger access, disengagement and repeat fitting have not been demonstrated."
+    },
+    {
+      "step": 6,
+      "action": "Reassemble the wheelset with both carriers, raise it to the floor and refit its two screws from above. Check free rotation and end float. Refit the slotted brake pack from below using trialled removable tacks, check wheel clearances, then replace the roof."
+    }
+  ],
+  "floor_removal_sequence": [
+    "Remove roof to protect it and retain any loose nuts.",
+    "Check that actual coupling or hose additions do not bridge the body-to-floor separation; disconnect any such additions first.",
+    "Support the chassis and remove the four body-floor screws from below. Keep carriers, wheels, brake packs and chassis fittings with the floor where their actual assembly permits.",
+    "Separate floor and body without forcing printed detail. Reverse the process with nuts seated and wheel/coupling access checked."
+  ],
+  "tools_and_consumables": [
+    {
+      "item": "1.5 mm AF hex driver for catalogue cap screws",
+      "status": "Catalogue recess size. Digital access used a nominal 2 mm cylindrical shaft, not a measured driver or hand envelope."
+    },
+    {
+      "item": "M1.6 x 0.35 hand tap",
+      "status": "Trial proposed for 1.25 mm FDM pilots; material thread holding and tapping depth NOT RUN."
+    },
+    {
+      "item": "Calipers, micrometer where useful, and appropriate wheel/back-to-back gauge",
+      "status": "Needed to replace nominal envelopes with measured hardware. No measurements have yet been taken."
+    },
+    {
+      "item": "Adhesive for resin/FDM decorative joints and removable brake-pad tacks",
+      "status": "Products and compatibility OPEN. No blanket permanent-glue instruction applies to roof, carriers or brake packs."
+    }
+  ],
+  "fit_trials": [
+    {
+      "part": "Bearing_Fit_Coupon",
+      "purpose": "Compare 2.05 / 2.15 / 2.25 mm trial bores from notched end; common 2.8 mm depth, 3.2 x 0.4 mm flange seat. Use actual selected bearing.",
+      "limitation": "Does not establish cup cone, end float, carrier stiffness or running."
+    },
+    {
+      "part": "93_CarrierFloor_Coupon with actual Bearing_Block_AL and AR",
+      "purpose": "Complete trial of one wheelset, two bearings, both actual carriers and the two M1.6 screws.",
+      "limitation": "Requires the actual chosen hardware and production material/orientation. Full chassis and driver access still need a trial."
+    },
+    {
+      "part": "91_RoofFit_Body + 92_RoofFit_Roof",
+      "purpose": "Print paired real mating sections at JointClearance 0.10 / 0.15 / 0.20 mm as needed.",
+      "limitation": "Whole long roof, finish, bowing and repeated removal cannot be qualified by a short section alone."
+    },
+    {
+      "part": "90_ResinDetailCoupon",
+      "purpose": "Reliefs 0.10/0.15/0.20/0.25; walls 0.20/0.25/0.35/0.50; recess depths 0.20/0.30/0.42/0.50; slots 0.15/0.20/0.30/0.40 mm.",
+      "limitation": "Not proof that every production thin feature survives support removal, cure and service."
+    },
+    {
+      "part": "Actual ventilator",
+      "purpose": "Trial hood, downward mouth, 0.45 mm wall, 0.35 mm backing, two pegs, blind pockets and visible finish.",
+      "limitation": "Generic coupon cannot reproduce all unsupported geometry."
+    },
+    {
+      "part": "Actual Disc_Brakes_A or B",
+      "purpose": "Trial thin stationary annuli, slots, calipers, connected crossbeam, removable pad attachment and removal around an actual wheelset.",
+      "limitation": "Actual cured thin sections and attachment behaviour must be trialled."
+    },
+    {
+      "part": "Actual body fixing foot and floor stack",
+      "purpose": "Trial catalogue screw/nut insertion, head protrusion, nut capture, painted fit and repeat assembly.",
+      "limitation": "Nominal stack calculation is not a physical fastener qualification."
+    },
+    {
+      "part": "Actual headstock, buffer and chosen coupling",
+      "purpose": "Trial peg/seat or replacement shank, coupling rear retention, working movement and tool access.",
+      "limitation": "Working coupling product/fixture OPEN. Existing slot is only a pilot."
+    }
+  ],
+  "digital_service_evidence": {
+    "record": "records/native_verification.json",
+    "method": "Selected check snapshots read from the independent native verification record; this file did not rerun FreeCAD or invent a physical test.",
+    "selected_checks": [
+      {
+        "name": "Brake-pack-only nominal axle entry paths are clear",
+        "status": "PASS",
+        "results": [
+          {
+            "brake_pack": "A",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12,
+            "overlap_mm3": 0.0,
+            "minimum_slot_clearance_mm": 0.6999999980839888,
+            "status": "PASS"
+          },
+          {
+            "brake_pack": "B",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12,
+            "overlap_mm3": 0.0,
+            "minimum_slot_clearance_mm": 0.6999999980839959,
+            "status": "PASS"
+          }
+        ],
+        "method": "Continuous analytic swept cylinder, not sampled positions.",
+        "assembly_sequence": "Install wheelsets and bearings first; raise slotted brake packs from below; attach floor pads with removable tacks. Detach packs before servicing wheelsets.",
+        "limitation": "Checks only nominal shaft against brake pack during that relative motion. Actual shaft, bearing, adhesive and physical installation/removal trials NOT RUN."
+      },
+      {
+        "name": "Continuous nominal wheelset and carrier removal paths",
+        "status": "PASS",
+        "results": [
+          {
+            "axle": "A",
+            "downward_travel_mm": 16.0,
+            "moving_parts": [
+              "Bearing_Block_AL",
+              "Bearing_Block_AR"
+            ],
+            "detach_first": [
+              "Disc_Brakes_A"
+            ],
+            "exact_boolean_pairs": 4,
+            "intersections": [],
+            "status": "PASS"
+          },
+          {
+            "axle": "B",
+            "downward_travel_mm": 16.0,
+            "moving_parts": [
+              "Bearing_Block_BL",
+              "Bearing_Block_BR"
+            ],
+            "detach_first": [
+              "Disc_Brakes_B"
+            ],
+            "exact_boolean_pairs": 4,
+            "intersections": [],
+            "status": "PASS"
+          }
+        ],
+        "method": "Continuous analytic sweeps of assumed wheels, flanges and shaft plus larger-than-part carrier bounding prisms. No sampling of intermediate positions.",
+        "sequence": "Lift roof for screw access; detach the cosmetic disc unit; undo both bearing-carrier screws; lower the complete wheelset with both carriers. Reverse the path to install.",
+        "limitation": "Bought bearings, pinpoint shape, screw lengths, wires, glue and physical hand/tool manipulation remain unmeasured or NOT RUN. Coupling and hose reference symbols are not working hardware."
+      },
+      {
+        "name": "Nominal straight screwdriver access to eight fixings",
+        "status": "PASS",
+        "results": [
+          {
+            "fastener": "Body cap 1",
+            "approach": "below",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12.0,
+            "intersections": []
+          },
+          {
+            "fastener": "Body cap 2",
+            "approach": "below",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12.0,
+            "intersections": []
+          },
+          {
+            "fastener": "Body cap 3",
+            "approach": "below",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12.0,
+            "intersections": []
+          },
+          {
+            "fastener": "Body cap 4",
+            "approach": "below",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 12.0,
+            "intersections": []
+          },
+          {
+            "fastener": "Bearing cap 1",
+            "approach": "above after roof removal",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 36.89081364829392,
+            "intersections": []
+          },
+          {
+            "fastener": "Bearing cap 2",
+            "approach": "above after roof removal",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 36.89081364829392,
+            "intersections": []
+          },
+          {
+            "fastener": "Bearing cap 3",
+            "approach": "above after roof removal",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 36.89081364829392,
+            "intersections": []
+          },
+          {
+            "fastener": "Bearing cap 4",
+            "approach": "above after roof removal",
+            "shaft_diameter_mm": 2.0,
+            "travel_mm": 36.89081364829392,
+            "intersections": []
+          }
+        ],
+        "method": "Continuous cylindrical Ø2 mm tool-shaft envelope along each screw axis, tested against final printable solids. Roof excluded for carrier screws.",
+        "limitation": "Actual driver shaft, bit and screw recess have not been measured. Hand clearance, working screw lengths and physical assembly remain NOT RUN."
+      },
+      {
+        "name": "Nominal bearing external envelopes fit final seats",
+        "status": "PASS",
+        "results": [
+          {
+            "carrier": "Bearing_Block_AL",
+            "envelope": "Maximum nominal external cylindrical barrel/flange provision; not measured hardware",
+            "intersections": []
+          },
+          {
+            "carrier": "Bearing_Block_AR",
+            "envelope": "Maximum nominal external cylindrical barrel/flange provision; not measured hardware",
+            "intersections": []
+          },
+          {
+            "carrier": "Bearing_Block_BL",
+            "envelope": "Maximum nominal external cylindrical barrel/flange provision; not measured hardware",
+            "intersections": []
+          },
+          {
+            "carrier": "Bearing_Block_BR",
+            "envelope": "Maximum nominal external cylindrical barrel/flange provision; not measured hardware",
+            "intersections": []
+          }
+        ],
+        "limitations": "Internal cone, axle point engagement, tolerance, press fit and cured fits are NOT RUN. This proves only the stated nominal external CAD envelope."
+      },
+      {
+        "name": "Static coupling and air-route reference envelopes clear printed parts",
+        "status": "PASS",
+        "results": [
+          {
+            "reference": "Screw_Coupling_A_REFERENCE",
+            "intersections": []
+          },
+          {
+            "reference": "Screw_Coupling_B_REFERENCE",
+            "intersections": []
+          },
+          {
+            "reference": "Air_Pipe_REFERENCE",
+            "intersections": []
+          }
+        ],
+        "limitations": "Screw-coupling references are schematic fitted envelopes. Operational swing, drawgear travel, actual shank fit and prototype hidden hose routing are NOT RUN or unresolved."
+      },
+      {
+        "name": "Continuous upward roof removal path",
+        "status": "PASS",
+        "travel_mm": 12,
+        "constituents": 10,
+        "zero_volume_tangential_faces": 14,
+        "exact_boolean_pairs": 15,
+        "intersections": [],
+        "scope": "Rigid native part motion. Support scars, friction, paint, hands and physical cured fit NOT RUN."
+      },
+      {
+        "name": "Continuous outward ventilator location/removal paths",
+        "status": "PASS",
+        "ends": [
+          {
+            "end": "A",
+            "travel_mm": 2,
+            "constituents": 8,
+            "zero_volume_tangential_faces": 9,
+            "exact_boolean_pairs": 10,
+            "intersections": []
+          },
+          {
+            "end": "B",
+            "travel_mm": 2,
+            "constituents": 8,
+            "zero_volume_tangential_faces": 9,
+            "exact_boolean_pairs": 10,
+            "intersections": []
+          }
+        ],
+        "scope": "Dry-fit rigid translation of new locating pegs. Adhesive, resin shrinkage and physical assembly NOT RUN."
+      }
+    ],
+    "scope": "Rigid native geometry and explicitly assumed hardware envelopes only. Refer to the final verification report for overall status, parameter trials, meshes, exports and actual GUI inspection."
+  },
+  "not_run": [
+    "slicing",
+    "support approval",
+    "physical printing",
+    "washing",
+    "curing",
+    "cured dimensions and fit",
+    "bearing fit and axle end float",
+    "printed thread and fastener torque",
+    "actual driver and hand access",
+    "adhesive compatibility",
+    "brake-pack attachment and release",
+    "bench assembly",
+    "wheelset physical installation/removal",
+    "working coupling fit and retention",
+    "running trials"
+  ],
+  "consequential_open_items": [
+    "No exact 12.5 mm complete wheelset has been selected or measured. Actual wheels may require carrier, disc or envelope changes.",
+    "Gibson 4M63 external and internal cup dimensions are not published in the consulted catalogue. The current bearing seat is a trial envelope.",
+    "Working BR screw couplings and their rear retention are unresolved. The cosmetic MJT option does not establish an operational coupling.",
+    "The two brake packs rely on a proposed removable adhesive attachment, with no engineered screw or magnet fixture. Service behaviour must be proved on actual parts.",
+    "M1.6 x 4 mm screw lengths are justified by nominal CAD/catalogue stack calculations only; the actual printed interfaces need trial assembly.",
+    "Hidden air-line routing, fine brake detail and opposite-end/side particulars remain inferred as stated in the prototype and component records."
+  ],
+  "livery_files_changed_by_this_task": false
+}

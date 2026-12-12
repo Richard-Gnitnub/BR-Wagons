@@ -1,0 +1,76 @@
+VBA R01 - donor compatibility audit
+25 November 2026 | OO 1:76.2 | candidate VBA 200586, Stewarts Lane, April 1988 (caption date discrepancy: newer catalogue 10 April; original article 12 April)
+
+PURPOSE AND EVIDENCE BOUNDARY
+This audit inspects the actual delivered donor packs, native FreeCAD documents, build sources, component records and verification reports. It does not certify the final VBA geometry. The separate VBA component record must classify the actual delivered parts, and any claim of unchanged VBA geometry needs a final native comparison.
+
+The construction standard is BR_3D_Modelling_Reference_Pack_R01/BR_3D_Modelling_Reference_Pack_R01/BR_3D_Modelling_Standard_R01.txt and its Fine-Detail Railway Models profile. The core requires editable self-contained native features, ordinary recompute, shared linked arrangements, explicit manufacturing assumptions and separate digital, slicer and physical evidence. Resin-visible/FDM-functional manufacture in the current brief overrides the original profile's general FDM starting point.
+
+DONOR FILES LOCATED AND READ
+VBB R02: donors/VBB_R02_Pack/VBB_R02/VBB_R02.FCStd; source/build_vbb.py, native.py, vbb_body.py and vbb_chassis.py; evidence/build_manifest.json; evidence/independent_validation.json; evidence/refinement_audit and evidence/references.
+VAA R01: donors/BR_VAA_200116_R01_Complete_Pack/VAA_R01/VAA_R01.FCStd; source/build_vaa.py, vaa_body.py and vaa_chassis.py; records/build_manifest.json, component_reuse_final.json, native_verification.json, release_audit.json and fastener_provision.json.
+VDA R01: donors/BR_VDA_210283_R01_Pack/VDA_R01/VDA_R01.FCStd; source/build_vda.py, vda_body.py and vda_chassis.py; evidence/build_manifest.json, component_reuse.csv, component_reuse_geometry.json and independent_verification.json.
+VCA R01: donors/BR_VCA_R01_Complete_Pack/VCA_R01/VCA_R01.FCStd; source/build_vca.py, vca_body.py and vca_chassis.py; records/build_manifest.json, chassis_component_decisions.json, chassis_interfaces.json, independent_verification.json and release_verification.json.
+The VCA pack is the later completed pack; its earlier separately delivered native file was not substituted for it.
+
+PROTOTYPE COMPATIBILITY BASIS
+The research agent supplied the original BR diagram VB003F issue 3, ex diagram 1/286, lot 3840, as research/VB003F_diagram.png. It specifies LONG LINK suspension and AIR DISC & HAND LEVER, with the same principal frame and buffer datums as VBB R02's VB003K source. This supports shared dimensions and practical interfaces, but not whole-underframe interchangeability.
+
+The selected wagon 200586 is in the 200550-200649 lot 3840 batch, built by BR Shildon. Published batch records give 1974-1975, with 1974 as the nominal lot year; the exact completion date of 200586 remains unverified. The lot catalogue records the batch as VAA. No primary evidence of 200586's original painted code or recoding date has been found, so its initial coding history remains OPEN. Its photographed 1988 VBA classification and the applicable VB003F equipment are documented. No ex-VBB origin is established for this wagon. For genuine VBB-to-VBA recodings, removing a through vacuum pipe from an already air-braked wagon does not change the operating brake from vacuum to air. The VBA model omits the donor's through vacuum pipe for the photographed condition, without claiming a specific conversion history.
+
+PRINCIPAL COMPARISON
+Prototype datum (mm)                 VBB R02          VBA VB003F         OO target (mm)
+Length over buffers                 11251            11251              147.650919
+Length over headstocks              10211            10211              134.002625
+Wheelbase                            6325             6325               83.005249
+Maximum width                        2692             2692               35.328084
+Roof crown above rail                3746             3746               49.160105
+Floor above rail                     1194             1194               15.669291
+Buffer centre above rail             1054             1054               13.832021
+Buffer centres transverse            1714             1714               22.493438
+Buffer projection                     520              520                6.824147
+Buffer head diameter                  457              457                5.997375
+Prototype wheel diameter              952              952               12.493438
+The 12.5 mm nominal bought model wheel is a 0.006562 mm diameter modelling substitution, not a measured purchased component.
+VBB body width 34.2 mm, circular roof rise 5.4 mm and hem drop 1.94 mm are inferred/model controls. They are not all dimensioned prototype facts. Verify the selected VBA section independently before calling them compatible unchanged parts.
+
+BODY AND ROOF
+VBB R02 is the appropriate primary construction donor. It contains two full-length closed sliding leaves per side, seven narrow horizontal ribs per leaf, three recessed operating wells on the left leaf in each outside view, and a narrow outer pull on the right leaf. This organisation agrees with the inspected dated 200586 image. The opposite side uses a rotational outside-view convention; it is not proof of the unseen side's individual condition.
+The native model uses an open-top/open-bottom shell, native cut handle wells and supported cranked-latch relief. True cylindrical sections create the body end envelope and the detachable roof. Roof curvature therefore comes from analytic geometry rather than a converted triangulated skin. The roof uses two curved hidden locating ribs and the body includes relief for the eaves hem.
+VBB's dense fixing rows, paired roof-fascia heads and staggered corner pattern derive mainly from later photographs of 200260/200280/200292. Their exact count and local placement cannot be promoted to documented 200586 detail. The 1988 photo confirms the broad panel/rib/latch organisation but is insufficient for a complete drilling schedule. Retain appropriate family detail as inference, or omit unsupported counts; record the choice.
+VAA's end ventilators are not applicable. VCA's four operating recesses and central opening differ. VDA's six door leaves, external end framing and larger spring arrangement are not body donors. Their native helper methods and verification source remain useful.
+
+RECOMMENDED REUSE DECISIONS BEFORE FINAL VBA COMPARISON
+1. Native authoring helper native.py: unchanged method. The same SHA-256 is present in all four packs: 30fe0c6fba1f64f6c70120869aae17ab9db787329538a42f65008f0b77a647da. The helper builds native primitives, sketches, expressions and Boolean features; it is not an ordinary-edit dependency.
+2. Four VBB bearing blocks: candidate unchanged geometry and trial interface. Preserve the 26 mm nominal axle / 22 mm bearing-mouth convention and verify the final VBA shapes at their actual datums.
+3. Four VBB hydraulic buffers: candidate unchanged geometry and datums. Diagram dimensions agree; exact maker, barrel/collar form, all-convex head treatment and mounting-bolt detail remain family inference.
+4. VBB bearing-fit coupon: candidate unchanged geometry. Three nominal bores 2.05/2.15/2.25 mm, depth 2.8 mm, flange seat 3.2 x 0.4 mm. It requires actual hardware and printed-fit tests.
+5. Body/roof: modified VBA variants using VBB native construction. Dated paint boundaries, selected photographic proportions, end fittings and fixing decisions justify a new classification even where broad dimensions remain the same.
+6. Structural floor: air-only variant using the VBB interfaces. Four body screw axes X +/-54, Y +/-12.6 mm remain useful, with carrier pilots and access retained. VBB vacuum seats are inapplicable.
+7. Solebars and suspension: VBA-specific variants. Use the raised axle-bay channel method; VCA provides the correct LONG LINK construction approach. VAA's DOUBLE LINK straps and VBB's original FAT4 UIC/tread-brake arrangement must not be imported as equivalent equipment.
+8. Disc brake packs: VBA-specific variants using VDA/VCA methods and VAA's later air-route/service-clearance corrections. VAA's wheel-face annuli omit the unverified eight radial sockets retained in VCA. The VAA crossbeam drops below the air route and attaches via floor pads; useful clearance methods require fresh VBA measurements.
+9. Handbrake levers: new selected-photo variants. VBB's traced 42 mm long lever and VCA's 44 mm long lever represent their own photographs. VAA's compact lever is explicitly provisional. Trace 200586's actual pose; retain independent left/right controls and label the unseen side.
+10. Headstocks: VBA air-only variants. Preserve confirmed buffer datums and practical peg/coupling interfaces, but do not inherit the VBB through-vacuum hole, later-photo lower V bracket or its exact fixing schedule without evidence.
+11. Air reservoir/cylinder/pipe route: inferred VBA variants. Pneumatic equipment is required; concealed routing and exact mounting are not established by a diagram equipment label alone.
+12. Coupling pilot and metal references: reused trial interface/method. The 1.2 x 2.2 mm rectangular pilot and schematic BR screw-coupling envelope require a chosen real component. A display reference is not a working printed coupling.
+13. Roof-fit, wall/detail and carrier-floor coupons: adapt to final VBA mating geometry; an unchanged old coupon cannot qualify changed roof profiles or local fits.
+
+IMPORTANT MANUFACTURING LIMITS CARRIED FORWARD
+VBB/VCA/VAA shared trial body-wall 0.9 mm, roof radial wall 0.8 mm and joint allowance 0.15 mm per side are starting manufacturing controls, not demonstrated Form Studio 1 capability or prototype material gauges. The target printer is Form Studio 1; Alpha Model Resin V1/50 micrometre layers is a provisional trial. The X1C exists, but installed nozzle/material and the final functional-part settings need an explicit record. No blanket resin shrinkage factor is justified.
+Stationary resin brake discs are an appearance substitute for prototype rotating wheel-mounted discs. VAA/VCA use upward axle-entry slots so brake units can be removed for servicing; actual wheel, flange, bearing-mouth and adhesive clearances remain untested. Provide this distinction plainly.
+Reference wheelsets, couplings and wire hoses must stay out of print exports. Final STEP should contain only intended assembly parts. Individual STL translations/rotations must be recorded, and 3MF files must remain separated objects with millimetre units.
+
+HISTORICAL VERIFICATION IS NOT VBA VALIDATION
+VBB independent_validation.json records 22 performed checks PASS; VAA release records 96 native checks and 27 vehicle parts/5 coupons; VDA records 63 checks and 25 parts/4 coupons; VCA records 133 checks and 25 parts/4 coupons. These are historical donor results with explicit scope. They must not be copied into the VBA report as performed VBA checks.
+All four leave slicing/support review, material qualification, printing, cured fit, measured bearings/wheels, actual assembly and track-running trials NOT RUN. VCA additionally does not establish an exact earlier revenue identity/livery; its 2010 paint study must not override the selected VBA 1988 photo.
+
+FRESH AUDIT EVIDENCE
+native_donor_inspection.json records actual reopened saved-native component geometry, datums, parameters, feature/link counts and donor-to-donor shape comparisons. It is read-only and does not run representative parameter edits on donors. The separate final VBA verifier must demonstrate those edits.
+donor_archive_preservation.json compares every extracted file to its original downloaded ZIP member using SHA-256: VBB 189, VAA 219, VDA 143, VCA 176 and reference pack 25 files. All matched at the audit. No donor modifications were made.
+
+FRESH NATIVE AUDIT RESULT
+VBB: 1125 objects, 58 links, 27 printable/coupon definitions. VAA: 993 objects, 60 links, 32 printable/coupon definitions. VDA: 1289 objects, 56 links, 29 printable/coupon definitions. VCA: 1235 objects, 56 links, 29 printable/coupon definitions. Every inspected definition was a valid single solid; no native object error state or custom Python feature proxy was found. All four master hashes stayed unchanged.
+Fresh bidirectional Boolean comparison confirms the four bearing blocks, four buffers and bearing coupon in VAA and VCA match VBB at the actual assembly datums (zero symmetric difference). VDA buffers match only after translating their different datums; its coupon matches directly, but its bearing blocks differ even after alignment. These observations verify donor compatibility candidates, not the final VBA parts.
+
+LATER DESIGN DECISION
+Selected VB003F roof-outline review led the VBA builder to choose 5.8 mm rise and 1.54 mm hem, retaining the 7.34 mm total crown-to-hem drop. This is explicitly a modified VBA roof variant, not unchanged VBB 5.4/1.94 geometry. The original and newer source captions disagree by two days (12 versus 10 April1988); retain this date conflict.

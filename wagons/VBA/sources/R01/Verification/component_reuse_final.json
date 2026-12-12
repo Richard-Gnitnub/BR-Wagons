@@ -1,0 +1,414 @@
+{
+  "schema": "VBA-final-component-reuse-record-1",
+  "master_sha256": "36488bac283ceacd5d988916b6e699c667cdf2bb8650aef1bcd82364e145686a",
+  "geometry_comparison": "component_reuse_geometry.json",
+  "items": [
+    {
+      "id": "01_VBA_Body",
+      "object_name": "VBAColourSeparatedShell",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02",
+      "reason_and_limits": "VBB full-length two-leaf architecture. Photo-specific handle stations, 3.55 x 5.6 mm recesses, seven ribs at 4.02+3.20n mm, paint boundary and simpler unverified-fixing treatment; roof-dependent end profile modified.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "02_VBA_Roof",
+      "object_name": "RemovableRoof",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02",
+      "reason_and_limits": "VBB analytic cylindrical roof and hidden-locator method; selected VB003F outline supports 5.8 mm rise and1.54 mm hem versus VBB5.4/1.94. Width,crown and removable interface retained.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "91_RoofFit_Body",
+      "object_name": "RoofBodyCoupon",
+      "assembly_role": "trial coupon",
+      "process": "resin",
+      "classification": "NEW VBA-SPECIFIC TRIAL PART",
+      "donor": "VBB R02",
+      "reason_and_limits": "Coupon cut from final VBA mating or floor geometry, intended for real resin/hardware checks. No physical test performed.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "92_RoofFit_Roof",
+      "object_name": "RoofLidCoupon",
+      "assembly_role": "trial coupon",
+      "process": "resin",
+      "classification": "NEW VBA-SPECIFIC TRIAL PART",
+      "donor": "VBB R02",
+      "reason_and_limits": "Coupon cut from final VBA mating or floor geometry, intended for real resin/hardware checks. No physical test performed.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Bearing_Block_AL",
+      "object_name": "BearingBlockAL",
+      "assembly_role": "vehicle part",
+      "process": "fdm",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Bearing_Block_AL",
+        "candidate_object": "BearingBlockAL",
+        "donor_object": "BearingBlockAL",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Bearing_Block_AR",
+      "object_name": "BearingBlockAR",
+      "assembly_role": "vehicle part",
+      "process": "fdm",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Bearing_Block_AR",
+        "candidate_object": "BearingBlockAR",
+        "donor_object": "BearingBlockAR",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Bearing_Block_BL",
+      "object_name": "BearingBlockBL",
+      "assembly_role": "vehicle part",
+      "process": "fdm",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Bearing_Block_BL",
+        "candidate_object": "BearingBlockBL",
+        "donor_object": "BearingBlockBL",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Bearing_Block_BR",
+      "object_name": "BearingBlockBR",
+      "assembly_role": "vehicle part",
+      "process": "fdm",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Bearing_Block_BR",
+        "candidate_object": "BearingBlockBR",
+        "donor_object": "BearingBlockBR",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Structural_Floor",
+      "object_name": "FloorAndPipeSeats",
+      "assembly_role": "vehicle part",
+      "process": "fdm",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02 with VAA/VCA service methods",
+      "reason_and_limits": "Confirmed shared frame datums and screw/bearing interfaces; air-only pipe seats plus three new concealed flanged bearers. These bearers are inferred structure/functional support, not a works GA reconstruction.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Solebar_L",
+      "object_name": "DetailedSolebarL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02 via VCA R01",
+      "reason_and_limits": "Raised axle-bay channel method at independently confirmed VBA datums. Inboard flange reach1.80 mm accommodates26 mm axle/carrier convention. Local steel sections and stiffener stations remain inferred.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Solebar_R",
+      "object_name": "DetailedSolebarR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02 via VCA R01",
+      "reason_and_limits": "Raised axle-bay channel method at independently confirmed VBA datums. Inboard flange reach1.80 mm accommodates26 mm axle/carrier convention. Local steel sections and stiffener stations remain inferred.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Suspension_AL",
+      "object_name": "SuspensionDetailAL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VCA R01 long-link method, inherited VDA technique",
+      "reason_and_limits": "VB003F requires LONG LINK. VCA-style long-link plates and roller-box method used with18mm inferred spring span and11 illustrative leaf bands; exact pin/casting/leaf details are not confirmed for200586.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Suspension_AR",
+      "object_name": "SuspensionDetailAR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VCA R01 long-link method, inherited VDA technique",
+      "reason_and_limits": "VB003F requires LONG LINK. VCA-style long-link plates and roller-box method used with18mm inferred spring span and11 illustrative leaf bands; exact pin/casting/leaf details are not confirmed for200586.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Suspension_BL",
+      "object_name": "SuspensionDetailBL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VCA R01 long-link method, inherited VDA technique",
+      "reason_and_limits": "VB003F requires LONG LINK. VCA-style long-link plates and roller-box method used with18mm inferred spring span and11 illustrative leaf bands; exact pin/casting/leaf details are not confirmed for200586.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Suspension_BR",
+      "object_name": "SuspensionDetailBR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VCA R01 long-link method, inherited VDA technique",
+      "reason_and_limits": "VB003F requires LONG LINK. VCA-style long-link plates and roller-box method used with18mm inferred spring span and11 illustrative leaf bands; exact pin/casting/leaf details are not confirmed for200586.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Headstock_A",
+      "object_name": "HeadstockBoredA",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02 via VCA/VAA",
+      "reason_and_limits": "Buffer and coupling pilot interfaces retained; air-only beam has no through-vacuum hole or unverified VBB later-photo V-bracket. Exact fixing schedule omitted.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Hydraulic_Buffer_AL",
+      "object_name": "HydraulicBufferAL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Hydraulic_Buffer_AL",
+        "candidate_object": "HydraulicBufferAL",
+        "donor_object": "HydraulicBufferAL",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Hydraulic_Buffer_AR",
+      "object_name": "HydraulicBufferAR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Hydraulic_Buffer_AR",
+        "candidate_object": "HydraulicBufferAR",
+        "donor_object": "HydraulicBufferAR",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Headstock_B",
+      "object_name": "HeadstockBoredB",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02 via VCA/VAA",
+      "reason_and_limits": "Buffer and coupling pilot interfaces retained; air-only beam has no through-vacuum hole or unverified VBB later-photo V-bracket. Exact fixing schedule omitted.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Hydraulic_Buffer_BL",
+      "object_name": "HydraulicBufferBL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Hydraulic_Buffer_BL",
+        "candidate_object": "HydraulicBufferBL",
+        "donor_object": "HydraulicBufferBL",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Hydraulic_Buffer_BR",
+      "object_name": "HydraulicBufferBR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Hydraulic_Buffer_BR",
+        "candidate_object": "HydraulicBufferBR",
+        "donor_object": "HydraulicBufferBR",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "Disc_Brakes_A",
+      "object_name": "DiscBrakeAssemblyA",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VDA/VCA disc method plus VAA service/air-route correction",
+      "reason_and_limits": "VB003F AIR DISC. New VBA construction retains upward axle-entry slots,0.15mm carrier/air-route allowances and plain annuli. Static resin discs are a manufacturing substitute for rotating prototype wheel-mounted discs.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Disc_Brakes_B",
+      "object_name": "DiscBrakeAssemblyB",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VDA/VCA disc method plus VAA service/air-route correction",
+      "reason_and_limits": "VB003F AIR DISC. New VBA construction retains upward axle-entry slots,0.15mm carrier/air-route allowances and plain annuli. Static resin discs are a manufacturing substitute for rotating prototype wheel-mounted discs.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Handbrake_L",
+      "object_name": "HandbrakeDetailL",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB/VCA native outline method",
+      "reason_and_limits": "Separate handed controls retain a provisional long-link-family lever outline because selected1988 pivot/guide/pose are obscured. No exact200586 measured handbrake claim.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Handbrake_R",
+      "object_name": "HandbrakeDetailR",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB/VCA native outline method",
+      "reason_and_limits": "Separate handed controls retain a provisional long-link-family lever outline because selected1988 pivot/guide/pose are obscured. No exact200586 measured handbrake claim.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Air_Reservoir",
+      "object_name": "ReservoirWithMounts",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB/VCA method",
+      "reason_and_limits": "Pneumatic system type is documented; local tank/cylinder geometry, mounting and linkage are inferred.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Brake_Cylinder",
+      "object_name": "AirBrakeCylinder",
+      "assembly_role": "vehicle part",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB/VCA method",
+      "reason_and_limits": "Pneumatic system type is documented; local tank/cylinder geometry, mounting and linkage are inferred.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Bearing_Fit_Coupon",
+      "object_name": "BearingTrialCoupon",
+      "assembly_role": "trial coupon",
+      "process": "fdm",
+      "classification": "REUSED UNCHANGED",
+      "donor": "VBB R02",
+      "reason_and_limits": "Final saved native solid matches preserved VBB R02 at its actual assembly datum: zero bidirectional Boolean difference, matching exact bounds and volume. Hardware fits remain provisional.",
+      "exact_shape_evidence": {
+        "id": "Bearing_Fit_Coupon",
+        "candidate_object": "BearingTrialCoupon",
+        "donor_object": "BearingTrialCoupon",
+        "maximum_bound_difference_mm": 0.0,
+        "volume_difference_mm3": 0.0,
+        "symmetric_difference_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "90_ResinDetailCoupon",
+      "object_name": "ResinDetailCoupon",
+      "assembly_role": "trial coupon",
+      "process": "resin",
+      "classification": "MODIFIED VARIANT",
+      "donor": "VBB R02",
+      "reason_and_limits": "VBB detail-coupon method retained for resin relief, roof-hem and thin-section trials. Does not establish printed survival of whole vehicle parts.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "93_CarrierFloor_Coupon",
+      "object_name": "CarrierFloorCoupon",
+      "assembly_role": "trial coupon",
+      "process": "fdm",
+      "classification": "NEW VBA-SPECIFIC TRIAL PART",
+      "donor": "VBB R02",
+      "reason_and_limits": "Coupon cut from final VBA mating or floor geometry, intended for real resin/hardware checks. No physical test performed.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Screw_Coupling_A_REFERENCE",
+      "object_name": "BoughtScrewCouplingReferenceA",
+      "assembly_role": "bought reference",
+      "process": "metal",
+      "classification": "REUSED METHOD / MODIFIED REFERENCE",
+      "donor": "VBB R02",
+      "reason_and_limits": "Schematic bought screw-coupling or formed-wire air-route envelope. Not printable vehicle geometry; real product fit/motion/pipe routing remains unmeasured.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Screw_Coupling_B_REFERENCE",
+      "object_name": "BoughtScrewCouplingReferenceB",
+      "assembly_role": "bought reference",
+      "process": "metal",
+      "classification": "REUSED METHOD / MODIFIED REFERENCE",
+      "donor": "VBB R02",
+      "reason_and_limits": "Schematic bought screw-coupling or formed-wire air-route envelope. Not printable vehicle geometry; real product fit/motion/pipe routing remains unmeasured.",
+      "exact_shape_evidence": null
+    },
+    {
+      "id": "Air_Pipe_REFERENCE",
+      "object_name": "AirBoughtPipeReference",
+      "assembly_role": "bought reference",
+      "process": "metal",
+      "classification": "REUSED METHOD / MODIFIED REFERENCE",
+      "donor": "VBB R02",
+      "reason_and_limits": "Schematic bought screw-coupling or formed-wire air-route envelope. Not printable vehicle geometry; real product fit/motion/pipe routing remains unmeasured.",
+      "exact_shape_evidence": null
+    }
+  ],
+  "donor_archives_unchanged": "donor_audit/donor_archive_preservation.json",
+  "physical_print_fit_running": "NOT RUN",
+  "warning": "Reused methods and compatible datums do not establish exact prototype details; selected-wagon hidden/opposite-side condition remains qualified.",
+  "independent_native_verification": "native_verification.json",
+  "independent_native_status": "PASS"
+}

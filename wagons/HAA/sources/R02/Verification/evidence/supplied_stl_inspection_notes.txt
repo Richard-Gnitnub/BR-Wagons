@@ -1,0 +1,51 @@
+HAA SUPPLIED STL — INTERNAL INDEPENDENT INSPECTION
+Source: upload/Smashing Inari(4).stl
+SHA-256: 79182af5b5cc18a5386f5859d77a8539738fe5544d8bb67fcb7200f058f9b235
+
+The original is unchanged. All numerical lengths below are unitless STL coordinates; millimetres and OO scale require external corroboration.
+
+TOPOLOGY
+Binary STL, 2,604,984 bytes, 52,098 triangles.
+FreeCAD Mesh: 25,602 points; isSolid() False.
+Independent coordinate weld at six decimal places: 25,600 vertices; 0 open boundary edges; 132 edges used by >2 faces; 64 zero-area triangles; 18 duplicate triangles; 4 connected vertex components.
+The closed appearance does not establish a printable manifold mesh.
+Main component 51,422 faces. Detached negative-X/positive-Y buffer-like component 592 faces. Two small central end pieces contain 44 and 40 faces. Source geometry appears to contain unfused overlapping detail and should serve as shape evidence, not as a frozen converted solid.
+
+OVERALL DIMENSIONS
+Bounds: X -58.230 to 58.229; Y -17.014999 to 17.014999; Z 0 to 38.109001.
+Envelope: 116.459 x 34.029998 x 38.109001.
+Main geometric centreline is approximately X=0.2305 rather than zero (buffers have local inconsistencies).
+No wheelsets are present. Z=0 is the bottom of suspension/W-iron detail, not a rail datum.
+Approximate bearing centres: X=-32.868 and +33.329, Z=3.290. Wheelbase=66.197. Bearing polygon radius about0.98 (needs functional redesign rather than copying facet profile).
+Frame deck upper surface Z=13.423. Buffer beam end X=-50.911/+51.372 (other attachments extend beyond these).
+
+BODY SECTIONS
+Top-rim overall bounds X=-40.802/+41.287, Y=+/-16.620, Z=38.109: length82.089, width33.240.
+Upper long side exterior Y=+/-16.620 and inside Y=+/-15.660: sidewall thickness0.960.
+Belt attachments increase Y to +/-17.015 (overall width34.030).
+Interior transition from vertical side to lower hopper slope occurs at Z=20.871.
+Interior lower hopper reaches Z=10.396 at transverse Y=+/-9.725.
+Lower sidewall dy/dz about0.567, or29.56deg from vertical.
+Upper end outer surface at Y=0.1: X=-28.852/+29.313 at Z20.900; X=-38.472/+38.933 at Z36.800. Thus dx/dz~0.605, or31.18deg from vertical.
+The end wall has a rolled/capped lip with more overhang than the lower wall at Z38.109.
+Outer plan corner is a rounded return, not a sharp corner: at Z20.9 the +X/+Y outer end arc runs from(X29.3125,Y14.252) to approximately(X26.547,Y16.620). Horizontal section is elliptical because the end wall slopes: semi-axes approximately2.766 in X and2.368 in Y. Inner arc runs approximately(X28.24,Y13.949) to(X26.24,Y15.66): semi-axes2.0 and1.711. These are mesh-derived shape estimates, not prototype dimensions.
+Top brace centrelines X=-19.721,+0.230,+20.181: interval19.951.
+Their lower surface is Z36.201, about1.908 below the lip.
+Three braces subdivide the open top into four bays.
+Twin lower discharge hopper sections and central notch/divider appear in the mesh.
+Useful preserved shape evidence includes overall HAA silhouette, three top ties, rounded body corners, twin outlets, prominent horizontal belt, end diagonal stays and suspension arrangement. Detail size and exact prototype variant need documentary/photo checks.
+
+FILES
+mesh_inspection.json: topology, components and bounds.
+mesh_arrays.npz: triangle/vertex arrays for internal calculations.
+section_curves.json: exact triangle/plane intersection segments.
+supplied_sections.png: six sectional views.
+supplied_isometric.png, supplied_side.png, supplied_end.png, supplied_top.png, supplied_underside.png: independent source renders.
+
+RUNTIME
+/usr/bin/python3 is Python3.13.5. Add '/usr/lib/freecad-python3/lib' to sys.path before import FreeCAD,Part,Mesh,Sketcher.
+FreeCAD1.0.0, OCC7.8.1.
+/usr/bin/freecad and /usr/bin/freecadcmd available.
+Primary python3 is Python3.12.14, has NumPy,SciPy,CadQuery,OCP,VTK,Matplotlib, but does not import FreeCAD.
+/usr/bin/blender is4.3.2 and works in headless CPU Cycles mode. Disable use_denoising because this build lacks OpenImageDenoise.
+VTK OffScreenRendering failed without X server; no Xvfb found.

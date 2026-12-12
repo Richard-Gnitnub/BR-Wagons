@@ -1,0 +1,53 @@
+{
+  "status": "First native T05 body implementation; collision/solid checks belong to integration verification",
+  "scale": 76.2,
+  "drawing_dimensions_mm": {
+    "overall_body_width": 33.727034120734906,
+    "between_closed_doors": 31.95538057742782,
+    "between_inward_stanchion_faces": 30.69553805774278,
+    "inside_length": 136.98162729658793,
+    "top_rail_height": 28.910761154855642,
+    "finished_floor_height": 17.034120734908136,
+    "outer_loading_aperture": 47.17847769028871,
+    "middle_loading_aperture": 35.669291338582674,
+    "aperture_bay_width": 3.4776902887139194
+  },
+  "physical_post_mm": {
+    "width": 1.5,
+    "centres_x": [
+      -19.5734908136483,
+      19.5734908136483
+    ],
+    "positive_x_range": [
+      18.8234908136483,
+      20.3234908136483
+    ],
+    "positive_inward_y": 15.34776902887139,
+    "lower_blade_inner_y": 16.65,
+    "lower_blade_bottom_z": 13.934120734908136
+  },
+  "physical_closed_leaf_extents_x_mm": {
+    "A": [
+      -68.41081364829397,
+      -20.403490813648297
+    ],
+    "B": [
+      -18.7434908136483,
+      18.7434908136483
+    ],
+    "C": [
+      20.403490813648297,
+      68.41081364829397
+    ]
+  },
+  "door_seam_each_end_mm": 0.08,
+  "model_adaptations_mm": {
+    "door_skin": 0.5,
+    "end_wall": 0.6,
+    "side_projection": 0.3858267716535426,
+    "lower_hinge_inner_y": 16.663517060367454,
+    "end_projection": 0.75
+  },
+  "interpretation": "The aperture chain locates two 265 mm stanchion bays. Source-led physical posts are 1.5 mm wide in OO. Closed leaves fill to 0.08 mm seams beside those posts; actual leaf widths are not represented as loading aperture widths. Small catches and chain relief are inferred decorative forms, not measured mechanisms.",
+  "native_construction": "Constrained native rail/hinge/toe/corner sketches, analytic skins and channel legs, native torus link relief and boolean unions; four native mirrors produce symmetric leaves. Each end unions its actual original T04 headstock and re-drills the existing buffer pilot axes. Source mesh geometry remains reference-only."
+}

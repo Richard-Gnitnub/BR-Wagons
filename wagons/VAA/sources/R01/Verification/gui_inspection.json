@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "date": "2026-11-25",
+  "runtime": "FreeCAD1.0.0 actual desktop OpenGL application",
+  "master_sha256": "2dd41259b389253342d47c12444ac4e88cc69f4083b41fe4e1219f98a621a751",
+  "method": "Opened final FCStd through File/Open in native GUI. Inspected assembled isometric display, changed group visibility to inspect exploded links, fitted view and invoked F5 ordinary recompute. Closed and discarded view-only changes.",
+  "observed": [
+    "Native model opens with complete assembly and organised tree",
+    "Grey side, red upper band and ends, grey curved roof visible",
+    "Three LH handle wells and seven ribs visible; end hood visible",
+    "Exploded roof/body/floor, detached vents, buffers, suspension and brake packs render coherently",
+    "No error dialog after F5; no geometry edit performed in GUI"
+  ],
+  "coverage_limits": [
+    "GUI inspection covered assembled and exploded isometric views; complete orthographic and detail inspection uses actual-mesh renders separately",
+    "No dimensional or parameter trial performed through GUI; independently measured parameter checks are headless",
+    "No slicer, support or physical manufacturing result"
+  ],
+  "master_unchanged": true,
+  "screenshot_evidence": "Actual desktop screenshots retained in tool conversation; no synthetic screenshot supplied."
+}

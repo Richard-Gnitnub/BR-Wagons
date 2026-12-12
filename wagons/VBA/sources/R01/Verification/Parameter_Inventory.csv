@@ -1,0 +1,101 @@
+Alias,Delivered value or expression,Evidence / function,Meaning and limits
+Scale,76.2,JOB,OO; model millimetres. Converted nominal values stored explicitly
+FrameLength,134.002624671916,D - BR VB003F,Over headstocks; VBA sourced independently
+Wheelbase,83.00524934383202,D - BR VB003F,Between axle centres
+FloorHeight,15.669291338582676,D - BR VB003F,Top of floor above rail
+FloorThickness,1.5,MANUFACTURING,Hidden removable FDM floor;1.3-1.8mm trialrange
+BufferHeight,13.832020997375327,D - BR VB003F,"Above rail, independently fixed despite selected model wheels"
+BufferSpacing,22.49343832020997,D - BR VB003F,Between buffer centres
+BufferProjection,6.824146981627297,D - BR VB003F,Headstock face to front of convex buffer head
+BufferHeadDia,5.997375328083989,D - BR VB003F,Hydraulic buffer head diameter
+WheelDiameter,12.5,M - NOMINAL CANDIDATE,"952/76.2=12.4934 mm; 12.5 mm nominal model envelope, not measured hardware"
+AxleLength,26,M - NOMINAL INTERFACE,Retained VBB26 mm candidate; wheelset supplier and actual points must be checked
+AxleDiameter,2.0,BOUGHT CANDIDATE,Nominal shaft; actual point cone not measured
+BearingDiameter,2.15,TRIAL,Retained bore method; actual Gibson4M63 dimensions not published
+BearingDepth,2.8,TRIAL,Blind cup depth; coupon and actual bearing measurement required
+BearingFlangeDia,3.2,TRIAL,Bought bearing flange recess
+BearingFlangeDepth,0.4,TRIAL,Flange seat depth
+BearingMouthSpacing,22,M - RETAINED TRIAL,VBB26mm axle / cup convention; actual seating and endplay UNPROVEN
+JointClearance,0.15,MANUFACTURING,PER SIDE; not diametral; no global shrink scale applied
+WireDiameter,0.35,MANUFACTURING,Nominal wire alternative forfine handles
+BodyMountX,54,REUSED INTERFACE,"Four M1.6 removable-floor fixings, X+/-54"
+BodyMountY,12.6,REUSED INTERFACE,"Four M1.6 removable-floor fixings, Y+/-12.6"
+BodyMountClearance,1.8,REUSED TRIAL,Throughhole forM1.6; actualhardware fit not tested
+BodyMountHeadDiameter,3.4,REUSED TRIAL,Underfloor counterbore; screwhead protrusion allowed
+BodyMountBossHeight,3.0,REUSED METHOD,Internal resin nutfeet above floor
+BodyMountNutAF,3.2,BOUGHT NOMINAL,M1.6DIN934 nutAF; plus2xJointClearance for pocket
+Explode,1,PRESENTATION,Dimensionless linked exploded view multiplier
+BodyWidth,34.2,inferred exterior,34.0-34.5 mm; inferred beneath 35.328 mm roof envelope
+WallThickness,0.9,manufacturing,0.8-1.2 mm inward wall; not prototype plywood thickness
+DoorSpan,128.16272965879264,D datum / I closed-leaf span,Closed door run anchored to 9766 mm inside length; NOT a working clear doorway
+DoorHeight,26.16797900262467,D - BR VB003F,Nominal doorway height; doors remain closed; interior is not a scale lining
+RoofWidth,35.32808398950131,D - BR VB003F,Maximum overall width of roof
+RoofCrown,49.16010498687664,D - BR VB003F,Crown above rail; controls body end profile too
+RoofRise,5.8,I - BR VB003F outline,Circular approximation to selected diagram end outline; 5.5-6.1 mm practical range; not dimensioned radius
+RoofHemDrop,1.54,I - drawing/photo,Vertical skirt; crown-to-hem drop 7.34 mm; +/-0.4 mm graphical estimate
+RoofHemThickness,0.25,manufacturing,Thin supported eaves hem; coupon required
+RoofThickness,0.8,manufacturing,0.7-1.1 mm radial roof wall
+RoofOverhang,0.25,inferred,Per end; beyond end panel
+RoofRadius,=(RoofWidth*RoofWidth/4+RoofRise*RoofRise)/(2*RoofRise),derived,Circular roof section
+RoofCentreZ,=RoofCrown-RoofRadius,derived,Shared roof/end cylinder centre
+RibStart,4.02,I - selected photo trace,First intermediate rib centre above floor; +/-0.5 mm
+RibPitch,3.2,I - selected photo trace,Seven ribs; regularised pitch within 0.12 mm of manual trace
+RibHeight,0.18,manufacturing,Visible horizontal strip height 0.14-0.25
+DetailRelief,0.18,manufacturing,Raised surface relief 0.12-0.25
+RecessWidth,3.55,I - selected photo trace,"Common width, manual well estimates 3.31-3.85 mm; +/-0.5 mm"
+RecessHeight,5.6,I - selected photo trace,Manual three-well estimates 5.26-5.86 mm; +/-0.7 mm
+RecessDepth,0.42,manufacturing,0.3-0.5; must leave >=0.35 mm wall
+RecessBottom,7.3,I - selected photo trace,"Common bottom above floor, observed 7.07-7.56 mm; +/-0.6 mm"
+LatchShaftInset,0.775,I - photo / drawing,"Shaft axis 1.0 mm right of well centre, within photographed uncertainty; native door-mechanism topology"
+LatchPivotDiameter,0.7,photo estimate,"Supported visible latch boss; plausible 0.6-0.8 mm, not a measured fastener"
+RivetDiameter,0.22,M - coupon only,Diameter for fastener-detail coupon; not an assertion of prototype bolt size
+DoorStopBottom,14.0,two-photo estimate,Above floor; corrected from R01 17.0 mm; approximately +/-0.4 mm
+DoorStopHeight,1.6,photo estimate,Upper and lower stop flanges; exact section is inferred
+LampBracketOffset,6.1,I - family geometry,Off centre; selected photo does not resolve exact bracket dimension
+RailfreightBandBottom,35.64,I - selected photo trace,Red/grey boundary above rail; approximately +/-0.6 mm
+HandleStation1,12.12,I - photographic trace,First operating shaft distance from left edge of door run
+HandleStation2,31.52,I - photographic trace,Second operating shaft distance from left edge of door run
+HandleStation3,50.56,I - photographic trace,Third operating shaft distance from left edge of door run
+OuterPullStation,124.53,I - photographic trace,RH pull centre from left edge of door run; +/-0.8 mm
+HeadstockThickness,1.2,MANUFACTURING,Native mounting architecture; resin web 1.0–1.6 mm.
+HeadstockBottom,10.6,INFERRED,"Lower end-beam datum from diagram silhouette; local section unmeasured, ±0.4 mm."
+SolebarDepth,3.4,DRAWING TRACE,VB003F side elevation: raised axle bays and straight centre; estimated depth ±0.4 mm.
+SolebarWeb,0.55,MANUFACTURING,Visible resin channel web; not prototype steel thickness.
+SolebarFlange,0.3,MANUFACTURING,Supported flange and stiffener thickness; coupon required.
+SolebarFlangeInset,1.8,MANUFACTURING,Inboard reach from body face; reduced from donor2.35 to clear26mm-axle long-link plates by0.15mm.
+AxleBayRise,1.2,DRAWING TRACE,"Shallow lower-flange rise over each axle; diagram silhouette, ±0.3 mm."
+AxleBayHalfLength,10.5,DRAWING TRACE,Half raised axle-bay region; silhouette estimate ±1 mm.
+BearingBackWall,0.6,REUSED TRIAL,VBB material behind bearing socket; hardware unmeasured.
+BearingMountPilot,1.25,REUSED TRIAL,M1.6 hand-tapped pilot in FDM; measure actual screw.
+BearingMountClearance,1.9,REUSED TRIAL,Floor M1.6 clearance hole; actual fit NOT RUN.
+BearingMountOffset,3.25,REUSED INTERFACE,Fixing axis ahead of axle avoids the bearing cup.
+SpringSpan,18.0,FAMILY INFERENCE,Compatible long-link family method; selected 200586 spring eyes are shadowed. Estimate ±2 mm.
+SpringSag,0.6,PHOTO ESTIMATE,"Circular leaf-pack approximation, ±0.2 mm."
+SpringRise,5.0,PHOTO ESTIMATE,"Top-leaf ends above nominal axle axis, ±0.6 mm."
+SpringLeafThickness,0.18,MANUFACTURING,"Supported leaf-band relief; eleven illustrative bands, exact count unresolved."
+SpringLeafGap,0.08,MANUFACTURING,"Supported relief spacing, not a validated cured opening."
+SpringDepth,1.45,INFERRED,Transverse pack depth; no works section obtained.
+SuspensionClearance,0.15,MANUFACTURING,Per-side space outside hidden bearing carriers.
+SuspensionWeb,0.55,MANUFACTURING,"Cosmetic long-link plate; rigid, not working suspension."
+AxleboxDomeRise,0.35,PHOTO ESTIMATE,Rounded cap on roller-box housing; same-type comparator.
+BufferBarrelDiameter,2.5,PHOTO ESTIMATE,Retained native barrel form; exact hydraulic buffer maker unidentified.
+BufferCollarDiameter,2.7,PHOTO ESTIMATE,Retained native collar; estimated from family photographs.
+UnderfloorBearerDepth,2.0,MANUFACTURING / INFERRED,Three concealed flanged bearers stiffen the floor; sections and positions not a recovered prototype GA.
+UnderfloorBearerWeb,0.6,MANUFACTURING,Hidden FDM cross-member web; clearances and pipe hole use native expressions.
+AirPipeDiameter,0.55,MANUFACTURING,Bought formed-wire/flexible-hose reference only; no vacuum pipe.
+DiscDiameter,9.2,INFERRED,Wheel-face cosmetic rotor; no dimensioned brake works drawing found.
+AirDiscCrossbeamClearance,0.15,MANUFACTURING,Hidden cosmetic brake crossbeam clears the inferred air pipe below by this vertical gap.
+DiscThickness,0.2,MANUFACTURING,Stationary cosmetic rotor with running-wheel clearance.
+DiscBearingClearance,0.15,MANUFACTURING,Axial gap between stationary resin disc and FDM bearing-carrier mouth.
+DiscCentreY,=(BearingMouthSpacing-DiscThickness)/2-DiscBearingClearance,DERIVED INTERFACE,Outboard disc leaves explicit axial bearing gap; wheel face clearance checked separately.
+DiscAxleClearance,0.7,MANUFACTURING,Radial allowance gives 3.4 mm shaft/flange entry opening.
+HandbrakePivotL,16.0,FAMILY INFERENCE,"Long-link family conventional lever position; selected 200586 pivot obscured, ±4 mm."
+HandbrakeGuideL,54.0,FAMILY INFERENCE,"Guide towards vehicle end; selected 200586 precise station obscured, ±4 mm."
+HandbrakeLengthL,44.0,FAMILY INFERENCE,"Conventional long lever envelope; exact selected-wagon length unmeasured, ±5 mm."
+HandbrakePivotR,16.0,INFERRED,"Independent opposite-side control, rotational counterpart not directly proven."
+HandbrakeGuideR,54.0,INFERRED,Independent opposite-side guide; two-side condition unresolved.
+HandbrakeLengthR,44.0,INFERRED,Independent opposite-side length; two-side condition unresolved.
+HandbrakePivotHeight,10.3,INFERRED,Representative lowered lever pose; selected 1988 pose is obscured.
+HandbrakeLowHeight,7.2,PHOTO ESTIMATE,Lever crank low point; approximate ±0.6 mm.
+HandbrakePeakHeight,9.2,PHOTO ESTIMATE,Raised crank before guide; approximate ±0.6 mm.
+HandbrakeGripHeight,7.5,PHOTO ESTIMATE,Grip end after guide; approximate ±0.6 mm.

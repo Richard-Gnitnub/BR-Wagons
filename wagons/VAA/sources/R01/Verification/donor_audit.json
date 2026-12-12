@@ -1,0 +1,164 @@
+{
+  "schema": "VAA-donor-audit-1",
+  "scope": "Read-only donor file/source/record inspection. Native masters opened, cached saved shapes inspected without build scripts, no recompute/save. Historical checks distinguished from checks performed now.",
+  "standard_read": [
+    "BR_3D_Modelling_Standard_R01.txt",
+    "BR_3D_Fine_Detail_Railway_Profile_R01.txt"
+  ],
+  "native_observations": [
+    {
+      "file": "donors/VBB_R02_Pack/VBB_R02/VBB_R02.FCStd",
+      "sha256_before": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+      "sha256_after": "019b3b790d9f93541d692c1c979a6e34cf3574c906be1bdf8e2bffde155bf743",
+      "unchanged": true,
+      "object_count": 1125,
+      "objects_with_expressions": 862,
+      "custom_python_objects": [],
+      "final_PartID_shapes_inspected": 31,
+      "invalid_saved_final_PartID_shapes": []
+    },
+    {
+      "file": "donors/BR_VDA_210283_R01_Pack/VDA_R01/VDA_R01.FCStd",
+      "sha256_before": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "sha256_after": "dda214d03408390f41f0a5303bb653ec3e7d789ed5f01f070f869d59b0bfefdf",
+      "unchanged": true,
+      "object_count": 1289,
+      "objects_with_expressions": 1012,
+      "custom_python_objects": [],
+      "final_PartID_shapes_inspected": 32,
+      "invalid_saved_final_PartID_shapes": []
+    },
+    {
+      "file": "donors/BR_VCA_R01_Complete_Pack/VCA_R01/VCA_R01.FCStd",
+      "sha256_before": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+      "sha256_after": "4245fdd9b19813c3b1314386ace46d079cc8c57760b004592458ccaea667fbf0",
+      "unchanged": true,
+      "object_count": 1235,
+      "objects_with_expressions": 956,
+      "custom_python_objects": [],
+      "final_PartID_shapes_inspected": 32,
+      "invalid_saved_final_PartID_shapes": []
+    }
+  ],
+  "all_donor_files": {
+    "manifest": "research/donor_all_files_sha256.json",
+    "file_count": 533,
+    "changed_after_audit": [],
+    "status": "PASS"
+  },
+  "reuse_map": [
+    {
+      "component": "Native builder and BodyBuilder methods",
+      "decision": "UNCHANGED METHOD",
+      "source": "VBB R02 native.py, vbb_body.py",
+      "basis_and_limits": "Native boxes/cylinders/sketches/expressions/booleans; saved donors have no Python feature objects."
+    },
+    {
+      "component": "Body shell, leaves, vents and end panels",
+      "decision": "VAA-SPECIFIC VARIANT + NEW VENTILATORS",
+      "source": "VBB R02 body architecture",
+      "basis_and_limits": "VBB two-leaf/full-length construction is plausible donor method. Its seven ribs, fixing fields, four wells and plain end details are VBB/VBA photo evidence; verify VAA separately. Ventilators require new geometry."
+    },
+    {
+      "component": "Roof and roof locators",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "source": "VBB R02",
+      "basis_and_limits": "Nominal width/crown match VAA, but 5.4mm rise/1.94mm hem are later-VBA trace estimates. Retain locator method and 0.15mm per-side joint only after VAA section checks."
+    },
+    {
+      "component": "FDM floor",
+      "decision": "VAA-SPECIFIC VARIANT; RETAINED INTERFACES",
+      "source": "VBB R02 via VCA R01",
+      "basis_and_limits": "Overall length/WB/floor match. Remove vacuum seats, retain body and bearing holes. Final shape differs from original VBB."
+    },
+    {
+      "component": "Bearing blocks AL/AR/BL/BR",
+      "decision": "CANDIDATE UNCHANGED AFTER FINAL GEOMETRY COMPARISON",
+      "source": "VBB R02 via VCA R01",
+      "basis_and_limits": "26mm nominal axle/22mm mouth/2.15x2.8 sockets/3.2x0.4 flanges are unchanged source definitions; actual bought hardware unmeasured."
+    },
+    {
+      "component": "Hydraulic buffers x4",
+      "decision": "CANDIDATE UNCHANGED AFTER FINAL GEOMETRY COMPARISON",
+      "source": "VBB R02 via VCA R01",
+      "basis_and_limits": "BR dimensions agree: 457head/520projection/1054height/1714centres. Same source definitions and peg. Convex heads on all four and barrel/collar/bolt form remain family inference."
+    },
+    {
+      "component": "Solebars",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "source": "VBB/VCA method",
+      "basis_and_limits": "VA001D silhouette supports raised axle bays; precise flange section/stiffener positions inferred. Inward flange reduced in VCA to avoid running-gear interfaces; recheck VAA."
+    },
+    {
+      "component": "Suspension and axleboxes",
+      "decision": "NEW VAA VARIANT",
+      "source": "BR VA001D plus BR1/248 same-lot analogue; native VDA/VCA technique",
+      "basis_and_limits": "VBB FAT4UIC and VCA LONG LINK should not be renamed VAA. New compact double-shackle outline and ten illustrative leaf bands; exact VAA link geometry, spans, section and selected box detail unresolved."
+    },
+    {
+      "component": "Brake packs",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "source": "VDA/VCA methods",
+      "basis_and_limits": "AIR DISC supported; VBB AIR BLOCK rejected. Plain stationary annuli retained for manufacture with service slots; wheel-mounted prototype discs differ. VCA eight sockets omitted."
+    },
+    {
+      "component": "Headstocks",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "source": "VBB/VCA method",
+      "basis_and_limits": "Buffer/coupling/air seats retained; vacuum hole, VBB later V-bracket and VCA unverified repeated fasteners omitted."
+    },
+    {
+      "component": "Handbrake levers",
+      "decision": "NEW PROVISIONAL VAA OUTLINE",
+      "source": "Native VCA outline technique",
+      "basis_and_limits": "Compact independently controlled left/right levers. VCA2010 pose not treated as VAA1988 evidence. Selected photographic dimensions remain open."
+    },
+    {
+      "component": "Reservoir, actuator and air route",
+      "decision": "INFERRED VAA VARIANT",
+      "source": "VBB/VCA methods",
+      "basis_and_limits": "Type required by AIR DISC; locations and complete plumbing unresolved. Air route is reference-only, no through-vacuum route."
+    },
+    {
+      "component": "Body-to-floor fasteners",
+      "decision": "UNCHANGED INTERFACE CANDIDATE",
+      "source": "VBB R02",
+      "basis_and_limits": "M1.6 centres X±54/Y±12.6; 1.8 clearance/3.4 head recess/3.2nutAF+2xclearance. Actual hardware unmeasured."
+    },
+    {
+      "component": "Coupling pilot and wire seats",
+      "decision": "UNCHANGED TRIAL INTERFACE / AIR-ONLY VARIANT",
+      "source": "VBB R02 via VCA R01",
+      "basis_and_limits": "1.2x2.2 coupling pilot; no NEM socket. Exact coupling and hoses unmeasured."
+    },
+    {
+      "component": "Bearing fit coupon",
+      "decision": "CANDIDATE UNCHANGED AFTER FINAL COMPARISON",
+      "source": "VBB R02",
+      "basis_and_limits": "Three nominal2.05/2.15/2.25mm seats; proves only socket fit after physical trial, not axle end-float."
+    },
+    {
+      "component": "Validation methods",
+      "decision": "REUSED METHOD, NEW RESULTS REQUIRED",
+      "source": "VCA R01 validate_vca.py and export validators",
+      "basis_and_limits": "Same-document parameter restoration/save/reopen, service sweeps, exact native and actual exported meshes; no donor PASS automatically transfers to VAA."
+    }
+  ],
+  "consequential_limits": [
+    "VBB roof/body R02 edit checks use reset_mode=reopen; VAA requested restore through edits within same working document, then save/reopen. VCA validator supplies stronger method.",
+    "VBB interior length9766 is inside;4807 is clear doorway each half. Neither directly sets closed leaf width. DoorSpan128.1627 is donor inference, not documented physical leaf run.",
+    "VBB principal body width34.2 is inferred under maximum roof35.3281, not sourced exterior width; model internal cavity simplified.",
+    "VBB dense fixing topology omitted heads near baseline wells using build-time values; parameter ranges limited, and topology count does not automatically change when wells/pitches move.",
+    "VDA uses11.5mm wheel/24.5mm axle/20.5mm bearing mouths and different principal datums; do not directly reuse its floor or bearing placement.",
+    "VCA source has fixed-topology ten/eleven-leaf patterns, rotor/cap/headstock fixing estimates and dated2010 handbrake geometry; unqualified carryover would be false.",
+    "All resin/FDM dimensions remain trial design values: no measured actual bearings/axles/screws, cured fits, slicing or physical running accepted by this audit.",
+    "All four buffer faces are convex in donor geometry; exact flat/convex pairing and maker not established."
+  ],
+  "new_source": {
+    "path": "VAA_R01/source/vaa_chassis.py",
+    "sha256": "63186abfdb0001bbed428f4ef4920f24d88e186161915b9a864f830b087e0bcf",
+    "syntax_check": "PASS",
+    "native_build": "NOT RUN by audit agent; root owns integrated build/verification",
+    "changes": "Ten same-lot inferred leaf bands; short double-shackle surrogate; remove VCA cap/rotor/headstock fixing schedules; remove vacuum; compact separate levers; keep tested interface methods."
+  }
+}

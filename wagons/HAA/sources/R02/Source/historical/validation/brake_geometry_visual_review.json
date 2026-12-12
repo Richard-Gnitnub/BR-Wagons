@@ -1,0 +1,105 @@
+{
+  "review": "Independent R02 handbrake and central rigging geometry review",
+  "reviewed_utc": "2026-11-24T19:30:10.523322+00:00",
+  "status": "PASS_WITH_EVIDENCE_LIMITS",
+  "scope": "Compare saved native construction and actual exported-mesh previews with the adopted photographic trace. This is not prototype drawing certification or print qualification.",
+  "native_file": {
+    "path": "output/HAA_Hopper_R02/HAA_Hopper_R02.FCStd",
+    "sha256": "245d95554903f66619e6b46f66be5c3f807ef97da26b2ed6d80115843a352b8a",
+    "bytes": 4692442
+  },
+  "visual_sources": [
+    {
+      "path": "output/HAA_Hopper_R02/previews/HAA_R02_side.png",
+      "sha256": "65ee6797526d91b56674966f24e0e8eb8c3d691d71e0ede05874ebcbf5538009",
+      "bytes": 2074270
+    },
+    {
+      "path": "output/HAA_Hopper_R02/previews/HAA_R02_detail.png",
+      "sha256": "2a5213e3380d0cff62ac46b32e411e5904564483f6f6d4c56e8fa384186ae688",
+      "bytes": 2206171
+    },
+    {
+      "path": "output/HAA_Hopper_R02/previews/HAA_R01_comparison_side.png",
+      "sha256": "b7e144ebcfc1f37dab66ebc724c35c1125a2dd97564bec9143be65cae9d38d35",
+      "bytes": 2065413
+    }
+  ],
+  "trace_source": "research/r02/brake_trace.json",
+  "methods": [
+    "Read-only FreeCAD open; inspected saved sketch vertices and pivot placements; closed without saving.",
+    "Inspected final higher contrast Workbench side and detail previews from actual exported meshes.",
+    "Compared with matching R01 actual-mesh side preview and the calibrated photographic control points."
+  ],
+  "units": "model mm at 1:76.2",
+  "native_nominal_near_side_centreline_xz": [
+    [
+      13.5,
+      6.0
+    ],
+    [
+      21.5,
+      5.5
+    ],
+    [
+      47.8,
+      13.0
+    ],
+    [
+      51.5,
+      13.0
+    ]
+  ],
+  "nominal_controls_match_adopted_trace": true,
+  "checks": [
+    {
+      "feature": "Offset fulcrum",
+      "status": "PASS",
+      "finding": "Near-side saved pivot is X13.5, Z6.0. The final previews clearly place it at the right central V-hanger, rather than wagon centre."
+    },
+    {
+      "feature": "Low dogleg",
+      "status": "PASS",
+      "finding": "The nominal centreline falls from Z6.0 at X13.5 to Z5.5 at X21.5, then rises. The actual rounded profile preserves this visible low run."
+    },
+    {
+      "feature": "Rise and short handle",
+      "status": "PASS",
+      "finding": "The rising run ends at X47.8, Z13.0. A short 3.7 mm near-horizontal centreline reaches X51.5. The detail preview shows the short tapered handle continuing past the rack."
+    },
+    {
+      "feature": "Span",
+      "status": "PASS",
+      "finding": "Nominal pivot-to-tip X span is 38.0 mm, versus R01 48.5 mm: 10.5 mm or 21.65% shorter. The assembly bounding box is wider than the centreline span because it includes the pivot boss."
+    },
+    {
+      "feature": "Rack",
+      "status": "PASS",
+      "finding": "Rack is at X48.0, Z4.0 to14.5. Perforations and upper return remain visible in the detail preview. These are geometric features; their printability has not been demonstrated."
+    },
+    {
+      "feature": "Two principal V-hangers",
+      "status": "PASS",
+      "finding": "Two hanger apices per side are present at X-13.5 and X+13.5, Z6.0. Intermediate crossbraces are visible. R01 threefold repetition has been removed."
+    },
+    {
+      "feature": "Separate central strip",
+      "status": "PASS_FOR_ADOPTED_NEAR_SIDE_OUTLINE",
+      "finding": "The near strip remains a distinct inboard member, not a continuation of the outer handbrake. Saved profile spans X-13.0 to+11.5 with centreline Z3.65 to8.05; its Y plane is-14.1 to-14.65, compared with the near blade at Y-15.8 to-16.35. The final detail view shows a clear break near the outer lever fulcrum."
+    },
+    {
+      "feature": "Opposite side",
+      "status": "IMPLEMENTATION_VERIFIED_SOURCE_UNVERIFIED",
+      "finding": "The opposite handbrake has the intended 180-degree opposed arrangement, with fulcrum X-13.5. Duplicated central strips form an X in orthographic projection; the exact far-side strip position and articulation have not been established from paired views of one prototype."
+    }
+  ],
+  "corrections_required_against_adopted_trace": [],
+  "evidence_limits": [
+    "Photographic working uncertainty remains approximately +/-1.5 mm in X and +/-0.8 mm in Z; not a formal confidence interval.",
+    "The central strip mechanical identity, depth and articulation remain uncertain. LTSV 9345 shows a different apparent inclination.",
+    "Opposite-side handedness and central-strip duplication remain generic inferences; same-wagon two-side verification is incomplete.",
+    "Blade thickness 0.55 mm, nominal visible width 1.0 mm and corner radii 0.22 mm include manufacturing choices. Slicing, supports, resin response and physical strength have not been checked by this review."
+  ],
+  "other_verification": "Native clashes, solid validity, export correspondence and preserved R01 geometry are handled by the separate validation process; not repeated or certified by this visual review.",
+  "disposition": "Accept the revised handbrake geometry against the adopted trace, retaining the stated evidence limits. No further geometry correction is required by the inspected views."
+}

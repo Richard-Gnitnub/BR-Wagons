@@ -1,0 +1,282 @@
+{
+  "schema": "VAA-final-component-reuse-decisions-1",
+  "scope": "Final decisions replace provisional CANDIDATE classifications. Geometry equality is explicitly limited to the nine listed actual saved native shapes; other reuse is method/interface/variant as stated.",
+  "geometry_comparison": "component_reuse_geometry.json",
+  "geometry_comparison_status": "PASS",
+  "decisions": [
+    {
+      "component": "Native construction helpers",
+      "decision": "REUSED METHOD",
+      "donor": "VBB R02 native.py and BodyBuilder",
+      "basis_and_limits": "Expression-driven native features and linked arrangements. Saved VAA has no custom proxy; sources copied to the separate VAA project.",
+      "validation": []
+    },
+    {
+      "component": "Body shell and full-length doors",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VBB R02 body methods",
+      "basis_and_limits": "VAA principal dimensions independently read from VA001D. VBB native shell, two-leaf closed representation and fixing methods adapted; dense unverified donor fixing schedules omitted. Selected-wagon detail remains qualified.",
+      "validation": []
+    },
+    {
+      "component": "Roof and locating ribs",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VBB R02 methods",
+      "basis_and_limits": "Overall width and crown height follow VA001D principal dimensions. VAA roof rise and hem are inferred shape controls with uncertainty; precise profile has no works-section confirmation. Retained removable roof/interface method; geometry is not classified unchanged.",
+      "validation": []
+    },
+    {
+      "component": "End ventilators and mounting pockets",
+      "decision": "NEW GEOMETRY",
+      "donor": "No donor ventilator",
+      "basis_and_limits": "Separate hopper/hood with downward opening, closed manufacturing backing and two blind locators per end. Coarse selected image controls broad appearance; projection/backing/opening details and unseen end remain inferred.",
+      "validation": []
+    },
+    {
+      "component": "Structural FDM floor",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VBB R02 through VCA R01",
+      "basis_and_limits": "Retained floor/body/bearing axes and sizes; no vacuum seats. Whole floor differs from VBB because air-only arrangement. CAD screw, driver and service paths checked separately; no cured/hardware fit accepted.",
+      "validation": []
+    },
+    {
+      "component": "Bearing_Block_AL",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid at its actual assembly datum matches VBB exactly by bounds, volume and bidirectional Boolean differences. Bearing/socket/coupon hardware remains nominal and unmeasured.",
+      "validation": [
+        {
+          "id": "Bearing_Block_AL",
+          "candidate_object": "BearingBlockAL",
+          "donor_object": "BearingBlockAL",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Bearing_Block_AR",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid at its actual assembly datum matches VBB exactly by bounds, volume and bidirectional Boolean differences. Bearing/socket/coupon hardware remains nominal and unmeasured.",
+      "validation": [
+        {
+          "id": "Bearing_Block_AR",
+          "candidate_object": "BearingBlockAR",
+          "donor_object": "BearingBlockAR",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Bearing_Block_BL",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid at its actual assembly datum matches VBB exactly by bounds, volume and bidirectional Boolean differences. Bearing/socket/coupon hardware remains nominal and unmeasured.",
+      "validation": [
+        {
+          "id": "Bearing_Block_BL",
+          "candidate_object": "BearingBlockBL",
+          "donor_object": "BearingBlockBL",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Bearing_Block_BR",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid at its actual assembly datum matches VBB exactly by bounds, volume and bidirectional Boolean differences. Bearing/socket/coupon hardware remains nominal and unmeasured.",
+      "validation": [
+        {
+          "id": "Bearing_Block_BR",
+          "candidate_object": "BearingBlockBR",
+          "donor_object": "BearingBlockBR",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Hydraulic_Buffer_AL",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid and actual assembly datum match VBB exactly. VA001D confirms principal hydraulic buffer datums; all-convex head treatment, maker, barrel/collar and four mount bolts remain family inference.",
+      "validation": [
+        {
+          "id": "Hydraulic_Buffer_AL",
+          "candidate_object": "HydraulicBufferAL",
+          "donor_object": "HydraulicBufferAL",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Hydraulic_Buffer_AR",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid and actual assembly datum match VBB exactly. VA001D confirms principal hydraulic buffer datums; all-convex head treatment, maker, barrel/collar and four mount bolts remain family inference.",
+      "validation": [
+        {
+          "id": "Hydraulic_Buffer_AR",
+          "candidate_object": "HydraulicBufferAR",
+          "donor_object": "HydraulicBufferAR",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Hydraulic_Buffer_BL",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid and actual assembly datum match VBB exactly. VA001D confirms principal hydraulic buffer datums; all-convex head treatment, maker, barrel/collar and four mount bolts remain family inference.",
+      "validation": [
+        {
+          "id": "Hydraulic_Buffer_BL",
+          "candidate_object": "HydraulicBufferBL",
+          "donor_object": "HydraulicBufferBL",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Hydraulic_Buffer_BR",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid and actual assembly datum match VBB exactly. VA001D confirms principal hydraulic buffer datums; all-convex head treatment, maker, barrel/collar and four mount bolts remain family inference.",
+      "validation": [
+        {
+          "id": "Hydraulic_Buffer_BR",
+          "candidate_object": "HydraulicBufferBR",
+          "donor_object": "HydraulicBufferBR",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Bearing_Fit_Coupon",
+      "decision": "UNCHANGED GEOMETRY VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Native solid at its actual assembly datum matches VBB exactly by bounds, volume and bidirectional Boolean differences. Bearing/socket/coupon hardware remains nominal and unmeasured.",
+      "validation": [
+        {
+          "id": "Bearing_Fit_Coupon",
+          "candidate_object": "BearingTrialCoupon",
+          "donor_object": "BearingTrialCoupon",
+          "maximum_bound_difference_mm": 0.0,
+          "volume_difference_mm3": 0.0,
+          "symmetric_difference_mm3": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "component": "Body-floor and bearing-fastener interfaces",
+      "decision": "UNCHANGED INTERFACE VALUES VERIFIED",
+      "donor": "VBB R02",
+      "basis_and_limits": "Four M1.6 body centres X\u00b154,Y\u00b112.6; retained carrier offset/pilot/clearance and nut/head provision. 27 shared parameters match actual saved VBB. Final VAA axes/envelopes are checked in native verification; no assertion of exact real hardware fit.",
+      "validation": [
+        "component_reuse_geometry.json: retained_parameters",
+        "native_verification.json: mounting axes and head/tool envelopes",
+        "fastener_provision.json: nominal shafts, nuts and engagement"
+      ]
+    },
+    {
+      "component": "Solebars",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VBB/VCA channel method",
+      "basis_and_limits": "VA001D supports raised axle-bay silhouette. Internal flange reach retained for trial hardware. Local section and stiffener placement inferred, not recovered works geometry.",
+      "validation": []
+    },
+    {
+      "component": "Double-link suspension and roller axleboxes",
+      "decision": "NEW VAA VARIANT",
+      "donor": "VBB/VCA/VDA native construction techniques",
+      "basis_and_limits": "VA001D specifies DOUBLE LINK; BR1/248 same-lot analogue supports inferred ten-band springs. New short shackles replace VCA broad long-link plates. Local links, pin geometry, cap and spring dimensions remain inferred. Inboard upper web and pin relief provide measured 0.15 mm solebar clearance.",
+      "validation": []
+    },
+    {
+      "component": "Disc brake packs",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VDA/VCA native disc and service-slot methods",
+      "basis_and_limits": "VAA AIR DISC documented; VBB tread-block system not retained. Static cosmetic annuli deliberately replace rotating wheel-mounted discs, with upward service slots. Unsupported VCA radial sockets removed. Hidden crossbeam lowered and floor-pad uprights added to give 0.15 mm inferred-air-route clearance; this bracket layout is a manufacturing choice.",
+      "validation": []
+    },
+    {
+      "component": "Handbrake levers",
+      "decision": "NEW PROVISIONAL VAA OUTLINE",
+      "donor": "VBB/VCA outline technique",
+      "basis_and_limits": "Independent L/R compact controls, no VCA2010 photographed pose claimed as evidence. Selected VAA1988 dimensions/pose remain unresolved.",
+      "validation": []
+    },
+    {
+      "component": "Headstocks",
+      "decision": "VAA-SPECIFIC VARIANT",
+      "donor": "VBB/VCA mounting methods",
+      "basis_and_limits": "Buffer, screw-coupling pilot and air seats retained. Vacuum hole, VBB later-photo lower V-bracket and unverified repeated headstock fixings omitted.",
+      "validation": []
+    },
+    {
+      "component": "Reservoir, actuator, air-route reference",
+      "decision": "INFERRED VAA VARIANT",
+      "donor": "VBB/VCA method",
+      "basis_and_limits": "Pneumatic system required by AIR DISC. Local mounting, caliper form and complete concealed routing are unverified. Air pipe is a formed-wire/flexible-hose reference; not a resin-print part.",
+      "validation": []
+    },
+    {
+      "component": "Coupling pilots and reference envelopes",
+      "decision": "REUSED TRIAL INTERFACE / REFERENCE METHOD",
+      "donor": "VBB R02 through VCA R01",
+      "basis_and_limits": "1.2\u00d72.2 mm pilot retained with approximate BR screw-coupling references. Static reference clears printed parts; working swing, actual purchased shank and coupling operation unproved.",
+      "validation": []
+    },
+    {
+      "component": "Roof-fit, carrier/floor and detail coupons",
+      "decision": "NEW OR VAA-SPECIFIC TRIAL GEOMETRY",
+      "donor": "VBB/VCA test methods",
+      "basis_and_limits": "Use final VAA mating sections and representative features. Coupons do not qualify unsupported whole roofs, thin discs, long details or real assembly behaviour.",
+      "validation": []
+    },
+    {
+      "component": "Native validation source",
+      "decision": "REUSED METHOD WITH VAA-SPECIFIC MEASUREMENTS",
+      "donor": "VCA R01 verifier",
+      "basis_and_limits": "Actual VAA component IDs/geometry; same-document reverse edits and reopen; final-solid vent probes and continuous service sweeps. Donor historical PASS results are not transferred automatically.",
+      "validation": []
+    }
+  ],
+  "donor_preservation": {
+    "file_count": 533,
+    "changed_files": [],
+    "status": "PASS",
+    "manifest": "donor_files_before.json",
+    "rechecked_utc": "2026-11-25T19:01:56.408816+00:00"
+  },
+  "physical_fit": "NOT RUN",
+  "unverified_prototype_detail": "See source and photographic trace records; component reuse does not establish prototype identity of unobserved detail.",
+  "verified_master_sha256": "2dd41259b389253342d47c12444ac4e88cc69f4083b41fe4e1219f98a621a751",
+  "native_integration_report": "native_verification.json",
+  "native_integration_status": "PASS"
+}

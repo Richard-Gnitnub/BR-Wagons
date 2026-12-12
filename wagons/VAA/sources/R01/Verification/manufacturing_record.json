@@ -1,0 +1,101 @@
+{
+  "schema": "VAA-manufacturing-record-1",
+  "date": "2026-11-25",
+  "status": "DIGITAL DESIGN; PROCESS QUALIFICATION NOT RUN",
+  "printers": [
+    {
+      "printer": "Formlabs Form Studio1",
+      "user_confirmation": "Named by user for this model",
+      "build_volume_mm": [
+        200,
+        125,
+        235
+      ],
+      "nominal_xy_pixel_um": 35,
+      "material": "Alpha Model Resin V1",
+      "material_status": "Trial assumption; actual cartridge unconfirmed",
+      "initial_layer_um": 50,
+      "alternative_layer_um": 30,
+      "layer_status": "Manufacturer-supported choices; actual print job NOT RUN",
+      "source_urls": [
+        "https://formlabs.com/uk/compare/formlabs-form-studio-1-vs-formlabs-form-4/",
+        "https://formlabs.com/support/Choosing-the-Right-Material/"
+      ]
+    },
+    {
+      "printer": "Bambu Lab X1C",
+      "user_confirmation": "Named by user; earlier project context indicates0.4 nozzle and PLA; current installed state not physically rechecked",
+      "build_volume_mm": [
+        256,
+        256,
+        256
+      ],
+      "material": "Unfilled PLA",
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.12,
+      "status": "Trial assumptions for hidden functional parts",
+      "profile_departure": "Reference fine-detail0.2mm/.08mm replaced by resin visible parts; functional floor/carriers use0.4mm/.12mm trial",
+      "source_url": "https://public-cdn.bambulab.com/store/bambulab-X1-carbon-tech-specs.pdf?v=20250614043050"
+    }
+  ],
+  "minimum_feature_evidence": "No demonstrated printer/material minimum feature sizes. Nominal pixel/nozzle/layer values are not a feature guarantee.",
+  "allowances_mm": {
+    "body_wall": 0.9,
+    "roof_radial_wall": 0.8,
+    "roof_hem": 0.25,
+    "floor": 1.5,
+    "joint_clearance_per_side": 0.15,
+    "latch_recess": 0.42,
+    "latch_remaining_wall": 0.48,
+    "vent_wall": 0.45,
+    "vent_closed_backing": 0.35,
+    "vent_peg_diameter": 0.8,
+    "vent_pocket_diameter": 1.1,
+    "vent_pocket_depth": 0.65,
+    "vent_pocket_substrate": 0.25,
+    "vent_actual_peg_insertion": 0.57,
+    "vent_tip_gap": 0.08,
+    "supported_relief": 0.18,
+    "trial_head_diameter": 0.22,
+    "trial_head_relief": 0.1,
+    "suspension_web": 0.55,
+    "cosmetic_disc_thickness": 0.2
+  },
+  "hardware": "No hardware physically measured. See bought_in_components.csv and fastener_provision.json; catalogue, nominal and measured classes are distinct.",
+  "coupons": [
+    "Bearing_Fit_Coupon:2.05/2.15/2.25 seats",
+    "91_RoofFit_Body and92_RoofFit_Roof:actual mating strips",
+    "90_ResinDetailCoupon:relief/recess/thin sections/slots",
+    "93_CarrierFloor_Coupon:actualfloor slice with actualAL/ARcarriers and measuredwheelset"
+  ],
+  "actual_part_trials_required": [
+    "Ventilator plus matching end pocket",
+    "Full roof/body for long-part distortion",
+    "Buffer and headstock:peg/socket/coupling pilot/hose seat",
+    "Suspension and cosmetic disc packs:thin features/support removal/service durability",
+    "Body captive nut foot/floor fastener stack"
+  ],
+  "orientation": "Exported minimumZ=0; floor180deg and carriers+/-90deg are trial export orientations.3MF packing only; all actual support/orientation choices unapproved.",
+  "joining": "Roof/carriers removable. Cosmetic brake packs require small removable pad tacks; attachment product unqualified, no engineered screw/magnet fixing. Coupling rear retention OPEN.",
+  "deliberate_substitutions": [
+    "Closed non-working sliding leaves",
+    "Rigid cosmetic double-link suspension",
+    "Stationary resin discs and upward axle-entry slots instead of wheel-mounted rotating prototype discs",
+    "Closed vent backing and thickened cheeks",
+    "Simplified structural interior; documented internal dimensions are not a scale lining",
+    "Unverified fixing schedules omitted"
+  ],
+  "process_checks": {
+    "slicing": "NOT RUN",
+    "support approval": "NOT RUN",
+    "layer inspection": "NOT RUN",
+    "physical printing": "NOT RUN",
+    "washing": "NOT RUN",
+    "curing": "NOT RUN",
+    "cured fit": "NOT RUN",
+    "bearing fit": "NOT RUN",
+    "bench assembly": "NOT RUN",
+    "running trials": "NOT RUN"
+  },
+  "no_global_shrink_scale": "No material shrink factor invented; revise measured interfaces individually after trials."
+}
