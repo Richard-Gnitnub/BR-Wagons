@@ -1,0 +1,370 @@
+{
+  "model": "ZAA_PIKE",
+  "requirements": [
+    {
+      "acceptance_criteria": "Retain 150.7874 mm over buffers and 82.9396 mm wheelbase, with 35.3806 mm body width and 16.8373 mm floor height. Keep all six dropsides closed in assembled configurations.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/Resin/BufferAL.stl",
+        "Manufacture/Resin/BufferBR.stl",
+        "Manufacture/Resin/DeckSolebarAssembly.stl",
+        "Manufacture/Resin/DropsideL1.stl",
+        "Manufacture/Resin/DropsideL2.stl",
+        "Manufacture/Resin/DropsideL3.stl",
+        "Manufacture/Resin/DropsideR1.stl",
+        "Manufacture/Resin/DropsideR2.stl",
+        "Manufacture/Resin/DropsideR3.stl",
+        "Manufacture/STEP/BR_ZAA_Pike_R02_Empty.step",
+        "Native/BR_ZAA_Pike_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the inherited OO wagon envelope and closed dropsides.",
+      "evidence": {
+        "research/prototype-evidence.md": "b2e95c31b2105d116c461b9042bdeaacbb616c7175dcd1d99642a501f6d7aa33",
+        "sources/R02/Verification/manufacturing-verification.json": "ca0ac48034b6890da8c318784a6e05425b0b2ba00ab509f16b5e63056b1b31bd",
+        "sources/R02/Verification/native-verification.json": "829326fdbcf4391be82d89ef6d7f630a8985e018b4db1f3a5cbb1069a0defa70",
+        "sources/R02/Verification/native_census.json": "90cac4ae0de359fa8ae0bb055f2c004b9537f8d3484098414f1ee119416ce0ce",
+        "sources/R02/Views/views.json": "a1e4198a1d498d3e9e64aa44af9c4001efc7f628b40f99c72e948d61853f7962"
+      },
+      "id": "ZAA-PIKE-R02-001",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Measure the assembled wagon and check closed bay fits and clearance on the trial build."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZAA_Pike_R02_Empty.step",
+            "Manufacture/Resin/DeckSolebarAssembly.stl",
+            "Manufacture/Resin/BufferAL.stl",
+            "Manufacture/Resin/BufferBR.stl",
+            "Manufacture/Resin/DropsideL1.stl",
+            "Manufacture/Resin/DropsideL2.stl",
+            "Manufacture/Resin/DropsideL3.stl",
+            "Manufacture/Resin/DropsideR1.stl",
+            "Manufacture/Resin/DropsideR2.stl",
+            "Manufacture/Resin/DropsideR3.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-INVENTORY",
+            "CAD-DIMENSIONS",
+            "CAD-VIEWS"
+          ],
+          "files": [
+            "Native/BR_ZAA_Pike_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Measure the assembled wagon and check closed bay fits and clearance on the trial build."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Resin_02_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DIMENSIONS",
+        "CAD-INVENTORY",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Keep ballast, spoil and sleepers mutually exclusive. Preserve the 126.0 \u00d7 28.6 mm tray plan and verify each load in eight vertical lift positions with the doors closed.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/BallastFormer.stl",
+        "Manufacture/FDM/SpoilFormer.stl",
+        "Manufacture/Resin/SleeperLoad.stl",
+        "Manufacture/STEP/BR_ZAA_Pike_R02_Ballast.step",
+        "Manufacture/STEP/BR_ZAA_Pike_R02_Sleepers.step",
+        "Manufacture/STEP/BR_ZAA_Pike_R02_Spoil.step",
+        "Native/BR_ZAA_Pike_R02.FCStd",
+        "Verification/load-fit.json"
+      ],
+      "dependencies": [],
+      "description": "Present each of the three removable loads in its own wagon configuration.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "727667c5cfed60e23db1cdd2fbd70ea2606fd47b53b8b1daaa054cfb073602ba",
+        "sources/R02/Verification/load-fit.json": "a7dd3dc0fcb4358f7eb7c80b66f611bdee616c487213e3eba41e16d7221d9efc",
+        "sources/R02/Verification/manufacturing-verification.json": "ca0ac48034b6890da8c318784a6e05425b0b2ba00ab509f16b5e63056b1b31bd",
+        "sources/R02/Verification/native-verification.json": "829326fdbcf4391be82d89ef6d7f630a8985e018b4db1f3a5cbb1069a0defa70"
+      },
+      "id": "ZAA-PIKE-R02-002",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Fit and remove each print independently. Check fit again with the intended ballast or spoil texture, and validate positive retention in service."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZAA_Pike_R02_Ballast.step",
+            "Manufacture/STEP/BR_ZAA_Pike_R02_Spoil.step",
+            "Manufacture/STEP/BR_ZAA_Pike_R02_Sleepers.step",
+            "Manufacture/FDM/BallastFormer.stl",
+            "Manufacture/FDM/SpoilFormer.stl",
+            "Manufacture/Resin/SleeperLoad.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-VIEWS",
+            "CAD-DIMENSIONS",
+            "CAD-PARAMETERS",
+            "CAD-INTERFACES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_ZAA_Pike_R02.FCStd",
+            "Verification/load-fit.json"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Fit and remove each print independently. Check fit again with the intended ballast or spoil texture, and validate positive retention in service."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-DEFECTS"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Optional_Loads_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Optional_Loads_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-DIMENSIONS",
+        "CAD-INTERFACES",
+        "CAD-PARAMETERS",
+        "CAD-VIEWS",
+        "MFG-3MF",
+        "MFG-DEFECTS",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Retain the nominal 0.04 mm deck gap and 0.20 mm minimum native gap to each batten. Keep both relief channels open in all three export meshes.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/BallastFormer.stl",
+        "Manufacture/FDM/SpoilFormer.stl",
+        "Manufacture/Resin/DeckCrossBattenA.stl",
+        "Manufacture/Resin/DeckCrossBattenB.stl",
+        "Manufacture/Resin/SleeperLoad.stl",
+        "Native/BR_ZAA_Pike_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve both batten reliefs in each load tray.",
+      "evidence": {
+        "sources/R02/Verification/export_manifest.json": "727667c5cfed60e23db1cdd2fbd70ea2606fd47b53b8b1daaa054cfb073602ba",
+        "sources/R02/Verification/manufacturing-verification.json": "ca0ac48034b6890da8c318784a6e05425b0b2ba00ab509f16b5e63056b1b31bd",
+        "sources/R02/Verification/native-verification.json": "829326fdbcf4391be82d89ef6d7f630a8985e018b4db1f3a5cbb1069a0defa70"
+      },
+      "id": "ZAA-PIKE-R02-003",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Confirm tray fit over both installed battens using the intended process, materials, paint and any granular topping."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STL",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/FDM/BallastFormer.stl",
+            "Manufacture/FDM/SpoilFormer.stl",
+            "Manufacture/Resin/SleeperLoad.stl",
+            "Manufacture/Resin/DeckCrossBattenA.stl",
+            "Manufacture/Resin/DeckCrossBattenB.stl"
+          ]
+        },
+        "native": {
+          "checks": [
+            "CAD-FEATURES",
+            "CAD-INTERFACES",
+            "CAD-DEFECTS"
+          ],
+          "files": [
+            "Native/BR_ZAA_Pike_R02.FCStd"
+          ]
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Confirm tray fit over both installed battens using the intended process, materials, paint and any granular topping."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF",
+            "MFG-FEATURES"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Optional_Loads_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Optional_Loads_Resin_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Resin_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "CAD-DEFECTS",
+        "CAD-FEATURES",
+        "CAD-INTERFACES",
+        "MFG-3MF",
+        "MFG-FEATURES",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    },
+    {
+      "acceptance_criteria": "Retain the wheelset, bearing carrier, coupling pocket and fixed door geometry. Establish operating arrangements with the intended hardware and trackwork.",
+      "approval": "candidate",
+      "change_history": [
+        "Established from the preserved R01 candidate and R02 evidence. Owner review pending."
+      ],
+      "components": [
+        "Manufacture/FDM/CarrierAL.stl",
+        "Manufacture/FDM/CarrierAR.stl",
+        "Manufacture/FDM/CarrierBL.stl",
+        "Manufacture/FDM/CarrierBR.stl",
+        "Manufacture/FDM/PocketCarrierA.stl",
+        "Manufacture/FDM/PocketCarrierB.stl",
+        "Manufacture/Fit_Trials/FDM/CouponBearing1.stl",
+        "Manufacture/Fit_Trials/FDM/CouponPocket.stl",
+        "Manufacture/STEP/BR_ZAA_Pike_R02_Empty.step",
+        "Native/BR_ZAA_Pike_R02.FCStd"
+      ],
+      "dependencies": [],
+      "description": "Preserve the donor running interfaces for future Pike running trials.",
+      "evidence": {
+        "sources/R02/Verification/load-fit.json": "a7dd3dc0fcb4358f7eb7c80b66f611bdee616c487213e3eba41e16d7221d9efc",
+        "sources/R02/Verification/manufacturing-verification.json": "ca0ac48034b6890da8c318784a6e05425b0b2ba00ab509f16b5e63056b1b31bd",
+        "sources/R02/Verification/native-verification.json": "829326fdbcf4391be82d89ef6d7f630a8985e018b4db1f3a5cbb1069a0defa70",
+        "sources/R02/Verification/native_census.json": "90cac4ae0de359fa8ae0bb055f2c004b9537f8d3484098414f1ee119416ce0ce"
+      },
+      "id": "ZAA-PIKE-R02-004",
+      "manufacturing_routes": [
+        "FDM",
+        "Resin"
+      ],
+      "physical_validation_requirements": [
+        "Check bearing fit, coupling swing and loaded running on agreed curves, reversals and turnouts with the dropsides closed."
+      ],
+      "revision_introduced": "R02",
+      "stages": {
+        "manufacturing_output": {
+          "checks": [
+            "MFG-STEP",
+            "MFG-STL"
+          ],
+          "files": [
+            "Manufacture/STEP/BR_ZAA_Pike_R02_Empty.step",
+            "Manufacture/FDM/CarrierAL.stl",
+            "Manufacture/FDM/CarrierAR.stl",
+            "Manufacture/FDM/CarrierBL.stl",
+            "Manufacture/FDM/CarrierBR.stl",
+            "Manufacture/FDM/PocketCarrierA.stl",
+            "Manufacture/FDM/PocketCarrierB.stl",
+            "Manufacture/Fit_Trials/FDM/CouponBearing1.stl",
+            "Manufacture/Fit_Trials/FDM/CouponPocket.stl"
+          ]
+        },
+        "native": {
+          "checks": [],
+          "files": [
+            "Native/BR_ZAA_Pike_R02.FCStd"
+          ],
+          "reason": "The retained R01 running screen uses proxy datums. Pike-specific articulation remains outstanding."
+        },
+        "physical": {
+          "checks": [],
+          "files": [],
+          "reason": "Check bearing fit, coupling swing and loaded running on agreed curves, reversals and turnouts with the dropsides closed."
+        },
+        "printable_instance": {
+          "checks": [
+            "MFG-3MF"
+          ],
+          "files": [
+            "Manufacture/3MF/BR_ZAA_Pike_R02_FDM_01_geometry_only.3mf",
+            "Manufacture/3MF/BR_ZAA_Pike_R02_Coupons_FDM_01_geometry_only.3mf"
+          ]
+        },
+        "sliced": {
+          "checks": [],
+          "files": [],
+          "reason": "Fresh machine and process-specific slicing has yet to run."
+        }
+      },
+      "test_identifiers": [
+        "MFG-3MF",
+        "MFG-STEP",
+        "MFG-STL"
+      ],
+      "verification_method": "Independent FreeCAD and actual export verification, with physical trials pending."
+    }
+  ],
+  "schema": 1
+}
