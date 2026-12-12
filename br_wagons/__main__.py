@@ -14,7 +14,7 @@ from engineering.adapters.verification import runtime_status
 from engineering.regression.selection import select
 
 from .checks import check_component, check_model
-from .integrity import checkout_identity, read_json, write_report
+from .integrity import checkout_identity, git, read_json, write_report
 from .storage import restore_wagon
 
 
@@ -122,6 +122,14 @@ def _run(args: argparse.Namespace) -> int:
         args.report.parent.mkdir(parents=True, exist_ok=True)
     identity = checkout_identity(args.repo, args.commit, args.tree)
     policy = (args.policy or args.repo).resolve()
+    if args.mode == "release":
+        policy_identity = checkout_identity(policy) if (policy / ".git").exists() else {}
+        if not policy_identity.get("clean") or policy_identity["commit"] != git(policy, "rev-parse", "origin/main"):
+            return _output(
+                {"schema": 1, **identity, "status": "BLOCKED", "model": args.model,
+                 "reason": "Release verification needs a clean origin/main policy checkout"},
+                args.report,
+            )
     if args.mode == "component":
         return _output(check_component(args.repo, args.component, identity), args.report)
     if args.mode != "regression" or args.model:

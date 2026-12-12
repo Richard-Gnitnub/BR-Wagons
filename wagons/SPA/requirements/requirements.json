@@ -16,6 +16,7 @@
       "dependencies": [],
       "description": "Four pinpoint bearing seats retain their bores through manufacture.",
       "evidence": {
+        "requirements/evidence/SPA_R01_X1C_trial/fresh-slice.json": "347c1758c0bc9214b5b1783170c4fd762e1f02b62f43d3a5623961c3ddded809",
         "requirements/evidence/static_interfaces.json": "1b89065828aef6f42ddac514273ce53dadfa4893f6e6a53cdc577193c4b6bd1d"
       },
       "id": "SPA-R01-001",
@@ -85,7 +86,9 @@
       ],
       "components": [
         "Manufacture/FDM/CouplerMountA.stl",
-        "Manufacture/FDM/CouplerMountB.stl"
+        "Manufacture/FDM/CouplerMountB.stl",
+        "Manufacture/Resin/BrakeCarrierA.stl",
+        "Manufacture/Resin/BrakeCarrierB.stl"
       ],
       "dependencies": [],
       "description": "Wheelsets, brakes and couplings maintain their running interfaces.",
@@ -94,7 +97,8 @@
       },
       "id": "SPA-R01-002",
       "manufacturing_routes": [
-        "FDM"
+        "FDM",
+        "resin"
       ],
       "physical_validation_requirements": [
         "Print and confirm assembly, fit, function and running."
@@ -108,7 +112,9 @@
           ],
           "files": [
             "Manufacture/FDM/CouplerMountA.stl",
-            "Manufacture/FDM/CouplerMountB.stl"
+            "Manufacture/FDM/CouplerMountB.stl",
+            "Manufacture/Resin/BrakeCarrierA.stl",
+            "Manufacture/Resin/BrakeCarrierB.stl"
           ]
         },
         "native": {
@@ -116,7 +122,8 @@
             "CAD-INVENTORY",
             "CAD-DIMENSIONS",
             "CAD-INTERFACES",
-            "CAD-SWEEP"
+            "CAD-SWEEP",
+            "CAD-RUNNING-SCREEN"
           ],
           "files": [
             "Native/BR_SPA_R01.FCStd"
@@ -133,7 +140,8 @@
             "MFG-FEATURES"
           ],
           "files": [
-            "Manufacture/3MF/BR_SPA_R01_Fdm_01.3mf"
+            "Manufacture/3MF/BR_SPA_R01_Fdm_01.3mf",
+            "Manufacture/3MF/BR_SPA_R01_Resin_02.3mf"
           ]
         },
         "sliced": {
@@ -149,7 +157,8 @@
         "CAD-SWEEP",
         "MFG-STL",
         "MFG-FEATURES",
-        "MFG-3MF"
+        "MFG-3MF",
+        "CAD-RUNNING-SCREEN"
       ],
       "verification_method": "Independent FreeCAD, STL and actual 3MF geometry interrogation."
     },

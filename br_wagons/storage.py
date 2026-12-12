@@ -3,12 +3,11 @@
 from __future__ import annotations
 
 import hashlib
-import shutil
 from collections.abc import Mapping
 from pathlib import Path
 from typing import Any, BinaryIO
 
-from .integrity import SHA256, contained, read_json, sha256
+from .integrity import SHA256, contained, read_json
 
 PART_SIZE = 64 * 1024 * 1024
 
@@ -53,20 +52,24 @@ def verify_segmented(source: Path, records: Mapping[str, Any]) -> dict[str, Any]
     return {"status": "PASS" if records else "NOT APPLICABLE", "files": sorted(records)}
 
 
-def restore(source: Path, relative: str, definition: Mapping[str, Any], destination: Path) -> None:
-    parts = _parts(source, relative, definition)
+def _restore_paths(
+    source: Path, relative: str, paths: list[Path], expected: str, destination: Path
+) -> None:
     if destination.resolve().is_relative_to(source.resolve()):
         raise ValueError("Restore the file outside the immutable source directory")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with destination.open("xb") as output:
         try:
-            actual = _stream(parts, output)
-            if actual != definition["sha256"]:
+            if _stream(paths, output) != expected:
                 raise ValueError(f"Logical file checksum differs: {relative}")
         except BaseException:
             output.close()
             destination.unlink()
             raise
+
+
+def restore(source: Path, relative: str, definition: Mapping[str, Any], destination: Path) -> None:
+    _restore_paths(source, relative, _parts(source, relative, definition), definition["sha256"], destination)
 
 
 def restore_wagon(repo: Path, model: str, relative: str, destination: Path) -> dict[str, Any]:
@@ -85,12 +88,8 @@ def restore_wagon(repo: Path, model: str, relative: str, destination: Path) -> d
     else:
         item = manifest["files"][relative]
         original = contained(source, relative)
-        if sha256(original) != item["sha256"] or original.stat().st_size != item["size"]:
-            raise ValueError(f"Original checksum or size differs: {relative}")
-        if destination.resolve().is_relative_to(source.resolve()):
-            raise ValueError("Restore the file outside the immutable source directory")
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        with original.open("rb") as incoming, destination.open("xb") as output:
-            shutil.copyfileobj(incoming, output)
+        if not original.is_file() or original.stat().st_size != item["size"]:
+            raise ValueError(f"Original file missing or size differs: {relative}")
         checksum = item["sha256"]
+        _restore_paths(source, relative, [original], checksum, destination)
     return {"status": "PASS", "model": model, "revision": revision, "file": relative, "sha256": checksum}

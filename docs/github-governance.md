@@ -10,6 +10,10 @@ Each matrix includes a lightweight job. Documentation-only work can complete wit
 
 The aggregate accepts only a successful selection job, a successful matrix, and a passing artifact for every planned entry. A missing, blocked, stale, altered, cancelled or skipped result fails. Receipts include the exact commit and tree, the policy commit, selection reasons, and the workflow run ID and attempt. Keep the selection, matrix and aggregate artifacts with any release record that depends on them. GitHub Actions retains these artifacts for 30 days. Rerun the entire workflow after a failed attempt to produce a complete set of receipts for the new attempt.
 
+Verification workers validate the complete candidate tree's file paths and modes before requesting source bytes. A model worker fetches its wagon and the registries. A component worker fetches its exact revision and the registries. The lightweight worker fetches changed documentation text and fetches the SPA R01 fixture when native infrastructure checks require it. The worker removes the fetch remote before exporting raw Git blobs. Each worker records the exported paths and blob identities in `candidate-inventory.json`. Trusted policy checkout retains owner approval records and omits the bulk source trees.
+
+Before owner approval places scoped export on `main`, a feature-branch manual run can still use the full snapshot supported by the older trusted policy. Required pull request verification always uses the version already on `main`.
+
 Engineering and governance evidence are separate. The aggregate verifies the controls applicable to the selected work. A historical import can pass its integrity checks while its engineering baseline and physical validation remain blocked.
 
 ## Enforce the required status when supported

@@ -1,20 +1,19 @@
 # BR-Wagons project state
 
-The repository records six original R01 deliveries and a partial BBA R01 recovery. SPA is the reference for native
-CAD, manufacturing and engineering traceability. The [migration register](docs/migration-register.md) reconciles
-every record in the live Wagon Family Reference v14 catalogue.
+All 25 model records in the live Wagon Family Reference v14 catalogue have an original delivery in this checkout.
+The [migration register](docs/migration-register.md) links each model to its source identity and outstanding scope.
+SHA and ZAA Pike candidate archives are retained separately pending their wagon-native masters.
 
 | Area | State | Evidence |
 | --- | --- | --- |
-| Local Python, PyCharm and FreeCAD | PASS | PyCharm 2026.3 loads BR-Wagons and associates its CPython 3.12.3 venv. `br_wagons doctor` verifies the separate pinned FreeCAD runtime. |
-| Selector and aggregate gate | PASS locally | Git fixtures exercise scoped wagon changes, revision dependencies and adverse worker outcomes. See [selection](docs/selection.md). |
-| SPA native and manufacturing geometry | PASS within check scope | Independent native readback and rebuild, live STEP, STL and actual printable 3MF instance checks. See [control parity](docs/control-parity.md). |
-| SPA fresh FDM slicing | FAIL on original tray | Bambu rejects the original X1C tray placement. A disposable arranged diagnostic passes. |
-| Other model semantics | BLOCKED | Historical imports have integrity checks. Model-specific contracts and fresh verification remain outstanding. |
-| Shared component adoption | BLOCKED | No independently qualified shared revision. Historical donor copies remain with their source packs. |
-| GitHub governance | BLOCKED | GitHub returns 403 for private rulesets and branch protection. See [governance](docs/github-governance.md). |
-| Baseline, physical evidence and release | BLOCKED | Awaiting independently approved baseline and physical trials for each model. |
+| Local Python, PyCharm and FreeCAD | PASS | PyCharm 2026.3 loads BR-Wagons with the CPython 3.12.3 project venv. `br_wagons doctor` verifies the separate FreeCAD 1.1.4, OCCT 7.8.1 and Python 3.13.16. |
+| Selective regression | Available | Git fixtures cover model ownership, revision dependencies and adverse matrix outcomes. See [selection](docs/selection.md). |
+| SPA native and manufacturing geometry | PASS within check scope | Independent native readback and rebuild, actual STL and 3MF build geometry. See [control parity](docs/control-parity.md). |
+| SPA original fresh FDM coupon slicing | FAIL | Bambu Studio rejects the original X1C layout. A disposable rearrangement passes the local toolpath screen. |
+| Other model semantics | BLOCKED | Imported byte integrity is checked. BBA also passed native open and recompute. Remaining model-specific verification contracts are outstanding. |
+| Shared component adoption | BLOCKED | Candidate R01 print profile registered. Wagon adoption and mechanical component qualification remain outstanding. |
+| GitHub governance | BLOCKED | The private repository plan returns HTTP 403 for rulesets and branch protection. See [governance](docs/github-governance.md). |
+| Physical validation and releases | BLOCKED | Approvals and actual trial evidence are outstanding per wagon. See [release controls](docs/release-control.md). |
 
-Internal catalogue links establish delivery identity. Source availability and historical evidence remain distinct.
-No model release tags have been assigned. The [integration notes](integration/README.md) preserve the future path
-to the Engineering Regression Framework and the Wagon Family Reference.
+The [integration notes](integration/README.md) preserve the route to the Engineering Regression Framework and the
+internal Wagon Family Reference. Use independent model release tags after owner approval.

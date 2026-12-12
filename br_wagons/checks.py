@@ -9,6 +9,7 @@ from typing import Any
 from engineering.adapters.verification import verify_manufacturing, verify_native
 
 from .integrity import MODEL_ID, REVISION, contained, read_json, sha256, verify_inventory
+from .release_control import physical_validation, release_approval
 from .storage import verify_segmented
 
 
@@ -53,7 +54,8 @@ def trace_requirements(
                     errors.append(f"{stage}: missing {relative}")
             ids = definition.get("checks", [])
             if stage == "physical":
-                pending.append("physical")
+                if results["physical"]["status"] != "PASS":
+                    pending.append("physical")
             elif not ids or any(checks.get(key, {}).get("status") != "PASS" for key in ids):
                 pending.append(stage)
         requirements[identifier] = {
@@ -110,6 +112,17 @@ def _check_model_metadata(model: Path, model_id: str) -> tuple[dict[str, Any], s
     return metadata, revision
 
 
+def _verification_scope(
+    revision: str, previous_metadata: Path, dependencies: list[str], policy: dict[str, Any] | None
+) -> dict[str, Any]:
+    if dependencies and (policy is None or sorted(dependencies) != sorted(policy.get("component_revisions", []))):
+        return _blocked("No independently controlled compatibility policy for the pinned component revisions")
+    if policy is None and previous_metadata.is_file():
+        if read_json(previous_metadata)["revision"] != revision:
+            return _blocked("Successor revision needs an independently controlled semantic policy")
+    return {"status": "PASS", "scope": "semantic" if policy is not None else "historical-source-integrity"}
+
+
 def check_model(
     repo: Path,
     policy_root: Path,
@@ -134,6 +147,7 @@ def check_model(
         raise ValueError("Import manifest identity differs")
     historical = contained(trusted, f"baselines/{revision}/manifest.json")
     registered = read_json(contained(model, "requirements/requirements.json"))
+    manifest_sha = sha256(manifest_path)
     checks: dict[str, Any] = {"source": verify_inventory(source, manifest)}
     if checks["source"]["status"] == "PASS":
         checks["segmented_originals"] = verify_segmented(source, manifest.get("segmented_files", {}))
@@ -162,11 +176,12 @@ def check_model(
         or sha256(native_file) != manifest["native_sha256"]
     ):
         raise ValueError("Native master missing from verified inventory")
-    if historical.is_file() and sha256(historical) != sha256(manifest_path):
+    if historical.is_file() and sha256(historical) != manifest_sha:
         checks["source"] = {"status": "FAIL", "reason": "Immutable import manifest changed"}
     checks["baseline"] = _baseline(model, trusted, revision, registered)
     policy_path = contained(policy_root, f"engineering/standards/models/{model_id}.json")
     policy = read_json(policy_path) if policy_path.is_file() else None
+    checks["verification_scope"] = _verification_scope(revision, previous_metadata, dependencies, policy)
     if not identity["clean"]:
         checks["checkout"] = {"status": "FAIL", "reason": "Tracked or untracked project changes"}
     else:
@@ -181,13 +196,13 @@ def check_model(
                     if policy is not None and checks["source"]["status"] == "PASS"
                     else _blocked("No independently controlled policy or source check failed")
                 )
+    checks["physical"] = physical_validation(model, trusted, model_id, revision, manifest_sha, registered)
     if mode in {"regression", "traceability", "release"}:
         checks["traceability"] = trace_requirements(model, registered, source, checks)
-    checks["physical"] = {"status": "NOT RUN", "reason": "Owner-reviewed physical trial evidence is outstanding"}
-    checks["release"] = _blocked("Owner release approval and physical validation are outstanding")
+    checks["release"] = release_approval(model, trusted, model_id, revision, checks, manifest_sha)
 
     statuses = {name: data["status"] for name, data in checks.items()}
-    mandatory = ["source", "checkout"]
+    mandatory = ["source", "checkout", "verification_scope"]
     if mode == "regression" and policy is not None:
         mandatory.extend(["native", "manufacture"])
     elif mode != "regression":
@@ -203,17 +218,22 @@ def check_model(
         "revision": revision,
         "command": mode,
         "status": status,
-        "engineering_status": "PASS" if (
-            statuses.get("baseline") == "PASS"
+        "engineering_status": "FAIL" if status == "FAIL" else (
+            "PASS" if statuses.get("baseline") == "PASS"
             and digitally_verified
             and all(item["digital"] == "PASS" for item in digitally_verified.values())
-        ) else "FAIL" if status == "FAIL" else "BLOCKED",
-        "release_status": "BLOCKED",
-        "stage": "Imported historical candidate",
+            else "BLOCKED"
+        ),
+        "release_status": statuses["release"],
+        "stage": (
+            "Owner-approved engineering release" if statuses["release"] == "PASS"
+            else "Physically validated model" if statuses["physical"] == "PASS"
+            else "Imported historical candidate"
+        ),
         "approved_baseline": checks["baseline"].get("identity"),
         "component_revisions": dependencies,
         "configuration_sha256": sha256(policy_path) if policy is not None else None,
-        "source_manifest_sha256": sha256(manifest_path),
+        "source_manifest_sha256": manifest_sha,
         "toolchain": {name: data["toolchain"] for name, data in checks.items() if "toolchain" in data},
         "executed_tests": {name: sorted(data.get("checks", {})) for name, data in checks.items()},
         "manufacturing_checksums": checks["source"].get("manufacturing_checksums", {}),

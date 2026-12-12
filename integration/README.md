@@ -17,3 +17,7 @@ verification adapters here use the working Class-97302 and Maryport engineering 
 Once an approved engine is available, run the present native, manufacturing and selector fixtures unchanged through
 a replacing adapter. Check report identity and state semantics, toolchain pins, negative detection and existing
 wagon results. Obtain owner review before changing any mandatory gate or removing the corresponding implementation.
+
+The [historical candidate archives](historical-candidates) retain SHA and ZAA Pike R01. Their deliveries include
+construction sources and a historical SPA donor. A corresponding wagon-native master is needed before they enter
+the active registry. Existing Site records continue to use their own access and publishing workflow.

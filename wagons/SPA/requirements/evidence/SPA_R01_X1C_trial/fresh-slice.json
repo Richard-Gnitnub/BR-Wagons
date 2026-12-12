@@ -1,0 +1,70 @@
+{
+  "status": "FAIL",
+  "evidence_type": "fresh experimental FDM slice",
+  "slicer": "BambuStudio-02.09.02.65",
+  "app_commit": "150e6d9112efb8e1362bec4ce80753ff3d8031708ab1564916a81c6543b2aed5",
+  "platform_commit": "8a9da6c33712e25ca19b00950ae08398bdee6c15a9877caf8090679682cd3817",
+  "profiles": {
+    "machine": "Bambu Lab X1 Carbon 0.4 nozzle",
+    "process": "0.12mm Fine @BBL X1C",
+    "filament": "Generic PLA"
+  },
+  "profile_hashes": {
+    "machine": "a4c7de54c45999401e806940ed828d832417cd3846f3d7f04fc81a44a0bb8967",
+    "process": "07a6027474af682346a98f574d7d72e6ef4e8f8ffbc2c3f184dfb84946cca52b",
+    "filament": "01548614b1bbdfcc354554ec0f706c6ab6094348cf7034e19f1b57ee29444fb2"
+  },
+  "original_tray_sha256": "70c0d97212b2f1150283b2d3799af83ef1433f7d7173933034a74802e18da057",
+  "tests": {
+    "delivered_layout": {
+      "status": "FAIL",
+      "return_code": -64,
+      "message": "Object conflicts were detected. Please verify the slicing of all plates in Bambu Studio before uploading.",
+      "input_rearranged": false
+    },
+    "disposable_rearrangement": {
+      "status": "PASS",
+      "return_code": 0,
+      "message": "Success.",
+      "input_rearranged": true,
+      "toolpath_sha256": "8b902fe7deb9ed0800880d791982abf17371f86a95f684a9f7499059893ed6c3",
+      "output_bytes": 398149,
+      "feature_readback": [
+        {
+          "coupon": "CouponBearing0",
+          "centre_xy_mm": [
+            132.999,
+            122.599
+          ],
+          "layers": 23,
+          "minimum_estimated_open_radius_mm": 1.0209,
+          "sampling_lower_bound_mm": 1.0109,
+          "sample_spacing_mm": 0.02
+        },
+        {
+          "coupon": "CouponBearing1",
+          "centre_xy_mm": [
+            125.999,
+            122.599
+          ],
+          "layers": 23,
+          "minimum_estimated_open_radius_mm": 1.052,
+          "sampling_lower_bound_mm": 1.042,
+          "sample_spacing_mm": 0.02
+        },
+        {
+          "coupon": "CouponBearing2",
+          "centre_xy_mm": [
+            122.999,
+            129.09900000000002
+          ],
+          "layers": 23,
+          "minimum_estimated_open_radius_mm": 1.10129,
+          "sampling_lower_bound_mm": 1.09129,
+          "sample_spacing_mm": 0.02
+        }
+      ]
+    }
+  },
+  "physical_trials": "NOT RUN"
+}
